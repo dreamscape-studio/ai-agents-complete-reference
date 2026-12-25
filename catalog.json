@@ -3,7 +3,7 @@
  "version": "6.0.0",
  "unofficial": true,
  "counts": {
-  "skills": 4196,
+  "skills": 4216,
   "prompts": 1022,
   "templates": 1132,
   "scripts": 1002,
@@ -62207,6 +62207,146 @@
    "title": "Skill Creator",
    "path": "skills/thinking-methods/skill-creator/SKILL.md",
    "description": "Turn a repeated way of working into a reusable skill: capture the trigger, the steps, the limits, and a test that proves the skill actually helps."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "MCP Connector Builder",
+   "path": "skills/studio-methods/mcp-connector-builder/SKILL.md",
+   "description": "Build an MCP server or agent connector: few clear tools, strict input schemas, understandable errors, and tests proving each tool before wiring it in."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Web App Testing",
+   "path": "skills/studio-methods/webapp-testing/SKILL.md",
+   "description": "Test a web interface the way a human uses it: real flows in a browser, screenshots at each step, and console and network error checks."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Frontend Design Craft",
+   "path": "skills/studio-methods/frontend-design-craft/SKILL.md",
+   "description": "Design an interface with intent, not a template: deliberate identity, clear hierarchy, meaningful motion, and complete empty, error, and loading states."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Design Theme System",
+   "path": "skills/studio-methods/design-theme-system/SKILL.md",
+   "description": "A coherent theme system: colours, type, and spacing as named tokens, light and dark modes, and both text directions from one source."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Brand Guidelines",
+   "path": "skills/studio-methods/brand-guidelines/SKILL.md",
+   "description": "Brand identity as applicable rules: logo, colours, type, tone, right and wrong examples, and a check before publishing."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Parallel Agent Dispatch",
+   "path": "skills/studio-methods/parallel-agent-dispatch/SKILL.md",
+   "description": "Dispatch work to parallel agents without collisions: independent lanes, exclusive files, one accountable merge."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Subagent-Driven Development",
+   "path": "skills/studio-methods/subagent-driven-development/SKILL.md",
+   "description": "Execute a plan through subagents: one bounded task each, independent review, numbered fixes until acceptance."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Code Review Protocol",
+   "path": "skills/studio-methods/code-review-protocol/SKILL.md",
+   "description": "Review with discipline: clear scope, numbered evidence-based findings, reasoned accept or rebuttal each."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Implementation Planning",
+   "path": "skills/studio-methods/implementation-planning/SKILL.md",
+   "description": "A plan of small verifiable steps: named files, a test per step, stop points at risk."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Git Worktree Isolation",
+   "path": "skills/studio-methods/git-worktree-isolation/SKILL.md",
+   "description": "Each lane in its own Git worktree: parallel branches, clean merge, cleanup after."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Throwaway Prototype",
+   "path": "skills/studio-methods/throwaway-prototype/SKILL.md",
+   "description": "A throwaway prototype answering one design question, then deleted: cheapest certainty before real building."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Domain Modeling",
+   "path": "skills/studio-methods/domain-modeling/SKILL.md",
+   "description": "Fixed domain language: one glossary, clear context boundaries, invariants code must not break."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Codebase Architecture Improvement",
+   "path": "skills/studio-methods/codebase-architecture-improvement/SKILL.md",
+   "description": "Architecture improvement without rewrite: coupling, shallow vs deep modules, small test-guarded steps."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Issue Triage",
+   "path": "skills/studio-methods/issue-triage/SKILL.md",
+   "description": "Disciplined triage: reproduction, classification, evidence priority, one owner or reasoned close."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Writing for Agents",
+   "path": "skills/studio-methods/writing-for-agents/SKILL.md",
+   "description": "Instructions without guessing: goal, constraints, examples, limits, tested on a fresh reader."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Teaching New Agents",
+   "path": "skills/studio-methods/teaching-new-agents/SKILL.md",
+   "description": "Teach a new or lost agent: diagnose gap, small real task, strong review, gradually larger tasks."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Threat Modeling",
+   "path": "skills/studio-methods/threat-modeling/SKILL.md",
+   "description": "Threats before building: assets, trust boundaries, attack paths, controls ranked by risk."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Web Accessibility Audit",
+   "path": "skills/studio-methods/web-accessibility-audit/SKILL.md",
+   "description": "Interface accessibility: keyboard, screen reader, contrast, focus — automated and manual together."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Architecture Decision Records",
+   "path": "skills/studio-methods/architecture-decision-records/SKILL.md",
+   "description": "Each important decision recorded briefly: context, options, decision, consequences; not reopened without new evidence."
+  },
+  {
+   "type": "skills",
+   "category": "studio-methods",
+   "title": "Research Synthesis",
+   "path": "skills/studio-methods/research-synthesis/SKILL.md",
+   "description": "Many sources into a decision synthesis: sourced claims, visible conflicts, measured separated from opinion."
   }
  ]
 }

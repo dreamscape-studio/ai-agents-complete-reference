@@ -2,7 +2,7 @@
 
 [← Repository home](../README.md)
 
-**Total skills: 4196** across 46 categories. Search everything in the [catalog site](../site/index.html) or with `python3 scripts/find_items.py <words>`.
+**Total skills: 4216** across 47 categories. Search everything in the [catalog site](../site/index.html) or with `python3 scripts/find_items.py <words>`.
 
 | Category | Items |
 |---|---:|
@@ -49,6 +49,7 @@
 | [specialties](#specialties-328) | 328 |
 | [sports-arts](#sports-arts-100) | 100 |
 | [thinking-methods](#thinking-methods-14) | 14 |
+| [studio-methods](#studio-methods-20) | 20 |
 | [tools-deep](#tools-deep-200) | 200 |
 | [trades-local](#trades-local-100) | 100 |
 | [ui-design-screenshots](#ui-design-screenshots-1) | 1 |
@@ -4162,6 +4163,31 @@
 | [Git Guardrails](thinking-methods/git-guardrails/SKILL.md) | Put explicit guards around version control so destructive commands are blocked or confirmed, history stays recoverable, and no secret ever enters the repository. |
 | [Handoff](thinking-methods/handoff/SKILL.md) | When work passes to another person, agent, or future session, hand over state, decisions, evidence, and next steps so nothing is re-derived or silently lost. |
 | [Skill Creator](thinking-methods/skill-creator/SKILL.md) | Turn a repeated way of working into a reusable skill: capture the trigger, the steps, the limits, and a test that proves the skill actually helps. |
+
+## studio-methods (20)
+
+| Item | Description |
+|---|---|
+| [MCP Connector Builder](studio-methods/mcp-connector-builder/SKILL.md) | Build an MCP server or agent connector: few clear tools, strict input schemas, understandable errors, and tests proving each tool before wiring it in. |
+| [Web App Testing](studio-methods/webapp-testing/SKILL.md) | Test a web interface the way a human uses it: real flows in a browser, screenshots at each step, and console and network error checks. |
+| [Frontend Design Craft](studio-methods/frontend-design-craft/SKILL.md) | Design an interface with intent, not a template: deliberate identity, clear hierarchy, meaningful motion, and complete empty, error, and loading states. |
+| [Design Theme System](studio-methods/design-theme-system/SKILL.md) | A coherent theme system: colours, type, and spacing as named tokens, light and dark modes, and both text directions from one source. |
+| [Brand Guidelines](studio-methods/brand-guidelines/SKILL.md) | Brand identity as applicable rules: logo, colours, type, tone, right and wrong examples, and a check before publishing. |
+| [Parallel Agent Dispatch](studio-methods/parallel-agent-dispatch/SKILL.md) | Dispatch work to parallel agents without collisions: independent lanes, exclusive files, one accountable merge. |
+| [Subagent-Driven Development](studio-methods/subagent-driven-development/SKILL.md) | Execute a plan through subagents: one bounded task each, independent review, numbered fixes until acceptance. |
+| [Code Review Protocol](studio-methods/code-review-protocol/SKILL.md) | Review with discipline: clear scope, numbered evidence-based findings, reasoned accept or rebuttal each. |
+| [Implementation Planning](studio-methods/implementation-planning/SKILL.md) | A plan of small verifiable steps: named files, a test per step, stop points at risk. |
+| [Git Worktree Isolation](studio-methods/git-worktree-isolation/SKILL.md) | Each lane in its own Git worktree: parallel branches, clean merge, cleanup after. |
+| [Throwaway Prototype](studio-methods/throwaway-prototype/SKILL.md) | A throwaway prototype answering one design question, then deleted: cheapest certainty before real building. |
+| [Domain Modeling](studio-methods/domain-modeling/SKILL.md) | Fixed domain language: one glossary, clear context boundaries, invariants code must not break. |
+| [Codebase Architecture Improvement](studio-methods/codebase-architecture-improvement/SKILL.md) | Architecture improvement without rewrite: coupling, shallow vs deep modules, small test-guarded steps. |
+| [Issue Triage](studio-methods/issue-triage/SKILL.md) | Disciplined triage: reproduction, classification, evidence priority, one owner or reasoned close. |
+| [Writing for Agents](studio-methods/writing-for-agents/SKILL.md) | Instructions without guessing: goal, constraints, examples, limits, tested on a fresh reader. |
+| [Teaching New Agents](studio-methods/teaching-new-agents/SKILL.md) | Teach a new or lost agent: diagnose gap, small real task, strong review, gradually larger tasks. |
+| [Threat Modeling](studio-methods/threat-modeling/SKILL.md) | Threats before building: assets, trust boundaries, attack paths, controls ranked by risk. |
+| [Web Accessibility Audit](studio-methods/web-accessibility-audit/SKILL.md) | Interface accessibility: keyboard, screen reader, contrast, focus — automated and manual together. |
+| [Architecture Decision Records](studio-methods/architecture-decision-records/SKILL.md) | Each important decision recorded briefly: context, options, decision, consequences; not reopened without new evidence. |
+| [Research Synthesis](studio-methods/research-synthesis/SKILL.md) | Many sources into a decision synthesis: sourced claims, visible conflicts, measured separated from opinion. |
 
 ## tools-deep (200)
 

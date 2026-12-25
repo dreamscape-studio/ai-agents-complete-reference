@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Added 20 studio-method skills adopted with original wording from anthropics/skills (Apache-2.0), obra/superpowers (MIT), mattpocock/skills (MIT), danielmiessler/LifeOS (MIT), and tech-leads-club/agent-skills (CC-BY-4.0); skills 4,216, catalog 8,903 items.
+
 - Added 14 thinking-and-method skills under skills/thinking-methods/ (Red Team, Devil's Advocate, First Principles, Council, The Jury, Inversion, Second-Order Effects, Grill Me, Brainstorming, Test-Driven Development, Systematic Debugging, Git Guardrails, Handoff, Skill Creator), original wording of well-known methods; skills grow to 4,196, catalog to 8,883 items.
 
 - Added Google ADK for TypeScript (adk-js) framework reference under docs/frameworks/ with staging evaluation; catalog grows to 8,869 items.

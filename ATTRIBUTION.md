@@ -352,3 +352,31 @@ counted as one candidate source each.
 
 Total rejected: 8 + 23 + 19 = **50**. Accepted: **44**.
 
+
+
+## Studio-methods skills adopted 2026-12-25
+
+Ideas adopted with original wording; source and licence verified from the source repository before adoption. Keep this attribution when redistributing.
+
+| Skill | Category | Source | Licence | Source URL |
+|---|---|---|---|---|
+| mcp-connector-builder | studio-methods | anthropics/skills (mcp-builder) | Apache-2.0 | https://github.com/anthropics/skills |
+| webapp-testing | studio-methods | anthropics/skills (webapp-testing) | Apache-2.0 | https://github.com/anthropics/skills |
+| frontend-design-craft | studio-methods | anthropics/skills (frontend-design) | Apache-2.0 | https://github.com/anthropics/skills |
+| design-theme-system | studio-methods | anthropics/skills (theme-factory) | Apache-2.0 | https://github.com/anthropics/skills |
+| brand-guidelines | studio-methods | anthropics/skills (brand-guidelines) | Apache-2.0 | https://github.com/anthropics/skills |
+| parallel-agent-dispatch | studio-methods | obra/superpowers (dispatching-parallel-agents) | MIT | https://github.com/obra/superpowers |
+| subagent-driven-development | studio-methods | obra/superpowers (subagent-driven-development) | MIT | https://github.com/obra/superpowers |
+| code-review-protocol | studio-methods | obra/superpowers (requesting/receiving-code-review) | MIT | https://github.com/obra/superpowers |
+| implementation-planning | studio-methods | obra/superpowers (writing/executing-plans) | MIT | https://github.com/obra/superpowers |
+| git-worktree-isolation | studio-methods | obra/superpowers (using-git-worktrees) | MIT | https://github.com/obra/superpowers |
+| throwaway-prototype | studio-methods | mattpocock/skills (prototype) | MIT | https://github.com/mattpocock/skills |
+| domain-modeling | studio-methods | mattpocock/skills (domain-modeling) | MIT | https://github.com/mattpocock/skills |
+| codebase-architecture-improvement | studio-methods | mattpocock/skills (improve-codebase-architecture) | MIT | https://github.com/mattpocock/skills |
+| issue-triage | studio-methods | mattpocock/skills (triage) | MIT | https://github.com/mattpocock/skills |
+| writing-for-agents | studio-methods | mattpocock/skills (writing-for-agents) | MIT | https://github.com/mattpocock/skills |
+| teaching-new-agents | studio-methods | mattpocock/skills (teach) | MIT | https://github.com/mattpocock/skills |
+| threat-modeling | studio-methods | danielmiessler/LifeOS (ThreatModel) | MIT | https://github.com/danielmiessler/LifeOS |
+| web-accessibility-audit | studio-methods | tech-leads-club/agent-skills (web-accessibility) | CC-BY-4.0 | https://github.com/tech-leads-club/agent-skills |
+| architecture-decision-records | studio-methods | tech-leads-club/agent-skills (create-adr) | CC-BY-4.0 | https://github.com/tech-leads-club/agent-skills |
+| research-synthesis | studio-methods | danielmiessler/LifeOS (ExtractWisdom) | MIT | https://github.com/danielmiessler/LifeOS |
