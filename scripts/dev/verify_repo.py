@@ -107,6 +107,19 @@ def check_badges(root):
     return failures
 
 
+def check_indexes(root):
+    failures = []
+    # Connector index must list every guide with a matching stated total.
+    guides = [f for f in (root / "docs/connectors").glob("*.md") if f.name != "README.md"]
+    index = (root / "docs/connectors/README.md").read_text(errors="ignore")
+    rows = index.count("| [")
+    if rows != len(guides):
+        failures.append(f"connectors index rows={rows}, real guides={len(guides)}")
+    if f"**Total connector guides: {len(guides)}**" not in index:
+        failures.append("connectors index stated total does not match real count")
+    return failures
+
+
 def main():
     root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
     files = list(iter_files(root))
@@ -115,6 +128,7 @@ def main():
         "English-only": check_english_only(root, files),
         "licence/attribution": check_attribution(root),
         "README counts": check_badges(root),
+        "indexes": check_indexes(root),
     }
     failed = 0
     for name, failures in checks.items():

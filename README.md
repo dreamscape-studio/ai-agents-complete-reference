@@ -135,7 +135,7 @@ Full searchable index: [skills/README.md](skills/README.md).
 ## Featured bundles
 
 Start from a pack built for your work; every bundle lists its exact files in
-its manifest. All 108 bundles: [bundles/README.md](bundles/README.md).
+its manifest. All 143 bundles: [bundles/README.md](bundles/README.md).
 
 | Bundle | Contents |
 |---|---|
@@ -185,7 +185,7 @@ its manifest. All 108 bundles: [bundles/README.md](bundles/README.md).
 | [24 — Glossary](docs/24-glossary.md) | Glossary |
 
 Plus [78 per-capability pages](docs/capabilities/README.md),
-[164 per-service connector guides](docs/connectors/README.md) and the
+[204 per-service connector guides](docs/connectors/README.md) and the
 [collection report](docs/collection-report.md) documenting what was accepted
 and rejected, and why.
 
@@ -197,16 +197,16 @@ and rejected, and why.
 <summary><strong>Every index</strong></summary>
 
 - [Skills index](skills/README.md) — every skill by category
-- [Prompts index](prompts/README.md) — 722 ready-to-copy prompts by category
+- [Prompts index](prompts/README.md) — 1022 ready-to-copy prompts by category
 - [Templates index](templates/README.md) — every template by category
 - [Scripts index](scripts/README.md) — every script by category
-- [Bundles index](bundles/README.md) — 108 profession and use-case packs
-- [Examples](examples/README.md) — 123 worked and composite workflows
-- [Checklists](checklists/README.md) — 80 checklists by profession and situation
-- [Glossaries](glossaries/README.md) — 60 specialised glossaries
-- [Decision trees](decision-trees/README.md) — 60 structured choices
-- [Rubrics](rubrics/README.md) — 60 evaluation rubrics
-- [Connector guides](docs/connectors/README.md) — 164 services, one guide each
+- [Bundles index](bundles/README.md) — 143 profession and use-case packs
+- [Examples](examples/README.md) — 173 worked and composite workflows
+- [Checklists](checklists/README.md) — 140 checklists by profession and situation
+- [Glossaries](glossaries/README.md) — 100 specialised glossaries
+- [Decision trees](decision-trees/README.md) — 100 structured choices
+- [Rubrics](rubrics/README.md) — 100 evaluation rubrics
+- [Connector guides](docs/connectors/README.md) — 204 services, one guide each
 - [Capability pages](docs/capabilities/README.md) — 78 pages
 - [Attribution](ATTRIBUTION.md) — source, author, and licence for every
   collected item
