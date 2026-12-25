@@ -1,3 +1,8 @@
+---
+name: post-vacation-urgent-list
+description: "Post Vacation Urgent List skill."
+---
+
 # Post-vacation urgent list — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

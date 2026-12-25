@@ -1,3 +1,8 @@
+---
+name: private-vs-shared-work
+description: "Private Vs Shared Work skill."
+---
+
 # Lindy — Private vs shared work
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

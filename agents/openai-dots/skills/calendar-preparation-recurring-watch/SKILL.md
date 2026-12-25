@@ -1,3 +1,8 @@
+---
+name: calendar-preparation-recurring-watch
+description: "Calendar Preparation Recurring Watch skill."
+---
+
 # Calendar preparation — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -3,6 +3,9 @@ name: fyxer-deep-research-asks
 description: Use 175-credit deep research questions sparingly and verify their answers. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Deep Research Asks
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

@@ -1,3 +1,8 @@
+---
+name: channel-switching-continuity
+description: "Channel Switching Continuity skill."
+---
+
 # Channel Switching Continuity
 
 [Rene overview](../../README.md) | [Skills](../README.md)

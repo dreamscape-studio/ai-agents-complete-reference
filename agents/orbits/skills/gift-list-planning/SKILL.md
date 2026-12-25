@@ -1,3 +1,8 @@
+---
+name: gift-list-planning
+description: "Gift List Planning skill."
+---
+
 # Gift List Planning — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

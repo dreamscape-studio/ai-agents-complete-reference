@@ -3,6 +3,9 @@ name: fyxer-trial-evaluation
 description: Measure the Team trial with evidence instead of impressions before choosing Free, Pro, or Team. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Trial Evaluation
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

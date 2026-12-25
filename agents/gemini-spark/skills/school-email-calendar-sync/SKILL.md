@@ -1,3 +1,8 @@
+---
+name: school-email-calendar-sync
+description: "School Email Calendar Sync skill."
+---
+
 # School email to calendar sync — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

@@ -1,3 +1,8 @@
+---
+name: world-builder
+description: "World Builder skill."
+---
+
 # World and plot builder skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

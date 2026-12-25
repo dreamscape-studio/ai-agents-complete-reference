@@ -1,3 +1,8 @@
+---
+name: side-business-admin
+description: "Side Business Admin skill."
+---
+
 # Side business admin helper — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

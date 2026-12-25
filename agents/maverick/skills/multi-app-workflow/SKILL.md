@@ -1,3 +1,8 @@
+---
+name: multi-app-workflow
+description: "Multi App Workflow skill."
+---
+
 # Chaining two connected apps safely
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

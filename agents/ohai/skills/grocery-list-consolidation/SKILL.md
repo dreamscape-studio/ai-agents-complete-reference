@@ -1,3 +1,8 @@
+---
+name: grocery-list-consolidation
+description: "Grocery List Consolidation skill."
+---
+
 # Grocery list consolidation
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

@@ -1,0 +1,31 @@
+# Comma vs rabbit OS3
+
+[All pairwise comparisons](README.md) · [Repository home](../../README.md)
+
+Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+
+## Comma
+
+- Maker: AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED)
+- Type: Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks
+- Reference: [Comma reference](../../agents/comma/README.md) (537 files, 80 skills)
+- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models
+- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan
+- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 855 stars as of 2026-12-25
+
+## rabbit OS3
+
+- Maker: rabbit inc. (founded by Jesse Lyu)
+- Type: Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware
+- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (537 files, 80 skills)
+- Pricing snapshot: New accounts: one-time free rabbit-hosted usage plus 30 free phone minutes, no card/key required
+- Documented limits: High-privilege local agent: terminal/file/app control is powerful and risky, especially in full-access modes
+- GitHub: No official public product repository found as of 2026-12-25
+
+## Cost note
+
+Lowest documented monthly figure: Comma $0.00 vs rabbit OS3 $20.00. Plans differ in what they include; compare the full snapshots before deciding.
+
+## Decide in one week
+
+Run the same five real tasks on both, score completion and corrections, test data export/deletion, and keep the one whose documented limits fit your volume. See [use-case guides](../../guides/choose-agent/README.md).

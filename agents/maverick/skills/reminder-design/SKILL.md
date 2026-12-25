@@ -1,3 +1,8 @@
+---
+name: reminder-design
+description: "Reminder Design skill."
+---
+
 # Designing reminders that land
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

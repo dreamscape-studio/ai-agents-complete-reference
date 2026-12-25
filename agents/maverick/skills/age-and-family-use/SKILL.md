@@ -1,3 +1,8 @@
+---
+name: age-and-family-use
+description: "Age And Family Use skill."
+---
+
 # Adults-only use in a household
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

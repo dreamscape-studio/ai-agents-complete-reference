@@ -1,3 +1,8 @@
+---
+name: custom-checklist-sections
+description: "Custom Checklist Sections skill."
+---
+
 # Custom Checklist Sections — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

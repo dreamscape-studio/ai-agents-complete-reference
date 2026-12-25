@@ -1,3 +1,8 @@
+---
+name: workout-accountability
+description: "Workout Accountability skill."
+---
+
 # Workout accountability skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: meet-space-requests
+description: "Meet Space Requests skill."
+---
+
 # Requesting Meet spaces through Maverick
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

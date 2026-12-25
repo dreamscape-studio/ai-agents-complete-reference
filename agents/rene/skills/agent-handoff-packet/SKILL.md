@@ -1,3 +1,8 @@
+---
+name: agent-handoff-packet
+description: "Agent Handoff Packet skill."
+---
+
 # Agent Handoff Packet
 
 [Rene overview](../../README.md) | [Skills](../README.md)

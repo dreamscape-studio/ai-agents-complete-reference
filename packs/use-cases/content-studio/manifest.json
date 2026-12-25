@@ -1,0 +1,133 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "content-studio",
+ "title": "Content studio",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "gemini-spark",
+   "skill": "content-calendar-planner",
+   "path": "agents/gemini-spark/skills/content-calendar-planner/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "content-calendar-planning",
+   "path": "agents/gemini-spark/skills/content-calendar-planning/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "seo-content-brief",
+   "path": "agents/genspark/skills/seo-content-brief/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "site-content-audit",
+   "path": "agents/genspark/skills/site-content-audit/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "social-content-pack",
+   "path": "agents/genspark/skills/social-content-pack/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "video-storyboard",
+   "path": "agents/genspark/skills/video-storyboard/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "social-post-drafting",
+   "path": "agents/grok-bot/skills/social-post-drafting/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "content-calendar-assistant",
+   "path": "agents/hark-pro/skills/content-calendar-assistant/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "social-listening-brief",
+   "path": "agents/lindy/skills/social-listening-brief/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "social-post-drafting-queue",
+   "path": "agents/lindy/skills/social-post-drafting-queue/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "seo-content-audit",
+   "path": "agents/manus/skills/seo-content-audit/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "video-edit-briefing",
+   "path": "agents/manus/skills/video-edit-briefing/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "website-content-build",
+   "path": "agents/manus/skills/website-content-build/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "content-production-draft-and-approve",
+   "path": "agents/openai-dots/skills/content-production-draft-and-approve/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "content-production-evidence-pack",
+   "path": "agents/openai-dots/skills/content-production-evidence-pack/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "content-production-handoff-and-escalation",
+   "path": "agents/openai-dots/skills/content-production-handoff-and-escalation/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "content-production-recurring-watch",
+   "path": "agents/openai-dots/skills/content-production-recurring-watch/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "content-production-scoping-brief",
+   "path": "agents/openai-dots/skills/content-production-scoping-brief/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "untrusted-content-quarantine",
+   "path": "agents/openclaw/skills/untrusted-content-quarantine/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "untrusted-content-quarantine-skill",
+   "path": "agents/openclaw/skills/untrusted-content-quarantine-skill/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "social-plan-follow-through",
+   "path": "agents/rene/skills/social-plan-follow-through/SKILL.md"
+  },
+  {
+   "agent": "simular-sai",
+   "skill": "social-content-queue",
+   "path": "agents/simular-sai/skills/social-content-queue/SKILL.md"
+  },
+  {
+   "agent": "simular-sai",
+   "skill": "social-listening-digest",
+   "path": "agents/simular-sai/skills/social-listening-digest/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "video-summary-verification",
+   "path": "agents/tomo/skills/video-summary-verification/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "video-watch-summary",
+   "path": "agents/tomo/skills/video-watch-summary/SKILL.md"
+  }
+ ]
+}

@@ -1,3 +1,8 @@
+---
+name: meeting-notes-google-meet
+description: "Meeting Notes Google Meet skill."
+---
+
 # Lindy — Meeting notes for Google Meet
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

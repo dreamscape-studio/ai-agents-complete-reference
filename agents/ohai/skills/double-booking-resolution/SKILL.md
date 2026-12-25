@@ -1,3 +1,8 @@
+---
+name: double-booking-resolution
+description: "Double Booking Resolution skill."
+---
+
 # Double-booking resolution
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

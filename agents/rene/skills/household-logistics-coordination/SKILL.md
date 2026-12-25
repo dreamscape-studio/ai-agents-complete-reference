@@ -1,3 +1,8 @@
+---
+name: household-logistics-coordination
+description: "Household Logistics Coordination skill."
+---
+
 # Household Logistics Coordination
 
 [Rene overview](../../README.md) | [Skills](../README.md)

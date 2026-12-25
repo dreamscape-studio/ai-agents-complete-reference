@@ -1,3 +1,8 @@
+---
+name: leftover-aware-meal-planning
+description: "Leftover Aware Meal Planning skill."
+---
+
 # Leftover Aware Meal Planning — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

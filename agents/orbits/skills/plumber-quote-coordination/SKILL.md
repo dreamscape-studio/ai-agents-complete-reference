@@ -1,3 +1,8 @@
+---
+name: plumber-quote-coordination
+description: "Plumber Quote Coordination skill."
+---
+
 # Plumber Quote Coordination — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

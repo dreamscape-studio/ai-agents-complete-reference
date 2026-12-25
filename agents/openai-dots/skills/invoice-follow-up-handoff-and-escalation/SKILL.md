@@ -1,3 +1,8 @@
+---
+name: invoice-follow-up-handoff-and-escalation
+description: "Invoice Follow Up Handoff And Escalation skill."
+---
+
 # Invoice follow-up — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: memory-hygiene
+description: "Memory Hygiene skill."
+---
+
 # Memory hygiene on Pro
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

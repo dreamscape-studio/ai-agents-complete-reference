@@ -1,3 +1,8 @@
+---
+name: story-remix
+description: "Story Remix skill."
+---
+
 # Story remix skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

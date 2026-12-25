@@ -1,3 +1,8 @@
+---
+name: group-plan-coordinator
+description: "Group Plan Coordinator skill."
+---
+
 # Group plan coordinator skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

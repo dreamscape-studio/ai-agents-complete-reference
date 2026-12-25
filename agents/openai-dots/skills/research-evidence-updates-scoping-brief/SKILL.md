@@ -1,3 +1,8 @@
+---
+name: research-evidence-updates-scoping-brief
+description: "Research Evidence Updates Scoping Brief skill."
+---
+
 # Research evidence updates — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

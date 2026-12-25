@@ -1,3 +1,8 @@
+---
+name: subscription-cancellation
+description: "Subscription Cancellation skill."
+---
+
 # Cancelling a subscription through Maverick
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

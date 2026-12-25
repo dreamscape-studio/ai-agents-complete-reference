@@ -1,3 +1,8 @@
+---
+name: code-fix-request
+description: "Code Fix Request skill."
+---
+
 # Code fix request skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

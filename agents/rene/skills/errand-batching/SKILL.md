@@ -1,3 +1,8 @@
+---
+name: errand-batching
+description: "Errand Batching skill."
+---
+
 # Errand Batching Around Fixed Points
 
 [Rene overview](../../README.md) | [Skills](../README.md)

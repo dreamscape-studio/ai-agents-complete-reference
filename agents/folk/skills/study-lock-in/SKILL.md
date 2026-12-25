@@ -1,3 +1,8 @@
+---
+name: study-lock-in
+description: "Study Lock In skill."
+---
+
 # Study lock-in sprints skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: issue-tracker-updates
+description: "Issue Tracker Updates skill."
+---
+
 # Updating Jira or Linear through Maverick
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

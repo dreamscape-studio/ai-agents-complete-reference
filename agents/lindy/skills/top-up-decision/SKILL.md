@@ -1,3 +1,8 @@
+---
+name: top-up-decision
+description: "Top Up Decision skill."
+---
+
 # Lindy — Top-up decision
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

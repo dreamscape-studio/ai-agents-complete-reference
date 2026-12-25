@@ -1,3 +1,8 @@
+---
+name: weekly-value-review
+description: "Weekly Value Review skill."
+---
+
 # Lindy — Weekly value review
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

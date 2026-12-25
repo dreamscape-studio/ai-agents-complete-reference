@@ -1,3 +1,8 @@
+---
+name: shared-expense-logging
+description: "Shared Expense Logging skill."
+---
+
 # Shared expense logging
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: voice-call-companion
+description: "Voice Call Companion skill."
+---
+
 # Voice call companion skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

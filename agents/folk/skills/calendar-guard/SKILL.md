@@ -1,3 +1,8 @@
+---
+name: calendar-guard
+description: "Calendar Guard skill."
+---
+
 # Calendar guard skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

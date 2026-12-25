@@ -1,3 +1,8 @@
+---
+name: pet-care-routine
+description: "Pet Care Routine skill."
+---
+
 # Pet care routine skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

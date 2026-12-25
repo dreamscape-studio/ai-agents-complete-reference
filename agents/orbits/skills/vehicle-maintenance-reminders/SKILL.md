@@ -1,3 +1,8 @@
+---
+name: vehicle-maintenance-reminders
+description: "Vehicle Maintenance Reminders skill."
+---
+
 # Vehicle Maintenance Reminders — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

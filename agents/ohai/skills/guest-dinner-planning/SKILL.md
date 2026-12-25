@@ -1,3 +1,8 @@
+---
+name: guest-dinner-planning
+description: "Guest Dinner Planning skill."
+---
+
 # Guest dinner planning
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

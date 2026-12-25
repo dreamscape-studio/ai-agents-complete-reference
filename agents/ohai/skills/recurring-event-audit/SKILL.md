@@ -1,3 +1,8 @@
+---
+name: recurring-event-audit
+description: "Recurring Event Audit skill."
+---
+
 # Recurring event audit
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

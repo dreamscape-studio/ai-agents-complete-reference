@@ -1,3 +1,8 @@
+---
+name: calendar-preparation-handoff-and-escalation
+description: "Calendar Preparation Handoff And Escalation skill."
+---
+
 # Calendar preparation — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

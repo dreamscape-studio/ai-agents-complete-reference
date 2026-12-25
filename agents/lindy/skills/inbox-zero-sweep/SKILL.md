@@ -1,3 +1,8 @@
+---
+name: inbox-zero-sweep
+description: "Inbox Zero Sweep skill."
+---
+
 # Lindy — Inbox-zero sweep
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

@@ -1,3 +1,8 @@
+---
+name: customer-feedback-fixes-handoff-and-escalation
+description: "Customer Feedback Fixes Handoff And Escalation skill."
+---
+
 # Customer feedback fixes — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

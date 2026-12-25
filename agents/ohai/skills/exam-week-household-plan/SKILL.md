@@ -1,3 +1,8 @@
+---
+name: exam-week-household-plan
+description: "Exam Week Household Plan skill."
+---
+
 # Exam week household plan
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: shopify-order-checks
+description: "Shopify Order Checks skill."
+---
+
 # Checking Shopify orders by text
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

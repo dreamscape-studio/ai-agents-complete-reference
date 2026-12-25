@@ -1,3 +1,8 @@
+---
+name: seasonal-home-maintenance-review
+description: "Seasonal Home Maintenance Review skill."
+---
+
 # Seasonal Home Maintenance Review — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

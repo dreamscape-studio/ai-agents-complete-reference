@@ -1,3 +1,8 @@
+---
+name: account-linking
+description: "Account Linking skill."
+---
+
 # Linking iMessage identity to the web account
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

@@ -1,3 +1,8 @@
+---
+name: teenager-autonomy-boundaries
+description: "Teenager Autonomy Boundaries skill."
+---
+
 # Teenager autonomy boundaries
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

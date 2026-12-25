@@ -3,6 +3,9 @@ name: fyxer-profile-rebuild-decision
 description: Decide whether a 650-credit profile rebuild is worth it after a role or client change. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Profile Rebuild Decision
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

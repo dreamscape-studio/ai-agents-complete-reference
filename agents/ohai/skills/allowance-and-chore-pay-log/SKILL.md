@@ -1,3 +1,8 @@
+---
+name: allowance-and-chore-pay-log
+description: "Allowance And Chore Pay Log skill."
+---
+
 # Allowance and chore pay log
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

@@ -3,6 +3,9 @@ name: fyxer-shared-inbox-workaround
 description: Run a team inbox process when shared mailboxes are unsupported and each person connects their own. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Shared Inbox Workaround
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

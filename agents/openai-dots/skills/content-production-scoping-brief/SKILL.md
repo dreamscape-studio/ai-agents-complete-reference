@@ -1,3 +1,8 @@
+---
+name: content-production-scoping-brief
+description: "Content Production Scoping Brief skill."
+---
+
 # Content production — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

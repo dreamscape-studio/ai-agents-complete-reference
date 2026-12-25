@@ -1,3 +1,8 @@
+---
+name: canva-flyer-from-brief
+description: "Canva Flyer From Brief skill."
+---
+
 # Flyer design from a brief — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

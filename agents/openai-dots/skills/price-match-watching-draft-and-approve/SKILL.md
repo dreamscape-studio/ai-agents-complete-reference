@@ -1,3 +1,8 @@
+---
+name: price-match-watching-draft-and-approve
+description: "Price Match Watching Draft And Approve skill."
+---
+
 # Price-match watching — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

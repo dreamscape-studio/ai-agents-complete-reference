@@ -1,3 +1,8 @@
+---
+name: account-deletion-and-export-readiness
+description: "Account Deletion And Export Readiness skill."
+---
+
 # Account Deletion And Export Readiness — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

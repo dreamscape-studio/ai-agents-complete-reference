@@ -1,3 +1,8 @@
+---
+name: service-provider-directory
+description: "Service Provider Directory skill."
+---
+
 # Service Provider Directory — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

@@ -1,3 +1,8 @@
+---
+name: cleaning-reset-saturday
+description: "Cleaning Reset Saturday skill."
+---
+
 # Saturday cleaning reset
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

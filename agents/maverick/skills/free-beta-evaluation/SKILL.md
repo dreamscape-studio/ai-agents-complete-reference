@@ -1,3 +1,8 @@
+---
+name: free-beta-evaluation
+description: "Free Beta Evaluation skill."
+---
+
 # Evaluating the free beta before paying
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

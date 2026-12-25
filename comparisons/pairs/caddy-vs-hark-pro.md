@@ -1,0 +1,31 @@
+# Caddy vs Hark Pro
+
+[All pairwise comparisons](README.md) · [Repository home](../../README.md)
+
+Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+
+## Caddy
+
+- Maker: Caddy Technologies Inc (named in its privacy policy)
+- Type: Hosted messaging assistant; optional iOS/Android management apps
+- Reference: [Caddy reference](../../agents/caddy/README.md) (537 files, 80 skills)
+- Pricing snapshot: NOT VERIFIED — none recorded
+- Documented limits: NOT VERIFIED
+- GitHub: No official public product repository found as of 2026-12-25. The well-known `caddyserver/caddy` repository is an unrelated web server and must not be cited for this product.
+
+## Hark Pro
+
+- Maker: Hark (legal name reported as Hark Labs, Inc. — NOT VERIFIED from official pages checked)
+- Type: Closed cloud personal-agent app with a cloud computer-use agent (Handoff)
+- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (537 files, 80 skills)
+- Pricing snapshot: Hark Pro: $0/month, all features, unpublished usage cap
+- Documented limits: Usage limits are described only as multiples, not concrete quotas
+- GitHub: No official public product repository found as of 2026-12-25
+
+## Cost note
+
+NOT VERIFIED — at least one side has no documented monthly price in the snapshot.
+
+## Decide in one week
+
+Run the same five real tasks on both, score completion and corrections, test data export/deletion, and keep the one whose documented limits fit your volume. See [use-case guides](../../guides/choose-agent/README.md).

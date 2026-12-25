@@ -1,3 +1,8 @@
+---
+name: comparison-shopper
+description: "Comparison Shopper skill."
+---
+
 # Comparison shopper skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

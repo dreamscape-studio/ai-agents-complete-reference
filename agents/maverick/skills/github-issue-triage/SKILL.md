@@ -1,3 +1,8 @@
+---
+name: github-issue-triage
+description: "Github Issue Triage skill."
+---
+
 # Triaging GitHub issues by text
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

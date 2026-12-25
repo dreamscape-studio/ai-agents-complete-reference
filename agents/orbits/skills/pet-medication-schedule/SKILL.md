@@ -1,3 +1,8 @@
+---
+name: pet-medication-schedule
+description: "Pet Medication Schedule skill."
+---
+
 # Pet Medication Schedule — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

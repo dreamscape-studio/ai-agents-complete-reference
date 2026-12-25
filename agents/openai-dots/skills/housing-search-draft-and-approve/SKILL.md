@@ -1,3 +1,8 @@
+---
+name: housing-search-draft-and-approve
+description: "Housing Search Draft And Approve skill."
+---
+
 # Housing search — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

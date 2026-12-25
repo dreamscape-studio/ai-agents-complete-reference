@@ -1,11 +1,12 @@
-# Self-Host Backup and Exit
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-selfhost-backup-exit
 description: Self-Host Backup and Exit for Comma, centred on self-hosted data in your own databases.
 ---
+
+# Self-Host Backup and Exit
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for proving you can restore or leave a self-hosted install. It exists because Comma work is organised around self-hosted data in your own databases, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

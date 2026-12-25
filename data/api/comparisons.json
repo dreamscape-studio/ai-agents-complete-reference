@@ -1,0 +1,2331 @@
+{
+ "checked": "2026-12-25",
+ "count": 465,
+ "pairs": [
+  {
+   "a": "ask-proxy",
+   "b": "boardy",
+   "path": "comparisons/pairs/ask-proxy-vs-boardy.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "boski",
+   "path": "comparisons/pairs/ask-proxy-vs-boski.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "caddy",
+   "path": "comparisons/pairs/ask-proxy-vs-caddy.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "comma",
+   "path": "comparisons/pairs/ask-proxy-vs-comma.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "doti",
+   "path": "comparisons/pairs/ask-proxy-vs-doti.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "fambot",
+   "path": "comparisons/pairs/ask-proxy-vs-fambot.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "folk",
+   "path": "comparisons/pairs/ask-proxy-vs-folk.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "fyxer",
+   "path": "comparisons/pairs/ask-proxy-vs-fyxer.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "gemini-spark",
+   "path": "comparisons/pairs/ask-proxy-vs-gemini-spark.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "genspark",
+   "path": "comparisons/pairs/ask-proxy-vs-genspark.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/ask-proxy-vs-grok-bot.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/ask-proxy-vs-hark-pro.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "instinct",
+   "path": "comparisons/pairs/ask-proxy-vs-instinct.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "lindy",
+   "path": "comparisons/pairs/ask-proxy-vs-lindy.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "manus",
+   "path": "comparisons/pairs/ask-proxy-vs-manus.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "martin",
+   "path": "comparisons/pairs/ask-proxy-vs-martin.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "maverick",
+   "path": "comparisons/pairs/ask-proxy-vs-maverick.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "ohai",
+   "path": "comparisons/pairs/ask-proxy-vs-ohai.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "ollie",
+   "path": "comparisons/pairs/ask-proxy-vs-ollie.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/ask-proxy-vs-openai-dots.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "openclaw",
+   "path": "comparisons/pairs/ask-proxy-vs-openclaw.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "orbits",
+   "path": "comparisons/pairs/ask-proxy-vs-orbits.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "pally",
+   "path": "comparisons/pairs/ask-proxy-vs-pally.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "poke",
+   "path": "comparisons/pairs/ask-proxy-vs-poke.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/ask-proxy-vs-rabbit-os3.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "rene",
+   "path": "comparisons/pairs/ask-proxy-vs-rene.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/ask-proxy-vs-simular-sai.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "szn",
+   "path": "comparisons/pairs/ask-proxy-vs-szn.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "tomo",
+   "path": "comparisons/pairs/ask-proxy-vs-tomo.md"
+  },
+  {
+   "a": "ask-proxy",
+   "b": "town",
+   "path": "comparisons/pairs/ask-proxy-vs-town.md"
+  },
+  {
+   "a": "boardy",
+   "b": "boski",
+   "path": "comparisons/pairs/boardy-vs-boski.md"
+  },
+  {
+   "a": "boardy",
+   "b": "caddy",
+   "path": "comparisons/pairs/boardy-vs-caddy.md"
+  },
+  {
+   "a": "boardy",
+   "b": "comma",
+   "path": "comparisons/pairs/boardy-vs-comma.md"
+  },
+  {
+   "a": "boardy",
+   "b": "doti",
+   "path": "comparisons/pairs/boardy-vs-doti.md"
+  },
+  {
+   "a": "boardy",
+   "b": "fambot",
+   "path": "comparisons/pairs/boardy-vs-fambot.md"
+  },
+  {
+   "a": "boardy",
+   "b": "folk",
+   "path": "comparisons/pairs/boardy-vs-folk.md"
+  },
+  {
+   "a": "boardy",
+   "b": "fyxer",
+   "path": "comparisons/pairs/boardy-vs-fyxer.md"
+  },
+  {
+   "a": "boardy",
+   "b": "gemini-spark",
+   "path": "comparisons/pairs/boardy-vs-gemini-spark.md"
+  },
+  {
+   "a": "boardy",
+   "b": "genspark",
+   "path": "comparisons/pairs/boardy-vs-genspark.md"
+  },
+  {
+   "a": "boardy",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/boardy-vs-grok-bot.md"
+  },
+  {
+   "a": "boardy",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/boardy-vs-hark-pro.md"
+  },
+  {
+   "a": "boardy",
+   "b": "instinct",
+   "path": "comparisons/pairs/boardy-vs-instinct.md"
+  },
+  {
+   "a": "boardy",
+   "b": "lindy",
+   "path": "comparisons/pairs/boardy-vs-lindy.md"
+  },
+  {
+   "a": "boardy",
+   "b": "manus",
+   "path": "comparisons/pairs/boardy-vs-manus.md"
+  },
+  {
+   "a": "boardy",
+   "b": "martin",
+   "path": "comparisons/pairs/boardy-vs-martin.md"
+  },
+  {
+   "a": "boardy",
+   "b": "maverick",
+   "path": "comparisons/pairs/boardy-vs-maverick.md"
+  },
+  {
+   "a": "boardy",
+   "b": "ohai",
+   "path": "comparisons/pairs/boardy-vs-ohai.md"
+  },
+  {
+   "a": "boardy",
+   "b": "ollie",
+   "path": "comparisons/pairs/boardy-vs-ollie.md"
+  },
+  {
+   "a": "boardy",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/boardy-vs-openai-dots.md"
+  },
+  {
+   "a": "boardy",
+   "b": "openclaw",
+   "path": "comparisons/pairs/boardy-vs-openclaw.md"
+  },
+  {
+   "a": "boardy",
+   "b": "orbits",
+   "path": "comparisons/pairs/boardy-vs-orbits.md"
+  },
+  {
+   "a": "boardy",
+   "b": "pally",
+   "path": "comparisons/pairs/boardy-vs-pally.md"
+  },
+  {
+   "a": "boardy",
+   "b": "poke",
+   "path": "comparisons/pairs/boardy-vs-poke.md"
+  },
+  {
+   "a": "boardy",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/boardy-vs-rabbit-os3.md"
+  },
+  {
+   "a": "boardy",
+   "b": "rene",
+   "path": "comparisons/pairs/boardy-vs-rene.md"
+  },
+  {
+   "a": "boardy",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/boardy-vs-simular-sai.md"
+  },
+  {
+   "a": "boardy",
+   "b": "szn",
+   "path": "comparisons/pairs/boardy-vs-szn.md"
+  },
+  {
+   "a": "boardy",
+   "b": "tomo",
+   "path": "comparisons/pairs/boardy-vs-tomo.md"
+  },
+  {
+   "a": "boardy",
+   "b": "town",
+   "path": "comparisons/pairs/boardy-vs-town.md"
+  },
+  {
+   "a": "boski",
+   "b": "caddy",
+   "path": "comparisons/pairs/boski-vs-caddy.md"
+  },
+  {
+   "a": "boski",
+   "b": "comma",
+   "path": "comparisons/pairs/boski-vs-comma.md"
+  },
+  {
+   "a": "boski",
+   "b": "doti",
+   "path": "comparisons/pairs/boski-vs-doti.md"
+  },
+  {
+   "a": "boski",
+   "b": "fambot",
+   "path": "comparisons/pairs/boski-vs-fambot.md"
+  },
+  {
+   "a": "boski",
+   "b": "folk",
+   "path": "comparisons/pairs/boski-vs-folk.md"
+  },
+  {
+   "a": "boski",
+   "b": "fyxer",
+   "path": "comparisons/pairs/boski-vs-fyxer.md"
+  },
+  {
+   "a": "boski",
+   "b": "gemini-spark",
+   "path": "comparisons/pairs/boski-vs-gemini-spark.md"
+  },
+  {
+   "a": "boski",
+   "b": "genspark",
+   "path": "comparisons/pairs/boski-vs-genspark.md"
+  },
+  {
+   "a": "boski",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/boski-vs-grok-bot.md"
+  },
+  {
+   "a": "boski",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/boski-vs-hark-pro.md"
+  },
+  {
+   "a": "boski",
+   "b": "instinct",
+   "path": "comparisons/pairs/boski-vs-instinct.md"
+  },
+  {
+   "a": "boski",
+   "b": "lindy",
+   "path": "comparisons/pairs/boski-vs-lindy.md"
+  },
+  {
+   "a": "boski",
+   "b": "manus",
+   "path": "comparisons/pairs/boski-vs-manus.md"
+  },
+  {
+   "a": "boski",
+   "b": "martin",
+   "path": "comparisons/pairs/boski-vs-martin.md"
+  },
+  {
+   "a": "boski",
+   "b": "maverick",
+   "path": "comparisons/pairs/boski-vs-maverick.md"
+  },
+  {
+   "a": "boski",
+   "b": "ohai",
+   "path": "comparisons/pairs/boski-vs-ohai.md"
+  },
+  {
+   "a": "boski",
+   "b": "ollie",
+   "path": "comparisons/pairs/boski-vs-ollie.md"
+  },
+  {
+   "a": "boski",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/boski-vs-openai-dots.md"
+  },
+  {
+   "a": "boski",
+   "b": "openclaw",
+   "path": "comparisons/pairs/boski-vs-openclaw.md"
+  },
+  {
+   "a": "boski",
+   "b": "orbits",
+   "path": "comparisons/pairs/boski-vs-orbits.md"
+  },
+  {
+   "a": "boski",
+   "b": "pally",
+   "path": "comparisons/pairs/boski-vs-pally.md"
+  },
+  {
+   "a": "boski",
+   "b": "poke",
+   "path": "comparisons/pairs/boski-vs-poke.md"
+  },
+  {
+   "a": "boski",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/boski-vs-rabbit-os3.md"
+  },
+  {
+   "a": "boski",
+   "b": "rene",
+   "path": "comparisons/pairs/boski-vs-rene.md"
+  },
+  {
+   "a": "boski",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/boski-vs-simular-sai.md"
+  },
+  {
+   "a": "boski",
+   "b": "szn",
+   "path": "comparisons/pairs/boski-vs-szn.md"
+  },
+  {
+   "a": "boski",
+   "b": "tomo",
+   "path": "comparisons/pairs/boski-vs-tomo.md"
+  },
+  {
+   "a": "boski",
+   "b": "town",
+   "path": "comparisons/pairs/boski-vs-town.md"
+  },
+  {
+   "a": "caddy",
+   "b": "comma",
+   "path": "comparisons/pairs/caddy-vs-comma.md"
+  },
+  {
+   "a": "caddy",
+   "b": "doti",
+   "path": "comparisons/pairs/caddy-vs-doti.md"
+  },
+  {
+   "a": "caddy",
+   "b": "fambot",
+   "path": "comparisons/pairs/caddy-vs-fambot.md"
+  },
+  {
+   "a": "caddy",
+   "b": "folk",
+   "path": "comparisons/pairs/caddy-vs-folk.md"
+  },
+  {
+   "a": "caddy",
+   "b": "fyxer",
+   "path": "comparisons/pairs/caddy-vs-fyxer.md"
+  },
+  {
+   "a": "caddy",
+   "b": "gemini-spark",
+   "path": "comparisons/pairs/caddy-vs-gemini-spark.md"
+  },
+  {
+   "a": "caddy",
+   "b": "genspark",
+   "path": "comparisons/pairs/caddy-vs-genspark.md"
+  },
+  {
+   "a": "caddy",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/caddy-vs-grok-bot.md"
+  },
+  {
+   "a": "caddy",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/caddy-vs-hark-pro.md"
+  },
+  {
+   "a": "caddy",
+   "b": "instinct",
+   "path": "comparisons/pairs/caddy-vs-instinct.md"
+  },
+  {
+   "a": "caddy",
+   "b": "lindy",
+   "path": "comparisons/pairs/caddy-vs-lindy.md"
+  },
+  {
+   "a": "caddy",
+   "b": "manus",
+   "path": "comparisons/pairs/caddy-vs-manus.md"
+  },
+  {
+   "a": "caddy",
+   "b": "martin",
+   "path": "comparisons/pairs/caddy-vs-martin.md"
+  },
+  {
+   "a": "caddy",
+   "b": "maverick",
+   "path": "comparisons/pairs/caddy-vs-maverick.md"
+  },
+  {
+   "a": "caddy",
+   "b": "ohai",
+   "path": "comparisons/pairs/caddy-vs-ohai.md"
+  },
+  {
+   "a": "caddy",
+   "b": "ollie",
+   "path": "comparisons/pairs/caddy-vs-ollie.md"
+  },
+  {
+   "a": "caddy",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/caddy-vs-openai-dots.md"
+  },
+  {
+   "a": "caddy",
+   "b": "openclaw",
+   "path": "comparisons/pairs/caddy-vs-openclaw.md"
+  },
+  {
+   "a": "caddy",
+   "b": "orbits",
+   "path": "comparisons/pairs/caddy-vs-orbits.md"
+  },
+  {
+   "a": "caddy",
+   "b": "pally",
+   "path": "comparisons/pairs/caddy-vs-pally.md"
+  },
+  {
+   "a": "caddy",
+   "b": "poke",
+   "path": "comparisons/pairs/caddy-vs-poke.md"
+  },
+  {
+   "a": "caddy",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/caddy-vs-rabbit-os3.md"
+  },
+  {
+   "a": "caddy",
+   "b": "rene",
+   "path": "comparisons/pairs/caddy-vs-rene.md"
+  },
+  {
+   "a": "caddy",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/caddy-vs-simular-sai.md"
+  },
+  {
+   "a": "caddy",
+   "b": "szn",
+   "path": "comparisons/pairs/caddy-vs-szn.md"
+  },
+  {
+   "a": "caddy",
+   "b": "tomo",
+   "path": "comparisons/pairs/caddy-vs-tomo.md"
+  },
+  {
+   "a": "caddy",
+   "b": "town",
+   "path": "comparisons/pairs/caddy-vs-town.md"
+  },
+  {
+   "a": "comma",
+   "b": "doti",
+   "path": "comparisons/pairs/comma-vs-doti.md"
+  },
+  {
+   "a": "comma",
+   "b": "fambot",
+   "path": "comparisons/pairs/comma-vs-fambot.md"
+  },
+  {
+   "a": "comma",
+   "b": "folk",
+   "path": "comparisons/pairs/comma-vs-folk.md"
+  },
+  {
+   "a": "comma",
+   "b": "fyxer",
+   "path": "comparisons/pairs/comma-vs-fyxer.md"
+  },
+  {
+   "a": "comma",
+   "b": "gemini-spark",
+   "path": "comparisons/pairs/comma-vs-gemini-spark.md"
+  },
+  {
+   "a": "comma",
+   "b": "genspark",
+   "path": "comparisons/pairs/comma-vs-genspark.md"
+  },
+  {
+   "a": "comma",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/comma-vs-grok-bot.md"
+  },
+  {
+   "a": "comma",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/comma-vs-hark-pro.md"
+  },
+  {
+   "a": "comma",
+   "b": "instinct",
+   "path": "comparisons/pairs/comma-vs-instinct.md"
+  },
+  {
+   "a": "comma",
+   "b": "lindy",
+   "path": "comparisons/pairs/comma-vs-lindy.md"
+  },
+  {
+   "a": "comma",
+   "b": "manus",
+   "path": "comparisons/pairs/comma-vs-manus.md"
+  },
+  {
+   "a": "comma",
+   "b": "martin",
+   "path": "comparisons/pairs/comma-vs-martin.md"
+  },
+  {
+   "a": "comma",
+   "b": "maverick",
+   "path": "comparisons/pairs/comma-vs-maverick.md"
+  },
+  {
+   "a": "comma",
+   "b": "ohai",
+   "path": "comparisons/pairs/comma-vs-ohai.md"
+  },
+  {
+   "a": "comma",
+   "b": "ollie",
+   "path": "comparisons/pairs/comma-vs-ollie.md"
+  },
+  {
+   "a": "comma",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/comma-vs-openai-dots.md"
+  },
+  {
+   "a": "comma",
+   "b": "openclaw",
+   "path": "comparisons/pairs/comma-vs-openclaw.md"
+  },
+  {
+   "a": "comma",
+   "b": "orbits",
+   "path": "comparisons/pairs/comma-vs-orbits.md"
+  },
+  {
+   "a": "comma",
+   "b": "pally",
+   "path": "comparisons/pairs/comma-vs-pally.md"
+  },
+  {
+   "a": "comma",
+   "b": "poke",
+   "path": "comparisons/pairs/comma-vs-poke.md"
+  },
+  {
+   "a": "comma",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/comma-vs-rabbit-os3.md"
+  },
+  {
+   "a": "comma",
+   "b": "rene",
+   "path": "comparisons/pairs/comma-vs-rene.md"
+  },
+  {
+   "a": "comma",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/comma-vs-simular-sai.md"
+  },
+  {
+   "a": "comma",
+   "b": "szn",
+   "path": "comparisons/pairs/comma-vs-szn.md"
+  },
+  {
+   "a": "comma",
+   "b": "tomo",
+   "path": "comparisons/pairs/comma-vs-tomo.md"
+  },
+  {
+   "a": "comma",
+   "b": "town",
+   "path": "comparisons/pairs/comma-vs-town.md"
+  },
+  {
+   "a": "doti",
+   "b": "fambot",
+   "path": "comparisons/pairs/doti-vs-fambot.md"
+  },
+  {
+   "a": "doti",
+   "b": "folk",
+   "path": "comparisons/pairs/doti-vs-folk.md"
+  },
+  {
+   "a": "doti",
+   "b": "fyxer",
+   "path": "comparisons/pairs/doti-vs-fyxer.md"
+  },
+  {
+   "a": "doti",
+   "b": "gemini-spark",
+   "path": "comparisons/pairs/doti-vs-gemini-spark.md"
+  },
+  {
+   "a": "doti",
+   "b": "genspark",
+   "path": "comparisons/pairs/doti-vs-genspark.md"
+  },
+  {
+   "a": "doti",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/doti-vs-grok-bot.md"
+  },
+  {
+   "a": "doti",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/doti-vs-hark-pro.md"
+  },
+  {
+   "a": "doti",
+   "b": "instinct",
+   "path": "comparisons/pairs/doti-vs-instinct.md"
+  },
+  {
+   "a": "doti",
+   "b": "lindy",
+   "path": "comparisons/pairs/doti-vs-lindy.md"
+  },
+  {
+   "a": "doti",
+   "b": "manus",
+   "path": "comparisons/pairs/doti-vs-manus.md"
+  },
+  {
+   "a": "doti",
+   "b": "martin",
+   "path": "comparisons/pairs/doti-vs-martin.md"
+  },
+  {
+   "a": "doti",
+   "b": "maverick",
+   "path": "comparisons/pairs/doti-vs-maverick.md"
+  },
+  {
+   "a": "doti",
+   "b": "ohai",
+   "path": "comparisons/pairs/doti-vs-ohai.md"
+  },
+  {
+   "a": "doti",
+   "b": "ollie",
+   "path": "comparisons/pairs/doti-vs-ollie.md"
+  },
+  {
+   "a": "doti",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/doti-vs-openai-dots.md"
+  },
+  {
+   "a": "doti",
+   "b": "openclaw",
+   "path": "comparisons/pairs/doti-vs-openclaw.md"
+  },
+  {
+   "a": "doti",
+   "b": "orbits",
+   "path": "comparisons/pairs/doti-vs-orbits.md"
+  },
+  {
+   "a": "doti",
+   "b": "pally",
+   "path": "comparisons/pairs/doti-vs-pally.md"
+  },
+  {
+   "a": "doti",
+   "b": "poke",
+   "path": "comparisons/pairs/doti-vs-poke.md"
+  },
+  {
+   "a": "doti",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/doti-vs-rabbit-os3.md"
+  },
+  {
+   "a": "doti",
+   "b": "rene",
+   "path": "comparisons/pairs/doti-vs-rene.md"
+  },
+  {
+   "a": "doti",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/doti-vs-simular-sai.md"
+  },
+  {
+   "a": "doti",
+   "b": "szn",
+   "path": "comparisons/pairs/doti-vs-szn.md"
+  },
+  {
+   "a": "doti",
+   "b": "tomo",
+   "path": "comparisons/pairs/doti-vs-tomo.md"
+  },
+  {
+   "a": "doti",
+   "b": "town",
+   "path": "comparisons/pairs/doti-vs-town.md"
+  },
+  {
+   "a": "fambot",
+   "b": "folk",
+   "path": "comparisons/pairs/fambot-vs-folk.md"
+  },
+  {
+   "a": "fambot",
+   "b": "fyxer",
+   "path": "comparisons/pairs/fambot-vs-fyxer.md"
+  },
+  {
+   "a": "fambot",
+   "b": "gemini-spark",
+   "path": "comparisons/pairs/fambot-vs-gemini-spark.md"
+  },
+  {
+   "a": "fambot",
+   "b": "genspark",
+   "path": "comparisons/pairs/fambot-vs-genspark.md"
+  },
+  {
+   "a": "fambot",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/fambot-vs-grok-bot.md"
+  },
+  {
+   "a": "fambot",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/fambot-vs-hark-pro.md"
+  },
+  {
+   "a": "fambot",
+   "b": "instinct",
+   "path": "comparisons/pairs/fambot-vs-instinct.md"
+  },
+  {
+   "a": "fambot",
+   "b": "lindy",
+   "path": "comparisons/pairs/fambot-vs-lindy.md"
+  },
+  {
+   "a": "fambot",
+   "b": "manus",
+   "path": "comparisons/pairs/fambot-vs-manus.md"
+  },
+  {
+   "a": "fambot",
+   "b": "martin",
+   "path": "comparisons/pairs/fambot-vs-martin.md"
+  },
+  {
+   "a": "fambot",
+   "b": "maverick",
+   "path": "comparisons/pairs/fambot-vs-maverick.md"
+  },
+  {
+   "a": "fambot",
+   "b": "ohai",
+   "path": "comparisons/pairs/fambot-vs-ohai.md"
+  },
+  {
+   "a": "fambot",
+   "b": "ollie",
+   "path": "comparisons/pairs/fambot-vs-ollie.md"
+  },
+  {
+   "a": "fambot",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/fambot-vs-openai-dots.md"
+  },
+  {
+   "a": "fambot",
+   "b": "openclaw",
+   "path": "comparisons/pairs/fambot-vs-openclaw.md"
+  },
+  {
+   "a": "fambot",
+   "b": "orbits",
+   "path": "comparisons/pairs/fambot-vs-orbits.md"
+  },
+  {
+   "a": "fambot",
+   "b": "pally",
+   "path": "comparisons/pairs/fambot-vs-pally.md"
+  },
+  {
+   "a": "fambot",
+   "b": "poke",
+   "path": "comparisons/pairs/fambot-vs-poke.md"
+  },
+  {
+   "a": "fambot",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/fambot-vs-rabbit-os3.md"
+  },
+  {
+   "a": "fambot",
+   "b": "rene",
+   "path": "comparisons/pairs/fambot-vs-rene.md"
+  },
+  {
+   "a": "fambot",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/fambot-vs-simular-sai.md"
+  },
+  {
+   "a": "fambot",
+   "b": "szn",
+   "path": "comparisons/pairs/fambot-vs-szn.md"
+  },
+  {
+   "a": "fambot",
+   "b": "tomo",
+   "path": "comparisons/pairs/fambot-vs-tomo.md"
+  },
+  {
+   "a": "fambot",
+   "b": "town",
+   "path": "comparisons/pairs/fambot-vs-town.md"
+  },
+  {
+   "a": "folk",
+   "b": "fyxer",
+   "path": "comparisons/pairs/folk-vs-fyxer.md"
+  },
+  {
+   "a": "folk",
+   "b": "gemini-spark",
+   "path": "comparisons/pairs/folk-vs-gemini-spark.md"
+  },
+  {
+   "a": "folk",
+   "b": "genspark",
+   "path": "comparisons/pairs/folk-vs-genspark.md"
+  },
+  {
+   "a": "folk",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/folk-vs-grok-bot.md"
+  },
+  {
+   "a": "folk",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/folk-vs-hark-pro.md"
+  },
+  {
+   "a": "folk",
+   "b": "instinct",
+   "path": "comparisons/pairs/folk-vs-instinct.md"
+  },
+  {
+   "a": "folk",
+   "b": "lindy",
+   "path": "comparisons/pairs/folk-vs-lindy.md"
+  },
+  {
+   "a": "folk",
+   "b": "manus",
+   "path": "comparisons/pairs/folk-vs-manus.md"
+  },
+  {
+   "a": "folk",
+   "b": "martin",
+   "path": "comparisons/pairs/folk-vs-martin.md"
+  },
+  {
+   "a": "folk",
+   "b": "maverick",
+   "path": "comparisons/pairs/folk-vs-maverick.md"
+  },
+  {
+   "a": "folk",
+   "b": "ohai",
+   "path": "comparisons/pairs/folk-vs-ohai.md"
+  },
+  {
+   "a": "folk",
+   "b": "ollie",
+   "path": "comparisons/pairs/folk-vs-ollie.md"
+  },
+  {
+   "a": "folk",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/folk-vs-openai-dots.md"
+  },
+  {
+   "a": "folk",
+   "b": "openclaw",
+   "path": "comparisons/pairs/folk-vs-openclaw.md"
+  },
+  {
+   "a": "folk",
+   "b": "orbits",
+   "path": "comparisons/pairs/folk-vs-orbits.md"
+  },
+  {
+   "a": "folk",
+   "b": "pally",
+   "path": "comparisons/pairs/folk-vs-pally.md"
+  },
+  {
+   "a": "folk",
+   "b": "poke",
+   "path": "comparisons/pairs/folk-vs-poke.md"
+  },
+  {
+   "a": "folk",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/folk-vs-rabbit-os3.md"
+  },
+  {
+   "a": "folk",
+   "b": "rene",
+   "path": "comparisons/pairs/folk-vs-rene.md"
+  },
+  {
+   "a": "folk",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/folk-vs-simular-sai.md"
+  },
+  {
+   "a": "folk",
+   "b": "szn",
+   "path": "comparisons/pairs/folk-vs-szn.md"
+  },
+  {
+   "a": "folk",
+   "b": "tomo",
+   "path": "comparisons/pairs/folk-vs-tomo.md"
+  },
+  {
+   "a": "folk",
+   "b": "town",
+   "path": "comparisons/pairs/folk-vs-town.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "gemini-spark",
+   "path": "comparisons/pairs/fyxer-vs-gemini-spark.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "genspark",
+   "path": "comparisons/pairs/fyxer-vs-genspark.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/fyxer-vs-grok-bot.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/fyxer-vs-hark-pro.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "instinct",
+   "path": "comparisons/pairs/fyxer-vs-instinct.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "lindy",
+   "path": "comparisons/pairs/fyxer-vs-lindy.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "manus",
+   "path": "comparisons/pairs/fyxer-vs-manus.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "martin",
+   "path": "comparisons/pairs/fyxer-vs-martin.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "maverick",
+   "path": "comparisons/pairs/fyxer-vs-maverick.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "ohai",
+   "path": "comparisons/pairs/fyxer-vs-ohai.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "ollie",
+   "path": "comparisons/pairs/fyxer-vs-ollie.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/fyxer-vs-openai-dots.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "openclaw",
+   "path": "comparisons/pairs/fyxer-vs-openclaw.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "orbits",
+   "path": "comparisons/pairs/fyxer-vs-orbits.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "pally",
+   "path": "comparisons/pairs/fyxer-vs-pally.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "poke",
+   "path": "comparisons/pairs/fyxer-vs-poke.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/fyxer-vs-rabbit-os3.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "rene",
+   "path": "comparisons/pairs/fyxer-vs-rene.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/fyxer-vs-simular-sai.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "szn",
+   "path": "comparisons/pairs/fyxer-vs-szn.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "tomo",
+   "path": "comparisons/pairs/fyxer-vs-tomo.md"
+  },
+  {
+   "a": "fyxer",
+   "b": "town",
+   "path": "comparisons/pairs/fyxer-vs-town.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "genspark",
+   "path": "comparisons/pairs/gemini-spark-vs-genspark.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/gemini-spark-vs-grok-bot.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/gemini-spark-vs-hark-pro.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "instinct",
+   "path": "comparisons/pairs/gemini-spark-vs-instinct.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "lindy",
+   "path": "comparisons/pairs/gemini-spark-vs-lindy.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "manus",
+   "path": "comparisons/pairs/gemini-spark-vs-manus.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "martin",
+   "path": "comparisons/pairs/gemini-spark-vs-martin.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "maverick",
+   "path": "comparisons/pairs/gemini-spark-vs-maverick.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "ohai",
+   "path": "comparisons/pairs/gemini-spark-vs-ohai.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "ollie",
+   "path": "comparisons/pairs/gemini-spark-vs-ollie.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/gemini-spark-vs-openai-dots.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "openclaw",
+   "path": "comparisons/pairs/gemini-spark-vs-openclaw.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "orbits",
+   "path": "comparisons/pairs/gemini-spark-vs-orbits.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "pally",
+   "path": "comparisons/pairs/gemini-spark-vs-pally.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "poke",
+   "path": "comparisons/pairs/gemini-spark-vs-poke.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/gemini-spark-vs-rabbit-os3.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "rene",
+   "path": "comparisons/pairs/gemini-spark-vs-rene.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/gemini-spark-vs-simular-sai.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "szn",
+   "path": "comparisons/pairs/gemini-spark-vs-szn.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "tomo",
+   "path": "comparisons/pairs/gemini-spark-vs-tomo.md"
+  },
+  {
+   "a": "gemini-spark",
+   "b": "town",
+   "path": "comparisons/pairs/gemini-spark-vs-town.md"
+  },
+  {
+   "a": "genspark",
+   "b": "grok-bot",
+   "path": "comparisons/pairs/genspark-vs-grok-bot.md"
+  },
+  {
+   "a": "genspark",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/genspark-vs-hark-pro.md"
+  },
+  {
+   "a": "genspark",
+   "b": "instinct",
+   "path": "comparisons/pairs/genspark-vs-instinct.md"
+  },
+  {
+   "a": "genspark",
+   "b": "lindy",
+   "path": "comparisons/pairs/genspark-vs-lindy.md"
+  },
+  {
+   "a": "genspark",
+   "b": "manus",
+   "path": "comparisons/pairs/genspark-vs-manus.md"
+  },
+  {
+   "a": "genspark",
+   "b": "martin",
+   "path": "comparisons/pairs/genspark-vs-martin.md"
+  },
+  {
+   "a": "genspark",
+   "b": "maverick",
+   "path": "comparisons/pairs/genspark-vs-maverick.md"
+  },
+  {
+   "a": "genspark",
+   "b": "ohai",
+   "path": "comparisons/pairs/genspark-vs-ohai.md"
+  },
+  {
+   "a": "genspark",
+   "b": "ollie",
+   "path": "comparisons/pairs/genspark-vs-ollie.md"
+  },
+  {
+   "a": "genspark",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/genspark-vs-openai-dots.md"
+  },
+  {
+   "a": "genspark",
+   "b": "openclaw",
+   "path": "comparisons/pairs/genspark-vs-openclaw.md"
+  },
+  {
+   "a": "genspark",
+   "b": "orbits",
+   "path": "comparisons/pairs/genspark-vs-orbits.md"
+  },
+  {
+   "a": "genspark",
+   "b": "pally",
+   "path": "comparisons/pairs/genspark-vs-pally.md"
+  },
+  {
+   "a": "genspark",
+   "b": "poke",
+   "path": "comparisons/pairs/genspark-vs-poke.md"
+  },
+  {
+   "a": "genspark",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/genspark-vs-rabbit-os3.md"
+  },
+  {
+   "a": "genspark",
+   "b": "rene",
+   "path": "comparisons/pairs/genspark-vs-rene.md"
+  },
+  {
+   "a": "genspark",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/genspark-vs-simular-sai.md"
+  },
+  {
+   "a": "genspark",
+   "b": "szn",
+   "path": "comparisons/pairs/genspark-vs-szn.md"
+  },
+  {
+   "a": "genspark",
+   "b": "tomo",
+   "path": "comparisons/pairs/genspark-vs-tomo.md"
+  },
+  {
+   "a": "genspark",
+   "b": "town",
+   "path": "comparisons/pairs/genspark-vs-town.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "hark-pro",
+   "path": "comparisons/pairs/grok-bot-vs-hark-pro.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "instinct",
+   "path": "comparisons/pairs/grok-bot-vs-instinct.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "lindy",
+   "path": "comparisons/pairs/grok-bot-vs-lindy.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "manus",
+   "path": "comparisons/pairs/grok-bot-vs-manus.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "martin",
+   "path": "comparisons/pairs/grok-bot-vs-martin.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "maverick",
+   "path": "comparisons/pairs/grok-bot-vs-maverick.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "ohai",
+   "path": "comparisons/pairs/grok-bot-vs-ohai.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "ollie",
+   "path": "comparisons/pairs/grok-bot-vs-ollie.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/grok-bot-vs-openai-dots.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "openclaw",
+   "path": "comparisons/pairs/grok-bot-vs-openclaw.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "orbits",
+   "path": "comparisons/pairs/grok-bot-vs-orbits.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "pally",
+   "path": "comparisons/pairs/grok-bot-vs-pally.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "poke",
+   "path": "comparisons/pairs/grok-bot-vs-poke.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/grok-bot-vs-rabbit-os3.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "rene",
+   "path": "comparisons/pairs/grok-bot-vs-rene.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/grok-bot-vs-simular-sai.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "szn",
+   "path": "comparisons/pairs/grok-bot-vs-szn.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "tomo",
+   "path": "comparisons/pairs/grok-bot-vs-tomo.md"
+  },
+  {
+   "a": "grok-bot",
+   "b": "town",
+   "path": "comparisons/pairs/grok-bot-vs-town.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "instinct",
+   "path": "comparisons/pairs/hark-pro-vs-instinct.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "lindy",
+   "path": "comparisons/pairs/hark-pro-vs-lindy.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "manus",
+   "path": "comparisons/pairs/hark-pro-vs-manus.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "martin",
+   "path": "comparisons/pairs/hark-pro-vs-martin.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "maverick",
+   "path": "comparisons/pairs/hark-pro-vs-maverick.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "ohai",
+   "path": "comparisons/pairs/hark-pro-vs-ohai.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "ollie",
+   "path": "comparisons/pairs/hark-pro-vs-ollie.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/hark-pro-vs-openai-dots.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "openclaw",
+   "path": "comparisons/pairs/hark-pro-vs-openclaw.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "orbits",
+   "path": "comparisons/pairs/hark-pro-vs-orbits.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "pally",
+   "path": "comparisons/pairs/hark-pro-vs-pally.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "poke",
+   "path": "comparisons/pairs/hark-pro-vs-poke.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/hark-pro-vs-rabbit-os3.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "rene",
+   "path": "comparisons/pairs/hark-pro-vs-rene.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/hark-pro-vs-simular-sai.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "szn",
+   "path": "comparisons/pairs/hark-pro-vs-szn.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "tomo",
+   "path": "comparisons/pairs/hark-pro-vs-tomo.md"
+  },
+  {
+   "a": "hark-pro",
+   "b": "town",
+   "path": "comparisons/pairs/hark-pro-vs-town.md"
+  },
+  {
+   "a": "instinct",
+   "b": "lindy",
+   "path": "comparisons/pairs/instinct-vs-lindy.md"
+  },
+  {
+   "a": "instinct",
+   "b": "manus",
+   "path": "comparisons/pairs/instinct-vs-manus.md"
+  },
+  {
+   "a": "instinct",
+   "b": "martin",
+   "path": "comparisons/pairs/instinct-vs-martin.md"
+  },
+  {
+   "a": "instinct",
+   "b": "maverick",
+   "path": "comparisons/pairs/instinct-vs-maverick.md"
+  },
+  {
+   "a": "instinct",
+   "b": "ohai",
+   "path": "comparisons/pairs/instinct-vs-ohai.md"
+  },
+  {
+   "a": "instinct",
+   "b": "ollie",
+   "path": "comparisons/pairs/instinct-vs-ollie.md"
+  },
+  {
+   "a": "instinct",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/instinct-vs-openai-dots.md"
+  },
+  {
+   "a": "instinct",
+   "b": "openclaw",
+   "path": "comparisons/pairs/instinct-vs-openclaw.md"
+  },
+  {
+   "a": "instinct",
+   "b": "orbits",
+   "path": "comparisons/pairs/instinct-vs-orbits.md"
+  },
+  {
+   "a": "instinct",
+   "b": "pally",
+   "path": "comparisons/pairs/instinct-vs-pally.md"
+  },
+  {
+   "a": "instinct",
+   "b": "poke",
+   "path": "comparisons/pairs/instinct-vs-poke.md"
+  },
+  {
+   "a": "instinct",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/instinct-vs-rabbit-os3.md"
+  },
+  {
+   "a": "instinct",
+   "b": "rene",
+   "path": "comparisons/pairs/instinct-vs-rene.md"
+  },
+  {
+   "a": "instinct",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/instinct-vs-simular-sai.md"
+  },
+  {
+   "a": "instinct",
+   "b": "szn",
+   "path": "comparisons/pairs/instinct-vs-szn.md"
+  },
+  {
+   "a": "instinct",
+   "b": "tomo",
+   "path": "comparisons/pairs/instinct-vs-tomo.md"
+  },
+  {
+   "a": "instinct",
+   "b": "town",
+   "path": "comparisons/pairs/instinct-vs-town.md"
+  },
+  {
+   "a": "lindy",
+   "b": "manus",
+   "path": "comparisons/pairs/lindy-vs-manus.md"
+  },
+  {
+   "a": "lindy",
+   "b": "martin",
+   "path": "comparisons/pairs/lindy-vs-martin.md"
+  },
+  {
+   "a": "lindy",
+   "b": "maverick",
+   "path": "comparisons/pairs/lindy-vs-maverick.md"
+  },
+  {
+   "a": "lindy",
+   "b": "ohai",
+   "path": "comparisons/pairs/lindy-vs-ohai.md"
+  },
+  {
+   "a": "lindy",
+   "b": "ollie",
+   "path": "comparisons/pairs/lindy-vs-ollie.md"
+  },
+  {
+   "a": "lindy",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/lindy-vs-openai-dots.md"
+  },
+  {
+   "a": "lindy",
+   "b": "openclaw",
+   "path": "comparisons/pairs/lindy-vs-openclaw.md"
+  },
+  {
+   "a": "lindy",
+   "b": "orbits",
+   "path": "comparisons/pairs/lindy-vs-orbits.md"
+  },
+  {
+   "a": "lindy",
+   "b": "pally",
+   "path": "comparisons/pairs/lindy-vs-pally.md"
+  },
+  {
+   "a": "lindy",
+   "b": "poke",
+   "path": "comparisons/pairs/lindy-vs-poke.md"
+  },
+  {
+   "a": "lindy",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/lindy-vs-rabbit-os3.md"
+  },
+  {
+   "a": "lindy",
+   "b": "rene",
+   "path": "comparisons/pairs/lindy-vs-rene.md"
+  },
+  {
+   "a": "lindy",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/lindy-vs-simular-sai.md"
+  },
+  {
+   "a": "lindy",
+   "b": "szn",
+   "path": "comparisons/pairs/lindy-vs-szn.md"
+  },
+  {
+   "a": "lindy",
+   "b": "tomo",
+   "path": "comparisons/pairs/lindy-vs-tomo.md"
+  },
+  {
+   "a": "lindy",
+   "b": "town",
+   "path": "comparisons/pairs/lindy-vs-town.md"
+  },
+  {
+   "a": "manus",
+   "b": "martin",
+   "path": "comparisons/pairs/manus-vs-martin.md"
+  },
+  {
+   "a": "manus",
+   "b": "maverick",
+   "path": "comparisons/pairs/manus-vs-maverick.md"
+  },
+  {
+   "a": "manus",
+   "b": "ohai",
+   "path": "comparisons/pairs/manus-vs-ohai.md"
+  },
+  {
+   "a": "manus",
+   "b": "ollie",
+   "path": "comparisons/pairs/manus-vs-ollie.md"
+  },
+  {
+   "a": "manus",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/manus-vs-openai-dots.md"
+  },
+  {
+   "a": "manus",
+   "b": "openclaw",
+   "path": "comparisons/pairs/manus-vs-openclaw.md"
+  },
+  {
+   "a": "manus",
+   "b": "orbits",
+   "path": "comparisons/pairs/manus-vs-orbits.md"
+  },
+  {
+   "a": "manus",
+   "b": "pally",
+   "path": "comparisons/pairs/manus-vs-pally.md"
+  },
+  {
+   "a": "manus",
+   "b": "poke",
+   "path": "comparisons/pairs/manus-vs-poke.md"
+  },
+  {
+   "a": "manus",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/manus-vs-rabbit-os3.md"
+  },
+  {
+   "a": "manus",
+   "b": "rene",
+   "path": "comparisons/pairs/manus-vs-rene.md"
+  },
+  {
+   "a": "manus",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/manus-vs-simular-sai.md"
+  },
+  {
+   "a": "manus",
+   "b": "szn",
+   "path": "comparisons/pairs/manus-vs-szn.md"
+  },
+  {
+   "a": "manus",
+   "b": "tomo",
+   "path": "comparisons/pairs/manus-vs-tomo.md"
+  },
+  {
+   "a": "manus",
+   "b": "town",
+   "path": "comparisons/pairs/manus-vs-town.md"
+  },
+  {
+   "a": "martin",
+   "b": "maverick",
+   "path": "comparisons/pairs/martin-vs-maverick.md"
+  },
+  {
+   "a": "martin",
+   "b": "ohai",
+   "path": "comparisons/pairs/martin-vs-ohai.md"
+  },
+  {
+   "a": "martin",
+   "b": "ollie",
+   "path": "comparisons/pairs/martin-vs-ollie.md"
+  },
+  {
+   "a": "martin",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/martin-vs-openai-dots.md"
+  },
+  {
+   "a": "martin",
+   "b": "openclaw",
+   "path": "comparisons/pairs/martin-vs-openclaw.md"
+  },
+  {
+   "a": "martin",
+   "b": "orbits",
+   "path": "comparisons/pairs/martin-vs-orbits.md"
+  },
+  {
+   "a": "martin",
+   "b": "pally",
+   "path": "comparisons/pairs/martin-vs-pally.md"
+  },
+  {
+   "a": "martin",
+   "b": "poke",
+   "path": "comparisons/pairs/martin-vs-poke.md"
+  },
+  {
+   "a": "martin",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/martin-vs-rabbit-os3.md"
+  },
+  {
+   "a": "martin",
+   "b": "rene",
+   "path": "comparisons/pairs/martin-vs-rene.md"
+  },
+  {
+   "a": "martin",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/martin-vs-simular-sai.md"
+  },
+  {
+   "a": "martin",
+   "b": "szn",
+   "path": "comparisons/pairs/martin-vs-szn.md"
+  },
+  {
+   "a": "martin",
+   "b": "tomo",
+   "path": "comparisons/pairs/martin-vs-tomo.md"
+  },
+  {
+   "a": "martin",
+   "b": "town",
+   "path": "comparisons/pairs/martin-vs-town.md"
+  },
+  {
+   "a": "maverick",
+   "b": "ohai",
+   "path": "comparisons/pairs/maverick-vs-ohai.md"
+  },
+  {
+   "a": "maverick",
+   "b": "ollie",
+   "path": "comparisons/pairs/maverick-vs-ollie.md"
+  },
+  {
+   "a": "maverick",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/maverick-vs-openai-dots.md"
+  },
+  {
+   "a": "maverick",
+   "b": "openclaw",
+   "path": "comparisons/pairs/maverick-vs-openclaw.md"
+  },
+  {
+   "a": "maverick",
+   "b": "orbits",
+   "path": "comparisons/pairs/maverick-vs-orbits.md"
+  },
+  {
+   "a": "maverick",
+   "b": "pally",
+   "path": "comparisons/pairs/maverick-vs-pally.md"
+  },
+  {
+   "a": "maverick",
+   "b": "poke",
+   "path": "comparisons/pairs/maverick-vs-poke.md"
+  },
+  {
+   "a": "maverick",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/maverick-vs-rabbit-os3.md"
+  },
+  {
+   "a": "maverick",
+   "b": "rene",
+   "path": "comparisons/pairs/maverick-vs-rene.md"
+  },
+  {
+   "a": "maverick",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/maverick-vs-simular-sai.md"
+  },
+  {
+   "a": "maverick",
+   "b": "szn",
+   "path": "comparisons/pairs/maverick-vs-szn.md"
+  },
+  {
+   "a": "maverick",
+   "b": "tomo",
+   "path": "comparisons/pairs/maverick-vs-tomo.md"
+  },
+  {
+   "a": "maverick",
+   "b": "town",
+   "path": "comparisons/pairs/maverick-vs-town.md"
+  },
+  {
+   "a": "ohai",
+   "b": "ollie",
+   "path": "comparisons/pairs/ohai-vs-ollie.md"
+  },
+  {
+   "a": "ohai",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/ohai-vs-openai-dots.md"
+  },
+  {
+   "a": "ohai",
+   "b": "openclaw",
+   "path": "comparisons/pairs/ohai-vs-openclaw.md"
+  },
+  {
+   "a": "ohai",
+   "b": "orbits",
+   "path": "comparisons/pairs/ohai-vs-orbits.md"
+  },
+  {
+   "a": "ohai",
+   "b": "pally",
+   "path": "comparisons/pairs/ohai-vs-pally.md"
+  },
+  {
+   "a": "ohai",
+   "b": "poke",
+   "path": "comparisons/pairs/ohai-vs-poke.md"
+  },
+  {
+   "a": "ohai",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/ohai-vs-rabbit-os3.md"
+  },
+  {
+   "a": "ohai",
+   "b": "rene",
+   "path": "comparisons/pairs/ohai-vs-rene.md"
+  },
+  {
+   "a": "ohai",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/ohai-vs-simular-sai.md"
+  },
+  {
+   "a": "ohai",
+   "b": "szn",
+   "path": "comparisons/pairs/ohai-vs-szn.md"
+  },
+  {
+   "a": "ohai",
+   "b": "tomo",
+   "path": "comparisons/pairs/ohai-vs-tomo.md"
+  },
+  {
+   "a": "ohai",
+   "b": "town",
+   "path": "comparisons/pairs/ohai-vs-town.md"
+  },
+  {
+   "a": "ollie",
+   "b": "openai-dots",
+   "path": "comparisons/pairs/ollie-vs-openai-dots.md"
+  },
+  {
+   "a": "ollie",
+   "b": "openclaw",
+   "path": "comparisons/pairs/ollie-vs-openclaw.md"
+  },
+  {
+   "a": "ollie",
+   "b": "orbits",
+   "path": "comparisons/pairs/ollie-vs-orbits.md"
+  },
+  {
+   "a": "ollie",
+   "b": "pally",
+   "path": "comparisons/pairs/ollie-vs-pally.md"
+  },
+  {
+   "a": "ollie",
+   "b": "poke",
+   "path": "comparisons/pairs/ollie-vs-poke.md"
+  },
+  {
+   "a": "ollie",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/ollie-vs-rabbit-os3.md"
+  },
+  {
+   "a": "ollie",
+   "b": "rene",
+   "path": "comparisons/pairs/ollie-vs-rene.md"
+  },
+  {
+   "a": "ollie",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/ollie-vs-simular-sai.md"
+  },
+  {
+   "a": "ollie",
+   "b": "szn",
+   "path": "comparisons/pairs/ollie-vs-szn.md"
+  },
+  {
+   "a": "ollie",
+   "b": "tomo",
+   "path": "comparisons/pairs/ollie-vs-tomo.md"
+  },
+  {
+   "a": "ollie",
+   "b": "town",
+   "path": "comparisons/pairs/ollie-vs-town.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "openclaw",
+   "path": "comparisons/pairs/openai-dots-vs-openclaw.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "orbits",
+   "path": "comparisons/pairs/openai-dots-vs-orbits.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "pally",
+   "path": "comparisons/pairs/openai-dots-vs-pally.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "poke",
+   "path": "comparisons/pairs/openai-dots-vs-poke.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/openai-dots-vs-rabbit-os3.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "rene",
+   "path": "comparisons/pairs/openai-dots-vs-rene.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/openai-dots-vs-simular-sai.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "szn",
+   "path": "comparisons/pairs/openai-dots-vs-szn.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "tomo",
+   "path": "comparisons/pairs/openai-dots-vs-tomo.md"
+  },
+  {
+   "a": "openai-dots",
+   "b": "town",
+   "path": "comparisons/pairs/openai-dots-vs-town.md"
+  },
+  {
+   "a": "openclaw",
+   "b": "orbits",
+   "path": "comparisons/pairs/openclaw-vs-orbits.md"
+  },
+  {
+   "a": "openclaw",
+   "b": "pally",
+   "path": "comparisons/pairs/openclaw-vs-pally.md"
+  },
+  {
+   "a": "openclaw",
+   "b": "poke",
+   "path": "comparisons/pairs/openclaw-vs-poke.md"
+  },
+  {
+   "a": "openclaw",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/openclaw-vs-rabbit-os3.md"
+  },
+  {
+   "a": "openclaw",
+   "b": "rene",
+   "path": "comparisons/pairs/openclaw-vs-rene.md"
+  },
+  {
+   "a": "openclaw",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/openclaw-vs-simular-sai.md"
+  },
+  {
+   "a": "openclaw",
+   "b": "szn",
+   "path": "comparisons/pairs/openclaw-vs-szn.md"
+  },
+  {
+   "a": "openclaw",
+   "b": "tomo",
+   "path": "comparisons/pairs/openclaw-vs-tomo.md"
+  },
+  {
+   "a": "openclaw",
+   "b": "town",
+   "path": "comparisons/pairs/openclaw-vs-town.md"
+  },
+  {
+   "a": "orbits",
+   "b": "pally",
+   "path": "comparisons/pairs/orbits-vs-pally.md"
+  },
+  {
+   "a": "orbits",
+   "b": "poke",
+   "path": "comparisons/pairs/orbits-vs-poke.md"
+  },
+  {
+   "a": "orbits",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/orbits-vs-rabbit-os3.md"
+  },
+  {
+   "a": "orbits",
+   "b": "rene",
+   "path": "comparisons/pairs/orbits-vs-rene.md"
+  },
+  {
+   "a": "orbits",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/orbits-vs-simular-sai.md"
+  },
+  {
+   "a": "orbits",
+   "b": "szn",
+   "path": "comparisons/pairs/orbits-vs-szn.md"
+  },
+  {
+   "a": "orbits",
+   "b": "tomo",
+   "path": "comparisons/pairs/orbits-vs-tomo.md"
+  },
+  {
+   "a": "orbits",
+   "b": "town",
+   "path": "comparisons/pairs/orbits-vs-town.md"
+  },
+  {
+   "a": "pally",
+   "b": "poke",
+   "path": "comparisons/pairs/pally-vs-poke.md"
+  },
+  {
+   "a": "pally",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/pally-vs-rabbit-os3.md"
+  },
+  {
+   "a": "pally",
+   "b": "rene",
+   "path": "comparisons/pairs/pally-vs-rene.md"
+  },
+  {
+   "a": "pally",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/pally-vs-simular-sai.md"
+  },
+  {
+   "a": "pally",
+   "b": "szn",
+   "path": "comparisons/pairs/pally-vs-szn.md"
+  },
+  {
+   "a": "pally",
+   "b": "tomo",
+   "path": "comparisons/pairs/pally-vs-tomo.md"
+  },
+  {
+   "a": "pally",
+   "b": "town",
+   "path": "comparisons/pairs/pally-vs-town.md"
+  },
+  {
+   "a": "poke",
+   "b": "rabbit-os3",
+   "path": "comparisons/pairs/poke-vs-rabbit-os3.md"
+  },
+  {
+   "a": "poke",
+   "b": "rene",
+   "path": "comparisons/pairs/poke-vs-rene.md"
+  },
+  {
+   "a": "poke",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/poke-vs-simular-sai.md"
+  },
+  {
+   "a": "poke",
+   "b": "szn",
+   "path": "comparisons/pairs/poke-vs-szn.md"
+  },
+  {
+   "a": "poke",
+   "b": "tomo",
+   "path": "comparisons/pairs/poke-vs-tomo.md"
+  },
+  {
+   "a": "poke",
+   "b": "town",
+   "path": "comparisons/pairs/poke-vs-town.md"
+  },
+  {
+   "a": "rabbit-os3",
+   "b": "rene",
+   "path": "comparisons/pairs/rabbit-os3-vs-rene.md"
+  },
+  {
+   "a": "rabbit-os3",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/rabbit-os3-vs-simular-sai.md"
+  },
+  {
+   "a": "rabbit-os3",
+   "b": "szn",
+   "path": "comparisons/pairs/rabbit-os3-vs-szn.md"
+  },
+  {
+   "a": "rabbit-os3",
+   "b": "tomo",
+   "path": "comparisons/pairs/rabbit-os3-vs-tomo.md"
+  },
+  {
+   "a": "rabbit-os3",
+   "b": "town",
+   "path": "comparisons/pairs/rabbit-os3-vs-town.md"
+  },
+  {
+   "a": "rene",
+   "b": "simular-sai",
+   "path": "comparisons/pairs/rene-vs-simular-sai.md"
+  },
+  {
+   "a": "rene",
+   "b": "szn",
+   "path": "comparisons/pairs/rene-vs-szn.md"
+  },
+  {
+   "a": "rene",
+   "b": "tomo",
+   "path": "comparisons/pairs/rene-vs-tomo.md"
+  },
+  {
+   "a": "rene",
+   "b": "town",
+   "path": "comparisons/pairs/rene-vs-town.md"
+  },
+  {
+   "a": "simular-sai",
+   "b": "szn",
+   "path": "comparisons/pairs/simular-sai-vs-szn.md"
+  },
+  {
+   "a": "simular-sai",
+   "b": "tomo",
+   "path": "comparisons/pairs/simular-sai-vs-tomo.md"
+  },
+  {
+   "a": "simular-sai",
+   "b": "town",
+   "path": "comparisons/pairs/simular-sai-vs-town.md"
+  },
+  {
+   "a": "szn",
+   "b": "tomo",
+   "path": "comparisons/pairs/szn-vs-tomo.md"
+  },
+  {
+   "a": "szn",
+   "b": "town",
+   "path": "comparisons/pairs/szn-vs-town.md"
+  },
+  {
+   "a": "tomo",
+   "b": "town",
+   "path": "comparisons/pairs/tomo-vs-town.md"
+  }
+ ]
+}

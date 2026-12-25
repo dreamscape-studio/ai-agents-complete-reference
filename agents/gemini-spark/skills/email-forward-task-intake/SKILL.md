@@ -1,3 +1,8 @@
+---
+name: email-forward-task-intake
+description: "Email Forward Task Intake skill."
+---
+
 # Email-forward task intake — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

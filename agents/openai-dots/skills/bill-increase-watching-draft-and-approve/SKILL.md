@@ -1,3 +1,8 @@
+---
+name: bill-increase-watching-draft-and-approve
+description: "Bill Increase Watching Draft And Approve skill."
+---
+
 # Bill increase watching — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

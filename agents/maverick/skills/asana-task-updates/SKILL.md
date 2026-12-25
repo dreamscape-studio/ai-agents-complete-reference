@@ -1,3 +1,8 @@
+---
+name: asana-task-updates
+description: "Asana Task Updates skill."
+---
+
 # Updating Asana tasks through Maverick
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

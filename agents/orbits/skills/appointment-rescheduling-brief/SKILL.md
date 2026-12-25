@@ -1,3 +1,8 @@
+---
+name: appointment-rescheduling-brief
+description: "Appointment Rescheduling Brief skill."
+---
+
 # Appointment Rescheduling Brief — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

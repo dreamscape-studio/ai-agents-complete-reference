@@ -1,3 +1,7 @@
+## [11.0.0] - 2026-12-25
+
+- Everything-added wave: 24 choose-agent use-case guides with trial plans, 465 pairwise comparison pages (every pair of the 31 agents), 16 installable use-case packs (agentref install-usecase), automatic skill-quality gate over all 6,697 skills in CI (659 skills repaired to standard frontmatter/H1 so the gate passes honestly), site interface translations in 6 languages (content stays English-only), interactive cost calculator on the site plus tools/cost_calculator.py, documented price-change alerts (price history, RSS feed, weekly detector workflow), public static data API (10 endpoints), roadmap and expanded contributing guide, and 12 explainer-video shooting scripts (finished videos not yet produced — stated limit). Catalog grows to 25,952 items; 26,291 files.
+
 ## [10.0.0] - 2026-12-25
 
 - Skill-depth wave: all 2,481 agent skills across the 31 references deepened with five new sections each — a worked input/output example, failure modes with recovery, a verification checklist, safety boundaries, and documented-capability grounding with NOT VERIFIED marked. Content is derived from each skill's own inputs, steps, guardrails and evidence, classified by domain; agent skill lines grow from 104,645 to 197,137 (average 42 to 80 lines per skill). Catalog unchanged at 25,398 items; 25,735 files.

@@ -1,3 +1,8 @@
+---
+name: interview-prep
+description: "Interview Prep skill."
+---
+
 # Interview prep skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

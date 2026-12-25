@@ -1,11 +1,12 @@
-# Enterprise Self-Host Evaluation
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-enterprise-selfhost-evaluation
 description: Enterprise Self-Host Evaluation for Comma, centred on Enterprise custom including self-hosted company option.
 ---
+
+# Enterprise Self-Host Evaluation
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for a company weighing hosted versus self-hosted Comma. It exists because Comma work is organised around Enterprise custom including self-hosted company option, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

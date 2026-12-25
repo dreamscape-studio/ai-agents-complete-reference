@@ -1,3 +1,8 @@
+---
+name: shared-calendar-hygiene
+description: "Shared Calendar Hygiene skill."
+---
+
 # Shared calendar hygiene
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

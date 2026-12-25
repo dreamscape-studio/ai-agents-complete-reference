@@ -1,5 +1,9 @@
 # Release notes
 
+## v11.0.0 — 2026-12-25
+
+The everything-added release: 24 use-case guides, 465 pairwise comparisons, 16 use-case packs, skill-quality CI gate (6,697 skills, 659 repaired), 6-language site interface, interactive cost calculator, price-change alerts with RSS, public data API, roadmap, and 12 video shooting scripts (finished videos pending production). Catalog 25,952 items, 26,291 files, verify PASS.
+
 ## v10.0.0 — 2026-12-25
 
 The skill-depth release: every one of the 2,481 agent skills across all 31 references gained a worked example, failure modes with recovery, a verification checklist, safety boundaries, and documented-capability grounding (NOT VERIFIED marked). Average skill length grows from 42 to 80 lines. Catalog 25,398 items, 25,735 files, verify PASS.

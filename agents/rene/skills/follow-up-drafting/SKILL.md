@@ -1,3 +1,8 @@
+---
+name: follow-up-drafting
+description: "Follow Up Drafting skill."
+---
+
 # Follow-Up Drafting
 
 [Rene overview](../../README.md) | [Skills](../README.md)

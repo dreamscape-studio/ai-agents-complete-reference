@@ -3,6 +3,9 @@ name: fyxer-chat-answer-verification
 description: Verify Fyxer chat answers against source threads before acting or quoting. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Chat Answer Verification
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

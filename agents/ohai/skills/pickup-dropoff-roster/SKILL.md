@@ -1,3 +1,8 @@
+---
+name: pickup-dropoff-roster
+description: "Pickup Dropoff Roster skill."
+---
+
 # Pickup and drop-off roster
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: bill-renewal-reminders
+description: "Bill Renewal Reminders skill."
+---
+
 # Bill and Renewal Reminders
 
 [Rene overview](../../README.md) | [Skills](../README.md)

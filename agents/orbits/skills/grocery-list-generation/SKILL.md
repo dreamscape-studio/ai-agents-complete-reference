@@ -1,3 +1,8 @@
+---
+name: grocery-list-generation
+description: "Grocery List Generation skill."
+---
+
 # Grocery List Generation — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

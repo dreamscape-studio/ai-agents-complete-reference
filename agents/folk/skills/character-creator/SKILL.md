@@ -1,3 +1,8 @@
+---
+name: character-creator
+description: "Character Creator skill."
+---
+
 # Character creator skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

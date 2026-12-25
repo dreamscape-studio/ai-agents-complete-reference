@@ -1,3 +1,8 @@
+---
+name: receipt-expense-report
+description: "Receipt Expense Report skill."
+---
+
 # Receipt expense report — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

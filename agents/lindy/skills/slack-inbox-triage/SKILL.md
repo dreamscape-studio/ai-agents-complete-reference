@@ -1,3 +1,8 @@
+---
+name: slack-inbox-triage
+description: "Slack Inbox Triage skill."
+---
+
 # Lindy — Slack inbox triage
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

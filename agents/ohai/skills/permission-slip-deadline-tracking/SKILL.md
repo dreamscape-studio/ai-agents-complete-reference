@@ -1,3 +1,8 @@
+---
+name: permission-slip-deadline-tracking
+description: "Permission Slip Deadline Tracking skill."
+---
+
 # Permission slip deadline tracking
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

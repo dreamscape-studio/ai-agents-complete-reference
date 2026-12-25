@@ -1,0 +1,208 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "travel-desk",
+ "title": "Travel desk",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "ask-proxy",
+   "skill": "travel-logistics-family",
+   "path": "agents/ask-proxy/skills/travel-logistics-family/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "trip-packing-two-days-out",
+   "path": "agents/ask-proxy/skills/trip-packing-two-days-out/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "check-in-and-travel-day-nudges",
+   "path": "agents/caddy/skills/check-in-and-travel-day-nudges/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "travel-itinerary-from-scattered-emails",
+   "path": "agents/caddy/skills/travel-itinerary-from-scattered-emails/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "travel-itinerary-management",
+   "path": "agents/doti/skills/travel-itinerary-management/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "trip-planning-documentation-routine",
+   "path": "agents/doti/skills/trip-planning-documentation-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "trip-planning-research",
+   "path": "agents/doti/skills/trip-planning-research/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "field-trip-preparation",
+   "path": "agents/fambot/skills/field-trip-preparation/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "field-trips-maintenance-routine",
+   "path": "agents/fambot/skills/field-trips-maintenance-routine/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "flight-price-tracking-onboarding-routine",
+   "path": "agents/folk/skills/flight-price-tracking-onboarding-routine/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "flight-watch",
+   "path": "agents/folk/skills/flight-watch/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "travel-itinerary",
+   "path": "agents/folk/skills/travel-itinerary/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "chrome-flight-booking-handoff",
+   "path": "agents/gemini-spark/skills/chrome-flight-booking-handoff/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "flight-hotel-price-watch",
+   "path": "agents/gemini-spark/skills/flight-hotel-price-watch/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "travel-document-checklist",
+   "path": "agents/gemini-spark/skills/travel-document-checklist/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "trip-inbox-master-plan",
+   "path": "agents/gemini-spark/skills/trip-inbox-master-plan/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "travel-itinerary-document",
+   "path": "agents/genspark/skills/travel-itinerary-document/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "travel-research-bot",
+   "path": "agents/grok-bot/skills/travel-research-bot/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "flight-booking-evidence-pack",
+   "path": "agents/hark-pro/skills/flight-booking-evidence-pack/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "project-brief-for-travel",
+   "path": "agents/hark-pro/skills/project-brief-for-travel/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "school-trip-admin",
+   "path": "agents/hark-pro/skills/school-trip-admin/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "travel-disruption-response",
+   "path": "agents/hark-pro/skills/travel-disruption-response/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "travel-insurance-claim",
+   "path": "agents/hark-pro/skills/travel-insurance-claim/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "flight-delay-rebooking",
+   "path": "agents/instinct/skills/flight-delay-rebooking/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "flight-search-brief",
+   "path": "agents/instinct/skills/flight-search-brief/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "return-trip-reschedule",
+   "path": "agents/instinct/skills/return-trip-reschedule/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "travel-disruption-communications",
+   "path": "agents/instinct/skills/travel-disruption-communications/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "travel-document-readiness",
+   "path": "agents/instinct/skills/travel-document-readiness/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "trip-planning-brief",
+   "path": "agents/instinct/skills/trip-planning-brief/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "travel-booking-team",
+   "path": "agents/lindy/skills/travel-booking-team/SKILL.md"
+  },
+  {
+   "agent": "maverick",
+   "skill": "stripe-payment-checks",
+   "path": "agents/maverick/skills/stripe-payment-checks/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "packing-list-trip-skill",
+   "path": "agents/ohai/skills/packing-list-trip-skill/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "travel-day-family-timeline",
+   "path": "agents/ohai/skills/travel-day-family-timeline/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "trip-checklist-build-skill",
+   "path": "agents/ohai/skills/trip-checklist-build-skill/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "travel-mode-operator-skill",
+   "path": "agents/openclaw/skills/travel-mode-operator-skill/SKILL.md"
+  },
+  {
+   "agent": "orbits",
+   "skill": "travel-packing-list",
+   "path": "agents/orbits/skills/travel-packing-list/SKILL.md"
+  },
+  {
+   "agent": "orbits",
+   "skill": "travel-packing-list-skill",
+   "path": "agents/orbits/skills/travel-packing-list-skill/SKILL.md"
+  },
+  {
+   "agent": "pally",
+   "skill": "travel-booking-research",
+   "path": "agents/pally/skills/travel-booking-research/SKILL.md"
+  },
+  {
+   "agent": "poke",
+   "skill": "travel-day-reminders",
+   "path": "agents/poke/skills/travel-day-reminders/SKILL.md"
+  },
+  {
+   "agent": "poke",
+   "skill": "travel-document-readiness",
+   "path": "agents/poke/skills/travel-document-readiness/SKILL.md"
+  }
+ ]
+}

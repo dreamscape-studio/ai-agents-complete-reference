@@ -1,3 +1,8 @@
+---
+name: custom-skill-authoring
+description: "Custom Skill Authoring skill."
+---
+
 # Lindy — Custom skill authoring
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

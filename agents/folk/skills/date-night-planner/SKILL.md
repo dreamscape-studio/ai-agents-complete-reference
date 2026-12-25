@@ -1,3 +1,8 @@
+---
+name: date-night-planner
+description: "Date Night Planner skill."
+---
+
 # Date night planner skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

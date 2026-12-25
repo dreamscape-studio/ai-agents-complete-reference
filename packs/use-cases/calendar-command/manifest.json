@@ -1,0 +1,208 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "calendar-command",
+ "title": "Calendar command",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "ask-proxy",
+   "skill": "calendar-connection-decision",
+   "path": "agents/ask-proxy/skills/calendar-connection-decision/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "sleep-and-feeding-schedules",
+   "path": "agents/ask-proxy/skills/sleep-and-feeding-schedules/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "calendar-connection-review",
+   "path": "agents/boardy/skills/calendar-connection-review/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "candidate-meeting-prep",
+   "path": "agents/boardy/skills/candidate-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "cc-scheduling-etiquette",
+   "path": "agents/boardy/skills/cc-scheduling-etiquette/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "cofounder-meeting-prep",
+   "path": "agents/boardy/skills/cofounder-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "customer-meeting-prep",
+   "path": "agents/boardy/skills/customer-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "investor-meeting-prep",
+   "path": "agents/boardy/skills/investor-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "meeting-ai-disclosure",
+   "path": "agents/boardy/skills/meeting-ai-disclosure/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "timezone-scheduling",
+   "path": "agents/boardy/skills/timezone-scheduling/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "calendar-conflict-check",
+   "path": "agents/boski/skills/calendar-conflict-check/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "book-club-meeting-coordination",
+   "path": "agents/caddy/skills/book-club-meeting-coordination/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "calendar-squeeze-for-a-short-meeting",
+   "path": "agents/caddy/skills/calendar-squeeze-for-a-short-meeting/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "client-meeting-prep-brief",
+   "path": "agents/caddy/skills/client-meeting-prep-brief/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "customer-interview-scheduling",
+   "path": "agents/caddy/skills/customer-interview-scheduling/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "email-appointment-into-calendar-event",
+   "path": "agents/caddy/skills/email-appointment-into-calendar-event/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "meeting-notes-into-owned-actions",
+   "path": "agents/caddy/skills/meeting-notes-into-owned-actions/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "meeting-scheduling-with-approval-gate",
+   "path": "agents/caddy/skills/meeting-scheduling-with-approval-gate/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "renovation-contractor-schedule",
+   "path": "agents/caddy/skills/renovation-contractor-schedule/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "reschedule-from-an-email-update",
+   "path": "agents/caddy/skills/reschedule-from-an-email-update/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "school-calendar-half-days-extraction",
+   "path": "agents/caddy/skills/school-calendar-half-days-extraction/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "study-session-scheduling-around-classes",
+   "path": "agents/caddy/skills/study-session-scheduling-around-classes/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "workout-plan-nudges-from-calendar-gaps",
+   "path": "agents/caddy/skills/workout-plan-nudges-from-calendar-gaps/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "calendar-conflict-resolution",
+   "path": "agents/comma/skills/calendar-conflict-resolution/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "calendar-integration-documentation-routine",
+   "path": "agents/comma/skills/calendar-integration-documentation-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "meeting-recording-to-actions",
+   "path": "agents/comma/skills/meeting-recording-to-actions/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "meeting-to-board-reporting-routine",
+   "path": "agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "calendar-conflict-audit",
+   "path": "agents/doti/skills/calendar-conflict-audit/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "calendar-slot-finding",
+   "path": "agents/doti/skills/calendar-slot-finding/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "granola-meeting-notes",
+   "path": "agents/doti/skills/granola-meeting-notes/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "meeting-prep-brief",
+   "path": "agents/doti/skills/meeting-prep-brief/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "appointment-calendar-checks",
+   "path": "agents/fambot/skills/appointment-calendar-checks/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "calendar-connection-handoff-routine",
+   "path": "agents/fambot/skills/calendar-connection-handoff-routine/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "calendar-permission-approval",
+   "path": "agents/fambot/skills/calendar-permission-approval/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "google-calendar-connection-setup",
+   "path": "agents/fambot/skills/google-calendar-connection-setup/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "key-date-calendar-addition",
+   "path": "agents/fambot/skills/key-date-calendar-addition/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "multiple-kids-schedule-separation",
+   "path": "agents/fambot/skills/multiple-kids-schedule-separation/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "music-lesson-schedule-watch",
+   "path": "agents/fambot/skills/music-lesson-schedule-watch/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "parent-teacher-meeting-prep",
+   "path": "agents/fambot/skills/parent-teacher-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "schedule-change-response",
+   "path": "agents/fambot/skills/schedule-change-response/SKILL.md"
+  }
+ ]
+}

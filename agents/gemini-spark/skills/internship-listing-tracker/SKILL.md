@@ -1,3 +1,8 @@
+---
+name: internship-listing-tracker
+description: "Internship Listing Tracker skill."
+---
+
 # Internship listing tracker — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

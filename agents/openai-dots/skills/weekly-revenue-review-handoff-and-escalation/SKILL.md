@@ -1,3 +1,8 @@
+---
+name: weekly-revenue-review-handoff-and-escalation
+description: "Weekly Revenue Review Handoff And Escalation skill."
+---
+
 # Weekly revenue review — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

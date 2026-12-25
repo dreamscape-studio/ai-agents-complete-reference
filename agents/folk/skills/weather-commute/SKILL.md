@@ -1,3 +1,8 @@
+---
+name: weather-commute
+description: "Weather Commute skill."
+---
+
 # Weather commute skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

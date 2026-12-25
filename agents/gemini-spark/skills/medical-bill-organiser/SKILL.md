@@ -1,3 +1,8 @@
+---
+name: medical-bill-organiser
+description: "Medical Bill Organiser skill."
+---
+
 # Medical bill organiser — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

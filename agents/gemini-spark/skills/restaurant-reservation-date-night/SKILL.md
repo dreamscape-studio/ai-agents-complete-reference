@@ -1,3 +1,8 @@
+---
+name: restaurant-reservation-date-night
+description: "Restaurant Reservation Date Night skill."
+---
+
 # Restaurant reservation planning — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

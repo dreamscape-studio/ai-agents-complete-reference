@@ -1,3 +1,8 @@
+---
+name: grocery-list-instacart
+description: "Grocery List Instacart skill."
+---
+
 # Grocery list to Instacart cart — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

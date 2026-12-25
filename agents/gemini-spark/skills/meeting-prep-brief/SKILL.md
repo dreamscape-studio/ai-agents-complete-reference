@@ -1,3 +1,8 @@
+---
+name: meeting-prep-brief
+description: "Meeting Prep Brief skill."
+---
+
 # Meeting preparation brief — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

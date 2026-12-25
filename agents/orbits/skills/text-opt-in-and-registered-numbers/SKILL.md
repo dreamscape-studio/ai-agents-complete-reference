@@ -1,3 +1,8 @@
+---
+name: text-opt-in-and-registered-numbers
+description: "Text Opt In And Registered Numbers skill."
+---
+
 # Text Opt In And Registered Numbers — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

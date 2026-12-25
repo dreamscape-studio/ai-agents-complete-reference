@@ -1,3 +1,8 @@
+---
+name: plant-care
+description: "Plant Care skill."
+---
+
 # Plant care skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

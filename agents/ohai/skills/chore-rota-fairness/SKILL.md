@@ -1,3 +1,8 @@
+---
+name: chore-rota-fairness
+description: "Chore Rota Fairness skill."
+---
+
 # Chore rota fairness
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

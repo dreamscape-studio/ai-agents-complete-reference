@@ -1,3 +1,8 @@
+---
+name: onboarding-teammate-to-lindy
+description: "Onboarding Teammate To Lindy skill."
+---
+
 # Lindy — Onboarding a teammate to Lindy
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

@@ -1,3 +1,8 @@
+---
+name: pet-profile-and-vet-reminders
+description: "Pet Profile And Vet Reminders skill."
+---
+
 # Pet Profile And Vet Reminders — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

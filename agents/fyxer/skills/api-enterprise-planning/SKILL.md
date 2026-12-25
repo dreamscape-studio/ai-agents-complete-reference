@@ -3,6 +3,9 @@ name: fyxer-api-enterprise-planning
 description: Scope full-API use that only Enterprise provides, before promising integrations. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Api Enterprise Planning
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

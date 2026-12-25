@@ -1,3 +1,8 @@
+---
+name: sales-proposal-upkeep-recurring-watch
+description: "Sales Proposal Upkeep Recurring Watch skill."
+---
+
 # Sales proposal upkeep — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

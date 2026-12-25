@@ -1,3 +1,8 @@
+---
+name: meal-week-planning
+description: "Meal Week Planning skill."
+---
+
 # Meal Week Planning — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

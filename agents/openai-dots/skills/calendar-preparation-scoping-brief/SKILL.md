@@ -1,3 +1,8 @@
+---
+name: calendar-preparation-scoping-brief
+description: "Calendar Preparation Scoping Brief skill."
+---
+
 # Calendar preparation — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

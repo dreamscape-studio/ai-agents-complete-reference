@@ -1,3 +1,8 @@
+---
+name: medication-reminder
+description: "Medication Reminder skill."
+---
+
 # Medication reminder skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,0 +1,173 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "migration-kit",
+ "title": "Migration kit",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "ask-proxy",
+   "skill": "childcare-backup-sick-day-plan",
+   "path": "agents/ask-proxy/skills/childcare-backup-sick-day-plan/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "selfhost-backup-exit",
+   "path": "agents/comma/skills/selfhost-backup-exit/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "exit-and-export-planning",
+   "path": "agents/fambot/skills/exit-and-export-planning/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "deliverable-export-handover",
+   "path": "agents/genspark/skills/deliverable-export-handover/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "backup-and-export",
+   "path": "agents/grok-bot/skills/backup-and-export/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "backup-and-export-skill",
+   "path": "agents/grok-bot/skills/backup-and-export-skill/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "exit-and-export-drill",
+   "path": "agents/hark-pro/skills/exit-and-export-drill/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "exit-and-export",
+   "path": "agents/instinct/skills/exit-and-export/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "exit-and-export-drill",
+   "path": "agents/lindy/skills/exit-and-export-drill/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "export-and-exit-planning",
+   "path": "agents/manus/skills/export-and-exit-planning/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "data-export-request",
+   "path": "agents/ollie/skills/data-export-request/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "export-completeness-audit",
+   "path": "agents/ollie/skills/export-completeness-audit/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "export-file-organization",
+   "path": "agents/ollie/skills/export-file-organization/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "export-redaction",
+   "path": "agents/ollie/skills/export-redaction/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "grocery-list-migration",
+   "path": "agents/ollie/skills/grocery-list-migration/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "migration-communication",
+   "path": "agents/ollie/skills/migration-communication/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "post-migration-review",
+   "path": "agents/ollie/skills/post-migration-review/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "text-export-capture-skill",
+   "path": "agents/ollie/skills/text-export-capture-skill/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "backup-manifest-design",
+   "path": "agents/openclaw/skills/backup-manifest-design/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "backup-scope-definition",
+   "path": "agents/openclaw/skills/backup-scope-definition/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "export-and-exit-plan",
+   "path": "agents/openclaw/skills/export-and-exit-plan/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "host-replacement-migration-skill",
+   "path": "agents/openclaw/skills/host-replacement-migration-skill/SKILL.md"
+  },
+  {
+   "agent": "orbits",
+   "skill": "account-deletion-and-export-readiness",
+   "path": "agents/orbits/skills/account-deletion-and-export-readiness/SKILL.md"
+  },
+  {
+   "agent": "orbits",
+   "skill": "ollie-context-migration",
+   "path": "agents/orbits/skills/ollie-context-migration/SKILL.md"
+  },
+  {
+   "agent": "pally",
+   "skill": "exit-and-export",
+   "path": "agents/pally/skills/exit-and-export/SKILL.md"
+  },
+  {
+   "agent": "poke",
+   "skill": "memory-export-habit",
+   "path": "agents/poke/skills/memory-export-habit/SKILL.md"
+  },
+  {
+   "agent": "rabbit-os3",
+   "skill": "exit-and-export-drill",
+   "path": "agents/rabbit-os3/skills/exit-and-export-drill/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "exit-export-drill",
+   "path": "agents/rene/skills/exit-export-drill/SKILL.md"
+  },
+  {
+   "agent": "simular-sai",
+   "skill": "backup-verification-report",
+   "path": "agents/simular-sai/skills/backup-verification-report/SKILL.md"
+  },
+  {
+   "agent": "szn",
+   "skill": "task-history-export-drill",
+   "path": "agents/szn/skills/task-history-export-drill/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "exit-export-before-cancel",
+   "path": "agents/tomo/skills/exit-export-before-cancel/SKILL.md"
+  },
+  {
+   "agent": "town",
+   "skill": "exit-and-export",
+   "path": "agents/town/skills/exit-and-export/SKILL.md"
+  },
+  {
+   "agent": "town",
+   "skill": "exit-export-before-renewal-town",
+   "path": "agents/town/skills/exit-export-before-renewal-town/SKILL.md"
+  }
+ ]
+}

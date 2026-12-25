@@ -3,6 +3,9 @@ name: fyxer-space-membership-audit
 description: Audit Space members and Viewers against current project staffing. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Space Membership Audit
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

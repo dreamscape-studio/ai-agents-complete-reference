@@ -3,6 +3,9 @@ name: fyxer-multi-inbox-seat
 description: Use one seat across Gmail and Outlook where the plan allows several inboxes, without mixing clients. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Multi Inbox Seat
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

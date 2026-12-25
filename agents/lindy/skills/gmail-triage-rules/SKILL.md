@@ -1,3 +1,8 @@
+---
+name: gmail-triage-rules
+description: "Gmail Triage Rules skill."
+---
+
 # Lindy — Gmail triage rules
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

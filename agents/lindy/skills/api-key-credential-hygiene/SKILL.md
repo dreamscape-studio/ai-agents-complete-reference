@@ -1,3 +1,8 @@
+---
+name: api-key-credential-hygiene
+description: "Api Key Credential Hygiene skill."
+---
+
 # Lindy — API-key credential hygiene
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

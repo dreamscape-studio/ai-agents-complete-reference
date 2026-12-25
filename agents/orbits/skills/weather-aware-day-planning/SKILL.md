@@ -1,3 +1,8 @@
+---
+name: weather-aware-day-planning
+description: "Weather Aware Day Planning skill."
+---
+
 # Weather Aware Day Planning — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

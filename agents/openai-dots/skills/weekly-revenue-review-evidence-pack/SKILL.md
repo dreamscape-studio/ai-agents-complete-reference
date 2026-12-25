@@ -1,3 +1,8 @@
+---
+name: weekly-revenue-review-evidence-pack
+description: "Weekly Revenue Review Evidence Pack skill."
+---
+
 # Weekly revenue review — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: delayed-arrival-day-rebuild
+description: "Delayed Arrival Day Rebuild skill."
+---
+
 # Delayed Arrival Day Rebuild
 
 [Rene overview](../../README.md) | [Skills](../README.md)

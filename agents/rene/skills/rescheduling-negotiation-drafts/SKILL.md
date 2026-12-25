@@ -1,3 +1,8 @@
+---
+name: rescheduling-negotiation-drafts
+description: "Rescheduling Negotiation Drafts skill."
+---
+
 # Rescheduling Negotiation Drafts
 
 [Rene overview](../../README.md) | [Skills](../README.md)

@@ -1,3 +1,8 @@
+---
+name: flight-hotel-price-watch
+description: "Flight Hotel Price Watch skill."
+---
+
 # Flight and hotel price watch — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

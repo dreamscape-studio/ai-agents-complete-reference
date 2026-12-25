@@ -1,3 +1,8 @@
+---
+name: gmail-draft-approval
+description: "Gmail Draft Approval skill."
+---
+
 # Approving Gmail drafts without rubber-stamping
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

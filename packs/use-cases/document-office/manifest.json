@@ -1,0 +1,208 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "document-office",
+ "title": "Document office",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "ask-proxy",
+   "skill": "family-documents-location-talk",
+   "path": "agents/ask-proxy/skills/family-documents-location-talk/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "car-service-and-document-expiry-watch",
+   "path": "agents/caddy/skills/car-service-and-document-expiry-watch/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "document-finding-across-drive-and-notion",
+   "path": "agents/caddy/skills/document-finding-across-drive-and-notion/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "tax-document-gathering-reminders",
+   "path": "agents/caddy/skills/tax-document-gathering-reminders/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "calendar-integration-documentation-routine",
+   "path": "agents/comma/skills/calendar-integration-documentation-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "fax-and-document-sending",
+   "path": "agents/doti/skills/fax-and-document-sending/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "fax-documents-onboarding-routine",
+   "path": "agents/doti/skills/fax-documents-onboarding-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "trip-planning-documentation-routine",
+   "path": "agents/doti/skills/trip-planning-documentation-routine/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "oauth-scopes-documentation-routine",
+   "path": "agents/fambot/skills/oauth-scopes-documentation-routine/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "character-sharing-documentation-routine",
+   "path": "agents/folk/skills/character-sharing-documentation-routine/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "tax-document-collector",
+   "path": "agents/folk/skills/tax-document-collector/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "document-analysis-asks",
+   "path": "agents/fyxer/skills/document-analysis-asks/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "document-question-discipline",
+   "path": "agents/fyxer/skills/document-question-discipline/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "canvas-document-editor",
+   "path": "agents/gemini-spark/skills/canvas-document-editor/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "spreadsheet-cleanup-formulas",
+   "path": "agents/gemini-spark/skills/spreadsheet-cleanup-formulas/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "status-document-refresh",
+   "path": "agents/gemini-spark/skills/status-document-refresh/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "travel-document-checklist",
+   "path": "agents/gemini-spark/skills/travel-document-checklist/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "document-draft-from-notes",
+   "path": "agents/genspark/skills/document-draft-from-notes/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "document-redline-summariser",
+   "path": "agents/genspark/skills/document-redline-summariser/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "document-redline-summary",
+   "path": "agents/genspark/skills/document-redline-summary/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "spreadsheet-cleaning",
+   "path": "agents/genspark/skills/spreadsheet-cleaning/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "spreadsheet-formula-audit",
+   "path": "agents/genspark/skills/spreadsheet-formula-audit/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "travel-itinerary-document",
+   "path": "agents/genspark/skills/travel-itinerary-document/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "document-summarisation",
+   "path": "agents/grok-bot/skills/document-summarisation/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "document-summarisation-skill",
+   "path": "agents/grok-bot/skills/document-summarisation-skill/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "spreadsheet-cleanup-bot",
+   "path": "agents/grok-bot/skills/spreadsheet-cleanup-bot/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "tax-document-gathering",
+   "path": "agents/hark-pro/skills/tax-document-gathering/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "will-and-documents-admin",
+   "path": "agents/hark-pro/skills/will-and-documents-admin/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "document-retrieval-brief",
+   "path": "agents/instinct/skills/document-retrieval-brief/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "travel-document-readiness",
+   "path": "agents/instinct/skills/travel-document-readiness/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "document-summary-to-action",
+   "path": "agents/lindy/skills/document-summary-to-action/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "spreadsheet-update-from-email",
+   "path": "agents/lindy/skills/spreadsheet-update-from-email/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "document-conversion-review",
+   "path": "agents/manus/skills/document-conversion-review/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "pdf-extraction-checking",
+   "path": "agents/manus/skills/pdf-extraction-checking/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "policy-document-draft",
+   "path": "agents/manus/skills/policy-document-draft/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "spreadsheet-analysis-review",
+   "path": "agents/manus/skills/spreadsheet-analysis-review/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "document-parsing-intake",
+   "path": "agents/martin/skills/document-parsing-intake/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "pdf-brief-parse-skill",
+   "path": "agents/martin/skills/pdf-brief-parse-skill/SKILL.md"
+  },
+  {
+   "agent": "maverick",
+   "skill": "drive-document-summary",
+   "path": "agents/maverick/skills/drive-document-summary/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "document-expiry-tracking",
+   "path": "agents/ohai/skills/document-expiry-tracking/SKILL.md"
+  }
+ ]
+}

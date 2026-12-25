@@ -1,3 +1,8 @@
+---
+name: escalation-to-human
+description: "Escalation To Human skill."
+---
+
 # Lindy — Escalation to human
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

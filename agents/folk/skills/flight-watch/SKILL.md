@@ -1,3 +1,8 @@
+---
+name: flight-watch
+description: "Flight Watch skill."
+---
+
 # Flight watch skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

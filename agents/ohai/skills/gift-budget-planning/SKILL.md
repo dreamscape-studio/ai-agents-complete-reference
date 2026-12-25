@@ -1,3 +1,8 @@
+---
+name: gift-budget-planning
+description: "Gift Budget Planning skill."
+---
+
 # Gift budget planning
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

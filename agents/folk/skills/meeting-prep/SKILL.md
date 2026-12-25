@@ -1,3 +1,8 @@
+---
+name: meeting-prep
+description: "Meeting Prep skill."
+---
+
 # Meeting prep skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

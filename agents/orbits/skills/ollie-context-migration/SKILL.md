@@ -1,3 +1,8 @@
+---
+name: ollie-context-migration
+description: "Ollie Context Migration skill."
+---
+
 # Ollie Context Migration — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

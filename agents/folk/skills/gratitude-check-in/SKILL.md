@@ -1,3 +1,8 @@
+---
+name: gratitude-check-in
+description: "Gratitude Check In skill."
+---
+
 # Gratitude check-in skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

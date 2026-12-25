@@ -1,3 +1,8 @@
+---
+name: meeting-notes-action-extraction
+description: "Meeting Notes Action Extraction skill."
+---
+
 # Meeting Notes Action Extraction
 
 [Rene overview](../../README.md) | [Skills](../README.md)

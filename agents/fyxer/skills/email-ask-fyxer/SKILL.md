@@ -3,6 +3,9 @@ name: fyxer-email-ask-fyxer
 description: Use email as a chat surface for questions and briefings when Slack or Teams is not available. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Email Ask Fyxer
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

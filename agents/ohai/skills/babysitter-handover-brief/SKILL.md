@@ -1,3 +1,8 @@
+---
+name: babysitter-handover-brief
+description: "Babysitter Handover Brief skill."
+---
+
 # Babysitter handover brief
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

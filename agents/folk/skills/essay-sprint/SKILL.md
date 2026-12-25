@@ -1,3 +1,8 @@
+---
+name: essay-sprint
+description: "Essay Sprint skill."
+---
+
 # Essay sprint skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

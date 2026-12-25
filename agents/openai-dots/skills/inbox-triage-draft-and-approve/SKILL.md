@@ -1,3 +1,8 @@
+---
+name: inbox-triage-draft-and-approve
+description: "Inbox Triage Draft And Approve skill."
+---
+
 # Inbox triage — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

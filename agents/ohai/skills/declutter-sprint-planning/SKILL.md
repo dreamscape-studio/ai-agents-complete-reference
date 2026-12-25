@@ -1,3 +1,8 @@
+---
+name: declutter-sprint-planning
+description: "Declutter Sprint Planning skill."
+---
+
 # Declutter sprint planning
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

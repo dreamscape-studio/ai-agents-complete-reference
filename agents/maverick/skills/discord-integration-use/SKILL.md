@@ -1,3 +1,8 @@
+---
+name: discord-integration-use
+description: "Discord Integration Use skill."
+---
+
 # Using the Discord integration carefully
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

@@ -1,3 +1,8 @@
+---
+name: photo-library-event-album
+description: "Photo Library Event Album skill."
+---
+
 # Photo library event album — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

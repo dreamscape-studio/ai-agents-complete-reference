@@ -1,3 +1,8 @@
+---
+name: rescheduling-without-double-booking
+description: "Rescheduling Without Double Booking skill."
+---
+
 # Lindy — Rescheduling without double-booking
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

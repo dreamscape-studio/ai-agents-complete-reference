@@ -1,3 +1,8 @@
+---
+name: restaurant-booking
+description: "Restaurant Booking skill."
+---
+
 # Restaurant booking skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: language-practice
+description: "Language Practice skill."
+---
+
 # Language practice skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

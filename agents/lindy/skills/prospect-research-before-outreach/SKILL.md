@@ -1,3 +1,8 @@
+---
+name: prospect-research-before-outreach
+description: "Prospect Research Before Outreach skill."
+---
+
 # Lindy — Prospect research before outreach
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

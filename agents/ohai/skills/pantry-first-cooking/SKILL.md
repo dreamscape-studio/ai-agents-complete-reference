@@ -1,3 +1,8 @@
+---
+name: pantry-first-cooking
+description: "Pantry First Cooking skill."
+---
+
 # Pantry-first cooking
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

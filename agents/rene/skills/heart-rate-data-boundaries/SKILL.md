@@ -1,3 +1,8 @@
+---
+name: heart-rate-data-boundaries
+description: "Heart Rate Data Boundaries skill."
+---
+
 # Heart-Rate Data Boundaries
 
 [Rene overview](../../README.md) | [Skills](../README.md)

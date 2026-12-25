@@ -1,3 +1,8 @@
+---
+name: audit-log-review
+description: "Audit Log Review skill."
+---
+
 # Lindy — Audit log review
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

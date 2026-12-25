@@ -1,3 +1,8 @@
+---
+name: weekend-rest-planning
+description: "Weekend Rest Planning skill."
+---
+
 # Weekend Rest Planning
 
 [Rene overview](../../README.md) | [Skills](../README.md)

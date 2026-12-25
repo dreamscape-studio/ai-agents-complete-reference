@@ -1,3 +1,8 @@
+---
+name: price-match-watching-evidence-pack
+description: "Price Match Watching Evidence Pack skill."
+---
+
 # Price-match watching — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

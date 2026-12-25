@@ -1,3 +1,8 @@
+---
+name: appliance-record-setup
+description: "Appliance Record Setup skill."
+---
+
 # Appliance Record Setup — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

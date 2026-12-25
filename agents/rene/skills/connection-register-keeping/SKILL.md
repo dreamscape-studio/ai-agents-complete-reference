@@ -1,3 +1,8 @@
+---
+name: connection-register-keeping
+description: "Connection Register Keeping skill."
+---
+
 # Connection Register Keeping
 
 [Rene overview](../../README.md) | [Skills](../README.md)

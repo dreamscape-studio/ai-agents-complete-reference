@@ -1,3 +1,8 @@
+---
+name: calorie-meal-log
+description: "Calorie Meal Log skill."
+---
+
 # Calorie and meal log skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: browser-use-fallback
+description: "Browser Use Fallback skill."
+---
+
 # Lindy — Browser-use fallback
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

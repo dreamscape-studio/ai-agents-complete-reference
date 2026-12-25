@@ -1,3 +1,8 @@
+---
+name: offline-fallback-planning
+description: "Offline Fallback Planning skill."
+---
+
 # Offline Fallback Planning
 
 [Rene overview](../../README.md) | [Skills](../README.md)

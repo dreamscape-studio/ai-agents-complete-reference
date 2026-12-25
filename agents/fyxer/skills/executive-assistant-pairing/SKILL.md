@@ -3,6 +3,9 @@ name: fyxer-executive-assistant-pairing
 description: Split work between Fyxer and a human executive assistant without double-handling. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Executive Assistant Pairing
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

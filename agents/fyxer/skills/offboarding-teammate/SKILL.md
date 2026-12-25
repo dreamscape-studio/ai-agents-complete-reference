@@ -3,6 +3,9 @@ name: fyxer-offboarding-teammate
 description: Remove a leaver's seat, Spaces, Viewers, and integrations without losing client history. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Offboarding Teammate
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

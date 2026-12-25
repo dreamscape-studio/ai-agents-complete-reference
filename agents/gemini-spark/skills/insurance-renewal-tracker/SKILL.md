@@ -1,3 +1,8 @@
+---
+name: insurance-renewal-tracker
+description: "Insurance Renewal Tracker skill."
+---
+
 # Insurance renewal tracker — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

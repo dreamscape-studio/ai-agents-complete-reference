@@ -1,3 +1,8 @@
+---
+name: utility-bill-anomaly-review
+description: "Utility Bill Anomaly Review skill."
+---
+
 # Utility bill anomaly review — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

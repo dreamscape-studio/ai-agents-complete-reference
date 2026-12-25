@@ -1,3 +1,8 @@
+---
+name: routine-design
+description: "Routine Design skill."
+---
+
 # Lindy — Routine design
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

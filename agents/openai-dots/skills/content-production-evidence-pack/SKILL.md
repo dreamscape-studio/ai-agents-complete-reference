@@ -1,3 +1,8 @@
+---
+name: content-production-evidence-pack
+description: "Content Production Evidence Pack skill."
+---
+
 # Content production — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

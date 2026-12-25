@@ -1,3 +1,8 @@
+---
+name: cited-research-file-pack
+description: "Cited Research File Pack skill."
+---
+
 # Cited research file pack — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

@@ -1,3 +1,8 @@
+---
+name: experimental-feature-trials
+description: "Experimental Feature Trials skill."
+---
+
 # Experimental Feature Trials
 
 [Rene overview](../../README.md) | [Skills](../README.md)

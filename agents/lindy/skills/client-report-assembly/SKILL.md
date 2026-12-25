@@ -1,3 +1,8 @@
+---
+name: client-report-assembly
+description: "Client Report Assembly skill."
+---
+
 # Lindy — Client report assembly
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

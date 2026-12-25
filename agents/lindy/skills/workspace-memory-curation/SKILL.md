@@ -1,3 +1,8 @@
+---
+name: workspace-memory-curation
+description: "Workspace Memory Curation skill."
+---
+
 # Lindy — Workspace memory curation
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

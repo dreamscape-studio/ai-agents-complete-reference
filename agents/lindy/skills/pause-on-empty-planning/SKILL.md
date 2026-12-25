@@ -1,3 +1,8 @@
+---
+name: pause-on-empty-planning
+description: "Pause On Empty Planning skill."
+---
+
 # Lindy — Pause-on-empty planning
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

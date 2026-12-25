@@ -1,3 +1,8 @@
+---
+name: research-evidence-updates-evidence-pack
+description: "Research Evidence Updates Evidence Pack skill."
+---
+
 # Research evidence updates — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

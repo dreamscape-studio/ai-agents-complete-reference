@@ -1,3 +1,8 @@
+---
+name: money-check-in
+description: "Money Check In skill."
+---
+
 # Money check-in skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

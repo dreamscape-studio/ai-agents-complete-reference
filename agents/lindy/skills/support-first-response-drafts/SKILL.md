@@ -1,3 +1,8 @@
+---
+name: support-first-response-drafts
+description: "Support First Response Drafts skill."
+---
+
 # Lindy — Support first-response drafts
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

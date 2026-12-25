@@ -1,3 +1,8 @@
+---
+name: teacher-email-draft-review
+description: "Teacher Email Draft Review skill."
+---
+
 # Teacher email draft review
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

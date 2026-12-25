@@ -1,3 +1,8 @@
+---
+name: focus-block
+description: "Focus Block skill."
+---
+
 # Focus block skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

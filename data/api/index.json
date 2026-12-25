@@ -1,0 +1,16 @@
+{
+ "schema": "ai-agents-complete-reference/api@1",
+ "checked": "2026-12-25",
+ "license": "MIT",
+ "endpoints": {
+  "agents": "data/api/agents.json",
+  "pricing": "data/api/pricing.json",
+  "packs": "data/api/packs.json",
+  "use_case_packs": "data/api/use-case-packs.json",
+  "comparisons": "data/api/comparisons.json",
+  "catalog": "catalog.json",
+  "price_history": "data/price-history.json",
+  "price_feed": "data/price-changes.xml"
+ },
+ "note": "Static JSON served from GitHub Pages and raw GitHub. Dated snapshots; NOT VERIFIED where unconfirmed."
+}

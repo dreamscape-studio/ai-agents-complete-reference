@@ -1,3 +1,8 @@
+---
+name: customer-feedback-fixes-evidence-pack
+description: "Customer Feedback Fixes Evidence Pack skill."
+---
+
 # Customer feedback fixes — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

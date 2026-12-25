@@ -1,3 +1,8 @@
+---
+name: research-evidence-updates-draft-and-approve
+description: "Research Evidence Updates Draft And Approve skill."
+---
+
 # Research evidence updates — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

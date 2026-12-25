@@ -1,3 +1,8 @@
+---
+name: job-application-tracker
+description: "Job Application Tracker skill."
+---
+
 # Job application tracker skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

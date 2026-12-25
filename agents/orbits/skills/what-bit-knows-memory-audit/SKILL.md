@@ -1,3 +1,8 @@
+---
+name: what-bit-knows-memory-audit
+description: "What Bit Knows Memory Audit skill."
+---
+
 # What Bit Knows Memory Audit — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

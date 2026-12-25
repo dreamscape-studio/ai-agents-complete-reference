@@ -1,3 +1,8 @@
+---
+name: active-user-seat-audit
+description: "Active User Seat Audit skill."
+---
+
 # Lindy — Active-user seat audit
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

@@ -1,3 +1,8 @@
+---
+name: bill-due-date-guard
+description: "Bill Due Date Guard skill."
+---
+
 # Bill due-date guard — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

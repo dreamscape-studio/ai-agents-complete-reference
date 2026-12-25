@@ -1,3 +1,8 @@
+---
+name: schedule-design-session
+description: "Schedule Design Session skill."
+---
+
 # Schedule design session — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

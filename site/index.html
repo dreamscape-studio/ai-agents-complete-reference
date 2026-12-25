@@ -1,15 +1,36 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI Agents - Complete - Reference — Catalog</title>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#0a1628;color:#e8ecf3}header{padding:28px 20px;background:linear-gradient(135deg,#0a1628,#13294b);border-bottom:3px solid #d4af37}h1{margin:0 0 6px} .gold{color:#d4af37}main{max-width:1100px;margin:auto;padding:20px}input,select{padding:12px;border-radius:8px;border:1px solid #3a4a66;background:#101f38;color:#fff;font-size:16px}input{width:min(560px,90%)}.card{background:#101f38;border:1px solid #26395c;border-radius:10px;padding:14px;margin:10px 0}a{color:#d4af37}.meta{color:#9fb0c9;font-size:13px}code{color:#ffd970}</style></head>
-<body><header><h1>AI Agents - Complete - Reference</h1><p>Unofficial community catalog. <span class="gold" id="total"></span> searchable items: 31 personal AI agent references, skills, prompts, templates, scripts, bundles and more.</p></header>
-<main><p><input id="q" type="search" placeholder="Search, e.g. invoice, python, wedding, backup..." autofocus>
-<select id="type"><option value="">All types</option><option value="agents">agents</option><option value="bundles">bundles</option><option value="case-studies">case-studies</option><option value="checklists">checklists</option><option value="comparisons">comparisons</option><option value="connectors">connectors</option><option value="decision-trees">decision-trees</option><option value="examples">examples</option><option value="glossaries">glossaries</option><option value="interview-kits">interview-kits</option><option value="message-packs">message-packs</option><option value="playbooks">playbooks</option><option value="prompts">prompts</option><option value="rubrics">rubrics</option><option value="scripts">scripts</option><option value="skills">skills</option><option value="study-plans">study-plans</option><option value="templates">templates</option><option value="troubleshooting">troubleshooting</option><option value="worksheets">worksheets</option></select></p><p id="n" class="meta"></p><div id="results"></div></main>
-<script src="catalog.js"></script><script>
-const q=document.getElementById('q'),ty=document.getElementById('type'),res=document.getElementById('results'),n=document.getElementById('n');
-document.getElementById('total').textContent=window.CATALOG.length.toLocaleString();
-function run(){const words=q.value.toLowerCase().split(/\s+/).filter(Boolean);
-let hits=window.CATALOG.filter(i=>(!ty.value||i.type===ty.value)&&words.every(w=>(i.title+' '+i.category+' '+i.description+' '+i.path).toLowerCase().includes(w)));
-n.textContent=hits.length.toLocaleString()+' results'+(hits.length>200?' (showing first 200)':'');
-res.innerHTML=hits.slice(0,200).map(i=>'<div class="card"><a href="../'+i.path+'">'+i.title+'</a> <span class="meta">'+i.type+' / '+i.category+'</span><div>'+(i.description||'')+'</div><code>'+i.path+'</code></div>').join('');}
-q.addEventListener('input',run);ty.addEventListener('change',run);run();
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#0a1628;color:#e8ecf3}header{padding:28px 20px;background:linear-gradient(135deg,#0a1628,#13294b);border-bottom:3px solid #d4af37}h1{margin:0 0 6px}.gold{color:#d4af37}main{max-width:1100px;margin:auto;padding:20px}input,select{padding:12px;border-radius:8px;border:1px solid #3a4a66;background:#101f38;color:#fff;font-size:16px}input[type=search]{width:min(560px,90%)}.card{background:#101f38;border:1px solid #26395c;border-radius:10px;padding:14px;margin:10px 0}a{color:#d4af37}.meta{color:#9fb0c9;font-size:13px}code{color:#ffd970}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #26395c;padding:8px;text-align:start}label{margin-inline-end:14px}</style></head>
+<body><header><h1>AI Agents - Complete - Reference</h1><p><span id="tagline"></span> <span class="gold" id="total"></span></p>
+<p><select id="lang" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option></select>
+<a href="../guides/choose-agent/README.md">Guides</a> · <a href="../comparisons/pairs/README.md">Comparisons</a> · <a href="../docs/data-api.md">Data API</a> · <a href="../ROADMAP.md">Roadmap</a></p></header>
+<main><p><input id="q" type="search" autofocus>
+<select id="type"><option value="">All types</option></select></p><p id="n" class="meta"></p><div id="results"></div>
+<section class="card"><h2 id="calcTitle"></h2>
+<p><label><span id="monthsLabel"></span> <input id="months" type="number" value="12" min="1" max="120"></label>
+<label><span id="seatsLabel"></span> <input id="seats" type="number" value="1" min="1" max="1000"></label>
+<label><span id="budgetLabel"></span> <input id="budget" type="number" value="20" min="0"></label></p>
+<p id="calcNote" class="meta"></p><div id="calcOut"></div></section></main>
+<script src="i18n.js"></script><script src="catalog.js"></script><script>
+const PRICING=[{"name": "Ask Proxy", "monthly": null}, {"name": "Boardy", "monthly": null}, {"name": "Boski", "monthly": null}, {"name": "Caddy", "monthly": null}, {"name": "Comma", "monthly": 0.0}, {"name": "Doti", "monthly": null}, {"name": "Fambot", "monthly": null}, {"name": "Folk", "monthly": null}, {"name": "Fyxer", "monthly": null}, {"name": "Gemini Spark", "monthly": null}, {"name": "Genspark", "monthly": 19.99}, {"name": "Grok Bot", "monthly": 8.0}, {"name": "Hark Pro", "monthly": 0.0}, {"name": "Instinct", "monthly": null}, {"name": "Lindy", "monthly": 29.99}, {"name": "Manus", "monthly": 0.0}, {"name": "Martin", "monthly": 21.0}, {"name": "Maverick", "monthly": null}, {"name": "Ohai", "monthly": 9.99}, {"name": "Ollie", "monthly": 0.0}, {"name": "OpenAI dots", "monthly": null}, {"name": "OpenClaw", "monthly": null}, {"name": "Orbits", "monthly": null}, {"name": "Pally", "monthly": 95.0}, {"name": "Poke", "monthly": 0.0}, {"name": "rabbit OS3", "monthly": 20.0}, {"name": "Rene", "monthly": null}, {"name": "Simular Sai", "monthly": null}, {"name": "szn", "monthly": null}, {"name": "Tomo", "monthly": null}, {"name": "Town", "monthly": 15.0}];
+let lang='en';const $=id=>document.getElementById(id);
+const types=[...new Set(window.CATALOG.map(i=>i.type))].sort();
+types.forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=t;$('type').appendChild(o)});
+$('total').textContent=window.CATALOG.length.toLocaleString();
+function run(){const T=window.I18N[lang];const words=$('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+let hits=window.CATALOG.filter(i=>(!$('type').value||i.type===$('type').value)&&words.every(w=>(i.title+' '+i.category+' '+i.description+' '+i.path).toLowerCase().includes(w)));
+$('n').textContent=hits.length.toLocaleString()+' '+T.results+(hits.length>200?' ('+T.showing+')':'');
+$('results').innerHTML=hits.slice(0,200).map(i=>'<div class="card"><a href="../'+i.path+'">'+i.title+'</a> <span class="meta">'+i.type+' / '+i.category+'</span><div>'+(i.description||'')+'</div><code>'+i.path+'</code></div>').join('');}
+function calc(){const T=window.I18N[lang];const m=+$('months').value||12,s=+$('seats').value||1,b=+$('budget').value;
+const rows=PRICING.slice().sort((x,y)=>(x.monthly??1e9)-(y.monthly??1e9)).map(a=>a.monthly===null?
+'<tr><td>'+a.name+'</td><td colspan="3">'+T.notVerified+'</td></tr>':
+'<tr><td>'+a.name+'</td><td>$'+a.monthly.toFixed(2)+'</td><td>$'+(a.monthly*m*s).toFixed(2)+'</td><td>'+(a.monthly<=b?T.within:T.over)+'</td></tr>').join('');
+$('calcOut').innerHTML='<table><tr><th>Agent</th><th>$/mo</th><th>Total</th><th></th></tr>'+rows+'</table>';}
+function applyLang(){const T=window.I18N[lang];document.documentElement.lang=lang;document.documentElement.dir=T.dir;
+$('tagline').textContent=T.tagline;$('q').placeholder=T.search;$('calcTitle').textContent=T.calc;
+$('monthsLabel').textContent=T.months;$('seatsLabel').textContent=T.seats;$('budgetLabel').textContent=T.budget;$('calcNote').textContent=T.calcNote;run();calc();}
+$('lang').addEventListener('change',e=>{lang=e.target.value;applyLang()});
+$('q').addEventListener('input',run);$('type').addEventListener('change',run);
+['months','seats','budget'].forEach(id=>$(id).addEventListener('input',calc));
+applyLang();
 </script></body></html>

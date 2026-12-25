@@ -3,6 +3,9 @@ name: fyxer-pre-meeting-prep
 description: Ask Fyxer for last agreements and open promises before a client meeting. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Pre Meeting Prep
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

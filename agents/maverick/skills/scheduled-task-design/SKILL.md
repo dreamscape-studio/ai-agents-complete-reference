@@ -1,3 +1,8 @@
+---
+name: scheduled-task-design
+description: "Scheduled Task Design skill."
+---
+
 # Designing scheduled tasks that help
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

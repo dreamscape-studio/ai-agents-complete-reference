@@ -1,3 +1,8 @@
+---
+name: polite-chase-sequencing
+description: "Polite Chase Sequencing skill."
+---
+
 # Polite Chase Sequencing
 
 [Rene overview](../../README.md) | [Skills](../README.md)

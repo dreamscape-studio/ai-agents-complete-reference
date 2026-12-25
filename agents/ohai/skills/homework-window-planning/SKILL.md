@@ -1,3 +1,8 @@
+---
+name: homework-window-planning
+description: "Homework Window Planning skill."
+---
+
 # Homework window planning
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

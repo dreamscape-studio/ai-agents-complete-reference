@@ -1,3 +1,8 @@
+---
+name: instacart-handoff-review
+description: "Instacart Handoff Review skill."
+---
+
 # Instacart Handoff Review — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

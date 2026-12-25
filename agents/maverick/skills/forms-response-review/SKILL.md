@@ -1,3 +1,8 @@
+---
+name: forms-response-review
+description: "Forms Response Review skill."
+---
+
 # Reviewing Forms responses
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

@@ -1,3 +1,8 @@
+---
+name: pro-upgrade-decision
+description: "Pro Upgrade Decision skill."
+---
+
 # Deciding whether Pro is worth EUR 27
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

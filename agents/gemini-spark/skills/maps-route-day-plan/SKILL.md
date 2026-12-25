@@ -1,3 +1,8 @@
+---
+name: maps-route-day-plan
+description: "Maps Route Day Plan skill."
+---
+
 # Maps route day plan — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

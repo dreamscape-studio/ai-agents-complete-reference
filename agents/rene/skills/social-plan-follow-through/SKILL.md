@@ -1,3 +1,8 @@
+---
+name: social-plan-follow-through
+description: "Social Plan Follow Through skill."
+---
+
 # Social Plan Follow-Through
 
 [Rene overview](../../README.md) | [Skills](../README.md)

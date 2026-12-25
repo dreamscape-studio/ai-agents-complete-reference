@@ -1,3 +1,8 @@
+---
+name: review-request-after-service
+description: "Review Request After Service skill."
+---
+
 # Lindy — Review requests after service
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

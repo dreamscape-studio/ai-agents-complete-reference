@@ -1,3 +1,8 @@
+---
+name: holiday-visit-scheduling
+description: "Holiday Visit Scheduling skill."
+---
+
 # Holiday visit scheduling
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

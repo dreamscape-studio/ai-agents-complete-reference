@@ -1,3 +1,8 @@
+---
+name: web-research-for-household-decision
+description: "Web Research For Household Decision skill."
+---
+
 # Web Research For Household Decision — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

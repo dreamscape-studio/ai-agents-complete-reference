@@ -1,3 +1,8 @@
+---
+name: health-data-sharing-minimisation
+description: "Health Data Sharing Minimisation skill."
+---
+
 # Health Data Sharing Minimisation
 
 [Rene overview](../../README.md) | [Skills](../README.md)

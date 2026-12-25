@@ -1,11 +1,12 @@
-# Browser Task Verification
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-browser-task-verification
 description: Browser Task Verification for Comma, centred on browser use.
 ---
+
+# Browser Task Verification
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for a web task where the site may show different prices logged in. It exists because Comma work is organised around browser use, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

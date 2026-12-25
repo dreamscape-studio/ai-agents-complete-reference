@@ -1,3 +1,8 @@
+---
+name: rcs-text-task-intake
+description: "Rcs Text Task Intake skill."
+---
+
 # Text-message task intake — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

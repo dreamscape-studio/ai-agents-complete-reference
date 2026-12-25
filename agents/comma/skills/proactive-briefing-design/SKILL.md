@@ -1,11 +1,12 @@
-# Proactive Briefing Design
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-proactive-briefing-design
 description: Proactive Briefing Design for Comma, centred on proactive briefings and routines.
 ---
+
+# Proactive Briefing Design
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for a morning brief that should only contain decisions, not news. It exists because Comma work is organised around proactive briefings and routines, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

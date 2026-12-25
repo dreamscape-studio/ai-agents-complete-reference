@@ -1,3 +1,8 @@
+---
+name: home-maintenance-reminders
+description: "Home Maintenance Reminders skill."
+---
+
 # Home maintenance reminders
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: note-retrieval-requests
+description: "Note Retrieval Requests skill."
+---
+
 # Note Retrieval Requests
 
 [Rene overview](../../README.md) | [Skills](../README.md)

@@ -1,3 +1,8 @@
+---
+name: home-maintenance
+description: "Home Maintenance skill."
+---
+
 # Home maintenance skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

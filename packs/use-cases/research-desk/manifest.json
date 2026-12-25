@@ -1,0 +1,208 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "research-desk",
+ "title": "Research desk",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "boardy",
+   "skill": "university-research-partner",
+   "path": "agents/boardy/skills/university-research-partner/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "expense-report-month-end",
+   "path": "agents/caddy/skills/expense-report-month-end/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "gift-research-with-a-budget",
+   "path": "agents/caddy/skills/gift-research-with-a-budget/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "lightweight-research-inside-a-group",
+   "path": "agents/caddy/skills/lightweight-research-inside-a-group/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "meeting-to-board-reporting-routine",
+   "path": "agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "completion-report-review",
+   "path": "agents/doti/skills/completion-report-review/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "gift-research",
+   "path": "agents/doti/skills/gift-research/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "local-services-research",
+   "path": "agents/doti/skills/local-services-research/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "phone-number-reporting-routine",
+   "path": "agents/doti/skills/phone-number-reporting-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "product-comparison-research",
+   "path": "agents/doti/skills/product-comparison-research/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "product-research-escalation-routine",
+   "path": "agents/doti/skills/product-research-escalation-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "quiet-reporting-rules",
+   "path": "agents/doti/skills/quiet-reporting-rules/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "trip-planning-research",
+   "path": "agents/doti/skills/trip-planning-research/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "beta-feedback-reporting",
+   "path": "agents/fambot/skills/beta-feedback-reporting/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "parent-teacher-reporting-routine",
+   "path": "agents/fambot/skills/parent-teacher-reporting-routine/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "age-safety-reporting-routine",
+   "path": "agents/folk/skills/age-safety-reporting-routine/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "research-brief",
+   "path": "agents/folk/skills/research-brief/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "deep-research-asks",
+   "path": "agents/fyxer/skills/deep-research-asks/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "deep-research-scoping",
+   "path": "agents/fyxer/skills/deep-research-scoping/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "team-reporting-interpretation",
+   "path": "agents/fyxer/skills/team-reporting-interpretation/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "team-reporting-review",
+   "path": "agents/fyxer/skills/team-reporting-review/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "cited-research-file-pack",
+   "path": "agents/gemini-spark/skills/cited-research-file-pack/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "notebook-research-synthesis",
+   "path": "agents/gemini-spark/skills/notebook-research-synthesis/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "receipt-expense-report",
+   "path": "agents/gemini-spark/skills/receipt-expense-report/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "web-errand-research",
+   "path": "agents/gemini-spark/skills/web-errand-research/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "youtube-research-brief",
+   "path": "agents/gemini-spark/skills/youtube-research-brief/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "browser-research-trail",
+   "path": "agents/genspark/skills/browser-research-trail/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "browser-research-trail-keeper",
+   "path": "agents/genspark/skills/browser-research-trail-keeper/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "deep-research-brief",
+   "path": "agents/genspark/skills/deep-research-brief/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "super-agent-research-report",
+   "path": "agents/genspark/skills/super-agent-research-report/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "report-writing-bot",
+   "path": "agents/grok-bot/skills/report-writing-bot/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "research-bot-evidence",
+   "path": "agents/grok-bot/skills/research-bot-evidence/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "sales-lead-research",
+   "path": "agents/grok-bot/skills/sales-lead-research/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "travel-research-bot",
+   "path": "agents/grok-bot/skills/travel-research-bot/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "research-brief-with-sources",
+   "path": "agents/hark-pro/skills/research-brief-with-sources/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "client-report-assembly",
+   "path": "agents/lindy/skills/client-report-assembly/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "grant-report-assembly",
+   "path": "agents/lindy/skills/grant-report-assembly/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "prospect-research-before-outreach",
+   "path": "agents/lindy/skills/prospect-research-before-outreach/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "report-structure-editing",
+   "path": "agents/manus/skills/report-structure-editing/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "research-brief-writing",
+   "path": "agents/manus/skills/research-brief-writing/SKILL.md"
+  }
+ ]
+}

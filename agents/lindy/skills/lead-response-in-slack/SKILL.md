@@ -1,3 +1,8 @@
+---
+name: lead-response-in-slack
+description: "Lead Response In Slack skill."
+---
+
 # Lindy — Lead response in Slack
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

@@ -1,3 +1,8 @@
+---
+name: accounting-lookups
+description: "Accounting Lookups skill."
+---
+
 # Accounting lookups via Xero or QuickBooks
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

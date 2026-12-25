@@ -1,3 +1,8 @@
+---
+name: step-activity-between-meetings
+description: "Step Activity Between Meetings skill."
+---
+
 # Step Activity Between Meetings
 
 [Rene overview](../../README.md) | [Skills](../README.md)

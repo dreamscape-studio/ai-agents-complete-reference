@@ -1,3 +1,8 @@
+---
+name: slack-thread-handoff
+description: "Slack Thread Handoff skill."
+---
+
 # Lindy — Slack thread handoff
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

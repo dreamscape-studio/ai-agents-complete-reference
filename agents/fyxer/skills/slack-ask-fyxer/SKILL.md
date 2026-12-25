@@ -3,6 +3,9 @@ name: fyxer-slack-ask-fyxer
 description: Ask @Fyxer in Slack without leaking one client's context into another client's channel. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Slack Ask Fyxer
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

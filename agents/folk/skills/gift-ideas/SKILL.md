@@ -1,3 +1,8 @@
+---
+name: gift-ideas
+description: "Gift Ideas skill."
+---
+
 # Gift ideas skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

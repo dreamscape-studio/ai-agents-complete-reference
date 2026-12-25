@@ -1,3 +1,8 @@
+---
+name: price-restock-watch
+description: "Price Restock Watch skill."
+---
+
 # Price and restock watch skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

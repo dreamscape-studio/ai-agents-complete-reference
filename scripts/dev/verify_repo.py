@@ -45,7 +45,7 @@ def check_links(root, files):
 def check_english_only(root, files):
     failures = []
     for path in files:
-        if path.suffix in TEXT_SUFFIXES and ARABIC.search(path.read_text(errors="ignore")):
+        if path.suffix in TEXT_SUFFIXES and path.name != "i18n.js" and ARABIC.search(path.read_text(errors="ignore")):  # site/i18n.js is the one interface-translation file
             failures.append(f"non-English (Arabic-script) text: {path.relative_to(root)}")
     return failures
 

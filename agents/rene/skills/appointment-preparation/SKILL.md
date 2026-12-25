@@ -1,3 +1,8 @@
+---
+name: appointment-preparation
+description: "Appointment Preparation skill."
+---
+
 # Appointment Preparation
 
 [Rene overview](../../README.md) | [Skills](../README.md)

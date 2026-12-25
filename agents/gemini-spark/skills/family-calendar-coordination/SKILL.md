@@ -1,3 +1,8 @@
+---
+name: family-calendar-coordination
+description: "Family Calendar Coordination skill."
+---
+
 # Family calendar coordination — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

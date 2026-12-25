@@ -3,6 +3,9 @@ name: fyxer-regulated-work-guardrails
 description: Use Fyxer around legal, health, or financial mail with stricter review and contract checks. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Regulated Work Guardrails
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

@@ -1,3 +1,8 @@
+---
+name: sales-proposal-upkeep-draft-and-approve
+description: "Sales Proposal Upkeep Draft And Approve skill."
+---
+
 # Sales proposal upkeep — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

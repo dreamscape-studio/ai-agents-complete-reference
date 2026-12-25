@@ -1,3 +1,8 @@
+---
+name: privacy-settings-review
+description: "Privacy Settings Review skill."
+---
+
 # Reviewing privacy settings quarterly
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

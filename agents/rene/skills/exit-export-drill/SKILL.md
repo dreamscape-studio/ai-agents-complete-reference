@@ -1,3 +1,8 @@
+---
+name: exit-export-drill
+description: "Exit Export Drill skill."
+---
+
 # Exit and Export Drill
 
 [Rene overview](../../README.md) | [Skills](../README.md)

@@ -1,3 +1,8 @@
+---
+name: home-vs-you-visibility-triage
+description: "Home Vs You Visibility Triage skill."
+---
+
 # Home Vs You Visibility Triage — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

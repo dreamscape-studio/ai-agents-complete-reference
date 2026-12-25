@@ -1,11 +1,12 @@
-# Outlook Triage
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-outlook-triage
 description: Outlook Triage for Comma, centred on Microsoft Outlook integration.
 ---
+
+# Outlook Triage
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for work mail kept separate from personal Gmail. It exists because Comma work is organised around Microsoft Outlook integration, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

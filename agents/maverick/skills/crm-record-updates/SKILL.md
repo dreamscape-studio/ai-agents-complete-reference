@@ -1,3 +1,8 @@
+---
+name: crm-record-updates
+description: "Crm Record Updates skill."
+---
+
 # Updating CRM records through integrations
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

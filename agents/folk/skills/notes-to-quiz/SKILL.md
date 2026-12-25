@@ -1,3 +1,8 @@
+---
+name: notes-to-quiz
+description: "Notes To Quiz skill."
+---
+
 # Notes to quiz skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

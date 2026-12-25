@@ -1,3 +1,8 @@
+---
+name: mac-local-file-organiser
+description: "Mac Local File Organiser skill."
+---
+
 # Mac local file organiser — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

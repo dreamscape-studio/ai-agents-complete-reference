@@ -1,3 +1,8 @@
+---
+name: school-email-to-calendar
+description: "School Email To Calendar skill."
+---
+
 # School Email To Calendar — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

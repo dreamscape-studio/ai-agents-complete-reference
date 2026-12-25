@@ -3,6 +3,9 @@ name: fyxer-credit-budgeting
 description: Forecast monthly credit use across sorting, recording, chat, and Flows against plan allowances. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Credit Budgeting
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

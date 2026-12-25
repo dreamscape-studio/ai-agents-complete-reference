@@ -1,0 +1,32 @@
+name: Price-change watch
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Detect documented pricing changes
+        id: detect
+        run: |
+          out=$(python3 tools/price_watch.py)
+          echo "$out"
+          echo "result=$out" >> "$GITHUB_OUTPUT"
+      - name: Open an issue when a change is detected
+        if: startsWith(steps.detect.outputs.result, 'changed:')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Documented pricing change detected" \
+            --body "Detector output: ${{ steps.detect.outputs.result }}. Verify against official sites, then record with tools/price_watch.py --record. NOT VERIFIED until confirmed."

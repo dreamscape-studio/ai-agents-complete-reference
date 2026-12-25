@@ -1,3 +1,8 @@
+---
+name: weekly-revenue-review-scoping-brief
+description: "Weekly Revenue Review Scoping Brief skill."
+---
+
 # Weekly revenue review — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

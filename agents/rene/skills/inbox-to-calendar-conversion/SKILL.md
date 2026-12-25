@@ -1,3 +1,8 @@
+---
+name: inbox-to-calendar-conversion
+description: "Inbox To Calendar Conversion skill."
+---
+
 # Inbox to Calendar Conversion
 
 [Rene overview](../../README.md) | [Skills](../README.md)

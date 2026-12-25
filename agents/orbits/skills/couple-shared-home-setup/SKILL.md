@@ -1,3 +1,8 @@
+---
+name: couple-shared-home-setup
+description: "Couple Shared Home Setup skill."
+---
+
 # Couple Shared Home Setup — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

@@ -1,11 +1,12 @@
-# MCP Server Vetting
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-mcp-server-vetting
 description: MCP Server Vetting for Comma, centred on MCP servers.
 ---
+
+# MCP Server Vetting
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for adding a third-party MCP server to a workspace. It exists because Comma work is organised around MCP servers, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

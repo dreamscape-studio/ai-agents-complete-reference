@@ -1,3 +1,8 @@
+---
+name: evening-wind-down-planning
+description: "Evening Wind Down Planning skill."
+---
+
 # Evening Wind-Down Planning
 
 [Rene overview](../../README.md) | [Skills](../README.md)

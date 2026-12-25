@@ -1,0 +1,31 @@
+# Grok Bot vs OpenClaw
+
+[All pairwise comparisons](README.md) · [Repository home](../../README.md)
+
+Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+
+## Grok Bot
+
+- Maker: SpaceXSI per current official Grok documentation (formerly xAI per secondary sources)
+- Type: Closed cloud agent product: named Bots on a persistent shared cloud computer
+- Reference: [Grok Bot reference](../../agents/grok-bot/README.md) (537 files, 80 skills)
+- Pricing snapshot: No standalone price; bundled into The X Subscription
+- Documented limits: No free or Plus access to Grok Bot
+- GitHub: No official public product repository found as of 2026-12-25
+
+## OpenClaw
+
+- Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
+- Type: Open-source, self-hosted personal-agent platform (MIT)
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (537 files, 80 skills)
+- Pricing snapshot: OpenClaw software: $0 under the MIT licence
+- Documented limits: You own installation, updates, configuration, backups and security hardening
+- GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,789 stars as of 2026-12-25
+
+## Cost note
+
+NOT VERIFIED — at least one side has no documented monthly price in the snapshot.
+
+## Decide in one week
+
+Run the same five real tasks on both, score completion and corrections, test data export/deletion, and keep the one whose documented limits fit your volume. See [use-case guides](../../guides/choose-agent/README.md).

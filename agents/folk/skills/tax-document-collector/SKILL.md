@@ -1,3 +1,8 @@
+---
+name: tax-document-collector
+description: "Tax Document Collector skill."
+---
+
 # Tax document collector skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

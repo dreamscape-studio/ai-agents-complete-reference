@@ -1,3 +1,8 @@
+---
+name: bill-due-watch
+description: "Bill Due Watch skill."
+---
+
 # Bill due watch skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

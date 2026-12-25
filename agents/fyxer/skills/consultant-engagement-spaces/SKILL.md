@@ -3,6 +3,9 @@ name: fyxer-consultant-engagement-spaces
 description: Run each engagement as a Space with decisions, promises, and stakeholder Viewers. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Consultant Engagement Spaces
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

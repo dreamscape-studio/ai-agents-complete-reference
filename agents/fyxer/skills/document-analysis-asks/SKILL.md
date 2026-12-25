@@ -3,6 +3,9 @@ name: fyxer-document-analysis-asks
 description: Ask Fyxer about attachments at 30 credits each without uploading what should not leave your systems. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Document Analysis Asks
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

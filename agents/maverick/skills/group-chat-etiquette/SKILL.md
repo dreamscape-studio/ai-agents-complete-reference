@@ -1,3 +1,8 @@
+---
+name: group-chat-etiquette
+description: "Group Chat Etiquette skill."
+---
+
 # Group-chat etiquette with an AI present
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

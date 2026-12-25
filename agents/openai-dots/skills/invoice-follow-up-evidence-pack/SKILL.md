@@ -1,3 +1,8 @@
+---
+name: invoice-follow-up-evidence-pack
+description: "Invoice Follow Up Evidence Pack skill."
+---
+
 # Invoice follow-up — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

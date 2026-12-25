@@ -1,3 +1,8 @@
+---
+name: subscription-audit
+description: "Subscription Audit skill."
+---
+
 # Auditing subscriptions before cancelling any
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

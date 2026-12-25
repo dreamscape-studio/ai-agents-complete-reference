@@ -1,3 +1,8 @@
+---
+name: crm-update-from-slack-thread
+description: "Crm Update From Slack Thread skill."
+---
+
 # Lindy — CRM update from a Slack thread
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

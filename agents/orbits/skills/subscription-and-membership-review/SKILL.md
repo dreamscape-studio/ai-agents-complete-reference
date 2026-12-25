@@ -1,3 +1,8 @@
+---
+name: subscription-and-membership-review
+description: "Subscription And Membership Review skill."
+---
+
 # Subscription And Membership Review — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

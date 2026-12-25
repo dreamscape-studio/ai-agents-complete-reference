@@ -1,3 +1,8 @@
+---
+name: setting-approval-rules
+description: "Setting Approval Rules skill."
+---
+
 # Setting your approval rules on day one
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

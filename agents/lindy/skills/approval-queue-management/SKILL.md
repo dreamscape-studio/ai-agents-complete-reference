@@ -1,3 +1,8 @@
+---
+name: approval-queue-management
+description: "Approval Queue Management skill."
+---
+
 # Lindy — Approval queue management
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

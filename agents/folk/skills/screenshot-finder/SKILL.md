@@ -1,3 +1,8 @@
+---
+name: screenshot-finder
+description: "Screenshot Finder skill."
+---
+
 # Screenshot finder skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

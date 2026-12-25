@@ -1,3 +1,8 @@
+---
+name: allergy-safe-menu-check
+description: "Allergy Safe Menu Check skill."
+---
+
 # Allergy-safe menu check
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

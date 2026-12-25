@@ -1,3 +1,8 @@
+---
+name: habit-streak-keeper
+description: "Habit Streak Keeper skill."
+---
+
 # Habit streak keeper skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,0 +1,30 @@
+# Choose an agent by use case
+
+[Repository home](../../README.md)
+
+- [Email and inbox management](email-and-inbox.md)
+- [Calendar and scheduling](calendar-and-scheduling.md)
+- [Research and reports](research-and-reports.md)
+- [Coding and development](coding-and-dev.md)
+- [Small business operations](small-business.md)
+- [Students and study](students-and-study.md)
+- [Family and home](family-and-home.md)
+- [Health and fitness routines](health-and-fitness.md)
+- [Personal finance and budgeting](finance-and-budget.md)
+- [Content and social media](content-and-social.md)
+- [Travel planning](travel-planning.md)
+- [Shopping and deals](shopping-and-deals.md)
+- [Documents and data work](documents-and-data.md)
+- [Automation and workflows](automation-and-workflows.md)
+- [Phone and messaging agents](phone-and-messaging.md)
+- [Self-hosted and privacy-first](self-hosted-and-privacy.md)
+- [Teams and workplace](teams-and-work.md)
+- [Best free tier to start](free-tier-first.md)
+- [Lowest documented cost](lowest-cost.md)
+- [Browser and web tasks](browser-tasks.md)
+- [Voice and calls](voice-and-calls.md)
+- [Memory and continuity](memory-and-continuity.md)
+- [Multi-agent orchestration](multi-agent.md)
+- [Migrating from a chatbot](migration-from-chatbot.md)
+
+Method and honesty rules are stated inside every guide. Checked 2026-12-25.

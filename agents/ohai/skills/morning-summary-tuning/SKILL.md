@@ -1,3 +1,8 @@
+---
+name: morning-summary-tuning
+description: "Morning Summary Tuning skill."
+---
+
 # Morning summary tuning
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

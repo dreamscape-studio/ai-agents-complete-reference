@@ -1,3 +1,8 @@
+---
+name: instacart-cart-review
+description: "Instacart Cart Review skill."
+---
+
 # Instacart cart review
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

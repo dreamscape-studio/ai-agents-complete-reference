@@ -1,3 +1,8 @@
+---
+name: sales-proposal-upkeep-scoping-brief
+description: "Sales Proposal Upkeep Scoping Brief skill."
+---
+
 # Sales proposal upkeep — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

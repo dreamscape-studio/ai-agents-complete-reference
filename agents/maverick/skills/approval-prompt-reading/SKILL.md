@@ -1,3 +1,8 @@
+---
+name: approval-prompt-reading
+description: "Approval Prompt Reading skill."
+---
+
 # Reading Maverick approval prompts properly
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

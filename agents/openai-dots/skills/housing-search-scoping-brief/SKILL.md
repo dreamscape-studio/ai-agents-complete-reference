@@ -1,3 +1,8 @@
+---
+name: housing-search-scoping-brief
+description: "Housing Search Scoping Brief skill."
+---
+
 # Housing search — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

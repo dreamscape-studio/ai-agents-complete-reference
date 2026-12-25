@@ -1,3 +1,8 @@
+---
+name: self-reported-energy-ordering
+description: "Self Reported Energy Ordering skill."
+---
+
 # Self-Reported Energy Task Ordering
 
 [Rene overview](../../README.md) | [Skills](../README.md)

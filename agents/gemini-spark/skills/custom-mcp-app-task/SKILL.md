@@ -1,3 +1,8 @@
+---
+name: custom-mcp-app-task
+description: "Custom Mcp App Task skill."
+---
+
 # Custom MCP app task — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

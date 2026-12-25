@@ -1,3 +1,8 @@
+---
+name: booking-approval
+description: "Booking Approval skill."
+---
+
 # Booking approval discipline
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

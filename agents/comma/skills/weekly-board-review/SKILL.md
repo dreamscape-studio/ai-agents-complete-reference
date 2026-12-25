@@ -1,11 +1,12 @@
-# Weekly Task Board Review
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-weekly-board-review
 description: Weekly Task Board Review for Comma, centred on the task board across states.
 ---
+
+# Weekly Task Board Review
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for ten minutes weekly to keep the board honest. It exists because Comma work is organised around the task board across states, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

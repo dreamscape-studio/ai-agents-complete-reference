@@ -1,3 +1,8 @@
+---
+name: reading-streak
+description: "Reading Streak skill."
+---
+
 # Reading streak skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: takeaway-night-budget
+description: "Takeaway Night Budget skill."
+---
+
 # Takeaway night budget
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

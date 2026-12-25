@@ -1,3 +1,8 @@
+---
+name: price-match-watching-recurring-watch
+description: "Price Match Watching Recurring Watch skill."
+---
+
 # Price-match watching — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

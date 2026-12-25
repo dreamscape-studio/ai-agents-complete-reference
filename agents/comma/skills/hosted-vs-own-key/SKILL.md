@@ -1,11 +1,12 @@
-# Hosted Models vs Own Key
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-hosted-vs-own-key
 description: Hosted Models vs Own Key for Comma, centred on Comma-hosted models or your own key, ChatGPT or Claude plan.
 ---
+
+# Hosted Models vs Own Key
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for choosing how to pay for model usage this month. It exists because Comma work is organised around Comma-hosted models or your own key, ChatGPT or Claude plan, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

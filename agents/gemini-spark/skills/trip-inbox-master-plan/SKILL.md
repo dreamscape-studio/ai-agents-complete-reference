@@ -1,3 +1,8 @@
+---
+name: trip-inbox-master-plan
+description: "Trip Inbox Master Plan skill."
+---
+
 # Trip inbox master plan — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

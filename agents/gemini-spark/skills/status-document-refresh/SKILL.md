@@ -1,3 +1,8 @@
+---
+name: status-document-refresh
+description: "Status Document Refresh skill."
+---
+
 # Status document refresh — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

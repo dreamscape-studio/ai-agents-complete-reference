@@ -1,3 +1,8 @@
+---
+name: quiet-hours-notification-budget
+description: "Quiet Hours Notification Budget skill."
+---
+
 # Quiet Hours and Notification Budget
 
 [Rene overview](../../README.md) | [Skills](../README.md)

@@ -1,3 +1,8 @@
+---
+name: habit-cue-scheduling
+description: "Habit Cue Scheduling skill."
+---
+
 # Habit Cue Scheduling
 
 [Rene overview](../../README.md) | [Skills](../README.md)

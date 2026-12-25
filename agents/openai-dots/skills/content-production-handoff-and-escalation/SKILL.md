@@ -1,3 +1,8 @@
+---
+name: content-production-handoff-and-escalation
+description: "Content Production Handoff And Escalation skill."
+---
+
 # Content production — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

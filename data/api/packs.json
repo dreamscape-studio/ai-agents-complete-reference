@@ -1,0 +1,192 @@
+{
+ "schema": "ai-agents-complete-reference/packs@1",
+ "count": 31,
+ "packs": [
+  {
+   "agent": "ask-proxy",
+   "name": "Ask Proxy",
+   "skills": 80,
+   "path": "packs/ask-proxy/pack.json"
+  },
+  {
+   "agent": "boardy",
+   "name": "Boardy",
+   "skills": 80,
+   "path": "packs/boardy/pack.json"
+  },
+  {
+   "agent": "boski",
+   "name": "Boski",
+   "skills": 80,
+   "path": "packs/boski/pack.json"
+  },
+  {
+   "agent": "caddy",
+   "name": "Caddy",
+   "skills": 80,
+   "path": "packs/caddy/pack.json"
+  },
+  {
+   "agent": "comma",
+   "name": "Comma",
+   "skills": 80,
+   "path": "packs/comma/pack.json"
+  },
+  {
+   "agent": "doti",
+   "name": "Doti",
+   "skills": 80,
+   "path": "packs/doti/pack.json"
+  },
+  {
+   "agent": "fambot",
+   "name": "Fambot",
+   "skills": 80,
+   "path": "packs/fambot/pack.json"
+  },
+  {
+   "agent": "folk",
+   "name": "Folk",
+   "skills": 80,
+   "path": "packs/folk/pack.json"
+  },
+  {
+   "agent": "fyxer",
+   "name": "Fyxer",
+   "skills": 80,
+   "path": "packs/fyxer/pack.json"
+  },
+  {
+   "agent": "gemini-spark",
+   "name": "Gemini Spark",
+   "skills": 80,
+   "path": "packs/gemini-spark/pack.json"
+  },
+  {
+   "agent": "genspark",
+   "name": "Genspark",
+   "skills": 80,
+   "path": "packs/genspark/pack.json"
+  },
+  {
+   "agent": "grok-bot",
+   "name": "Grok Bot",
+   "skills": 80,
+   "path": "packs/grok-bot/pack.json"
+  },
+  {
+   "agent": "hark-pro",
+   "name": "Hark Pro",
+   "skills": 80,
+   "path": "packs/hark-pro/pack.json"
+  },
+  {
+   "agent": "instinct",
+   "name": "Instinct",
+   "skills": 80,
+   "path": "packs/instinct/pack.json"
+  },
+  {
+   "agent": "lindy",
+   "name": "Lindy",
+   "skills": 80,
+   "path": "packs/lindy/pack.json"
+  },
+  {
+   "agent": "manus",
+   "name": "Manus",
+   "skills": 80,
+   "path": "packs/manus/pack.json"
+  },
+  {
+   "agent": "martin",
+   "name": "Martin",
+   "skills": 80,
+   "path": "packs/martin/pack.json"
+  },
+  {
+   "agent": "maverick",
+   "name": "Maverick",
+   "skills": 80,
+   "path": "packs/maverick/pack.json"
+  },
+  {
+   "agent": "ohai",
+   "name": "Ohai",
+   "skills": 80,
+   "path": "packs/ohai/pack.json"
+  },
+  {
+   "agent": "ollie",
+   "name": "Ollie",
+   "skills": 80,
+   "path": "packs/ollie/pack.json"
+  },
+  {
+   "agent": "openai-dots",
+   "name": "OpenAI dots",
+   "skills": 80,
+   "path": "packs/openai-dots/pack.json"
+  },
+  {
+   "agent": "openclaw",
+   "name": "OpenClaw",
+   "skills": 80,
+   "path": "packs/openclaw/pack.json"
+  },
+  {
+   "agent": "orbits",
+   "name": "Orbits",
+   "skills": 80,
+   "path": "packs/orbits/pack.json"
+  },
+  {
+   "agent": "pally",
+   "name": "Pally",
+   "skills": 81,
+   "path": "packs/pally/pack.json"
+  },
+  {
+   "agent": "poke",
+   "name": "Poke",
+   "skills": 80,
+   "path": "packs/poke/pack.json"
+  },
+  {
+   "agent": "rabbit-os3",
+   "name": "rabbit OS3",
+   "skills": 80,
+   "path": "packs/rabbit-os3/pack.json"
+  },
+  {
+   "agent": "rene",
+   "name": "Rene",
+   "skills": 80,
+   "path": "packs/rene/pack.json"
+  },
+  {
+   "agent": "simular-sai",
+   "name": "Simular Sai",
+   "skills": 80,
+   "path": "packs/simular-sai/pack.json"
+  },
+  {
+   "agent": "szn",
+   "name": "szn",
+   "skills": 80,
+   "path": "packs/szn/pack.json"
+  },
+  {
+   "agent": "tomo",
+   "name": "Tomo",
+   "skills": 80,
+   "path": "packs/tomo/pack.json"
+  },
+  {
+   "agent": "town",
+   "name": "Town",
+   "skills": 80,
+   "path": "packs/town/pack.json"
+  }
+ ]
+}

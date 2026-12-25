@@ -1,3 +1,8 @@
+---
+name: group-plan-coordination-drafts
+description: "Group Plan Coordination Drafts skill."
+---
+
 # Group Plan Coordination Drafts
 
 [Rene overview](../../README.md) | [Skills](../README.md)

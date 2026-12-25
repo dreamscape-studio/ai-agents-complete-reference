@@ -1,3 +1,8 @@
+---
+name: babysitter-coordination-beyond-household
+description: "Babysitter Coordination Beyond Household skill."
+---
+
 # Babysitter Coordination Beyond Household — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

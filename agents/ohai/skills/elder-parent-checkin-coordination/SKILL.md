@@ -1,3 +1,8 @@
+---
+name: elder-parent-checkin-coordination
+description: "Elder Parent Checkin Coordination skill."
+---
+
 # Elder parent check-in coordination
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

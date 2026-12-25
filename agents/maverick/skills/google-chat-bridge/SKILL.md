@@ -1,3 +1,8 @@
+---
+name: google-chat-bridge
+description: "Google Chat Bridge skill."
+---
+
 # Bridging Google Chat and iMessage
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

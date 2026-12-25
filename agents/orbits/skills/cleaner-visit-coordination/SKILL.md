@@ -1,3 +1,8 @@
+---
+name: cleaner-visit-coordination
+description: "Cleaner Visit Coordination skill."
+---
+
 # Cleaner Visit Coordination — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

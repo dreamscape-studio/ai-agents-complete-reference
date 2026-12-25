@@ -1,3 +1,8 @@
+---
+name: inbox-triage-handoff-and-escalation
+description: "Inbox Triage Handoff And Escalation skill."
+---
+
 # Inbox triage — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

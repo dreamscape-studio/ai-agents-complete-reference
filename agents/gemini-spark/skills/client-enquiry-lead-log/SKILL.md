@@ -1,3 +1,8 @@
+---
+name: client-enquiry-lead-log
+description: "Client Enquiry Lead Log skill."
+---
+
 # Client enquiry lead log — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

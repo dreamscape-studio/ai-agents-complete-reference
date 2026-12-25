@@ -3,6 +3,9 @@ name: fyxer-training-opt-out
 description: Decide and record Fyxer's own-model training opt-out against client contracts. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Training Opt Out
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

@@ -3,6 +3,9 @@ name: fyxer-team-reporting-review
 description: Read Team usage and value reporting without turning it into surveillance. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Team Reporting Review
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

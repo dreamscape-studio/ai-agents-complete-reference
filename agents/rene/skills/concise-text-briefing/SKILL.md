@@ -1,3 +1,8 @@
+---
+name: concise-text-briefing
+description: "Concise Text Briefing skill."
+---
+
 # Concise Text Briefing
 
 [Rene overview](../../README.md) | [Skills](../README.md)

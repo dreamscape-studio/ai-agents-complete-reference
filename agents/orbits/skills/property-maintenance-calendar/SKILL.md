@@ -1,3 +1,8 @@
+---
+name: property-maintenance-calendar
+description: "Property Maintenance Calendar skill."
+---
+
 # Property Maintenance Calendar — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

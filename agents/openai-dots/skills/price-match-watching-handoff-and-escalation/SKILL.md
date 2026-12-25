@@ -1,3 +1,8 @@
+---
+name: price-match-watching-handoff-and-escalation
+description: "Price Match Watching Handoff And Escalation skill."
+---
+
 # Price-match watching — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

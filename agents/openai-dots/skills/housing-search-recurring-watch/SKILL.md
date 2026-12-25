@@ -1,3 +1,8 @@
+---
+name: housing-search-recurring-watch
+description: "Housing Search Recurring Watch skill."
+---
+
 # Housing search — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

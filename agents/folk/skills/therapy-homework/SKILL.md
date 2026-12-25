@@ -1,3 +1,8 @@
+---
+name: therapy-homework
+description: "Therapy Homework skill."
+---
+
 # Therapy homework organiser skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

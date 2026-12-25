@@ -1,3 +1,8 @@
+---
+name: research-brief
+description: "Research Brief skill."
+---
+
 # Research brief skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

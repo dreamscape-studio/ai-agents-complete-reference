@@ -1,3 +1,8 @@
+---
+name: human-review-optout
+description: "Human Review Optout skill."
+---
+
 # Opting out of human review for improvement
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

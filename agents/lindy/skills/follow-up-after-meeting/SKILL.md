@@ -1,3 +1,8 @@
+---
+name: follow-up-after-meeting
+description: "Follow Up After Meeting skill."
+---
+
 # Lindy — Follow-up after a meeting
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

@@ -1,3 +1,8 @@
+---
+name: ambiguity-questions
+description: "Ambiguity Questions skill."
+---
+
 # Teaching Maverick to ask instead of guess
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

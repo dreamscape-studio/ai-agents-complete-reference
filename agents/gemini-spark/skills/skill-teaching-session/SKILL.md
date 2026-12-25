@@ -1,3 +1,8 @@
+---
+name: skill-teaching-session
+description: "Skill Teaching Session skill."
+---
+
 # Skill teaching session — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

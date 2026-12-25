@@ -1,11 +1,12 @@
-# Provider App Registration
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-provider-app-registration
 description: Provider App Registration for Comma, centred on integrations needing provider app registration in your name.
 ---
+
+# Provider App Registration
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for an integration that requires registering your own app with the provider. It exists because Comma work is organised around integrations needing provider app registration in your name, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

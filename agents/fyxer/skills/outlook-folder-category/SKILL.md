@@ -3,6 +3,9 @@ name: fyxer-outlook-folder-category
 description: Work with Outlook's parallel folders and category tags so filing behaves as expected. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Outlook Folder Category
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

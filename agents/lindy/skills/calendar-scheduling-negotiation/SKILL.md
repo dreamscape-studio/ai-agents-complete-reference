@@ -1,3 +1,8 @@
+---
+name: calendar-scheduling-negotiation
+description: "Calendar Scheduling Negotiation skill."
+---
+
 # Lindy — Calendar scheduling negotiation
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

@@ -1,0 +1,208 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "inbox-zero",
+ "title": "Inbox zero",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "caddy",
+   "skill": "email-appointment-into-calendar-event",
+   "path": "agents/caddy/skills/email-appointment-into-calendar-event/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "important-email-alerts-without-inbox-noise",
+   "path": "agents/caddy/skills/important-email-alerts-without-inbox-noise/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "inbox-triage-into-reply-read-ignore",
+   "path": "agents/caddy/skills/inbox-triage-into-reply-read-ignore/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "reschedule-from-an-email-update",
+   "path": "agents/caddy/skills/reschedule-from-an-email-update/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "travel-itinerary-from-scattered-emails",
+   "path": "agents/caddy/skills/travel-itinerary-from-scattered-emails/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "inbox-triage",
+   "path": "agents/doti/skills/inbox-triage/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "multiple-schools-inbox-mapping",
+   "path": "agents/fambot/skills/multiple-schools-inbox-mapping/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "summer-camp-email-triage",
+   "path": "agents/fambot/skills/summer-camp-email-triage/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "inbox-help-recovery-routine",
+   "path": "agents/folk/skills/inbox-help-recovery-routine/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "inbox-triage",
+   "path": "agents/folk/skills/inbox-triage/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "accountant-client-inbox",
+   "path": "agents/fyxer/skills/accountant-client-inbox/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "email-ask-fyxer",
+   "path": "agents/fyxer/skills/email-ask-fyxer/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "founder-inbox-delegation",
+   "path": "agents/fyxer/skills/founder-inbox-delegation/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "inbox-label-tuning",
+   "path": "agents/fyxer/skills/inbox-label-tuning/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "inbox-zero-with-labels",
+   "path": "agents/fyxer/skills/inbox-zero-with-labels/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "multi-inbox-seat",
+   "path": "agents/fyxer/skills/multi-inbox-seat/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "multilingual-inbox",
+   "path": "agents/fyxer/skills/multilingual-inbox/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "shared-inbox-workaround",
+   "path": "agents/fyxer/skills/shared-inbox-workaround/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "email-forward-task-intake",
+   "path": "agents/gemini-spark/skills/email-forward-task-intake/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "inbox-newsletter-declutter",
+   "path": "agents/gemini-spark/skills/inbox-newsletter-declutter/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "school-email-calendar-sync",
+   "path": "agents/gemini-spark/skills/school-email-calendar-sync/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "trip-inbox-master-plan",
+   "path": "agents/gemini-spark/skills/trip-inbox-master-plan/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "email-triage-digest",
+   "path": "agents/genspark/skills/email-triage-digest/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "inbox-zero-routine",
+   "path": "agents/grok-bot/skills/inbox-zero-routine/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "inbox-triage-with-drafts",
+   "path": "agents/hark-pro/skills/inbox-triage-with-drafts/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "email-draft-approval",
+   "path": "agents/instinct/skills/email-draft-approval/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "inbox-triage",
+   "path": "agents/instinct/skills/inbox-triage/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "inbox-zero-sweep",
+   "path": "agents/lindy/skills/inbox-zero-sweep/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "prompt-injection-in-inbox",
+   "path": "agents/lindy/skills/prompt-injection-in-inbox/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "slack-inbox-triage",
+   "path": "agents/lindy/skills/slack-inbox-triage/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "spreadsheet-update-from-email",
+   "path": "agents/lindy/skills/spreadsheet-update-from-email/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "email-trigger-design",
+   "path": "agents/manus/skills/email-trigger-design/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "email-digest-tuning",
+   "path": "agents/martin/skills/email-digest-tuning/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "email-to-martin-task-skill",
+   "path": "agents/martin/skills/email-to-martin-task-skill/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "inbox-search-brief",
+   "path": "agents/martin/skills/inbox-search-brief/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "inbox-triage-sweep",
+   "path": "agents/martin/skills/inbox-triage-sweep/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "inbox-zero-weekly-reset",
+   "path": "agents/martin/skills/inbox-zero-weekly-reset/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "multi-inbox-merge-skill",
+   "path": "agents/martin/skills/multi-inbox-merge-skill/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "multi-inbox-priority-merge",
+   "path": "agents/martin/skills/multi-inbox-priority-merge/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "scheduling-email-negotiation",
+   "path": "agents/martin/skills/scheduling-email-negotiation/SKILL.md"
+  }
+ ]
+}

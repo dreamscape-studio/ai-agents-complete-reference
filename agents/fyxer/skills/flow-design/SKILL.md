@@ -3,6 +3,9 @@ name: fyxer-flow-design
 description: Design a plain-language Flow with trigger, inputs, destination, and credit budget. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Flow Design
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

@@ -1,3 +1,8 @@
+---
+name: ios-widget-setup
+description: "Ios Widget Setup skill."
+---
+
 # iOS Widget Setup — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

@@ -1,3 +1,8 @@
+---
+name: privacy-boundaries-in-circle
+description: "Privacy Boundaries In Circle skill."
+---
+
 # Privacy boundaries in the Circle
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

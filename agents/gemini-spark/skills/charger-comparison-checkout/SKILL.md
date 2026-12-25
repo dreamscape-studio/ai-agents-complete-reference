@@ -1,3 +1,8 @@
+---
+name: charger-comparison-checkout
+description: "Charger Comparison Checkout skill."
+---
+
 # Product comparison with capped checkout — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

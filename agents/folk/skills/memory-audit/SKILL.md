@@ -1,3 +1,8 @@
+---
+name: memory-audit
+description: "Memory Audit skill."
+---
+
 # Memory audit skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

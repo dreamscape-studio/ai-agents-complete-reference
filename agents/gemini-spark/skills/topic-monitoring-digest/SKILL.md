@@ -1,3 +1,8 @@
+---
+name: topic-monitoring-digest
+description: "Topic Monitoring Digest skill."
+---
+
 # Topic monitoring digest — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

@@ -1,3 +1,8 @@
+---
+name: auto-renewal-control
+description: "Auto Renewal Control skill."
+---
+
 # Controlling auto-renewal
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

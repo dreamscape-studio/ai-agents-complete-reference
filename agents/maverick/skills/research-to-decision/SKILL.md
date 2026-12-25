@@ -1,3 +1,8 @@
+---
+name: research-to-decision
+description: "Research To Decision skill."
+---
+
 # From research to a decision
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

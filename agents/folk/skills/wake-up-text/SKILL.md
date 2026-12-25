@@ -1,3 +1,8 @@
+---
+name: wake-up-text
+description: "Wake Up Text skill."
+---
+
 # Wake-up text skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

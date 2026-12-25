@@ -1,3 +1,8 @@
+---
+name: follow-up-design
+description: "Follow Up Design skill."
+---
+
 # Designing follow-ups that do not nag
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

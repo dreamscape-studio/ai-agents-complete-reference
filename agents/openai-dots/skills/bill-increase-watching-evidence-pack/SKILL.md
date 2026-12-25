@@ -1,3 +1,8 @@
+---
+name: bill-increase-watching-evidence-pack
+description: "Bill Increase Watching Evidence Pack skill."
+---
+
 # Bill increase watching — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

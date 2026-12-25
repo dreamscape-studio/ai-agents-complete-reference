@@ -51,3 +51,19 @@ the README counts, and [CHANGELOG.md](CHANGELOG.md).
 
 Use the issue templates. For security problems see [SECURITY.md](SECURITY.md);
 for where to ask what, see [SUPPORT.md](SUPPORT.md).
+
+## Good first contributions
+
+- A correction with a dated official source (pricing, limits, channels).
+- A new personal agent reference following an existing agent's structure.
+- A deeper worked example or failure mode for an existing skill.
+- A site-interface translation in site/i18n.js (content stays English-only).
+
+Run both gates before opening a pull request:
+
+```bash
+python3 scripts/dev/verify_repo.py
+python3 tools/skill_quality.py
+```
+
+See [ROADMAP.md](ROADMAP.md) for direction and non-goals.

@@ -1,3 +1,8 @@
+---
+name: timezone-family-events
+description: "Timezone Family Events skill."
+---
+
 # Timezone-safe family events
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

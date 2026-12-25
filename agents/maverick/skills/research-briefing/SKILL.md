@@ -1,3 +1,8 @@
+---
+name: research-briefing
+description: "Research Briefing skill."
+---
+
 # Research briefings by text
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

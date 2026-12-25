@@ -1,3 +1,8 @@
+---
+name: sleep-aware-day-planning
+description: "Sleep Aware Day Planning skill."
+---
+
 # Sleep-Aware Day Planning
 
 [Rene overview](../../README.md) | [Skills](../README.md)

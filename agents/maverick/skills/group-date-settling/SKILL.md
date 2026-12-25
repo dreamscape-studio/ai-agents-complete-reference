@@ -1,3 +1,8 @@
+---
+name: group-date-settling
+description: "Group Date Settling skill."
+---
+
 # Settling a group date with Maverick
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

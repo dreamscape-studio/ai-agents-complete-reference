@@ -1,3 +1,8 @@
+---
+name: connected-apps-audit
+description: "Connected Apps Audit skill."
+---
+
 # Connected apps audit — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

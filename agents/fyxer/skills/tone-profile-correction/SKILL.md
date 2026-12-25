@@ -3,6 +3,9 @@ name: fyxer-tone-profile-correction
 description: Fix a personal profile that drafts too formally, too casually, or with phrases you never use. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Tone Profile Correction
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

@@ -1,3 +1,8 @@
+---
+name: phone-answering-script
+description: "Phone Answering Script skill."
+---
+
 # Lindy — Phone answering script
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

@@ -1,3 +1,8 @@
+---
+name: pet-care-roster
+description: "Pet Care Roster skill."
+---
+
 # Pet care roster
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

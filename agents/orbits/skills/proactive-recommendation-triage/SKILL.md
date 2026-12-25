@@ -1,3 +1,8 @@
+---
+name: proactive-recommendation-triage
+description: "Proactive Recommendation Triage skill."
+---
+
 # Proactive Recommendation Triage — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

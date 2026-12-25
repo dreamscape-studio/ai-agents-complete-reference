@@ -1,3 +1,8 @@
+---
+name: service-appointment-calls
+description: "Service Appointment Calls skill."
+---
+
 # Service appointment phone calls — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

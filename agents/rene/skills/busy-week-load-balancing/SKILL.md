@@ -1,3 +1,8 @@
+---
+name: busy-week-load-balancing
+description: "Busy Week Load Balancing skill."
+---
+
 # Busy Week Load Balancing
 
 [Rene overview](../../README.md) | [Skills](../README.md)

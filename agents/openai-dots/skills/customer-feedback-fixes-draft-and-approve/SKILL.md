@@ -1,3 +1,8 @@
+---
+name: customer-feedback-fixes-draft-and-approve
+description: "Customer Feedback Fixes Draft And Approve skill."
+---
+
 # Customer feedback fixes — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

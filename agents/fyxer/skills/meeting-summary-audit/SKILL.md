@@ -3,6 +3,9 @@ name: fyxer-meeting-summary-audit
 description: Audit summaries against recordings so actions and decisions are trustworthy. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Meeting Summary Audit
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

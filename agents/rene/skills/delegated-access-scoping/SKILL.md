@@ -1,3 +1,8 @@
+---
+name: delegated-access-scoping
+description: "Delegated Access Scoping skill."
+---
+
 # Delegated Access Scoping
 
 [Rene overview](../../README.md) | [Skills](../README.md)

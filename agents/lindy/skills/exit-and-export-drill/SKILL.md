@@ -1,3 +1,8 @@
+---
+name: exit-and-export-drill
+description: "Exit And Export Drill skill."
+---
+
 # Lindy — Exit and export drill
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

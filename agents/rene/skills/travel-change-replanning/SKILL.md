@@ -1,3 +1,8 @@
+---
+name: travel-change-replanning
+description: "Travel Change Replanning skill."
+---
+
 # Travel Change Replanning
 
 [Rene overview](../../README.md) | [Skills](../README.md)

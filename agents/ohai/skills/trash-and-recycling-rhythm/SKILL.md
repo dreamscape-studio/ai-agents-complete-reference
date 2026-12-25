@@ -1,3 +1,8 @@
+---
+name: trash-and-recycling-rhythm
+description: "Trash And Recycling Rhythm skill."
+---
+
 # Trash and recycling rhythm
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

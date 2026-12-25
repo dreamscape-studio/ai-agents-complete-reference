@@ -1,0 +1,193 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "shopping-scout",
+ "title": "Shopping scout",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "boski",
+   "skill": "baseline-price-recording",
+   "path": "agents/boski/skills/baseline-price-recording/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "delivered-price-comparison",
+   "path": "agents/boski/skills/delivered-price-comparison/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "open-box-deal-inspection",
+   "path": "agents/boski/skills/open-box-deal-inspection/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "price-adjustment-after-purchase",
+   "path": "agents/boski/skills/price-adjustment-after-purchase/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "price-history-judgement",
+   "path": "agents/boski/skills/price-history-judgement/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "price-match-claim",
+   "path": "agents/boski/skills/price-match-claim/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "renewal-price-jump-watch",
+   "path": "agents/boski/skills/renewal-price-jump-watch/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "unit-price-discipline",
+   "path": "agents/boski/skills/unit-price-discipline/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "wishlist-price-alerts",
+   "path": "agents/boski/skills/wishlist-price-alerts/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "meal-plan-into-shopping-list",
+   "path": "agents/caddy/skills/meal-plan-into-shopping-list/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "price-drop-watch-on-a-named-item",
+   "path": "agents/caddy/skills/price-drop-watch-on-a-named-item/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "shopping-cart-from-a-dinner-plan",
+   "path": "agents/caddy/skills/shopping-cart-from-a-dinner-plan/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "price-watch-texting",
+   "path": "agents/doti/skills/price-watch-texting/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "deal-radar",
+   "path": "agents/folk/skills/deal-radar/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "flight-price-tracking-onboarding-routine",
+   "path": "agents/folk/skills/flight-price-tracking-onboarding-routine/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "price-restock-watch",
+   "path": "agents/folk/skills/price-restock-watch/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "real-estate-deal-digest",
+   "path": "agents/fyxer/skills/real-estate-deal-digest/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "flight-hotel-price-watch",
+   "path": "agents/gemini-spark/skills/flight-hotel-price-watch/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "price-drop-shopping-watch",
+   "path": "agents/gemini-spark/skills/price-drop-shopping-watch/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "price-watch-routine",
+   "path": "agents/grok-bot/skills/price-watch-routine/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "shopping-comparison-bot",
+   "path": "agents/grok-bot/skills/shopping-comparison-bot/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "parallel-browser-price-sweep",
+   "path": "agents/hark-pro/skills/parallel-browser-price-sweep/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "price-drop-watch",
+   "path": "agents/hark-pro/skills/price-drop-watch/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "price-comparison-request",
+   "path": "agents/instinct/skills/price-comparison-request/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "shopping-order-approval",
+   "path": "agents/instinct/skills/shopping-order-approval/SKILL.md"
+  },
+  {
+   "agent": "maverick",
+   "skill": "pipedrive-deal-review",
+   "path": "agents/maverick/skills/pipedrive-deal-review/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "price-match-watching-draft-and-approve",
+   "path": "agents/openai-dots/skills/price-match-watching-draft-and-approve/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "price-match-watching-evidence-pack",
+   "path": "agents/openai-dots/skills/price-match-watching-evidence-pack/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "price-match-watching-handoff-and-escalation",
+   "path": "agents/openai-dots/skills/price-match-watching-handoff-and-escalation/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "price-match-watching-recurring-watch",
+   "path": "agents/openai-dots/skills/price-match-watching-recurring-watch/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "price-match-watching-scoping-brief",
+   "path": "agents/openai-dots/skills/price-match-watching-scoping-brief/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "price-match-window-skill",
+   "path": "agents/openai-dots/skills/price-match-window-skill/SKILL.md"
+  },
+  {
+   "agent": "pally",
+   "skill": "direct-vs-agent-price",
+   "path": "agents/pally/skills/direct-vs-agent-price/SKILL.md"
+  },
+  {
+   "agent": "pally",
+   "skill": "price-comparison",
+   "path": "agents/pally/skills/price-comparison/SKILL.md"
+  },
+  {
+   "agent": "simular-sai",
+   "skill": "price-book-update-verification",
+   "path": "agents/simular-sai/skills/price-book-update-verification/SKILL.md"
+  },
+  {
+   "agent": "simular-sai",
+   "skill": "price-monitoring",
+   "path": "agents/simular-sai/skills/price-monitoring/SKILL.md"
+  },
+  {
+   "agent": "szn",
+   "skill": "price-comparison-evidence",
+   "path": "agents/szn/skills/price-comparison-evidence/SKILL.md"
+  }
+ ]
+}

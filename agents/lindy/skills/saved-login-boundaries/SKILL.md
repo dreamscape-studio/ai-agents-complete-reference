@@ -1,3 +1,8 @@
+---
+name: saved-login-boundaries
+description: "Saved Login Boundaries skill."
+---
+
 # Lindy — Saved-login boundaries
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

@@ -1,3 +1,8 @@
+---
+name: sick-day-family-cover
+description: "Sick Day Family Cover skill."
+---
+
 # Sick day family cover
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

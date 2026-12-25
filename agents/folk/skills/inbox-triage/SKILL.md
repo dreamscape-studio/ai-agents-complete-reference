@@ -1,3 +1,8 @@
+---
+name: inbox-triage
+description: "Inbox Triage skill."
+---
+
 # Inbox triage skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

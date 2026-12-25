@@ -1,3 +1,8 @@
+---
+name: warranty-and-receipt-filing
+description: "Warranty And Receipt Filing skill."
+---
+
 # Warranty and receipt filing
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

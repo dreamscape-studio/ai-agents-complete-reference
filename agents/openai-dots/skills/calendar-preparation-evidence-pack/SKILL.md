@@ -1,3 +1,8 @@
+---
+name: calendar-preparation-evidence-pack
+description: "Calendar Preparation Evidence Pack skill."
+---
+
 # Calendar preparation — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

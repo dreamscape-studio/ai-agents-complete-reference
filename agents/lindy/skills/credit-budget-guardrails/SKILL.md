@@ -1,3 +1,8 @@
+---
+name: credit-budget-guardrails
+description: "Credit Budget Guardrails skill."
+---
+
 # Lindy — Credit budget guardrails
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

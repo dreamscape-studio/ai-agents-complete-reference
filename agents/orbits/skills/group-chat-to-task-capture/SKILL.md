@@ -1,3 +1,8 @@
+---
+name: group-chat-to-task-capture
+description: "Group Chat To Task Capture skill."
+---
+
 # Group Chat To Task Capture — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

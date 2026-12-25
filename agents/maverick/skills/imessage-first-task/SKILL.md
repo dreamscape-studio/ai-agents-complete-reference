@@ -1,3 +1,8 @@
+---
+name: imessage-first-task
+description: "Imessage First Task skill."
+---
+
 # Choosing a safe first task on iMessage
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

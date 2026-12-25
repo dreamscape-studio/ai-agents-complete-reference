@@ -1,3 +1,8 @@
+---
+name: model-selection-per-task
+description: "Model Selection Per Task skill."
+---
+
 # Lindy — Model selection per task
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

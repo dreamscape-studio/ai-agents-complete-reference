@@ -1,11 +1,12 @@
-# Free Tier Evaluation
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-free-tier-evaluation
 description: Free Tier Evaluation for Comma, centred on free tier: $0, unlimited chat on included free model, own key for advanced.
 ---
+
+# Free Tier Evaluation
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for deciding if free plus own key beats paying. It exists because Comma work is organised around free tier: $0, unlimited chat on included free model, own key for advanced, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

@@ -1,3 +1,8 @@
+---
+name: packing-list
+description: "Packing List skill."
+---
+
 # Packing list skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

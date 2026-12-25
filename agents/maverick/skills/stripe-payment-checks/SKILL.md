@@ -1,3 +1,8 @@
+---
+name: stripe-payment-checks
+description: "Stripe Payment Checks skill."
+---
+
 # Checking Stripe payments by text
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

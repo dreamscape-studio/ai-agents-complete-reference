@@ -1,3 +1,8 @@
+---
+name: code-file-generation
+description: "Code File Generation skill."
+---
+
 # Code file generation task — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

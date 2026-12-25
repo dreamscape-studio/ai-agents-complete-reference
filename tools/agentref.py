@@ -111,6 +111,34 @@ def cmd_install(args):
     return 0
 
 
+def cmd_install_usecase(args):
+    data = load_json("data/api/use-case-packs.json", args.remote)
+    pack = next((p for p in data["packs"] if p["slug"] == args.pack), None)
+    if pack is None:
+        print(f"unknown use-case pack: {args.pack}", file=sys.stderr)
+        return 2
+    target = pathlib.Path(args.target)
+    installed, skipped = [], []
+    for entry in pack["skills"]:
+        dest = target / args.pack / entry["agent"] / entry["skill"] / "SKILL.md"
+        if dest.exists() and not args.force:
+            skipped.append(entry["skill"])
+            continue
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        if args.remote:
+            dest.write_bytes(fetch(f"{RAW}/{entry['path']}"))
+        else:
+            shutil.copyfile(ROOT / entry["path"], dest)
+        installed.append(entry["skill"])
+    target.mkdir(parents=True, exist_ok=True)
+    (target / f"{args.pack}-usecase-manifest.json").write_text(
+        json.dumps({"pack": args.pack, "installed": installed, "skipped_existing": skipped}, indent=1) + "\n")
+    print(f"installed {len(installed)} skill(s) from use-case pack {pack['title']} into {target / args.pack}")
+    if skipped:
+        print(f"skipped {len(skipped)} existing skill(s); use --force to overwrite")
+    return 0
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="agentref", description=__doc__.splitlines()[0])
     p.add_argument("--remote", action="store_true", help="fetch from GitHub instead of the local checkout")
@@ -126,6 +154,9 @@ def main(argv=None):
     i = sub.add_parser("install", parents=[common], help="install one agent skill pack")
     i.add_argument("agent"); i.add_argument("--target", default="./agent-skills")
     i.add_argument("--force", action="store_true"); i.set_defaults(fn=cmd_install)
+    u = sub.add_parser("install-usecase", parents=[common], help="install one use-case pack")
+    u.add_argument("pack"); u.add_argument("--target", default="./agent-skills")
+    u.add_argument("--force", action="store_true"); u.set_defaults(fn=cmd_install_usecase)
     args = p.parse_args(argv)
     return args.fn(args)
 

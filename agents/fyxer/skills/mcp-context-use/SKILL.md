@@ -3,6 +3,9 @@ name: fyxer-mcp-context-use
 description: Use Fyxer context in Claude or ChatGPT via MCP on Team and above, with verification. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Mcp Context Use
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

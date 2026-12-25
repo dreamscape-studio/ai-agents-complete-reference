@@ -1,3 +1,8 @@
+---
+name: meeting-notes-teams
+description: "Meeting Notes Teams skill."
+---
+
 # Lindy — Meeting notes for Microsoft Teams
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

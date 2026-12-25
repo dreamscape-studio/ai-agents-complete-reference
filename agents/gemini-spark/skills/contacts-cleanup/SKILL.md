@@ -1,3 +1,8 @@
+---
+name: contacts-cleanup
+description: "Contacts Cleanup skill."
+---
+
 # Contacts cleanup — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

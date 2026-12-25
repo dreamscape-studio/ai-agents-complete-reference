@@ -1,3 +1,8 @@
+---
+name: news-digest
+description: "News Digest skill."
+---
+
 # News digest skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: chore-rotation-design
+description: "Chore Rotation Design skill."
+---
+
 # Chore Rotation Design — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

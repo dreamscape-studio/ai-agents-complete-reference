@@ -1,3 +1,8 @@
+---
+name: sales-proposal-upkeep-evidence-pack
+description: "Sales Proposal Upkeep Evidence Pack skill."
+---
+
 # Sales proposal upkeep — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

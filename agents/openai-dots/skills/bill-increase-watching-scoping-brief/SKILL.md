@@ -1,3 +1,8 @@
+---
+name: bill-increase-watching-scoping-brief
+description: "Bill Increase Watching Scoping Brief skill."
+---
+
 # Bill increase watching — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

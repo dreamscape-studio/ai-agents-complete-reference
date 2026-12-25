@@ -1,3 +1,8 @@
+---
+name: warranty-and-repair-history
+description: "Warranty And Repair History skill."
+---
+
 # Warranty And Repair History — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

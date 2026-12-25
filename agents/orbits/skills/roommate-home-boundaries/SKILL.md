@@ -1,3 +1,8 @@
+---
+name: roommate-home-boundaries
+description: "Roommate Home Boundaries skill."
+---
+
 # Roommate Home Boundaries — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

@@ -1,3 +1,8 @@
+---
+name: content-production-recurring-watch
+description: "Content Production Recurring Watch skill."
+---
+
 # Content production — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

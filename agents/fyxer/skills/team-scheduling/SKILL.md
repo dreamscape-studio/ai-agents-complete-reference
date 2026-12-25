@@ -3,6 +3,9 @@ name: fyxer-team-scheduling
 description: Distribute calls across a team or share group availability with one link. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Team Scheduling
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

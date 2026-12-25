@@ -1,3 +1,8 @@
+---
+name: research-evidence-updates-recurring-watch
+description: "Research Evidence Updates Recurring Watch skill."
+---
+
 # Research evidence updates — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: housing-search-evidence-pack
+description: "Housing Search Evidence Pack skill."
+---
+
 # Housing search — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: sleep-wind-down
+description: "Sleep Wind Down skill."
+---
+
 # Sleep wind-down skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

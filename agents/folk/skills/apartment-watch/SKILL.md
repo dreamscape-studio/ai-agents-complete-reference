@@ -1,3 +1,8 @@
+---
+name: apartment-watch
+description: "Apartment Watch skill."
+---
+
 # Apartment watch skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

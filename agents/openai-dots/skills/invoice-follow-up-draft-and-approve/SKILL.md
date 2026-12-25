@@ -1,3 +1,8 @@
+---
+name: invoice-follow-up-draft-and-approve
+description: "Invoice Follow Up Draft And Approve skill."
+---
+
 # Invoice follow-up — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

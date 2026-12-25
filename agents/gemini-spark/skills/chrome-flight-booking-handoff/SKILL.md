@@ -1,3 +1,8 @@
+---
+name: chrome-flight-booking-handoff
+description: "Chrome Flight Booking Handoff skill."
+---
+
 # Chrome flight booking handoff — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

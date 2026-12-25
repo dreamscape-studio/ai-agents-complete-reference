@@ -1,3 +1,8 @@
+---
+name: canvas-doc-editing
+description: "Canvas Doc Editing skill."
+---
+
 # Canvas document editing — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

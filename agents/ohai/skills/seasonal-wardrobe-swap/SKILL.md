@@ -1,3 +1,8 @@
+---
+name: seasonal-wardrobe-swap
+description: "Seasonal Wardrobe Swap skill."
+---
+
 # Seasonal wardrobe swap
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

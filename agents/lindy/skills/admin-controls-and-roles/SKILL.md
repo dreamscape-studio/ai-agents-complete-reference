@@ -1,3 +1,8 @@
+---
+name: admin-controls-and-roles
+description: "Admin Controls And Roles skill."
+---
+
 # Lindy — Admin controls and roles
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

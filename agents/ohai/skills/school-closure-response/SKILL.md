@@ -1,3 +1,8 @@
+---
+name: school-closure-response
+description: "School Closure Response skill."
+---
+
 # School closure response
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

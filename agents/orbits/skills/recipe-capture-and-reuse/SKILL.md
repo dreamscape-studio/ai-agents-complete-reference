@@ -1,3 +1,8 @@
+---
+name: recipe-capture-and-reuse
+description: "Recipe Capture And Reuse skill."
+---
+
 # Recipe Capture And Reuse — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

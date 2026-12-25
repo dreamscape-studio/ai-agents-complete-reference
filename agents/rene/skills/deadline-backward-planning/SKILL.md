@@ -1,3 +1,8 @@
+---
+name: deadline-backward-planning
+description: "Deadline Backward Planning skill."
+---
+
 # Deadline Backward Planning
 
 [Rene overview](../../README.md) | [Skills](../README.md)

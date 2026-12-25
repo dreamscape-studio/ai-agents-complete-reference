@@ -1,3 +1,8 @@
+---
+name: wallet-receipt-archive
+description: "Wallet Receipt Archive skill."
+---
+
 # Wallet receipt archive — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

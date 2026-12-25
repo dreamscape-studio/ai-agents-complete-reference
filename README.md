@@ -2,7 +2,7 @@
 
 ![AI Agents - Complete - Reference banner](assets/banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v9.0.0-blue)](RELEASE-NOTES.md)
+[![Release](https://img.shields.io/badge/release-v11.0.0-blue)](RELEASE-NOTES.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![skills](https://img.shields.io/badge/skills-4216-purple)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
@@ -38,7 +38,7 @@
 Muse is Meta's personal agent: each user gets an agent on its own dedicated
 computer that persists between conversations and can research, build,
 schedule, and act on connected accounts with the user's approval. This repo
-collects the full capability map and a searchable catalog of 25,398 items — complete references for 31 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
+collects the full capability map and a searchable catalog of 25,952 items — complete references for 31 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
 
 | [Quick start](#quick-start) | [Skills](skills/README.md) | [Prompts](prompts/README.md) | [Templates](templates/README.md) | [Scripts](scripts/README.md) | [Bundles](bundles/README.md) | [Examples](examples/README.md) |
 |---|---|---|---|---|---|---|
@@ -85,11 +85,19 @@ collects the full capability map and a searchable catalog of 25,398 items — co
 | [Glossaries](glossaries/README.md) | 100 | Specialised glossaries in plain English |
 | [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
 | [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
-| [Catalog](catalog.json) | 25,398 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+| [Catalog](catalog.json) | 25,952 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
 | [Skill packs](packs/README.md) | 31 | One-command installable pack per agent (2,481 deepened skills: worked example, failure modes, verification, safety, capability grounding) via the agentref CLI |
 | [agentref CLI](tools/README.md) | 1 | Search, compare pricing/limits, install packs; local or remote mode |
 | [Structured data](data/README.md) | 2 | agents.json and packs.json for building on the reference |
 | [Runnable examples](examples-runnable/README.md) | 4 | Tested working code over the structured data |
+| [Choose-agent guides](guides/choose-agent/README.md) | 24 | Use-case shortlists with one-week trial plans |
+| [Pairwise comparisons](comparisons/pairs/README.md) | 465 | One documented comparison page per agent pair |
+| [Use-case packs](packs/use-cases/README.md) | 16 | Complete packs by job, installable with agentref |
+| [Data API](docs/data-api.md) | 10 | Static JSON endpoints, price history, RSS feed |
+| [Skill quality gate](tools/skill_quality.py) | 6,697 | Automatic structure/depth check for every skill, in CI |
+| [Cost calculator](site/index.html) | 1 | Interactive months/seats/budget calculator on the site |
+| [Video scripts](videos/README.md) | 12 | Complete shooting scripts; finished videos not yet produced |
+| [Roadmap](ROADMAP.md) | 1 | Direction, non-goals, contribution routes |
 
 ![Skills by category](assets/skills-by-category.svg)
 

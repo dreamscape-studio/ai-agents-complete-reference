@@ -1,3 +1,8 @@
+---
+name: customer-feedback-fixes-recurring-watch
+description: "Customer Feedback Fixes Recurring Watch skill."
+---
+
 # Customer feedback fixes — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: gitlab-pipeline-checks
+description: "Gitlab Pipeline Checks skill."
+---
+
 # Checking GitLab pipelines by text
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

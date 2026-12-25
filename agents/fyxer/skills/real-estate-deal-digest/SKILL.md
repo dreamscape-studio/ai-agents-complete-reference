@@ -3,6 +3,9 @@ name: fyxer-real-estate-deal-digest
 description: Digest viewings, offers, and chain updates from the inbox into one daily read. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Real Estate Deal Digest
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

@@ -1,3 +1,8 @@
+---
+name: job-application-drafting
+description: "Job Application Drafting skill."
+---
+
 # Job application drafting — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

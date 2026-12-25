@@ -1,3 +1,8 @@
+---
+name: inbox-triage-recurring-watch
+description: "Inbox Triage Recurring Watch skill."
+---
+
 # Inbox triage — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: gmail-triage-readonly
+description: "Gmail Triage Readonly skill."
+---
+
 # Read-only Gmail triage first
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

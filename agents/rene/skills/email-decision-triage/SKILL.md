@@ -1,3 +1,8 @@
+---
+name: email-decision-triage
+description: "Email Decision Triage skill."
+---
+
 # Email Decision Triage
 
 [Rene overview](../../README.md) | [Skills](../README.md)

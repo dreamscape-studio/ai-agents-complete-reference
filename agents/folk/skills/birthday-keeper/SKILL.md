@@ -1,3 +1,8 @@
+---
+name: birthday-keeper
+description: "Birthday Keeper skill."
+---
+
 # Birthday keeper skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

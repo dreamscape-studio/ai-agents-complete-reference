@@ -3,6 +3,9 @@ name: fyxer-multilingual-inbox
 description: Work with drafts and categorisation across languages, verifying nuance yourself. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Multilingual Inbox
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

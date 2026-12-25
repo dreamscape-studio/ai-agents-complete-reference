@@ -1,0 +1,183 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "privacy-first",
+ "title": "Privacy first",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "ask-proxy",
+   "skill": "privacy-claims-reading",
+   "path": "agents/ask-proxy/skills/privacy-claims-reading/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "work-version-privacy-questions",
+   "path": "agents/ask-proxy/skills/work-version-privacy-questions/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "child-data-privacy-escalation-routine",
+   "path": "agents/fambot/skills/child-data-privacy-escalation-routine/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "exit-and-export-planning",
+   "path": "agents/fambot/skills/exit-and-export-planning/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "privacy-review-child-data",
+   "path": "agents/fambot/skills/privacy-review-child-data/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "deliverable-export-handover",
+   "path": "agents/genspark/skills/deliverable-export-handover/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "backup-and-export",
+   "path": "agents/grok-bot/skills/backup-and-export/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "backup-and-export-skill",
+   "path": "agents/grok-bot/skills/backup-and-export-skill/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "exit-and-export-drill",
+   "path": "agents/hark-pro/skills/exit-and-export-drill/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "exit-and-export",
+   "path": "agents/instinct/skills/exit-and-export/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "exit-and-export-drill",
+   "path": "agents/lindy/skills/exit-and-export-drill/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "export-and-exit-planning",
+   "path": "agents/manus/skills/export-and-exit-planning/SKILL.md"
+  },
+  {
+   "agent": "maverick",
+   "skill": "privacy-settings-review",
+   "path": "agents/maverick/skills/privacy-settings-review/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "privacy-boundaries-in-circle",
+   "path": "agents/ohai/skills/privacy-boundaries-in-circle/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "data-export-request",
+   "path": "agents/ollie/skills/data-export-request/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "export-completeness-audit",
+   "path": "agents/ollie/skills/export-completeness-audit/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "export-file-organization",
+   "path": "agents/ollie/skills/export-file-organization/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "export-redaction",
+   "path": "agents/ollie/skills/export-redaction/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "privacy-policy-review",
+   "path": "agents/ollie/skills/privacy-policy-review/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "text-export-capture-skill",
+   "path": "agents/ollie/skills/text-export-capture-skill/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "export-and-exit-plan",
+   "path": "agents/openclaw/skills/export-and-exit-plan/SKILL.md"
+  },
+  {
+   "agent": "orbits",
+   "skill": "account-deletion-and-export-readiness",
+   "path": "agents/orbits/skills/account-deletion-and-export-readiness/SKILL.md"
+  },
+  {
+   "agent": "pally",
+   "skill": "exit-and-export",
+   "path": "agents/pally/skills/exit-and-export/SKILL.md"
+  },
+  {
+   "agent": "pally",
+   "skill": "privacy-opt-out-check",
+   "path": "agents/pally/skills/privacy-opt-out-check/SKILL.md"
+  },
+  {
+   "agent": "pally",
+   "skill": "privacy-opt-out-skill",
+   "path": "agents/pally/skills/privacy-opt-out-skill/SKILL.md"
+  },
+  {
+   "agent": "poke",
+   "skill": "memory-export-habit",
+   "path": "agents/poke/skills/memory-export-habit/SKILL.md"
+  },
+  {
+   "agent": "poke",
+   "skill": "privacy-boundary-setting",
+   "path": "agents/poke/skills/privacy-boundary-setting/SKILL.md"
+  },
+  {
+   "agent": "rabbit-os3",
+   "skill": "exit-and-export-drill",
+   "path": "agents/rabbit-os3/skills/exit-and-export-drill/SKILL.md"
+  },
+  {
+   "agent": "rabbit-os3",
+   "skill": "privacy-data-map",
+   "path": "agents/rabbit-os3/skills/privacy-data-map/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "exit-export-drill",
+   "path": "agents/rene/skills/exit-export-drill/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "privacy-redaction-before-sharing",
+   "path": "agents/rene/skills/privacy-redaction-before-sharing/SKILL.md"
+  },
+  {
+   "agent": "szn",
+   "skill": "task-history-export-drill",
+   "path": "agents/szn/skills/task-history-export-drill/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "exit-export-before-cancel",
+   "path": "agents/tomo/skills/exit-export-before-cancel/SKILL.md"
+  },
+  {
+   "agent": "town",
+   "skill": "exit-and-export",
+   "path": "agents/town/skills/exit-and-export/SKILL.md"
+  },
+  {
+   "agent": "town",
+   "skill": "exit-export-before-renewal-town",
+   "path": "agents/town/skills/exit-export-before-renewal-town/SKILL.md"
+  }
+ ]
+}

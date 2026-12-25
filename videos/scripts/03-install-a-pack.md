@@ -1,0 +1,18 @@
+# Video script 3: Install A Pack
+
+[All scripts](../README.md) · [Repository home](../../README.md)
+
+Status: script only. No finished video is published in this repository yet;
+production needs recording/editing outside this repo. This file is the
+complete shooting script so anyone can produce it.
+
+- Length: 60-90 seconds. Format: 16:9 and 9:16 cuts. Captions burned in.
+- Hook (0-5s): state the problem this feature solves, on camera or voiceover.
+- Demo (5-60s): screen-record the real repository page or terminal command;
+  no mock data, show the dated snapshot and NOT VERIFIED marks honestly.
+- Proof (60-75s): show the measured count or test result on screen.
+- Close (75-90s): repository link, MIT licence, corrections welcome.
+
+Narration draft: "This is AI Agents - Complete - Reference, an unofficial
+MIT reference. In this episode: install a pack. Everything shown is
+dated, sourced, and marked NOT VERIFIED where unconfirmed. Link below."

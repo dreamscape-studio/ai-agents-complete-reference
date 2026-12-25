@@ -1,3 +1,8 @@
+---
+name: pipedrive-deal-review
+description: "Pipedrive Deal Review skill."
+---
+
 # Reviewing Pipedrive deals by text
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

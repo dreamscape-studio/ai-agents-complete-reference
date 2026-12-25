@@ -1,3 +1,8 @@
+---
+name: mcp-server-connection
+description: "Mcp Server Connection skill."
+---
+
 # Lindy — MCP server connection
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

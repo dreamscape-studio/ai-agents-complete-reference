@@ -3,6 +3,9 @@ name: fyxer-power-user-credit-optimisation
 description: Cut credit burn for heavy users without losing labels, notes, or follow-ups. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Power User Credit Optimisation
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

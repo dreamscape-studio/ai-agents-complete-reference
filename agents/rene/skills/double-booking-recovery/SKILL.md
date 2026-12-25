@@ -1,3 +1,8 @@
+---
+name: double-booking-recovery
+description: "Double Booking Recovery skill."
+---
+
 # Double-Booking Recovery
 
 [Rene overview](../../README.md) | [Skills](../README.md)

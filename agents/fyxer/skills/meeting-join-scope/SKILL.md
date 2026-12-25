@@ -3,6 +3,9 @@ name: fyxer-meeting-join-scope
 description: Choose all, external-only, hosted-only, or no notetaker joins to match client consent and sensitivity. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Meeting Join Scope
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

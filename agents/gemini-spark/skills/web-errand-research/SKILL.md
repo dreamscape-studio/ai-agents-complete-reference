@@ -1,3 +1,8 @@
+---
+name: web-errand-research
+description: "Web Errand Research skill."
+---
+
 # Complex web errand research — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

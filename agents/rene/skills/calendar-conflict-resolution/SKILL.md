@@ -1,3 +1,8 @@
+---
+name: calendar-conflict-resolution
+description: "Calendar Conflict Resolution skill."
+---
+
 # Calendar Conflict Resolution
 
 [Rene overview](../../README.md) | [Skills](../README.md)

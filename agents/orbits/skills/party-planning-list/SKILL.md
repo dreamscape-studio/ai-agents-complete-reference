@@ -1,3 +1,8 @@
+---
+name: party-planning-list
+description: "Party Planning List skill."
+---
+
 # Party Planning List — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

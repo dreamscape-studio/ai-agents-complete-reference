@@ -1,3 +1,8 @@
+---
+name: airtable-record-review
+description: "Airtable Record Review skill."
+---
+
 # Reviewing Airtable records by text
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

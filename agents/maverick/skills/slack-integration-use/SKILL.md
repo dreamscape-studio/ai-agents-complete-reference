@@ -1,3 +1,8 @@
+---
+name: slack-integration-use
+description: "Slack Integration Use skill."
+---
+
 # Using the Slack integration carefully
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

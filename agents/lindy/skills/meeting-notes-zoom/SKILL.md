@@ -1,3 +1,8 @@
+---
+name: meeting-notes-zoom
+description: "Meeting Notes Zoom skill."
+---
+
 # Lindy — Meeting notes for Zoom
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

@@ -1,3 +1,8 @@
+---
+name: email-reply-draft-review
+description: "Email Reply Draft Review skill."
+---
+
 # Email Reply Draft Review — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

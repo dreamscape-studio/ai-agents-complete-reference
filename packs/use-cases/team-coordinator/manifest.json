@@ -1,0 +1,208 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "team-coordinator",
+ "title": "Team coordinator",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "ask-proxy",
+   "skill": "small-team-under-49-costing",
+   "path": "agents/ask-proxy/skills/small-team-under-49-costing/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "candidate-meeting-prep",
+   "path": "agents/boardy/skills/candidate-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "cofounder-meeting-prep",
+   "path": "agents/boardy/skills/cofounder-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "customer-meeting-prep",
+   "path": "agents/boardy/skills/customer-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "investor-meeting-prep",
+   "path": "agents/boardy/skills/investor-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "boardy",
+   "skill": "meeting-ai-disclosure",
+   "path": "agents/boardy/skills/meeting-ai-disclosure/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "book-club-meeting-coordination",
+   "path": "agents/caddy/skills/book-club-meeting-coordination/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "calendar-squeeze-for-a-short-meeting",
+   "path": "agents/caddy/skills/calendar-squeeze-for-a-short-meeting/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "client-meeting-prep-brief",
+   "path": "agents/caddy/skills/client-meeting-prep-brief/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "meeting-notes-into-owned-actions",
+   "path": "agents/caddy/skills/meeting-notes-into-owned-actions/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "meeting-scheduling-with-approval-gate",
+   "path": "agents/caddy/skills/meeting-scheduling-with-approval-gate/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "sports-team-fixture-coordination",
+   "path": "agents/caddy/skills/sports-team-fixture-coordination/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "meeting-recording-to-actions",
+   "path": "agents/comma/skills/meeting-recording-to-actions/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "meeting-to-board-reporting-routine",
+   "path": "agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "team-pool-governance",
+   "path": "agents/comma/skills/team-pool-governance/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "team-workspace-recovery-routine",
+   "path": "agents/comma/skills/team-workspace-recovery-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "granola-meeting-notes",
+   "path": "agents/doti/skills/granola-meeting-notes/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "meeting-prep-brief",
+   "path": "agents/doti/skills/meeting-prep-brief/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "project-continuity",
+   "path": "agents/doti/skills/project-continuity/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "parent-teacher-meeting-prep",
+   "path": "agents/fambot/skills/parent-teacher-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "meeting-prep",
+   "path": "agents/folk/skills/meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "meeting-consent-negotiation",
+   "path": "agents/fyxer/skills/meeting-consent-negotiation/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "meeting-join-scope",
+   "path": "agents/fyxer/skills/meeting-join-scope/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "meeting-summary-audit",
+   "path": "agents/fyxer/skills/meeting-summary-audit/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "offboarding-teammate",
+   "path": "agents/fyxer/skills/offboarding-teammate/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "onboarding-new-teammate",
+   "path": "agents/fyxer/skills/onboarding-new-teammate/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "post-meeting-follow-up",
+   "path": "agents/fyxer/skills/post-meeting-follow-up/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "pre-meeting-prep",
+   "path": "agents/fyxer/skills/pre-meeting-prep/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "team-reporting-interpretation",
+   "path": "agents/fyxer/skills/team-reporting-interpretation/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "team-reporting-review",
+   "path": "agents/fyxer/skills/team-reporting-review/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "team-scheduling",
+   "path": "agents/fyxer/skills/team-scheduling/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "teams-ask-fyxer",
+   "path": "agents/fyxer/skills/teams-ask-fyxer/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "meeting-prep-brief",
+   "path": "agents/gemini-spark/skills/meeting-prep-brief/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "genteam-collaboration-plan",
+   "path": "agents/genspark/skills/genteam-collaboration-plan/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "meeting-summary-actions",
+   "path": "agents/genspark/skills/meeting-summary-actions/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "meeting-prep-routine",
+   "path": "agents/grok-bot/skills/meeting-prep-routine/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "personal-vs-team-separation",
+   "path": "agents/grok-bot/skills/personal-vs-team-separation/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "slack-team-bot-etiquette",
+   "path": "agents/grok-bot/skills/slack-team-bot-etiquette/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "team-bot-governance",
+   "path": "agents/grok-bot/skills/team-bot-governance/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "teams-meeting-bot",
+   "path": "agents/grok-bot/skills/teams-meeting-bot/SKILL.md"
+  }
+ ]
+}

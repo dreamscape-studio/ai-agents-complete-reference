@@ -1,3 +1,8 @@
+---
+name: household-budget-weekly-review
+description: "Household Budget Weekly Review skill."
+---
+
 # Household budget weekly review
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

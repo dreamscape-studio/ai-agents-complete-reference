@@ -1,3 +1,8 @@
+---
+name: shared-calendar-conflict-resolution
+description: "Shared Calendar Conflict Resolution skill."
+---
+
 # Shared Calendar Conflict Resolution — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

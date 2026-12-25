@@ -1,3 +1,8 @@
+---
+name: launch-material-revision-handoff-and-escalation
+description: "Launch Material Revision Handoff And Escalation skill."
+---
+
 # Launch material revision — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

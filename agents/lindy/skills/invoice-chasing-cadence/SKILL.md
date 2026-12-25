@@ -1,3 +1,8 @@
+---
+name: invoice-chasing-cadence
+description: "Invoice Chasing Cadence skill."
+---
+
 # Lindy — Invoice chasing cadence
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

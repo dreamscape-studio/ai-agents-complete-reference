@@ -1,3 +1,8 @@
+---
+name: invoice-follow-up-recurring-watch
+description: "Invoice Follow Up Recurring Watch skill."
+---
+
 # Invoice follow-up — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: telegram-bot-setup-discipline
+description: "Telegram Bot Setup Discipline skill."
+---
+
 # Setting up the Telegram bot route safely
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

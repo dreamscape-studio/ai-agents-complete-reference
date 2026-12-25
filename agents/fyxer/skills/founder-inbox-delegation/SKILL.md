@@ -3,6 +3,9 @@ name: fyxer-founder-inbox-delegation
 description: Delegate inbox routine to Fyxer while keeping investor and legal mail under direct control. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Founder Inbox Delegation
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

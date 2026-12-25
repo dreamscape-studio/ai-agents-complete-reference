@@ -1,3 +1,8 @@
+---
+name: voice-note-to-plan
+description: "Voice Note To Plan skill."
+---
+
 # Voice Note to Plan
 
 [Rene overview](../../README.md) | [Skills](../README.md)

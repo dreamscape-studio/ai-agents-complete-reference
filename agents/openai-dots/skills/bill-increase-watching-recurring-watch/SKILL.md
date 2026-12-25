@@ -1,3 +1,8 @@
+---
+name: bill-increase-watching-recurring-watch
+description: "Bill Increase Watching Recurring Watch skill."
+---
+
 # Bill increase watching — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

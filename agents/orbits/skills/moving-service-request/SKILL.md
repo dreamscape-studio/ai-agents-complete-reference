@@ -1,3 +1,8 @@
+---
+name: moving-service-request
+description: "Moving Service Request skill."
+---
+
 # Moving Service Request — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

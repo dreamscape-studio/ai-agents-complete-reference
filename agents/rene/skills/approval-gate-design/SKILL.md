@@ -1,3 +1,8 @@
+---
+name: approval-gate-design
+description: "Approval Gate Design skill."
+---
+
 # Approval Gate Design
 
 [Rene overview](../../README.md) | [Skills](../README.md)

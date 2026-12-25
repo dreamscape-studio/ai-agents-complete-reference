@@ -1,3 +1,8 @@
+---
+name: travel-packing-list
+description: "Travel Packing List skill."
+---
+
 # Travel Packing List — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

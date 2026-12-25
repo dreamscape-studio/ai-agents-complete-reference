@@ -1,3 +1,8 @@
+---
+name: notebook-research-synthesis
+description: "Notebook Research Synthesis skill."
+---
+
 # Notebook research synthesis — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

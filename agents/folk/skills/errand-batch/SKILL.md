@@ -1,3 +1,8 @@
+---
+name: errand-batch
+description: "Errand Batch skill."
+---
+
 # Errand batch skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

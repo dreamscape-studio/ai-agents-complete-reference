@@ -1,3 +1,8 @@
+---
+name: snow-removal-service-plan
+description: "Snow Removal Service Plan skill."
+---
+
 # Snow Removal Service Plan — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

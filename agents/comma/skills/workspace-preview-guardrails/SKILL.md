@@ -1,11 +1,12 @@
-# Google Workspace Preview Guardrails
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-workspace-preview-guardrails
 description: Google Workspace Preview Guardrails for Comma, centred on Google Workspace personal-source developer preview, off by default and read-only in that mode.
 ---
+
+# Google Workspace Preview Guardrails
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for trying the preview on a personal account. It exists because Comma work is organised around Google Workspace personal-source developer preview, off by default and read-only in that mode, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

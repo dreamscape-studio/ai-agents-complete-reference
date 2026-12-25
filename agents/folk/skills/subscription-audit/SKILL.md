@@ -1,3 +1,8 @@
+---
+name: subscription-audit
+description: "Subscription Audit skill."
+---
+
 # Subscription audit skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

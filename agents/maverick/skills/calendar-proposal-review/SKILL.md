@@ -1,3 +1,8 @@
+---
+name: calendar-proposal-review
+description: "Calendar Proposal Review skill."
+---
+
 # Reviewing calendar proposals
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

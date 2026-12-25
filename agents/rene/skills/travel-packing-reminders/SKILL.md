@@ -1,3 +1,8 @@
+---
+name: travel-packing-reminders
+description: "Travel Packing Reminders skill."
+---
+
 # Travel Packing Reminder Plan
 
 [Rene overview](../../README.md) | [Skills](../README.md)

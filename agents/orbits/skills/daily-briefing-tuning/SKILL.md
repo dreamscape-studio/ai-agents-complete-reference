@@ -1,3 +1,8 @@
+---
+name: daily-briefing-tuning
+description: "Daily Briefing Tuning skill."
+---
+
 # Daily Briefing Tuning — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

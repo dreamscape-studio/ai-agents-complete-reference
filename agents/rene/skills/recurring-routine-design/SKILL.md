@@ -1,3 +1,8 @@
+---
+name: recurring-routine-design
+description: "Recurring Routine Design skill."
+---
+
 # Recurring Routine Design
 
 [Rene overview](../../README.md) | [Skills](../README.md)

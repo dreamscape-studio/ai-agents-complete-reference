@@ -3,6 +3,9 @@ name: fyxer-exit-and-revert
 description: Leave Fyxer cleanly and verify labels and folders revert as described. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Exit And Revert
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

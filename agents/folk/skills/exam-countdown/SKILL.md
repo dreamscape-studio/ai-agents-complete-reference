@@ -1,3 +1,8 @@
+---
+name: exam-countdown
+description: "Exam Countdown skill."
+---
+
 # Exam countdown skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

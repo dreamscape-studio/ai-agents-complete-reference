@@ -1,3 +1,8 @@
+---
+name: nag-until-done
+description: "Nag Until Done skill."
+---
+
 # Nag until done skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

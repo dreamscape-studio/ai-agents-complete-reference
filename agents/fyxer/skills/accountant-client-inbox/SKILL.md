@@ -3,6 +3,9 @@ name: fyxer-accountant-client-inbox
 description: Handle a busy client inbox in tax season with labels, drafts, and deadline follow-ups. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Accountant Client Inbox
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

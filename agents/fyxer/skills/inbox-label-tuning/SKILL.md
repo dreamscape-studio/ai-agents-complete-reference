@@ -3,6 +3,9 @@ name: fyxer-inbox-label-tuning
 description: Tune To respond, FYI, and Marketing categories so client mail surfaces and bulk mail files away without hiding escalations. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Inbox Label Tuning
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

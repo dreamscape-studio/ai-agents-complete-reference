@@ -1,3 +1,8 @@
+---
+name: preference-profile-maintenance
+description: "Preference Profile Maintenance skill."
+---
+
 # Preference Profile Maintenance
 
 [Rene overview](../../README.md) | [Skills](../README.md)

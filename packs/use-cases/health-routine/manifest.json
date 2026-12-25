@@ -1,0 +1,103 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "health-routine",
+ "title": "Health routine",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "ask-proxy",
+   "skill": "sleep-and-feeding-schedules",
+   "path": "agents/ask-proxy/skills/sleep-and-feeding-schedules/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "workout-plan-nudges-from-calendar-gaps",
+   "path": "agents/caddy/skills/workout-plan-nudges-from-calendar-gaps/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "sleep-wind-down",
+   "path": "agents/folk/skills/sleep-wind-down/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "workout-accountability",
+   "path": "agents/folk/skills/workout-accountability/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "health-check-interpretation",
+   "path": "agents/openclaw/skills/health-check-interpretation/SKILL.md"
+  },
+  {
+   "agent": "orbits",
+   "skill": "health-appointment-list-prep",
+   "path": "agents/orbits/skills/health-appointment-list-prep/SKILL.md"
+  },
+  {
+   "agent": "orbits",
+   "skill": "health-appointment-prep-skill",
+   "path": "agents/orbits/skills/health-appointment-prep-skill/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "apple-health-category-consent",
+   "path": "agents/rene/skills/apple-health-category-consent/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "health-data-sharing-minimisation",
+   "path": "agents/rene/skills/health-data-sharing-minimisation/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "sleep-aware-day-planning",
+   "path": "agents/rene/skills/sleep-aware-day-planning/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "sleep-window-negotiation",
+   "path": "agents/rene/skills/sleep-window-negotiation/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "workout-calendar-fitting",
+   "path": "agents/rene/skills/workout-calendar-fitting/SKILL.md"
+  },
+  {
+   "agent": "simular-sai",
+   "skill": "account-health-check",
+   "path": "agents/simular-sai/skills/account-health-check/SKILL.md"
+  },
+  {
+   "agent": "simular-sai",
+   "skill": "routine-health-audit",
+   "path": "agents/simular-sai/skills/routine-health-audit/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "apple-health-sleep-coaching",
+   "path": "agents/tomo/skills/apple-health-sleep-coaching/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "apple-health-steps-goal",
+   "path": "agents/tomo/skills/apple-health-steps-goal/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "apple-health-workout-review",
+   "path": "agents/tomo/skills/apple-health-workout-review/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "health-consent-conversation",
+   "path": "agents/tomo/skills/health-consent-conversation/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "workout-tracker-spec",
+   "path": "agents/tomo/skills/workout-tracker-spec/SKILL.md"
+  }
+ ]
+}

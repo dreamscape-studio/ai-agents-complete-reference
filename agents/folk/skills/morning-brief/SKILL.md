@@ -1,3 +1,8 @@
+---
+name: morning-brief
+description: "Morning Brief skill."
+---
+
 # Morning brief skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

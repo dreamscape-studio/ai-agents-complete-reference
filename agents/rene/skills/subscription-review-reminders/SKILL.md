@@ -1,3 +1,8 @@
+---
+name: subscription-review-reminders
+description: "Subscription Review Reminders skill."
+---
+
 # Subscription Review Reminders
 
 [Rene overview](../../README.md) | [Skills](../README.md)

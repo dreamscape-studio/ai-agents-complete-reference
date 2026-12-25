@@ -1,0 +1,2866 @@
+{
+ "checked": "2026-12-25",
+ "packs": [
+  {
+   "slug": "inbox-zero",
+   "title": "Inbox zero",
+   "skills": [
+    {
+     "agent": "caddy",
+     "skill": "email-appointment-into-calendar-event",
+     "path": "agents/caddy/skills/email-appointment-into-calendar-event/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "important-email-alerts-without-inbox-noise",
+     "path": "agents/caddy/skills/important-email-alerts-without-inbox-noise/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "inbox-triage-into-reply-read-ignore",
+     "path": "agents/caddy/skills/inbox-triage-into-reply-read-ignore/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "reschedule-from-an-email-update",
+     "path": "agents/caddy/skills/reschedule-from-an-email-update/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "travel-itinerary-from-scattered-emails",
+     "path": "agents/caddy/skills/travel-itinerary-from-scattered-emails/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "inbox-triage",
+     "path": "agents/doti/skills/inbox-triage/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "multiple-schools-inbox-mapping",
+     "path": "agents/fambot/skills/multiple-schools-inbox-mapping/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "summer-camp-email-triage",
+     "path": "agents/fambot/skills/summer-camp-email-triage/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "inbox-help-recovery-routine",
+     "path": "agents/folk/skills/inbox-help-recovery-routine/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "inbox-triage",
+     "path": "agents/folk/skills/inbox-triage/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "accountant-client-inbox",
+     "path": "agents/fyxer/skills/accountant-client-inbox/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "email-ask-fyxer",
+     "path": "agents/fyxer/skills/email-ask-fyxer/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "founder-inbox-delegation",
+     "path": "agents/fyxer/skills/founder-inbox-delegation/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "inbox-label-tuning",
+     "path": "agents/fyxer/skills/inbox-label-tuning/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "inbox-zero-with-labels",
+     "path": "agents/fyxer/skills/inbox-zero-with-labels/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "multi-inbox-seat",
+     "path": "agents/fyxer/skills/multi-inbox-seat/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "multilingual-inbox",
+     "path": "agents/fyxer/skills/multilingual-inbox/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "shared-inbox-workaround",
+     "path": "agents/fyxer/skills/shared-inbox-workaround/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "email-forward-task-intake",
+     "path": "agents/gemini-spark/skills/email-forward-task-intake/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "inbox-newsletter-declutter",
+     "path": "agents/gemini-spark/skills/inbox-newsletter-declutter/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "school-email-calendar-sync",
+     "path": "agents/gemini-spark/skills/school-email-calendar-sync/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "trip-inbox-master-plan",
+     "path": "agents/gemini-spark/skills/trip-inbox-master-plan/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "email-triage-digest",
+     "path": "agents/genspark/skills/email-triage-digest/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "inbox-zero-routine",
+     "path": "agents/grok-bot/skills/inbox-zero-routine/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "inbox-triage-with-drafts",
+     "path": "agents/hark-pro/skills/inbox-triage-with-drafts/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "email-draft-approval",
+     "path": "agents/instinct/skills/email-draft-approval/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "inbox-triage",
+     "path": "agents/instinct/skills/inbox-triage/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "inbox-zero-sweep",
+     "path": "agents/lindy/skills/inbox-zero-sweep/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "prompt-injection-in-inbox",
+     "path": "agents/lindy/skills/prompt-injection-in-inbox/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "slack-inbox-triage",
+     "path": "agents/lindy/skills/slack-inbox-triage/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "spreadsheet-update-from-email",
+     "path": "agents/lindy/skills/spreadsheet-update-from-email/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "email-trigger-design",
+     "path": "agents/manus/skills/email-trigger-design/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "email-digest-tuning",
+     "path": "agents/martin/skills/email-digest-tuning/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "email-to-martin-task-skill",
+     "path": "agents/martin/skills/email-to-martin-task-skill/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "inbox-search-brief",
+     "path": "agents/martin/skills/inbox-search-brief/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "inbox-triage-sweep",
+     "path": "agents/martin/skills/inbox-triage-sweep/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "inbox-zero-weekly-reset",
+     "path": "agents/martin/skills/inbox-zero-weekly-reset/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "multi-inbox-merge-skill",
+     "path": "agents/martin/skills/multi-inbox-merge-skill/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "multi-inbox-priority-merge",
+     "path": "agents/martin/skills/multi-inbox-priority-merge/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "scheduling-email-negotiation",
+     "path": "agents/martin/skills/scheduling-email-negotiation/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "calendar-command",
+   "title": "Calendar command",
+   "skills": [
+    {
+     "agent": "ask-proxy",
+     "skill": "calendar-connection-decision",
+     "path": "agents/ask-proxy/skills/calendar-connection-decision/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "sleep-and-feeding-schedules",
+     "path": "agents/ask-proxy/skills/sleep-and-feeding-schedules/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "calendar-connection-review",
+     "path": "agents/boardy/skills/calendar-connection-review/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "candidate-meeting-prep",
+     "path": "agents/boardy/skills/candidate-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "cc-scheduling-etiquette",
+     "path": "agents/boardy/skills/cc-scheduling-etiquette/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "cofounder-meeting-prep",
+     "path": "agents/boardy/skills/cofounder-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "customer-meeting-prep",
+     "path": "agents/boardy/skills/customer-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "investor-meeting-prep",
+     "path": "agents/boardy/skills/investor-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "meeting-ai-disclosure",
+     "path": "agents/boardy/skills/meeting-ai-disclosure/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "timezone-scheduling",
+     "path": "agents/boardy/skills/timezone-scheduling/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "calendar-conflict-check",
+     "path": "agents/boski/skills/calendar-conflict-check/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "book-club-meeting-coordination",
+     "path": "agents/caddy/skills/book-club-meeting-coordination/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "calendar-squeeze-for-a-short-meeting",
+     "path": "agents/caddy/skills/calendar-squeeze-for-a-short-meeting/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "client-meeting-prep-brief",
+     "path": "agents/caddy/skills/client-meeting-prep-brief/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "customer-interview-scheduling",
+     "path": "agents/caddy/skills/customer-interview-scheduling/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "email-appointment-into-calendar-event",
+     "path": "agents/caddy/skills/email-appointment-into-calendar-event/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "meeting-notes-into-owned-actions",
+     "path": "agents/caddy/skills/meeting-notes-into-owned-actions/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "meeting-scheduling-with-approval-gate",
+     "path": "agents/caddy/skills/meeting-scheduling-with-approval-gate/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "renovation-contractor-schedule",
+     "path": "agents/caddy/skills/renovation-contractor-schedule/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "reschedule-from-an-email-update",
+     "path": "agents/caddy/skills/reschedule-from-an-email-update/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "school-calendar-half-days-extraction",
+     "path": "agents/caddy/skills/school-calendar-half-days-extraction/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "study-session-scheduling-around-classes",
+     "path": "agents/caddy/skills/study-session-scheduling-around-classes/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "workout-plan-nudges-from-calendar-gaps",
+     "path": "agents/caddy/skills/workout-plan-nudges-from-calendar-gaps/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "calendar-conflict-resolution",
+     "path": "agents/comma/skills/calendar-conflict-resolution/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "calendar-integration-documentation-routine",
+     "path": "agents/comma/skills/calendar-integration-documentation-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "meeting-recording-to-actions",
+     "path": "agents/comma/skills/meeting-recording-to-actions/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "meeting-to-board-reporting-routine",
+     "path": "agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "calendar-conflict-audit",
+     "path": "agents/doti/skills/calendar-conflict-audit/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "calendar-slot-finding",
+     "path": "agents/doti/skills/calendar-slot-finding/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "granola-meeting-notes",
+     "path": "agents/doti/skills/granola-meeting-notes/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "meeting-prep-brief",
+     "path": "agents/doti/skills/meeting-prep-brief/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "appointment-calendar-checks",
+     "path": "agents/fambot/skills/appointment-calendar-checks/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "calendar-connection-handoff-routine",
+     "path": "agents/fambot/skills/calendar-connection-handoff-routine/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "calendar-permission-approval",
+     "path": "agents/fambot/skills/calendar-permission-approval/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "google-calendar-connection-setup",
+     "path": "agents/fambot/skills/google-calendar-connection-setup/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "key-date-calendar-addition",
+     "path": "agents/fambot/skills/key-date-calendar-addition/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "multiple-kids-schedule-separation",
+     "path": "agents/fambot/skills/multiple-kids-schedule-separation/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "music-lesson-schedule-watch",
+     "path": "agents/fambot/skills/music-lesson-schedule-watch/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "parent-teacher-meeting-prep",
+     "path": "agents/fambot/skills/parent-teacher-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "schedule-change-response",
+     "path": "agents/fambot/skills/schedule-change-response/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "research-desk",
+   "title": "Research desk",
+   "skills": [
+    {
+     "agent": "boardy",
+     "skill": "university-research-partner",
+     "path": "agents/boardy/skills/university-research-partner/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "expense-report-month-end",
+     "path": "agents/caddy/skills/expense-report-month-end/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "gift-research-with-a-budget",
+     "path": "agents/caddy/skills/gift-research-with-a-budget/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "lightweight-research-inside-a-group",
+     "path": "agents/caddy/skills/lightweight-research-inside-a-group/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "meeting-to-board-reporting-routine",
+     "path": "agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "completion-report-review",
+     "path": "agents/doti/skills/completion-report-review/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "gift-research",
+     "path": "agents/doti/skills/gift-research/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "local-services-research",
+     "path": "agents/doti/skills/local-services-research/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "phone-number-reporting-routine",
+     "path": "agents/doti/skills/phone-number-reporting-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "product-comparison-research",
+     "path": "agents/doti/skills/product-comparison-research/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "product-research-escalation-routine",
+     "path": "agents/doti/skills/product-research-escalation-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "quiet-reporting-rules",
+     "path": "agents/doti/skills/quiet-reporting-rules/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "trip-planning-research",
+     "path": "agents/doti/skills/trip-planning-research/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "beta-feedback-reporting",
+     "path": "agents/fambot/skills/beta-feedback-reporting/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "parent-teacher-reporting-routine",
+     "path": "agents/fambot/skills/parent-teacher-reporting-routine/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "age-safety-reporting-routine",
+     "path": "agents/folk/skills/age-safety-reporting-routine/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "research-brief",
+     "path": "agents/folk/skills/research-brief/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "deep-research-asks",
+     "path": "agents/fyxer/skills/deep-research-asks/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "deep-research-scoping",
+     "path": "agents/fyxer/skills/deep-research-scoping/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "team-reporting-interpretation",
+     "path": "agents/fyxer/skills/team-reporting-interpretation/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "team-reporting-review",
+     "path": "agents/fyxer/skills/team-reporting-review/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "cited-research-file-pack",
+     "path": "agents/gemini-spark/skills/cited-research-file-pack/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "notebook-research-synthesis",
+     "path": "agents/gemini-spark/skills/notebook-research-synthesis/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "receipt-expense-report",
+     "path": "agents/gemini-spark/skills/receipt-expense-report/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "web-errand-research",
+     "path": "agents/gemini-spark/skills/web-errand-research/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "youtube-research-brief",
+     "path": "agents/gemini-spark/skills/youtube-research-brief/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "browser-research-trail",
+     "path": "agents/genspark/skills/browser-research-trail/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "browser-research-trail-keeper",
+     "path": "agents/genspark/skills/browser-research-trail-keeper/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "deep-research-brief",
+     "path": "agents/genspark/skills/deep-research-brief/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "super-agent-research-report",
+     "path": "agents/genspark/skills/super-agent-research-report/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "report-writing-bot",
+     "path": "agents/grok-bot/skills/report-writing-bot/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "research-bot-evidence",
+     "path": "agents/grok-bot/skills/research-bot-evidence/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "sales-lead-research",
+     "path": "agents/grok-bot/skills/sales-lead-research/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "travel-research-bot",
+     "path": "agents/grok-bot/skills/travel-research-bot/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "research-brief-with-sources",
+     "path": "agents/hark-pro/skills/research-brief-with-sources/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "client-report-assembly",
+     "path": "agents/lindy/skills/client-report-assembly/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "grant-report-assembly",
+     "path": "agents/lindy/skills/grant-report-assembly/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "prospect-research-before-outreach",
+     "path": "agents/lindy/skills/prospect-research-before-outreach/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "report-structure-editing",
+     "path": "agents/manus/skills/report-structure-editing/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "research-brief-writing",
+     "path": "agents/manus/skills/research-brief-writing/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "small-business-ops",
+   "title": "Small business ops",
+   "skills": [
+    {
+     "agent": "boardy",
+     "skill": "customer-cap-budgeting",
+     "path": "agents/boardy/skills/customer-cap-budgeting/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "customer-meeting-prep",
+     "path": "agents/boardy/skills/customer-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "customer-success-leader-peer",
+     "path": "agents/boardy/skills/customer-success-leader-peer/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "first-customer-ask",
+     "path": "agents/boardy/skills/first-customer-ask/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "customer-interview-scheduling",
+     "path": "agents/caddy/skills/customer-interview-scheduling/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "freelance-invoice-chase",
+     "path": "agents/caddy/skills/freelance-invoice-chase/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "side-business-admin",
+     "path": "agents/gemini-spark/skills/side-business-admin/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "invoice-reconciliation",
+     "path": "agents/genspark/skills/invoice-reconciliation/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "invoice-reconciliation-analyst",
+     "path": "agents/genspark/skills/invoice-reconciliation-analyst/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "customer-support-drafting",
+     "path": "agents/grok-bot/skills/customer-support-drafting/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "customer-support-drafting-skill",
+     "path": "agents/grok-bot/skills/customer-support-drafting-skill/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "invoice-chasing-bot",
+     "path": "agents/grok-bot/skills/invoice-chasing-bot/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "customer-message-drafting",
+     "path": "agents/hark-pro/skills/customer-message-drafting/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "small-business-admin-panel",
+     "path": "agents/hark-pro/skills/small-business-admin-panel/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "invoice-payment-brief",
+     "path": "agents/instinct/skills/invoice-payment-brief/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "customer-success-checkins",
+     "path": "agents/lindy/skills/customer-success-checkins/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "invoice-chasing-cadence",
+     "path": "agents/lindy/skills/invoice-chasing-cadence/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "customer-feedback-fixes-draft-and-approve",
+     "path": "agents/openai-dots/skills/customer-feedback-fixes-draft-and-approve/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "customer-feedback-fixes-evidence-pack",
+     "path": "agents/openai-dots/skills/customer-feedback-fixes-evidence-pack/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "customer-feedback-fixes-handoff-and-escalation",
+     "path": "agents/openai-dots/skills/customer-feedback-fixes-handoff-and-escalation/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "customer-feedback-fixes-recurring-watch",
+     "path": "agents/openai-dots/skills/customer-feedback-fixes-recurring-watch/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "customer-feedback-fixes-scoping-brief",
+     "path": "agents/openai-dots/skills/customer-feedback-fixes-scoping-brief/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "invoice-follow-up-draft-and-approve",
+     "path": "agents/openai-dots/skills/invoice-follow-up-draft-and-approve/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "invoice-follow-up-evidence-pack",
+     "path": "agents/openai-dots/skills/invoice-follow-up-evidence-pack/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "invoice-follow-up-handoff-and-escalation",
+     "path": "agents/openai-dots/skills/invoice-follow-up-handoff-and-escalation/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "invoice-follow-up-recurring-watch",
+     "path": "agents/openai-dots/skills/invoice-follow-up-recurring-watch/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "invoice-follow-up-scoping-brief",
+     "path": "agents/openai-dots/skills/invoice-follow-up-scoping-brief/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "invoice-preparation-queue-skill",
+     "path": "agents/openai-dots/skills/invoice-preparation-queue-skill/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "customer-onboarding-checks",
+     "path": "agents/simular-sai/skills/customer-onboarding-checks/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "invoice-duplicate-detection",
+     "path": "agents/simular-sai/skills/invoice-duplicate-detection/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "invoice-intake-drafts",
+     "path": "agents/simular-sai/skills/invoice-intake-drafts/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "unpaid-invoice-chase-list",
+     "path": "agents/simular-sai/skills/unpaid-invoice-chase-list/SKILL.md"
+    },
+    {
+     "agent": "szn",
+     "skill": "business-hours-calling",
+     "path": "agents/szn/skills/business-hours-calling/SKILL.md"
+    },
+    {
+     "agent": "szn",
+     "skill": "verifying-business-identity",
+     "path": "agents/szn/skills/verifying-business-identity/SKILL.md"
+    },
+    {
+     "agent": "town",
+     "skill": "customer-escalation-brief",
+     "path": "agents/town/skills/customer-escalation-brief/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "student-success",
+   "title": "Student success",
+   "skills": [
+    {
+     "agent": "caddy",
+     "skill": "study-session-scheduling-around-classes",
+     "path": "agents/caddy/skills/study-session-scheduling-around-classes/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "exam-countdown",
+     "path": "agents/folk/skills/exam-countdown/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "study-companion",
+     "path": "agents/folk/skills/study-companion/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "study-lock-in",
+     "path": "agents/folk/skills/study-lock-in/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "study-guide-auto-update",
+     "path": "agents/gemini-spark/skills/study-guide-auto-update/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "study-notes-synthesis",
+     "path": "agents/genspark/skills/study-notes-synthesis/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "exam-week-household-plan",
+     "path": "agents/ohai/skills/exam-week-household-plan/SKILL.md"
+    },
+    {
+     "agent": "rabbit-os3",
+     "skill": "example-based-teaching",
+     "path": "agents/rabbit-os3/skills/example-based-teaching/SKILL.md"
+    },
+    {
+     "agent": "rabbit-os3",
+     "skill": "negative-example-teaching",
+     "path": "agents/rabbit-os3/skills/negative-example-teaching/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "group-study-sessions",
+     "path": "agents/tomo/skills/group-study-sessions/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "study-goal-sprints",
+     "path": "agents/tomo/skills/study-goal-sprints/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "family-manager",
+   "title": "Family manager",
+   "skills": [
+    {
+     "agent": "ask-proxy",
+     "skill": "family-documents-location-talk",
+     "path": "agents/ask-proxy/skills/family-documents-location-talk/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "family-photo-session-planning",
+     "path": "agents/ask-proxy/skills/family-photo-session-planning/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "family-thanksgiving-coordination",
+     "path": "agents/ask-proxy/skills/family-thanksgiving-coordination/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "home-repair-quote-thinking",
+     "path": "agents/ask-proxy/skills/home-repair-quote-thinking/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "homework-routine-reset",
+     "path": "agents/ask-proxy/skills/homework-routine-reset/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "meal-planning-from-constraints",
+     "path": "agents/ask-proxy/skills/meal-planning-from-constraints/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "new-job-first-month-home-load",
+     "path": "agents/ask-proxy/skills/new-job-first-month-home-load/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "stay-at-home-parent-decision-load",
+     "path": "agents/ask-proxy/skills/stay-at-home-parent-decision-load/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "travel-logistics-family",
+     "path": "agents/ask-proxy/skills/travel-logistics-family/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "weekend-ideas-near-home",
+     "path": "agents/ask-proxy/skills/weekend-ideas-near-home/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "home-insurance-excess-decision",
+     "path": "agents/boski/skills/home-insurance-excess-decision/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "meal-kit-pause-math",
+     "path": "agents/boski/skills/meal-kit-pause-math/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "family-logistics-coordination",
+     "path": "agents/caddy/skills/family-logistics-coordination/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "home-insurance-renewal-watch",
+     "path": "agents/caddy/skills/home-insurance-renewal-watch/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "home-maintenance-seasonal-reminders",
+     "path": "agents/caddy/skills/home-maintenance-seasonal-reminders/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "meal-plan-into-shopping-list",
+     "path": "agents/caddy/skills/meal-plan-into-shopping-list/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "home-maintenance-planning",
+     "path": "agents/doti/skills/home-maintenance-planning/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "meal-week-planning",
+     "path": "agents/doti/skills/meal-week-planning/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "homework-mention-tracking",
+     "path": "agents/fambot/skills/homework-mention-tracking/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "homework-mentions-triage-routine",
+     "path": "agents/fambot/skills/homework-mentions-triage-routine/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "calorie-meal-log",
+     "path": "agents/folk/skills/calorie-meal-log/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "home-maintenance",
+     "path": "agents/folk/skills/home-maintenance/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "therapy-homework",
+     "path": "agents/folk/skills/therapy-homework/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "family-calendar-coordination",
+     "path": "agents/gemini-spark/skills/family-calendar-coordination/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "family-shared-project",
+     "path": "agents/hark-pro/skills/family-shared-project/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "home-maintenance-schedule",
+     "path": "agents/hark-pro/skills/home-maintenance-schedule/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "home-office-setup",
+     "path": "agents/hark-pro/skills/home-office-setup/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "subscription-family-plan",
+     "path": "agents/hark-pro/skills/subscription-family-plan/SKILL.md"
+    },
+    {
+     "agent": "maverick",
+     "skill": "age-and-family-use",
+     "path": "agents/maverick/skills/age-and-family-use/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "family-meeting-facilitation",
+     "path": "agents/ohai/skills/family-meeting-facilitation/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "home-maintenance-reminders",
+     "path": "agents/ohai/skills/home-maintenance-reminders/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "homework-window-planning",
+     "path": "agents/ohai/skills/homework-window-planning/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "meal-plan-week-skill",
+     "path": "agents/ohai/skills/meal-plan-week-skill/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "sick-day-family-cover",
+     "path": "agents/ohai/skills/sick-day-family-cover/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "timezone-family-events",
+     "path": "agents/ohai/skills/timezone-family-events/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "travel-day-family-timeline",
+     "path": "agents/ohai/skills/travel-day-family-timeline/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "weeknight-meal-planning",
+     "path": "agents/ohai/skills/weeknight-meal-planning/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "family-adoption-planning",
+     "path": "agents/ollie/skills/family-adoption-planning/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "family-memory-schools-skill",
+     "path": "agents/ollie/skills/family-memory-schools-skill/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "family-workflow-inventory",
+     "path": "agents/ollie/skills/family-workflow-inventory/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "health-routine",
+   "title": "Health routine",
+   "skills": [
+    {
+     "agent": "ask-proxy",
+     "skill": "sleep-and-feeding-schedules",
+     "path": "agents/ask-proxy/skills/sleep-and-feeding-schedules/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "workout-plan-nudges-from-calendar-gaps",
+     "path": "agents/caddy/skills/workout-plan-nudges-from-calendar-gaps/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "sleep-wind-down",
+     "path": "agents/folk/skills/sleep-wind-down/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "workout-accountability",
+     "path": "agents/folk/skills/workout-accountability/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "health-check-interpretation",
+     "path": "agents/openclaw/skills/health-check-interpretation/SKILL.md"
+    },
+    {
+     "agent": "orbits",
+     "skill": "health-appointment-list-prep",
+     "path": "agents/orbits/skills/health-appointment-list-prep/SKILL.md"
+    },
+    {
+     "agent": "orbits",
+     "skill": "health-appointment-prep-skill",
+     "path": "agents/orbits/skills/health-appointment-prep-skill/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "apple-health-category-consent",
+     "path": "agents/rene/skills/apple-health-category-consent/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "health-data-sharing-minimisation",
+     "path": "agents/rene/skills/health-data-sharing-minimisation/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "sleep-aware-day-planning",
+     "path": "agents/rene/skills/sleep-aware-day-planning/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "sleep-window-negotiation",
+     "path": "agents/rene/skills/sleep-window-negotiation/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "workout-calendar-fitting",
+     "path": "agents/rene/skills/workout-calendar-fitting/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "account-health-check",
+     "path": "agents/simular-sai/skills/account-health-check/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "routine-health-audit",
+     "path": "agents/simular-sai/skills/routine-health-audit/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "apple-health-sleep-coaching",
+     "path": "agents/tomo/skills/apple-health-sleep-coaching/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "apple-health-steps-goal",
+     "path": "agents/tomo/skills/apple-health-steps-goal/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "apple-health-workout-review",
+     "path": "agents/tomo/skills/apple-health-workout-review/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "health-consent-conversation",
+     "path": "agents/tomo/skills/health-consent-conversation/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "workout-tracker-spec",
+     "path": "agents/tomo/skills/workout-tracker-spec/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "money-tracker",
+   "title": "Money tracker",
+   "skills": [
+    {
+     "agent": "boardy",
+     "skill": "customer-cap-budgeting",
+     "path": "agents/boardy/skills/customer-cap-budgeting/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "bill-savings-verification",
+     "path": "agents/boski/skills/bill-savings-verification/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "savings-ledger-keeping",
+     "path": "agents/boski/skills/savings-ledger-keeping/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "expense-report-month-end",
+     "path": "agents/caddy/skills/expense-report-month-end/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "gift-research-with-a-budget",
+     "path": "agents/caddy/skills/gift-research-with-a-budget/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "household-expenses-sheet-upkeep",
+     "path": "agents/caddy/skills/household-expenses-sheet-upkeep/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "receipt-screenshot-into-expense-log",
+     "path": "agents/caddy/skills/receipt-screenshot-into-expense-log/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "credit-budgeting",
+     "path": "agents/comma/skills/credit-budgeting/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "credit-budgeting",
+     "path": "agents/fyxer/skills/credit-budgeting/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "receipt-expense-report",
+     "path": "agents/gemini-spark/skills/receipt-expense-report/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "budget-forecast-sheet",
+     "path": "agents/genspark/skills/budget-forecast-sheet/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "budget-forecast-sheet-builder",
+     "path": "agents/genspark/skills/budget-forecast-sheet-builder/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "credit-budget-plan",
+     "path": "agents/genspark/skills/credit-budget-plan/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "usage-pool-budgeting",
+     "path": "agents/grok-bot/skills/usage-pool-budgeting/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "usage-budget-for-pro-tiers",
+     "path": "agents/hark-pro/skills/usage-budget-for-pro-tiers/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "dining-budget-guardrails",
+     "path": "agents/instinct/skills/dining-budget-guardrails/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "credit-budget-guardrails",
+     "path": "agents/lindy/skills/credit-budget-guardrails/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "credit-budget-planning",
+     "path": "agents/manus/skills/credit-budget-planning/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "proactive-action-budget",
+     "path": "agents/martin/skills/proactive-action-budget/SKILL.md"
+    },
+    {
+     "agent": "maverick",
+     "skill": "task-budget-management",
+     "path": "agents/maverick/skills/task-budget-management/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "gift-budget-planning",
+     "path": "agents/ohai/skills/gift-budget-planning/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "household-budget-weekly-review",
+     "path": "agents/ohai/skills/household-budget-weekly-review/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "shared-expense-logging",
+     "path": "agents/ohai/skills/shared-expense-logging/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "takeaway-night-budget",
+     "path": "agents/ohai/skills/takeaway-night-budget/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "expense-receipt-table-skill",
+     "path": "agents/openai-dots/skills/expense-receipt-table-skill/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "context-budget-management",
+     "path": "agents/openclaw/skills/context-budget-management/SKILL.md"
+    },
+    {
+     "agent": "poke",
+     "skill": "background-automation-budgeting",
+     "path": "agents/poke/skills/background-automation-budgeting/SKILL.md"
+    },
+    {
+     "agent": "rabbit-os3",
+     "skill": "credit-budgeting",
+     "path": "agents/rabbit-os3/skills/credit-budgeting/SKILL.md"
+    },
+    {
+     "agent": "rabbit-os3",
+     "skill": "phone-minute-budgeting",
+     "path": "agents/rabbit-os3/skills/phone-minute-budgeting/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "quiet-hours-notification-budget",
+     "path": "agents/rene/skills/quiet-hours-notification-budget/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "expense-receipt-filing",
+     "path": "agents/simular-sai/skills/expense-receipt-filing/SKILL.md"
+    },
+    {
+     "agent": "szn",
+     "skill": "unknown-pricing-budgeting",
+     "path": "agents/szn/skills/unknown-pricing-budgeting/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "budget-screenshot-review",
+     "path": "agents/tomo/skills/budget-screenshot-review/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "car-savings-tracker",
+     "path": "agents/tomo/skills/car-savings-tracker/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "savings-goal-milestones",
+     "path": "agents/tomo/skills/savings-goal-milestones/SKILL.md"
+    },
+    {
+     "agent": "town",
+     "skill": "credit-budgeting",
+     "path": "agents/town/skills/credit-budgeting/SKILL.md"
+    },
+    {
+     "agent": "town",
+     "skill": "expense-exception-flagging",
+     "path": "agents/town/skills/expense-exception-flagging/SKILL.md"
+    },
+    {
+     "agent": "town",
+     "skill": "expense-receipt-organisation",
+     "path": "agents/town/skills/expense-receipt-organisation/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "content-studio",
+   "title": "Content studio",
+   "skills": [
+    {
+     "agent": "gemini-spark",
+     "skill": "content-calendar-planner",
+     "path": "agents/gemini-spark/skills/content-calendar-planner/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "content-calendar-planning",
+     "path": "agents/gemini-spark/skills/content-calendar-planning/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "seo-content-brief",
+     "path": "agents/genspark/skills/seo-content-brief/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "site-content-audit",
+     "path": "agents/genspark/skills/site-content-audit/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "social-content-pack",
+     "path": "agents/genspark/skills/social-content-pack/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "video-storyboard",
+     "path": "agents/genspark/skills/video-storyboard/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "social-post-drafting",
+     "path": "agents/grok-bot/skills/social-post-drafting/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "content-calendar-assistant",
+     "path": "agents/hark-pro/skills/content-calendar-assistant/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "social-listening-brief",
+     "path": "agents/lindy/skills/social-listening-brief/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "social-post-drafting-queue",
+     "path": "agents/lindy/skills/social-post-drafting-queue/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "seo-content-audit",
+     "path": "agents/manus/skills/seo-content-audit/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "video-edit-briefing",
+     "path": "agents/manus/skills/video-edit-briefing/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "website-content-build",
+     "path": "agents/manus/skills/website-content-build/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "content-production-draft-and-approve",
+     "path": "agents/openai-dots/skills/content-production-draft-and-approve/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "content-production-evidence-pack",
+     "path": "agents/openai-dots/skills/content-production-evidence-pack/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "content-production-handoff-and-escalation",
+     "path": "agents/openai-dots/skills/content-production-handoff-and-escalation/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "content-production-recurring-watch",
+     "path": "agents/openai-dots/skills/content-production-recurring-watch/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "content-production-scoping-brief",
+     "path": "agents/openai-dots/skills/content-production-scoping-brief/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "untrusted-content-quarantine",
+     "path": "agents/openclaw/skills/untrusted-content-quarantine/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "untrusted-content-quarantine-skill",
+     "path": "agents/openclaw/skills/untrusted-content-quarantine-skill/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "social-plan-follow-through",
+     "path": "agents/rene/skills/social-plan-follow-through/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "social-content-queue",
+     "path": "agents/simular-sai/skills/social-content-queue/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "social-listening-digest",
+     "path": "agents/simular-sai/skills/social-listening-digest/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "video-summary-verification",
+     "path": "agents/tomo/skills/video-summary-verification/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "video-watch-summary",
+     "path": "agents/tomo/skills/video-watch-summary/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "travel-desk",
+   "title": "Travel desk",
+   "skills": [
+    {
+     "agent": "ask-proxy",
+     "skill": "travel-logistics-family",
+     "path": "agents/ask-proxy/skills/travel-logistics-family/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "trip-packing-two-days-out",
+     "path": "agents/ask-proxy/skills/trip-packing-two-days-out/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "check-in-and-travel-day-nudges",
+     "path": "agents/caddy/skills/check-in-and-travel-day-nudges/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "travel-itinerary-from-scattered-emails",
+     "path": "agents/caddy/skills/travel-itinerary-from-scattered-emails/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "travel-itinerary-management",
+     "path": "agents/doti/skills/travel-itinerary-management/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "trip-planning-documentation-routine",
+     "path": "agents/doti/skills/trip-planning-documentation-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "trip-planning-research",
+     "path": "agents/doti/skills/trip-planning-research/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "field-trip-preparation",
+     "path": "agents/fambot/skills/field-trip-preparation/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "field-trips-maintenance-routine",
+     "path": "agents/fambot/skills/field-trips-maintenance-routine/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "flight-price-tracking-onboarding-routine",
+     "path": "agents/folk/skills/flight-price-tracking-onboarding-routine/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "flight-watch",
+     "path": "agents/folk/skills/flight-watch/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "travel-itinerary",
+     "path": "agents/folk/skills/travel-itinerary/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "chrome-flight-booking-handoff",
+     "path": "agents/gemini-spark/skills/chrome-flight-booking-handoff/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "flight-hotel-price-watch",
+     "path": "agents/gemini-spark/skills/flight-hotel-price-watch/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "travel-document-checklist",
+     "path": "agents/gemini-spark/skills/travel-document-checklist/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "trip-inbox-master-plan",
+     "path": "agents/gemini-spark/skills/trip-inbox-master-plan/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "travel-itinerary-document",
+     "path": "agents/genspark/skills/travel-itinerary-document/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "travel-research-bot",
+     "path": "agents/grok-bot/skills/travel-research-bot/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "flight-booking-evidence-pack",
+     "path": "agents/hark-pro/skills/flight-booking-evidence-pack/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "project-brief-for-travel",
+     "path": "agents/hark-pro/skills/project-brief-for-travel/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "school-trip-admin",
+     "path": "agents/hark-pro/skills/school-trip-admin/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "travel-disruption-response",
+     "path": "agents/hark-pro/skills/travel-disruption-response/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "travel-insurance-claim",
+     "path": "agents/hark-pro/skills/travel-insurance-claim/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "flight-delay-rebooking",
+     "path": "agents/instinct/skills/flight-delay-rebooking/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "flight-search-brief",
+     "path": "agents/instinct/skills/flight-search-brief/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "return-trip-reschedule",
+     "path": "agents/instinct/skills/return-trip-reschedule/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "travel-disruption-communications",
+     "path": "agents/instinct/skills/travel-disruption-communications/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "travel-document-readiness",
+     "path": "agents/instinct/skills/travel-document-readiness/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "trip-planning-brief",
+     "path": "agents/instinct/skills/trip-planning-brief/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "travel-booking-team",
+     "path": "agents/lindy/skills/travel-booking-team/SKILL.md"
+    },
+    {
+     "agent": "maverick",
+     "skill": "stripe-payment-checks",
+     "path": "agents/maverick/skills/stripe-payment-checks/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "packing-list-trip-skill",
+     "path": "agents/ohai/skills/packing-list-trip-skill/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "travel-day-family-timeline",
+     "path": "agents/ohai/skills/travel-day-family-timeline/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "trip-checklist-build-skill",
+     "path": "agents/ohai/skills/trip-checklist-build-skill/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "travel-mode-operator-skill",
+     "path": "agents/openclaw/skills/travel-mode-operator-skill/SKILL.md"
+    },
+    {
+     "agent": "orbits",
+     "skill": "travel-packing-list",
+     "path": "agents/orbits/skills/travel-packing-list/SKILL.md"
+    },
+    {
+     "agent": "orbits",
+     "skill": "travel-packing-list-skill",
+     "path": "agents/orbits/skills/travel-packing-list-skill/SKILL.md"
+    },
+    {
+     "agent": "pally",
+     "skill": "travel-booking-research",
+     "path": "agents/pally/skills/travel-booking-research/SKILL.md"
+    },
+    {
+     "agent": "poke",
+     "skill": "travel-day-reminders",
+     "path": "agents/poke/skills/travel-day-reminders/SKILL.md"
+    },
+    {
+     "agent": "poke",
+     "skill": "travel-document-readiness",
+     "path": "agents/poke/skills/travel-document-readiness/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "automation-builder",
+   "title": "Automation builder",
+   "skills": [
+    {
+     "agent": "ask-proxy",
+     "skill": "homework-routine-reset",
+     "path": "agents/ask-proxy/skills/homework-routine-reset/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "pet-care-routine-coordination",
+     "path": "agents/caddy/skills/pet-care-routine-coordination/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "agpl-obligations-handoff-routine",
+     "path": "agents/comma/skills/agpl-obligations-handoff-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "calendar-integration-documentation-routine",
+     "path": "agents/comma/skills/calendar-integration-documentation-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "claude-code-worker-deep-dive-routine",
+     "path": "agents/comma/skills/claude-code-worker-deep-dive-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "credits-audit-routine",
+     "path": "agents/comma/skills/credits-audit-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "docker-self-host-quality-gate-routine",
+     "path": "agents/comma/skills/docker-self-host-quality-gate-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "free-tier-review-routine",
+     "path": "agents/comma/skills/free-tier-review-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "github-integration-optimisation-routine",
+     "path": "agents/comma/skills/github-integration-optimisation-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "gmail-integration-escalation-routine",
+     "path": "agents/comma/skills/gmail-integration-escalation-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "imessage-channel-archiving-routine",
+     "path": "agents/comma/skills/imessage-channel-archiving-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "linear-integration-onboarding-routine",
+     "path": "agents/comma/skills/linear-integration-onboarding-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "meeting-to-board-reporting-routine",
+     "path": "agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "notion-integration-maintenance-routine",
+     "path": "agents/comma/skills/notion-integration-maintenance-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "parallel-queue-exit-routine",
+     "path": "agents/comma/skills/parallel-queue-exit-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "personal-plan-planning-routine",
+     "path": "agents/comma/skills/personal-plan-planning-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "provider-registration-safeguard-routine",
+     "path": "agents/comma/skills/provider-registration-safeguard-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "signal-telegram-coordination-routine",
+     "path": "agents/comma/skills/signal-telegram-coordination-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "slack-channel-verification-routine",
+     "path": "agents/comma/skills/slack-channel-verification-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "team-workspace-recovery-routine",
+     "path": "agents/comma/skills/team-workspace-recovery-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "watch-mobile-triage-routine",
+     "path": "agents/comma/skills/watch-mobile-triage-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "workspace-separation-continuity-routine",
+     "path": "agents/comma/skills/workspace-separation-continuity-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "appointment-watch-review-routine",
+     "path": "agents/doti/skills/appointment-watch-review-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "bookings-purchases-optimisation-routine",
+     "path": "agents/doti/skills/bookings-purchases-optimisation-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "disconnect-delete-exit-routine",
+     "path": "agents/doti/skills/disconnect-delete-exit-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "duplicate-retry-archiving-routine",
+     "path": "agents/doti/skills/duplicate-retry-archiving-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "fax-documents-onboarding-routine",
+     "path": "agents/doti/skills/fax-documents-onboarding-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "github-linear-quality-gate-routine",
+     "path": "agents/doti/skills/github-linear-quality-gate-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "granola-notes-handoff-routine",
+     "path": "agents/doti/skills/granola-notes-handoff-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "household-sharing-safeguard-routine",
+     "path": "agents/doti/skills/household-sharing-safeguard-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "ios-app-planning-routine",
+     "path": "agents/doti/skills/ios-app-planning-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "irreversible-actions-triage-routine",
+     "path": "agents/doti/skills/irreversible-actions-triage-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "line-channel-recovery-routine",
+     "path": "agents/doti/skills/line-channel-recovery-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "microsoft-yahoo-mail-audit-routine",
+     "path": "agents/doti/skills/microsoft-yahoo-mail-audit-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "news-briefing-routine",
+     "path": "agents/doti/skills/news-briefing-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "phone-number-reporting-routine",
+     "path": "agents/doti/skills/phone-number-reporting-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "pricing-value-verification-routine",
+     "path": "agents/doti/skills/pricing-value-verification-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "product-research-escalation-routine",
+     "path": "agents/doti/skills/product-research-escalation-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "routine-design",
+     "path": "agents/doti/skills/routine-design/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "slack-catchup-deep-dive-routine",
+     "path": "agents/doti/skills/slack-catchup-deep-dive-routine/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "document-office",
+   "title": "Document office",
+   "skills": [
+    {
+     "agent": "ask-proxy",
+     "skill": "family-documents-location-talk",
+     "path": "agents/ask-proxy/skills/family-documents-location-talk/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "car-service-and-document-expiry-watch",
+     "path": "agents/caddy/skills/car-service-and-document-expiry-watch/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "document-finding-across-drive-and-notion",
+     "path": "agents/caddy/skills/document-finding-across-drive-and-notion/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "tax-document-gathering-reminders",
+     "path": "agents/caddy/skills/tax-document-gathering-reminders/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "calendar-integration-documentation-routine",
+     "path": "agents/comma/skills/calendar-integration-documentation-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "fax-and-document-sending",
+     "path": "agents/doti/skills/fax-and-document-sending/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "fax-documents-onboarding-routine",
+     "path": "agents/doti/skills/fax-documents-onboarding-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "trip-planning-documentation-routine",
+     "path": "agents/doti/skills/trip-planning-documentation-routine/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "oauth-scopes-documentation-routine",
+     "path": "agents/fambot/skills/oauth-scopes-documentation-routine/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "character-sharing-documentation-routine",
+     "path": "agents/folk/skills/character-sharing-documentation-routine/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "tax-document-collector",
+     "path": "agents/folk/skills/tax-document-collector/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "document-analysis-asks",
+     "path": "agents/fyxer/skills/document-analysis-asks/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "document-question-discipline",
+     "path": "agents/fyxer/skills/document-question-discipline/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "canvas-document-editor",
+     "path": "agents/gemini-spark/skills/canvas-document-editor/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "spreadsheet-cleanup-formulas",
+     "path": "agents/gemini-spark/skills/spreadsheet-cleanup-formulas/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "status-document-refresh",
+     "path": "agents/gemini-spark/skills/status-document-refresh/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "travel-document-checklist",
+     "path": "agents/gemini-spark/skills/travel-document-checklist/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "document-draft-from-notes",
+     "path": "agents/genspark/skills/document-draft-from-notes/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "document-redline-summariser",
+     "path": "agents/genspark/skills/document-redline-summariser/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "document-redline-summary",
+     "path": "agents/genspark/skills/document-redline-summary/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "spreadsheet-cleaning",
+     "path": "agents/genspark/skills/spreadsheet-cleaning/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "spreadsheet-formula-audit",
+     "path": "agents/genspark/skills/spreadsheet-formula-audit/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "travel-itinerary-document",
+     "path": "agents/genspark/skills/travel-itinerary-document/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "document-summarisation",
+     "path": "agents/grok-bot/skills/document-summarisation/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "document-summarisation-skill",
+     "path": "agents/grok-bot/skills/document-summarisation-skill/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "spreadsheet-cleanup-bot",
+     "path": "agents/grok-bot/skills/spreadsheet-cleanup-bot/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "tax-document-gathering",
+     "path": "agents/hark-pro/skills/tax-document-gathering/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "will-and-documents-admin",
+     "path": "agents/hark-pro/skills/will-and-documents-admin/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "document-retrieval-brief",
+     "path": "agents/instinct/skills/document-retrieval-brief/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "travel-document-readiness",
+     "path": "agents/instinct/skills/travel-document-readiness/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "document-summary-to-action",
+     "path": "agents/lindy/skills/document-summary-to-action/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "spreadsheet-update-from-email",
+     "path": "agents/lindy/skills/spreadsheet-update-from-email/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "document-conversion-review",
+     "path": "agents/manus/skills/document-conversion-review/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "pdf-extraction-checking",
+     "path": "agents/manus/skills/pdf-extraction-checking/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "policy-document-draft",
+     "path": "agents/manus/skills/policy-document-draft/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "spreadsheet-analysis-review",
+     "path": "agents/manus/skills/spreadsheet-analysis-review/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "document-parsing-intake",
+     "path": "agents/martin/skills/document-parsing-intake/SKILL.md"
+    },
+    {
+     "agent": "martin",
+     "skill": "pdf-brief-parse-skill",
+     "path": "agents/martin/skills/pdf-brief-parse-skill/SKILL.md"
+    },
+    {
+     "agent": "maverick",
+     "skill": "drive-document-summary",
+     "path": "agents/maverick/skills/drive-document-summary/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "document-expiry-tracking",
+     "path": "agents/ohai/skills/document-expiry-tracking/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "privacy-first",
+   "title": "Privacy first",
+   "skills": [
+    {
+     "agent": "ask-proxy",
+     "skill": "privacy-claims-reading",
+     "path": "agents/ask-proxy/skills/privacy-claims-reading/SKILL.md"
+    },
+    {
+     "agent": "ask-proxy",
+     "skill": "work-version-privacy-questions",
+     "path": "agents/ask-proxy/skills/work-version-privacy-questions/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "child-data-privacy-escalation-routine",
+     "path": "agents/fambot/skills/child-data-privacy-escalation-routine/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "exit-and-export-planning",
+     "path": "agents/fambot/skills/exit-and-export-planning/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "privacy-review-child-data",
+     "path": "agents/fambot/skills/privacy-review-child-data/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "deliverable-export-handover",
+     "path": "agents/genspark/skills/deliverable-export-handover/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "backup-and-export",
+     "path": "agents/grok-bot/skills/backup-and-export/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "backup-and-export-skill",
+     "path": "agents/grok-bot/skills/backup-and-export-skill/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "exit-and-export-drill",
+     "path": "agents/hark-pro/skills/exit-and-export-drill/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "exit-and-export",
+     "path": "agents/instinct/skills/exit-and-export/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "exit-and-export-drill",
+     "path": "agents/lindy/skills/exit-and-export-drill/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "export-and-exit-planning",
+     "path": "agents/manus/skills/export-and-exit-planning/SKILL.md"
+    },
+    {
+     "agent": "maverick",
+     "skill": "privacy-settings-review",
+     "path": "agents/maverick/skills/privacy-settings-review/SKILL.md"
+    },
+    {
+     "agent": "ohai",
+     "skill": "privacy-boundaries-in-circle",
+     "path": "agents/ohai/skills/privacy-boundaries-in-circle/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "data-export-request",
+     "path": "agents/ollie/skills/data-export-request/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "export-completeness-audit",
+     "path": "agents/ollie/skills/export-completeness-audit/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "export-file-organization",
+     "path": "agents/ollie/skills/export-file-organization/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "export-redaction",
+     "path": "agents/ollie/skills/export-redaction/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "privacy-policy-review",
+     "path": "agents/ollie/skills/privacy-policy-review/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "text-export-capture-skill",
+     "path": "agents/ollie/skills/text-export-capture-skill/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "export-and-exit-plan",
+     "path": "agents/openclaw/skills/export-and-exit-plan/SKILL.md"
+    },
+    {
+     "agent": "orbits",
+     "skill": "account-deletion-and-export-readiness",
+     "path": "agents/orbits/skills/account-deletion-and-export-readiness/SKILL.md"
+    },
+    {
+     "agent": "pally",
+     "skill": "exit-and-export",
+     "path": "agents/pally/skills/exit-and-export/SKILL.md"
+    },
+    {
+     "agent": "pally",
+     "skill": "privacy-opt-out-check",
+     "path": "agents/pally/skills/privacy-opt-out-check/SKILL.md"
+    },
+    {
+     "agent": "pally",
+     "skill": "privacy-opt-out-skill",
+     "path": "agents/pally/skills/privacy-opt-out-skill/SKILL.md"
+    },
+    {
+     "agent": "poke",
+     "skill": "memory-export-habit",
+     "path": "agents/poke/skills/memory-export-habit/SKILL.md"
+    },
+    {
+     "agent": "poke",
+     "skill": "privacy-boundary-setting",
+     "path": "agents/poke/skills/privacy-boundary-setting/SKILL.md"
+    },
+    {
+     "agent": "rabbit-os3",
+     "skill": "exit-and-export-drill",
+     "path": "agents/rabbit-os3/skills/exit-and-export-drill/SKILL.md"
+    },
+    {
+     "agent": "rabbit-os3",
+     "skill": "privacy-data-map",
+     "path": "agents/rabbit-os3/skills/privacy-data-map/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "exit-export-drill",
+     "path": "agents/rene/skills/exit-export-drill/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "privacy-redaction-before-sharing",
+     "path": "agents/rene/skills/privacy-redaction-before-sharing/SKILL.md"
+    },
+    {
+     "agent": "szn",
+     "skill": "task-history-export-drill",
+     "path": "agents/szn/skills/task-history-export-drill/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "exit-export-before-cancel",
+     "path": "agents/tomo/skills/exit-export-before-cancel/SKILL.md"
+    },
+    {
+     "agent": "town",
+     "skill": "exit-and-export",
+     "path": "agents/town/skills/exit-and-export/SKILL.md"
+    },
+    {
+     "agent": "town",
+     "skill": "exit-export-before-renewal-town",
+     "path": "agents/town/skills/exit-export-before-renewal-town/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "team-coordinator",
+   "title": "Team coordinator",
+   "skills": [
+    {
+     "agent": "ask-proxy",
+     "skill": "small-team-under-49-costing",
+     "path": "agents/ask-proxy/skills/small-team-under-49-costing/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "candidate-meeting-prep",
+     "path": "agents/boardy/skills/candidate-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "cofounder-meeting-prep",
+     "path": "agents/boardy/skills/cofounder-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "customer-meeting-prep",
+     "path": "agents/boardy/skills/customer-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "investor-meeting-prep",
+     "path": "agents/boardy/skills/investor-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "boardy",
+     "skill": "meeting-ai-disclosure",
+     "path": "agents/boardy/skills/meeting-ai-disclosure/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "book-club-meeting-coordination",
+     "path": "agents/caddy/skills/book-club-meeting-coordination/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "calendar-squeeze-for-a-short-meeting",
+     "path": "agents/caddy/skills/calendar-squeeze-for-a-short-meeting/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "client-meeting-prep-brief",
+     "path": "agents/caddy/skills/client-meeting-prep-brief/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "meeting-notes-into-owned-actions",
+     "path": "agents/caddy/skills/meeting-notes-into-owned-actions/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "meeting-scheduling-with-approval-gate",
+     "path": "agents/caddy/skills/meeting-scheduling-with-approval-gate/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "sports-team-fixture-coordination",
+     "path": "agents/caddy/skills/sports-team-fixture-coordination/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "meeting-recording-to-actions",
+     "path": "agents/comma/skills/meeting-recording-to-actions/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "meeting-to-board-reporting-routine",
+     "path": "agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "team-pool-governance",
+     "path": "agents/comma/skills/team-pool-governance/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "team-workspace-recovery-routine",
+     "path": "agents/comma/skills/team-workspace-recovery-routine/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "granola-meeting-notes",
+     "path": "agents/doti/skills/granola-meeting-notes/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "meeting-prep-brief",
+     "path": "agents/doti/skills/meeting-prep-brief/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "project-continuity",
+     "path": "agents/doti/skills/project-continuity/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "parent-teacher-meeting-prep",
+     "path": "agents/fambot/skills/parent-teacher-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "meeting-prep",
+     "path": "agents/folk/skills/meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "meeting-consent-negotiation",
+     "path": "agents/fyxer/skills/meeting-consent-negotiation/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "meeting-join-scope",
+     "path": "agents/fyxer/skills/meeting-join-scope/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "meeting-summary-audit",
+     "path": "agents/fyxer/skills/meeting-summary-audit/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "offboarding-teammate",
+     "path": "agents/fyxer/skills/offboarding-teammate/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "onboarding-new-teammate",
+     "path": "agents/fyxer/skills/onboarding-new-teammate/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "post-meeting-follow-up",
+     "path": "agents/fyxer/skills/post-meeting-follow-up/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "pre-meeting-prep",
+     "path": "agents/fyxer/skills/pre-meeting-prep/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "team-reporting-interpretation",
+     "path": "agents/fyxer/skills/team-reporting-interpretation/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "team-reporting-review",
+     "path": "agents/fyxer/skills/team-reporting-review/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "team-scheduling",
+     "path": "agents/fyxer/skills/team-scheduling/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "teams-ask-fyxer",
+     "path": "agents/fyxer/skills/teams-ask-fyxer/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "meeting-prep-brief",
+     "path": "agents/gemini-spark/skills/meeting-prep-brief/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "genteam-collaboration-plan",
+     "path": "agents/genspark/skills/genteam-collaboration-plan/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "meeting-summary-actions",
+     "path": "agents/genspark/skills/meeting-summary-actions/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "meeting-prep-routine",
+     "path": "agents/grok-bot/skills/meeting-prep-routine/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "personal-vs-team-separation",
+     "path": "agents/grok-bot/skills/personal-vs-team-separation/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "slack-team-bot-etiquette",
+     "path": "agents/grok-bot/skills/slack-team-bot-etiquette/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "team-bot-governance",
+     "path": "agents/grok-bot/skills/team-bot-governance/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "teams-meeting-bot",
+     "path": "agents/grok-bot/skills/teams-meeting-bot/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "shopping-scout",
+   "title": "Shopping scout",
+   "skills": [
+    {
+     "agent": "boski",
+     "skill": "baseline-price-recording",
+     "path": "agents/boski/skills/baseline-price-recording/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "delivered-price-comparison",
+     "path": "agents/boski/skills/delivered-price-comparison/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "open-box-deal-inspection",
+     "path": "agents/boski/skills/open-box-deal-inspection/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "price-adjustment-after-purchase",
+     "path": "agents/boski/skills/price-adjustment-after-purchase/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "price-history-judgement",
+     "path": "agents/boski/skills/price-history-judgement/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "price-match-claim",
+     "path": "agents/boski/skills/price-match-claim/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "renewal-price-jump-watch",
+     "path": "agents/boski/skills/renewal-price-jump-watch/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "unit-price-discipline",
+     "path": "agents/boski/skills/unit-price-discipline/SKILL.md"
+    },
+    {
+     "agent": "boski",
+     "skill": "wishlist-price-alerts",
+     "path": "agents/boski/skills/wishlist-price-alerts/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "meal-plan-into-shopping-list",
+     "path": "agents/caddy/skills/meal-plan-into-shopping-list/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "price-drop-watch-on-a-named-item",
+     "path": "agents/caddy/skills/price-drop-watch-on-a-named-item/SKILL.md"
+    },
+    {
+     "agent": "caddy",
+     "skill": "shopping-cart-from-a-dinner-plan",
+     "path": "agents/caddy/skills/shopping-cart-from-a-dinner-plan/SKILL.md"
+    },
+    {
+     "agent": "doti",
+     "skill": "price-watch-texting",
+     "path": "agents/doti/skills/price-watch-texting/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "deal-radar",
+     "path": "agents/folk/skills/deal-radar/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "flight-price-tracking-onboarding-routine",
+     "path": "agents/folk/skills/flight-price-tracking-onboarding-routine/SKILL.md"
+    },
+    {
+     "agent": "folk",
+     "skill": "price-restock-watch",
+     "path": "agents/folk/skills/price-restock-watch/SKILL.md"
+    },
+    {
+     "agent": "fyxer",
+     "skill": "real-estate-deal-digest",
+     "path": "agents/fyxer/skills/real-estate-deal-digest/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "flight-hotel-price-watch",
+     "path": "agents/gemini-spark/skills/flight-hotel-price-watch/SKILL.md"
+    },
+    {
+     "agent": "gemini-spark",
+     "skill": "price-drop-shopping-watch",
+     "path": "agents/gemini-spark/skills/price-drop-shopping-watch/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "price-watch-routine",
+     "path": "agents/grok-bot/skills/price-watch-routine/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "shopping-comparison-bot",
+     "path": "agents/grok-bot/skills/shopping-comparison-bot/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "parallel-browser-price-sweep",
+     "path": "agents/hark-pro/skills/parallel-browser-price-sweep/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "price-drop-watch",
+     "path": "agents/hark-pro/skills/price-drop-watch/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "price-comparison-request",
+     "path": "agents/instinct/skills/price-comparison-request/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "shopping-order-approval",
+     "path": "agents/instinct/skills/shopping-order-approval/SKILL.md"
+    },
+    {
+     "agent": "maverick",
+     "skill": "pipedrive-deal-review",
+     "path": "agents/maverick/skills/pipedrive-deal-review/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "price-match-watching-draft-and-approve",
+     "path": "agents/openai-dots/skills/price-match-watching-draft-and-approve/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "price-match-watching-evidence-pack",
+     "path": "agents/openai-dots/skills/price-match-watching-evidence-pack/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "price-match-watching-handoff-and-escalation",
+     "path": "agents/openai-dots/skills/price-match-watching-handoff-and-escalation/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "price-match-watching-recurring-watch",
+     "path": "agents/openai-dots/skills/price-match-watching-recurring-watch/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "price-match-watching-scoping-brief",
+     "path": "agents/openai-dots/skills/price-match-watching-scoping-brief/SKILL.md"
+    },
+    {
+     "agent": "openai-dots",
+     "skill": "price-match-window-skill",
+     "path": "agents/openai-dots/skills/price-match-window-skill/SKILL.md"
+    },
+    {
+     "agent": "pally",
+     "skill": "direct-vs-agent-price",
+     "path": "agents/pally/skills/direct-vs-agent-price/SKILL.md"
+    },
+    {
+     "agent": "pally",
+     "skill": "price-comparison",
+     "path": "agents/pally/skills/price-comparison/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "price-book-update-verification",
+     "path": "agents/simular-sai/skills/price-book-update-verification/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "price-monitoring",
+     "path": "agents/simular-sai/skills/price-monitoring/SKILL.md"
+    },
+    {
+     "agent": "szn",
+     "skill": "price-comparison-evidence",
+     "path": "agents/szn/skills/price-comparison-evidence/SKILL.md"
+    }
+   ]
+  },
+  {
+   "slug": "migration-kit",
+   "title": "Migration kit",
+   "skills": [
+    {
+     "agent": "ask-proxy",
+     "skill": "childcare-backup-sick-day-plan",
+     "path": "agents/ask-proxy/skills/childcare-backup-sick-day-plan/SKILL.md"
+    },
+    {
+     "agent": "comma",
+     "skill": "selfhost-backup-exit",
+     "path": "agents/comma/skills/selfhost-backup-exit/SKILL.md"
+    },
+    {
+     "agent": "fambot",
+     "skill": "exit-and-export-planning",
+     "path": "agents/fambot/skills/exit-and-export-planning/SKILL.md"
+    },
+    {
+     "agent": "genspark",
+     "skill": "deliverable-export-handover",
+     "path": "agents/genspark/skills/deliverable-export-handover/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "backup-and-export",
+     "path": "agents/grok-bot/skills/backup-and-export/SKILL.md"
+    },
+    {
+     "agent": "grok-bot",
+     "skill": "backup-and-export-skill",
+     "path": "agents/grok-bot/skills/backup-and-export-skill/SKILL.md"
+    },
+    {
+     "agent": "hark-pro",
+     "skill": "exit-and-export-drill",
+     "path": "agents/hark-pro/skills/exit-and-export-drill/SKILL.md"
+    },
+    {
+     "agent": "instinct",
+     "skill": "exit-and-export",
+     "path": "agents/instinct/skills/exit-and-export/SKILL.md"
+    },
+    {
+     "agent": "lindy",
+     "skill": "exit-and-export-drill",
+     "path": "agents/lindy/skills/exit-and-export-drill/SKILL.md"
+    },
+    {
+     "agent": "manus",
+     "skill": "export-and-exit-planning",
+     "path": "agents/manus/skills/export-and-exit-planning/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "data-export-request",
+     "path": "agents/ollie/skills/data-export-request/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "export-completeness-audit",
+     "path": "agents/ollie/skills/export-completeness-audit/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "export-file-organization",
+     "path": "agents/ollie/skills/export-file-organization/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "export-redaction",
+     "path": "agents/ollie/skills/export-redaction/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "grocery-list-migration",
+     "path": "agents/ollie/skills/grocery-list-migration/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "migration-communication",
+     "path": "agents/ollie/skills/migration-communication/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "post-migration-review",
+     "path": "agents/ollie/skills/post-migration-review/SKILL.md"
+    },
+    {
+     "agent": "ollie",
+     "skill": "text-export-capture-skill",
+     "path": "agents/ollie/skills/text-export-capture-skill/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "backup-manifest-design",
+     "path": "agents/openclaw/skills/backup-manifest-design/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "backup-scope-definition",
+     "path": "agents/openclaw/skills/backup-scope-definition/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "export-and-exit-plan",
+     "path": "agents/openclaw/skills/export-and-exit-plan/SKILL.md"
+    },
+    {
+     "agent": "openclaw",
+     "skill": "host-replacement-migration-skill",
+     "path": "agents/openclaw/skills/host-replacement-migration-skill/SKILL.md"
+    },
+    {
+     "agent": "orbits",
+     "skill": "account-deletion-and-export-readiness",
+     "path": "agents/orbits/skills/account-deletion-and-export-readiness/SKILL.md"
+    },
+    {
+     "agent": "orbits",
+     "skill": "ollie-context-migration",
+     "path": "agents/orbits/skills/ollie-context-migration/SKILL.md"
+    },
+    {
+     "agent": "pally",
+     "skill": "exit-and-export",
+     "path": "agents/pally/skills/exit-and-export/SKILL.md"
+    },
+    {
+     "agent": "poke",
+     "skill": "memory-export-habit",
+     "path": "agents/poke/skills/memory-export-habit/SKILL.md"
+    },
+    {
+     "agent": "rabbit-os3",
+     "skill": "exit-and-export-drill",
+     "path": "agents/rabbit-os3/skills/exit-and-export-drill/SKILL.md"
+    },
+    {
+     "agent": "rene",
+     "skill": "exit-export-drill",
+     "path": "agents/rene/skills/exit-export-drill/SKILL.md"
+    },
+    {
+     "agent": "simular-sai",
+     "skill": "backup-verification-report",
+     "path": "agents/simular-sai/skills/backup-verification-report/SKILL.md"
+    },
+    {
+     "agent": "szn",
+     "skill": "task-history-export-drill",
+     "path": "agents/szn/skills/task-history-export-drill/SKILL.md"
+    },
+    {
+     "agent": "tomo",
+     "skill": "exit-export-before-cancel",
+     "path": "agents/tomo/skills/exit-export-before-cancel/SKILL.md"
+    },
+    {
+     "agent": "town",
+     "skill": "exit-and-export",
+     "path": "agents/town/skills/exit-and-export/SKILL.md"
+    },
+    {
+     "agent": "town",
+     "skill": "exit-export-before-renewal-town",
+     "path": "agents/town/skills/exit-export-before-renewal-town/SKILL.md"
+    }
+   ]
+  }
+ ]
+}

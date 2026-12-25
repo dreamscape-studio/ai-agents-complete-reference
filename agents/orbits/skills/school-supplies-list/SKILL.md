@@ -1,3 +1,8 @@
+---
+name: school-supplies-list
+description: "School Supplies List skill."
+---
+
 # School Supplies List — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

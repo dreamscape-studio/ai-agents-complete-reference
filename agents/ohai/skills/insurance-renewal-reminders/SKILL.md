@@ -1,3 +1,8 @@
+---
+name: insurance-renewal-reminders
+description: "Insurance Renewal Reminders skill."
+---
+
 # Insurance renewal reminders
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

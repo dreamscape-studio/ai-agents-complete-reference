@@ -1,3 +1,8 @@
+---
+name: batch-cooking-weekend
+description: "Batch Cooking Weekend skill."
+---
+
 # Batch cooking weekend
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

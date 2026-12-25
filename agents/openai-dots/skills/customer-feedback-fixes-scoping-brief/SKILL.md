@@ -1,3 +1,8 @@
+---
+name: customer-feedback-fixes-scoping-brief
+description: "Customer Feedback Fixes Scoping Brief skill."
+---
+
 # Customer feedback fixes — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

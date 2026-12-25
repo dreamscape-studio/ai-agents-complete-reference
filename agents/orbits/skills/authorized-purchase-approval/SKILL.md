@@ -1,3 +1,8 @@
+---
+name: authorized-purchase-approval
+description: "Authorized Purchase Approval skill."
+---
+
 # Authorized Purchase Approval — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

@@ -1,3 +1,8 @@
+---
+name: shared-doc-comment-triage
+description: "Shared Doc Comment Triage skill."
+---
+
 # Shared document comment triage — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

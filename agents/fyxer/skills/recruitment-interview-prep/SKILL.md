@@ -3,6 +3,9 @@ name: fyxer-recruitment-interview-prep
 description: Prepare interview briefs and follow-ups while keeping candidate data restricted. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Recruitment Interview Prep
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

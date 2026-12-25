@@ -1,3 +1,8 @@
+---
+name: content-production-draft-and-approve
+description: "Content Production Draft And Approve skill."
+---
+
 # Content production — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -3,6 +3,9 @@ name: fyxer-hubspot-note-hygiene
 description: Keep meeting summaries and decisions Fyxer logs to HubSpot accurate and attached to the right record. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Hubspot Note Hygiene
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

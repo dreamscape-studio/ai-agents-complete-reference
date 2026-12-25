@@ -1,3 +1,8 @@
+---
+name: launch-material-revision-evidence-pack
+description: "Launch Material Revision Evidence Pack skill."
+---
+
 # Launch material revision — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

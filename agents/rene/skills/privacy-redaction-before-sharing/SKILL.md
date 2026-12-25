@@ -1,3 +1,8 @@
+---
+name: privacy-redaction-before-sharing
+description: "Privacy Redaction Before Sharing skill."
+---
+
 # Privacy Redaction Before Sharing
 
 [Rene overview](../../README.md) | [Skills](../README.md)

@@ -1,0 +1,31 @@
+# Boski vs Maverick
+
+[All pairwise comparisons](README.md) · [Repository home](../../README.md)
+
+Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+
+## Boski
+
+- Maker: Boski, Inc. (founder Wojciech Kulikowski; team in Warsaw, Poland)
+- Type: Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping
+- Reference: [Boski reference](../../agents/boski/README.md) (537 files, 80 skills)
+- Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked
+- Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin
+- GitHub: No official public product repository found as of 2026-12-25
+
+## Maverick
+
+- Maker: NOT VERIFIED
+- Type: Hosted messaging-native personal assistant; beta reported
+- Reference: [Maverick reference](../../agents/maverick/README.md) (537 files, 80 skills)
+- Pricing snapshot: NOT VERIFIED — none recorded
+- Documented limits: NOT VERIFIED
+- GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
+
+## Cost note
+
+NOT VERIFIED — at least one side has no documented monthly price in the snapshot.
+
+## Decide in one week
+
+Run the same five real tasks on both, score completion and corrections, test data export/deletion, and keep the one whose documented limits fit your volume. See [use-case guides](../../guides/choose-agent/README.md).

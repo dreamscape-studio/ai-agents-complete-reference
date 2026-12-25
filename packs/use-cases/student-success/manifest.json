@@ -1,0 +1,63 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "student-success",
+ "title": "Student success",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "caddy",
+   "skill": "study-session-scheduling-around-classes",
+   "path": "agents/caddy/skills/study-session-scheduling-around-classes/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "exam-countdown",
+   "path": "agents/folk/skills/exam-countdown/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "study-companion",
+   "path": "agents/folk/skills/study-companion/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "study-lock-in",
+   "path": "agents/folk/skills/study-lock-in/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "study-guide-auto-update",
+   "path": "agents/gemini-spark/skills/study-guide-auto-update/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "study-notes-synthesis",
+   "path": "agents/genspark/skills/study-notes-synthesis/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "exam-week-household-plan",
+   "path": "agents/ohai/skills/exam-week-household-plan/SKILL.md"
+  },
+  {
+   "agent": "rabbit-os3",
+   "skill": "example-based-teaching",
+   "path": "agents/rabbit-os3/skills/example-based-teaching/SKILL.md"
+  },
+  {
+   "agent": "rabbit-os3",
+   "skill": "negative-example-teaching",
+   "path": "agents/rabbit-os3/skills/negative-example-teaching/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "group-study-sessions",
+   "path": "agents/tomo/skills/group-study-sessions/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "study-goal-sprints",
+   "path": "agents/tomo/skills/study-goal-sprints/SKILL.md"
+  }
+ ]
+}

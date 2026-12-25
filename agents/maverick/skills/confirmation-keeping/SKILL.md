@@ -1,3 +1,8 @@
+---
+name: confirmation-keeping
+description: "Confirmation Keeping skill."
+---
+
 # Keeping confirmations that prove outcomes
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

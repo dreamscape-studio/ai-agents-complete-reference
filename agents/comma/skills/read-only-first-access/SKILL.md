@@ -1,11 +1,12 @@
-# Read-Only First Access
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-read-only-first-access
 description: Read-Only First Access for Comma, centred on read-only defaults for browser, files and computer use.
 ---
+
+# Read-Only First Access
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for first week with a newly connected account or machine. It exists because Comma work is organised around read-only defaults for browser, files and computer use, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

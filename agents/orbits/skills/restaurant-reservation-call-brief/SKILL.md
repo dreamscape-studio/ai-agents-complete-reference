@@ -1,3 +1,8 @@
+---
+name: restaurant-reservation-call-brief
+description: "Restaurant Reservation Call Brief skill."
+---
+
 # Restaurant Reservation Call Brief — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

@@ -3,6 +3,9 @@ name: fyxer-sales-follow-up-cadence
 description: Run prospect follow-ups from labels, drafts, and the follow-up list without sounding automated. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Sales Follow Up Cadence
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

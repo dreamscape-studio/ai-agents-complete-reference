@@ -1,3 +1,8 @@
+---
+name: deal-radar
+description: "Deal Radar skill."
+---
+
 # Deal radar skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

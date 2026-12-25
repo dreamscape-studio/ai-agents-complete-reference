@@ -1,3 +1,8 @@
+---
+name: guest-room-turnover
+description: "Guest Room Turnover skill."
+---
+
 # Guest room turnover
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

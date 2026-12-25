@@ -1,3 +1,8 @@
+---
+name: spreadsheet-cleanup-formulas
+description: "Spreadsheet Cleanup Formulas skill."
+---
+
 # Spreadsheet cleanup and formulas — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

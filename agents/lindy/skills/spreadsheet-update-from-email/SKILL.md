@@ -1,3 +1,8 @@
+---
+name: spreadsheet-update-from-email
+description: "Spreadsheet Update From Email skill."
+---
+
 # Lindy — Spreadsheet update from email
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

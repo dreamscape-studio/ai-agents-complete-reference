@@ -1,3 +1,8 @@
+---
+name: personal-intelligence-review
+description: "Personal Intelligence Review skill."
+---
+
 # Personal Intelligence review — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

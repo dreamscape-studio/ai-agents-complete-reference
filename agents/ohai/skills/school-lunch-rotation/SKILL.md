@@ -1,3 +1,8 @@
+---
+name: school-lunch-rotation
+description: "School Lunch Rotation skill."
+---
+
 # School lunch rotation
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

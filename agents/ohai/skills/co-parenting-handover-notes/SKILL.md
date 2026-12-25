@@ -1,3 +1,8 @@
+---
+name: co-parenting-handover-notes
+description: "Co Parenting Handover Notes skill."
+---
+
 # Co-parenting handover notes
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

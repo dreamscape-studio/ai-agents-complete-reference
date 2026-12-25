@@ -1,3 +1,8 @@
+---
+name: package-tracker
+description: "Package Tracker skill."
+---
+
 # Package tracker skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

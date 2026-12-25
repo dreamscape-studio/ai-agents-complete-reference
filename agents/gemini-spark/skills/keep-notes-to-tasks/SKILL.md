@@ -1,3 +1,8 @@
+---
+name: keep-notes-to-tasks
+description: "Keep Notes To Tasks skill."
+---
+
 # Keep notes to action list — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

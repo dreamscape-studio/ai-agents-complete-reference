@@ -1,3 +1,8 @@
+---
+name: planning-by-text
+description: "Planning By Text skill."
+---
+
 # Planning a day by text
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

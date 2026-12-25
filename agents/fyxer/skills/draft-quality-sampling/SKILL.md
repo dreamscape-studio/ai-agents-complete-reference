@@ -3,6 +3,9 @@ name: fyxer-draft-quality-sampling
 description: Sample drafts weekly for tone, facts, and commitment errors. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Draft Quality Sampling
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

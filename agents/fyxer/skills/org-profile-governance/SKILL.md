@@ -3,6 +3,9 @@ name: fyxer-org-profile-governance
 description: Govern the Team organisation profile built from team email and meetings. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Org Profile Governance
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

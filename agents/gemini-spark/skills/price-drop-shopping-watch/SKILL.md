@@ -1,3 +1,8 @@
+---
+name: price-drop-shopping-watch
+description: "Price Drop Shopping Watch skill."
+---
+
 # Shopping price-drop watch — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

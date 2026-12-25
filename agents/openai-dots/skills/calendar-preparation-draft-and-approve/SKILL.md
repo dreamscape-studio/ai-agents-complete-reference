@@ -1,3 +1,8 @@
+---
+name: calendar-preparation-draft-and-approve
+description: "Calendar Preparation Draft And Approve skill."
+---
+
 # Calendar preparation — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: collection-hunter
+description: "Collection Hunter skill."
+---
+
 # Collection hunter skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

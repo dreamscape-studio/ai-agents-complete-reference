@@ -1,3 +1,8 @@
+---
+name: research-evidence-updates-handoff-and-escalation
+description: "Research Evidence Updates Handoff And Escalation skill."
+---
+
 # Research evidence updates — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

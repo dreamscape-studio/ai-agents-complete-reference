@@ -3,6 +3,9 @@ name: fyxer-briefing-routine
 description: Turn the dashboard and email briefings into a ten-minute start-of-day routine. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Briefing Routine
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

@@ -1,3 +1,8 @@
+---
+name: weekly-revenue-review-draft-and-approve
+description: "Weekly Revenue Review Draft And Approve skill."
+---
+
 # Weekly revenue review — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

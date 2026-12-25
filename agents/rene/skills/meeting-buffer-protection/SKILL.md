@@ -1,3 +1,8 @@
+---
+name: meeting-buffer-protection
+description: "Meeting Buffer Protection skill."
+---
+
 # Meeting Buffer Protection
 
 [Rene overview](../../README.md) | [Skills](../README.md)

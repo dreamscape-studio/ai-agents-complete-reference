@@ -1,11 +1,12 @@
-# Vendor Claim Verification
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-vendor-claim-verification
 description: Vendor Claim Verification for Comma, centred on documented capabilities as claims.
 ---
+
+# Vendor Claim Verification
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for a feature page promise you plan to depend on. It exists because Comma work is organised around documented capabilities as claims, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

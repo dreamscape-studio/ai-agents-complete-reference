@@ -1,3 +1,8 @@
+---
+name: emergency-boundary-setting
+description: "Emergency Boundary Setting skill."
+---
+
 # Emergency Boundary Setting
 
 [Rene overview](../../README.md) | [Skills](../README.md)

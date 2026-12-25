@@ -1,3 +1,8 @@
+---
+name: after-school-activity-clash-check
+description: "After School Activity Clash Check skill."
+---
+
 # After-school activity clash check
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

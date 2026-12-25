@@ -1,3 +1,8 @@
+---
+name: sales-proposal-upkeep-handoff-and-escalation
+description: "Sales Proposal Upkeep Handoff And Escalation skill."
+---
+
 # Sales proposal upkeep — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

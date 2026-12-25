@@ -3,6 +3,9 @@ name: fyxer-draft-review-gate
 description: Review tone-matched reply drafts for factual commitments before sending, since Fyxer never sends for you. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Draft Review Gate
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

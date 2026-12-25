@@ -1,3 +1,8 @@
+---
+name: shared-channel-approval-gates
+description: "Shared Channel Approval Gates skill."
+---
+
 # Lindy — Shared-channel approval gates
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

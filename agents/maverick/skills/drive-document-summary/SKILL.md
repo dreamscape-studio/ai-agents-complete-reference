@@ -1,3 +1,8 @@
+---
+name: drive-document-summary
+description: "Drive Document Summary skill."
+---
+
 # Summarising Drive documents safely
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

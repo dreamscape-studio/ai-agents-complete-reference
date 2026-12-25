@@ -1,3 +1,8 @@
+---
+name: undo-and-recovery
+description: "Undo And Recovery skill."
+---
+
 # Undoing a wrong approved action
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

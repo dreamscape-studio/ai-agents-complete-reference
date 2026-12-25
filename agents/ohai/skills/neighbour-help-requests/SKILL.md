@@ -1,3 +1,8 @@
+---
+name: neighbour-help-requests
+description: "Neighbour Help Requests skill."
+---
+
 # Neighbour help requests
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

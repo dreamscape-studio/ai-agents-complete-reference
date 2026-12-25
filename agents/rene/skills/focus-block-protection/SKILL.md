@@ -1,3 +1,8 @@
+---
+name: focus-block-protection
+description: "Focus Block Protection skill."
+---
+
 # Focus Block Protection
 
 [Rene overview](../../README.md) | [Skills](../README.md)

@@ -1,3 +1,8 @@
+---
+name: price-match-watching-scoping-brief
+description: "Price Match Watching Scoping Brief skill."
+---
+
 # Price-match watching — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

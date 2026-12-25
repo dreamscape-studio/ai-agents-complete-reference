@@ -1,3 +1,8 @@
+---
+name: decision-log-keeping
+description: "Decision Log Keeping skill."
+---
+
 # Decision Log Keeping
 
 [Rene overview](../../README.md) | [Skills](../README.md)

@@ -1,11 +1,12 @@
-# Reviewing a Claude Code Worker
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-claude-code-worker-review
 description: Reviewing a Claude Code Worker for Comma, centred on Claude Code as a worker per Comma documentation.
 ---
+
+# Reviewing a Claude Code Worker
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for a refactor returned by a coding worker. It exists because Comma work is organised around Claude Code as a worker per Comma documentation, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

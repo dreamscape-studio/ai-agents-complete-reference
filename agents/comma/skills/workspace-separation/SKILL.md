@@ -1,11 +1,12 @@
-# Workspace Separation
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-workspace-separation
 description: Workspace Separation for Comma, centred on workspaces and their cloud computers.
 ---
+
+# Workspace Separation
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for personal and team work in one account. It exists because Comma work is organised around workspaces and their cloud computers, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

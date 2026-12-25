@@ -3,6 +3,9 @@ name: fyxer-escalation-spotting
 description: Catch unhappy-client signals hiding in FYI or Marketing labels. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Escalation Spotting
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

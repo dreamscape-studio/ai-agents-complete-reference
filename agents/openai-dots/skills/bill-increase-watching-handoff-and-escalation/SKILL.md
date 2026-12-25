@@ -1,3 +1,8 @@
+---
+name: bill-increase-watching-handoff-and-escalation
+description: "Bill Increase Watching Handoff And Escalation skill."
+---
+
 # Bill increase watching — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

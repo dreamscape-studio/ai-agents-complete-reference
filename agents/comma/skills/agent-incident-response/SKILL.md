@@ -1,11 +1,12 @@
-# Agent Incident Response
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-agent-incident-response
 description: Agent Incident Response for Comma, centred on persistent tasks and connected accounts.
 ---
+
+# Agent Incident Response
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for a message sent or spend made that you did not approve. It exists because Comma work is organised around persistent tasks and connected accounts, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

@@ -1,3 +1,8 @@
+---
+name: subscription-renewal-audit
+description: "Subscription Renewal Audit skill."
+---
+
 # Subscription renewal audit
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: github-pr-watch
+description: "Github Pr Watch skill."
+---
+
 # GitHub PR watch skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

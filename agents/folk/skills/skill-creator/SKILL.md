@@ -1,3 +1,8 @@
+---
+name: skill-creator
+description: "Skill Creator skill."
+---
+
 # Skill creator skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

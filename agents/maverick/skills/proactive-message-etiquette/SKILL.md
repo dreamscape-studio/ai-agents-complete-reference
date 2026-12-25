@@ -1,3 +1,8 @@
+---
+name: proactive-message-etiquette
+description: "Proactive Message Etiquette skill."
+---
+
 # Setting proactive-message expectations
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

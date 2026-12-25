@@ -1,3 +1,8 @@
+---
+name: baby-supplies-list
+description: "Baby Supplies List skill."
+---
+
 # Baby Supplies List — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

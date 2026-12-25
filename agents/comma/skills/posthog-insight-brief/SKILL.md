@@ -1,11 +1,12 @@
-# PostHog Insight Brief
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-posthog-insight-brief
 description: PostHog Insight Brief for Comma, centred on PostHog integration.
 ---
+
+# PostHog Insight Brief
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for a funnel change that needs explaining, not just charting. It exists because Comma work is organised around PostHog integration, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

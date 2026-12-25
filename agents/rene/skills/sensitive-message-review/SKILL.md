@@ -1,3 +1,8 @@
+---
+name: sensitive-message-review
+description: "Sensitive Message Review skill."
+---
+
 # Sensitive Message Review
 
 [Rene overview](../../README.md) | [Skills](../README.md)

@@ -1,3 +1,8 @@
+---
+name: carpool-coordination
+description: "Carpool Coordination skill."
+---
+
 # Carpool coordination
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

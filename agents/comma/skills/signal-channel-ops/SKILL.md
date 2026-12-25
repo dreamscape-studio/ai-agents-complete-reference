@@ -1,11 +1,12 @@
-# Signal Channel Operations
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-signal-channel-ops
 description: Signal Channel Operations for Comma, centred on Signal as a channel.
 ---
+
+# Signal Channel Operations
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for approving needs-review tasks from Signal while travelling. It exists because Comma work is organised around Signal as a channel, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

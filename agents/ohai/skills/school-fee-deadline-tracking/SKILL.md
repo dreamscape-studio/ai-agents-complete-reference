@@ -1,3 +1,8 @@
+---
+name: school-fee-deadline-tracking
+description: "School Fee Deadline Tracking skill."
+---
+
 # School fee deadline tracking
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: weekly-life-review
+description: "Weekly Life Review skill."
+---
+
 # Weekly Life Review
 
 [Rene overview](../../README.md) | [Skills](../README.md)

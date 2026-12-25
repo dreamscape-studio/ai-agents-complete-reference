@@ -3,6 +3,9 @@ name: fyxer-viewer-access-review
 description: Manage free read-only Viewers so shared notes and Spaces stay visible only to current stakeholders. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Viewer Access Review
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

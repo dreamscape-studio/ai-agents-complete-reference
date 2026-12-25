@@ -1,3 +1,8 @@
+---
+name: typo-fixing-workflow
+description: "Typo Fixing Workflow skill."
+---
+
 # A typo-fixing workflow that keeps your voice
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

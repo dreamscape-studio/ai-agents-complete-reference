@@ -1,3 +1,8 @@
+---
+name: kids-schedule-guardian
+description: "Kids Schedule Guardian skill."
+---
+
 # Kids schedule guardian — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

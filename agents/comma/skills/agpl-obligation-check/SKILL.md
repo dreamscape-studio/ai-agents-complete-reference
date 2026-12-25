@@ -1,11 +1,12 @@
-# AGPL Obligation Check
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-agpl-obligation-check
 description: AGPL Obligation Check for Comma, centred on AGPL-3.0 licensing of the public code.
 ---
+
+# AGPL Obligation Check
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for modifying Comma or offering it over a network. It exists because Comma work is organised around AGPL-3.0 licensing of the public code, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

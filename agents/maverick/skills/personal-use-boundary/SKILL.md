@@ -1,3 +1,8 @@
+---
+name: personal-use-boundary
+description: "Personal Use Boundary skill."
+---
+
 # Respecting the personal-use boundary
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

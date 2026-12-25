@@ -1,3 +1,8 @@
+---
+name: document-expiry-tracking
+description: "Document Expiry Tracking skill."
+---
+
 # Document expiry tracking
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

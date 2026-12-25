@@ -20,3 +20,12 @@ python3 agentref.py search invoice --remote
 ```
 
 The installer copies only SKILL.md skill folders, never overwrites existing files unless `--force` is given, and writes a pack manifest next to the installed skills. Pricing output is a dated snapshot checked 2026-12-25 with NOT VERIFIED marked where unconfirmed; confirm before paying.
+
+## More tools
+
+```bash
+python3 tools/agentref.py install-usecase inbox-zero --target ./agent-skills
+python3 tools/skill_quality.py            # quality gate over every skill
+python3 tools/cost_calculator.py --months 12 --seats 3 --budget 20
+python3 tools/price_watch.py              # documented price-change detector
+```

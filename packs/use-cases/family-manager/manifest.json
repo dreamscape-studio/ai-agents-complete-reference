@@ -1,0 +1,208 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "family-manager",
+ "title": "Family manager",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "ask-proxy",
+   "skill": "family-documents-location-talk",
+   "path": "agents/ask-proxy/skills/family-documents-location-talk/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "family-photo-session-planning",
+   "path": "agents/ask-proxy/skills/family-photo-session-planning/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "family-thanksgiving-coordination",
+   "path": "agents/ask-proxy/skills/family-thanksgiving-coordination/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "home-repair-quote-thinking",
+   "path": "agents/ask-proxy/skills/home-repair-quote-thinking/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "homework-routine-reset",
+   "path": "agents/ask-proxy/skills/homework-routine-reset/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "meal-planning-from-constraints",
+   "path": "agents/ask-proxy/skills/meal-planning-from-constraints/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "new-job-first-month-home-load",
+   "path": "agents/ask-proxy/skills/new-job-first-month-home-load/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "stay-at-home-parent-decision-load",
+   "path": "agents/ask-proxy/skills/stay-at-home-parent-decision-load/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "travel-logistics-family",
+   "path": "agents/ask-proxy/skills/travel-logistics-family/SKILL.md"
+  },
+  {
+   "agent": "ask-proxy",
+   "skill": "weekend-ideas-near-home",
+   "path": "agents/ask-proxy/skills/weekend-ideas-near-home/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "home-insurance-excess-decision",
+   "path": "agents/boski/skills/home-insurance-excess-decision/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "meal-kit-pause-math",
+   "path": "agents/boski/skills/meal-kit-pause-math/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "family-logistics-coordination",
+   "path": "agents/caddy/skills/family-logistics-coordination/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "home-insurance-renewal-watch",
+   "path": "agents/caddy/skills/home-insurance-renewal-watch/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "home-maintenance-seasonal-reminders",
+   "path": "agents/caddy/skills/home-maintenance-seasonal-reminders/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "meal-plan-into-shopping-list",
+   "path": "agents/caddy/skills/meal-plan-into-shopping-list/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "home-maintenance-planning",
+   "path": "agents/doti/skills/home-maintenance-planning/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "meal-week-planning",
+   "path": "agents/doti/skills/meal-week-planning/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "homework-mention-tracking",
+   "path": "agents/fambot/skills/homework-mention-tracking/SKILL.md"
+  },
+  {
+   "agent": "fambot",
+   "skill": "homework-mentions-triage-routine",
+   "path": "agents/fambot/skills/homework-mentions-triage-routine/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "calorie-meal-log",
+   "path": "agents/folk/skills/calorie-meal-log/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "home-maintenance",
+   "path": "agents/folk/skills/home-maintenance/SKILL.md"
+  },
+  {
+   "agent": "folk",
+   "skill": "therapy-homework",
+   "path": "agents/folk/skills/therapy-homework/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "family-calendar-coordination",
+   "path": "agents/gemini-spark/skills/family-calendar-coordination/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "family-shared-project",
+   "path": "agents/hark-pro/skills/family-shared-project/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "home-maintenance-schedule",
+   "path": "agents/hark-pro/skills/home-maintenance-schedule/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "home-office-setup",
+   "path": "agents/hark-pro/skills/home-office-setup/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "subscription-family-plan",
+   "path": "agents/hark-pro/skills/subscription-family-plan/SKILL.md"
+  },
+  {
+   "agent": "maverick",
+   "skill": "age-and-family-use",
+   "path": "agents/maverick/skills/age-and-family-use/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "family-meeting-facilitation",
+   "path": "agents/ohai/skills/family-meeting-facilitation/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "home-maintenance-reminders",
+   "path": "agents/ohai/skills/home-maintenance-reminders/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "homework-window-planning",
+   "path": "agents/ohai/skills/homework-window-planning/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "meal-plan-week-skill",
+   "path": "agents/ohai/skills/meal-plan-week-skill/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "sick-day-family-cover",
+   "path": "agents/ohai/skills/sick-day-family-cover/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "timezone-family-events",
+   "path": "agents/ohai/skills/timezone-family-events/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "travel-day-family-timeline",
+   "path": "agents/ohai/skills/travel-day-family-timeline/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "weeknight-meal-planning",
+   "path": "agents/ohai/skills/weeknight-meal-planning/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "family-adoption-planning",
+   "path": "agents/ollie/skills/family-adoption-planning/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "family-memory-schools-skill",
+   "path": "agents/ollie/skills/family-memory-schools-skill/SKILL.md"
+  },
+  {
+   "agent": "ollie",
+   "skill": "family-workflow-inventory",
+   "path": "agents/ollie/skills/family-workflow-inventory/SKILL.md"
+  }
+ ]
+}

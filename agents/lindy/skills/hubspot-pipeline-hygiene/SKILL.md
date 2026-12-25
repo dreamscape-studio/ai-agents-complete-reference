@@ -1,3 +1,8 @@
+---
+name: hubspot-pipeline-hygiene
+description: "Hubspot Pipeline Hygiene skill."
+---
+
 # Lindy — HubSpot pipeline hygiene
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

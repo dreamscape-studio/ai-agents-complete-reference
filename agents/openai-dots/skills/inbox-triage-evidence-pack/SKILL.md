@@ -1,3 +1,8 @@
+---
+name: inbox-triage-evidence-pack
+description: "Inbox Triage Evidence Pack skill."
+---
+
 # Inbox triage — evidence pack
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

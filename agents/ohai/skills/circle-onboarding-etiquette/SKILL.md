@@ -1,3 +1,8 @@
+---
+name: circle-onboarding-etiquette
+description: "Circle Onboarding Etiquette skill."
+---
+
 # Circle onboarding etiquette
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

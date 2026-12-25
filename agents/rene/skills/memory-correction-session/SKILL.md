@@ -1,3 +1,8 @@
+---
+name: memory-correction-session
+description: "Memory Correction Session skill."
+---
+
 # Memory Correction Session
 
 [Rene overview](../../README.md) | [Skills](../README.md)

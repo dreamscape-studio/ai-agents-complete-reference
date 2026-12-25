@@ -1,3 +1,8 @@
+---
+name: apartment-viewing-scheduling
+description: "Apartment Viewing Scheduling skill."
+---
+
 # Apartment viewing scheduling — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

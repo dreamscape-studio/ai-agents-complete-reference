@@ -1,3 +1,8 @@
+---
+name: crew-request
+description: "Crew Request skill."
+---
+
 # Crew request skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: cycle-wellness-log
+description: "Cycle Wellness Log skill."
+---
+
 # Cycle and wellness log skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

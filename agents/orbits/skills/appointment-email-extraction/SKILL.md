@@ -1,3 +1,8 @@
+---
+name: appointment-email-extraction
+description: "Appointment Email Extraction skill."
+---
+
 # Appointment Email Extraction — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

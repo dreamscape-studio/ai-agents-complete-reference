@@ -1,3 +1,8 @@
+---
+name: integration-selection
+description: "Integration Selection skill."
+---
+
 # Choosing which integrations earn connection
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

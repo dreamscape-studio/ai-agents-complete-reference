@@ -1,3 +1,8 @@
+---
+name: drive-sharing-guardrails
+description: "Drive Sharing Guardrails skill."
+---
+
 # Guardrails for Drive sharing changes
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

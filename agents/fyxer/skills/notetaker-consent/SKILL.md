@@ -3,6 +3,9 @@ name: fyxer-notetaker-consent
 description: Handle participant notification, declines, and removal requests for the Fyxer notetaker. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Notetaker Consent
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

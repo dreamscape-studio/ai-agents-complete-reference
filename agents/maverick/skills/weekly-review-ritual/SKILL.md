@@ -1,3 +1,8 @@
+---
+name: weekly-review-ritual
+description: "Weekly Review Ritual skill."
+---
+
 # A weekly Maverick review ritual
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

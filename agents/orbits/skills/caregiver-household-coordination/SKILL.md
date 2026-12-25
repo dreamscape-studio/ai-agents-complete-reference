@@ -1,3 +1,8 @@
+---
+name: caregiver-household-coordination
+description: "Caregiver Household Coordination skill."
+---
+
 # Caregiver Household Coordination — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

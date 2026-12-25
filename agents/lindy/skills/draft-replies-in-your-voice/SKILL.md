@@ -1,3 +1,8 @@
+---
+name: draft-replies-in-your-voice
+description: "Draft Replies In Your Voice skill."
+---
+
 # Lindy — Draft replies in your voice
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

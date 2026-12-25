@@ -1,3 +1,8 @@
+---
+name: social-post-drafting-queue
+description: "Social Post Drafting Queue skill."
+---
+
 # Lindy — Social post drafting queue
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

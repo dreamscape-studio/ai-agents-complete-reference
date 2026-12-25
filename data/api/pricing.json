@@ -1,0 +1,489 @@
+{
+ "checked": "2026-12-25",
+ "agents": [
+  {
+   "slug": "ask-proxy",
+   "name": "Ask Proxy",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": []
+  },
+  {
+   "slug": "boardy",
+   "name": "Boardy",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": []
+  },
+  {
+   "slug": "boski",
+   "name": "Boski",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [
+    "Free: free usage allowance that refills each week; exact allowance unpublished in sources checked",
+    "Regular: $5/week for double the weekly usage allowance",
+    "Optional credit packs for Regular users; pack prices NOT VERIFIED from official pages checked",
+    "Cancel anytime per official context file"
+   ],
+   "documented_limits": [
+    "Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin",
+    "Full value requires trusting it with saved logins, email/calendar and payment methods",
+    "Retailer/site blocking can limit comparison and checkout; some cancellations still need the App Store, a phone call or your confirmation",
+    "Protection is capped at $200, paid-plan only, region- and time-limited",
+    "Weekly usage allowance is opaque"
+   ]
+  },
+  {
+   "slug": "caddy",
+   "name": "Caddy",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": []
+  },
+  {
+   "slug": "comma",
+   "name": "Comma",
+   "lowest_documented_monthly_usd": 0.0,
+   "pricing_snapshot": [
+    "Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models",
+    "Comma Personal: $9.90/month excluding tax; unlimited chat, one hosted model and monthly credits",
+    "Team Workspace: $80/seat/month; 80,000 credits/seat/month shared pool",
+    "Comma for Teams: $80/seat/month billed quarterly, from 100 seats",
+    "Enterprise: custom, including self-hosted company option",
+    "Self-hosted: no Comma plan/card/credits; you pay infrastructure and model providers",
+    "Credits display as 1,000 = $1, do not roll over; cloud computer/storage consume credits while used"
+   ],
+   "documented_limits": [
+    "Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan",
+    "No credit rollover; no mid-month tier change for new Personal subscriptions",
+    "Self-hosting shifts availability, upgrades, backups and security to you",
+    "AGPL-3.0 obligations apply to modified/network use; open source is not a security certification",
+    "Some integrations need provider app registration in your name",
+    "Plan names/prices changed recently; older pages still show an $80 personal Pro tier"
+   ]
+  },
+  {
+   "slug": "doti",
+   "name": "Doti",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": [
+    "18 or older; individual consumers only.",
+    "Website capability depends on the site; logins, captchas, and site rules can",
+    "Inbox/calendar features need a connected Google account.",
+    "Not every authorized action gets a fresh confirmation; recurring instructions",
+    "Some actions are irreversible once executed (sent mail, submitted forms,",
+    "Retries can duplicate an external action; verify status before re-asking.",
+    "AI responses can be incorrect; check important information yourself.",
+    "Message and data rates may apply from your carrier."
+   ]
+  },
+  {
+   "slug": "fambot",
+   "name": "Fambot",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [
+    "Current: free while in beta, $0, no credit card required",
+    "Future: a free tier and a paid tier will be offered later; the free tier will remain usable",
+    "Paid price is not published; do not quote launch-comment estimates as a price"
+   ],
+   "documented_limits": [
+    "Beta product launched September 2026; pricing, limits and features can change before general availability",
+    "Integration scope narrow or unclear: FAQ says Gmail/Google Calendar today, other material names more \u2014 NOT VERIFIED which is live for a new user",
+    "Read-only posture: will not send email for you or edit calendar without permission; less autonomous than general agents",
+    "Requires connecting family email/calendar with children's school and routine information",
+    "Family email/calendar details go to AI providers in the USA, deleted within 30 days per Fambot; independent audit NOT VERIFIED",
+    "Accuracy improves over the first week per Fambot; no published accuracy benchmark",
+    "Country availability list NOT VERIFIED"
+   ]
+  },
+  {
+   "slug": "folk",
+   "name": "Folk",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": []
+  },
+  {
+   "slug": "fyxer",
+   "name": "Fyxer",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": []
+  },
+  {
+   "slug": "gemini-spark",
+   "name": "Gemini Spark",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": [
+    "Up to 15 tasks running at a given time; a schedule will not run while 15 are already running.",
+    "Compute-based usage limits factor in prompt complexity, features used, and chat length; limits refresh every five hours until a weekly cap (May 2026 subscription post) and increase with higher subscriptions.",
+    "Eligibility: 18+, personal Google Account, History on; excluded regions as above.",
+    "Experimental status: mistakes and unintended actions are possible; supervision is part of the product design."
+   ]
+  },
+  {
+   "slug": "genspark",
+   "name": "Genspark",
+   "lowest_documented_monthly_usd": 19.99,
+   "pricing_snapshot": [
+    "Free: $0 \u2014 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week",
+    "Plus: $24.99/month or $19.99/month billed annually ($239.99/year) \u2014 from 10,000 credits/month, 50 GB AI Drive, weekly Free Quota, commercial use",
+    "Pro: $249.99/month or $199.99/month billed annually ($2,399.99/year) \u2014 from 125,000 credits/month, 1 TB AI Drive, 10x Plus Free Quota, commercial use",
+    "Team: official membership page lists $35/seat/month; other pages conflict \u2014 NOT VERIFIED, check in-product",
+    "Enterprise: custom / contact sales",
+    "Benefits stated valid through 2027-06-30; credits do not roll over on downgrade; free daily refill stops after the lifetime allowance"
+   ],
+   "documented_limits": [
+    "Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply",
+    "Free plan is effectively a capped trial: daily credits end permanently once the lifetime allowance is used",
+    "Plan benefits, model lineups and prices change; in-product pricing is authoritative",
+    "Team pricing/credits inconsistent across pages \u2014 NOT VERIFIED",
+    "Not a household/family coordinator by design",
+    "SOC 2 Type II / ISO 27001 claimed in help material; certificates NOT VERIFIED independently"
+   ]
+  },
+  {
+   "slug": "grok-bot",
+   "name": "Grok Bot",
+   "lowest_documented_monthly_usd": 8.0,
+   "pricing_snapshot": [
+    "No standalone price; bundled into The X Subscription",
+    "Free $0 and Plus $8/month ($80/year): Grok Bot not included",
+    "Premium: $30/month or $300/year, Grok Bot included",
+    "Super: $100/month or $1,000/year, more shared usage",
+    "Ultra: $200/month or $2,000/year, most shared usage",
+    "Team seats mirror Premium/Super/Ultra per-seat prices",
+    "Bot use draws from a shared weekly usage pool; top-ups may be purchased; tax excluded"
+   ],
+   "documented_limits": [
+    "No free or Plus access to Grok Bot",
+    "All personal Bots share one computer, files and sign-ins \u2014 separate Bots are not a security boundary",
+    "Shared weekly usage pool can be consumed by other Grok activity",
+    "Some sign-in steps still need the human (passkeys, some CAPTCHAs, QR/device approvals, bank verification)",
+    "Model selection per Bot task is NOT VERIFIED",
+    "Country availability list is NOT VERIFIED"
+   ]
+  },
+  {
+   "slug": "hark-pro",
+   "name": "Hark Pro",
+   "lowest_documented_monthly_usd": 0.0,
+   "pricing_snapshot": [
+    "Hark Pro: $0/month, all features, unpublished usage cap",
+    "Hark Pro2: $20/month for 2x usage",
+    "Hark Pro3: $100/month for 10x usage",
+    "A Hark Card page mentions Pro4 at $200/month in a footnote; general availability NOT VERIFIED",
+    "Exact numerical usage quotas are not published"
+   ],
+   "documented_limits": [
+    "Usage limits are described only as multiples, not concrete quotas",
+    "Work happens in Hark's cloud, not solely on your device",
+    "Credential, payment, email and calendar access is a large trust boundary",
+    "Independent verification of computer-use performance claims is NOT VERIFIED",
+    "Country availability list is NOT VERIFIED"
+   ]
+  },
+  {
+   "slug": "instinct",
+   "name": "Instinct",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [
+    "Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present",
+    "No published paid plan or future price was found; Instinct reserves the right to introduce fees with notice",
+    "Carrier messaging/data charges and the cost of purchases made through Instinct may still apply"
+   ],
+   "documented_limits": [
+    "Access has been invite/waitlist controlled; general availability is NOT VERIFIED",
+    "WhatsApp access is restricted in many countries",
+    "Future pricing is unpublished and may change",
+    "Connected-account and payment access creates substantial privacy and transaction risk",
+    "Secondary sources report model-training use unless you opt out; exact current official wording was NOT VERIFIED in the pages checked"
+   ]
+  },
+  {
+   "slug": "lindy",
+   "name": "Lindy",
+   "lowest_documented_monthly_usd": 29.99,
+   "pricing_snapshot": [
+    "Official pages conflicted on 2026-12-25 \u2014 verify in workspace Billing before purchase",
+    "Homepage version: free to start with $50 credits for 7 days; Team from $49.99/month per active user, 5,000 credits each pooled; top-ups $10 per 1,000 credits; Enterprise custom",
+    "Pricing-page version: Plus $29.99/month per user (3,000 credits), Pro $99.99 (15,000), Max $199.99 (35,000), Enterprise custom",
+    "Every active user takes a paid seat, including people who start in Slack; monthly credits do not roll over; actions pause when the pool empties",
+    "Credit use estimated at 2-250 for everyday asks, 250-1,000 deeper work, 1,000-2,500 large builds; phone calls from 25 credits/minute plus number rental"
+   ],
+   "documented_limits": [
+    "Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat",
+    "No permanent free plan; free credits/trial last 7 days",
+    "Monthly credits expire; heavy research/builds and premium models drain the pool",
+    "Official pricing pages conflict on entry price/credits \u2014 check checkout",
+    "Shared-channel write actions need guardrail configuration",
+    "Lindy docs warn it can make mistakes; check important actions",
+    "HIPAA requires Enterprise with a signed BAA"
+   ]
+  },
+  {
+   "slug": "manus",
+   "name": "Manus",
+   "lowest_documented_monthly_usd": 0.0,
+   "pricing_snapshot": [
+    "Free: $0/month; 300 credits/day, Manus 2.0 Lite, 3 tasks at once, 2 automations",
+    "Pro: from $20/month or $17/month billed annually; 4,000 credits/month, larger sizes reported; Manus 2.0 and 2.0 Max, Wide Research, 20 tasks/automations",
+    "Max: from $200/month or $167/month billed annually; 40,000 credits/month, larger sizes reported; pay-as-you-go overflow, priority support",
+    "Team: $20/seat/month or $200/seat/year; 4,000 credits/seat/month pooled",
+    "Enterprise: by quote",
+    "Exact upper credit-tier ladder NOT VERIFIED from official text fetch (pricing page is script-rendered); figures from Manus help centre updated 2026-12-17 and secondary readings"
+   ],
+   "documented_limits": [
+    "Credit system with no fixed published per-task price; cost predictability is weak",
+    "Free tier uses a lighter model with low concurrency/automation caps",
+    "2026 ownership disruption, including a reported data backup/deletion window during the Meta unwind \u2014 continuity risk",
+    "Autonomous browsing/code/app actions need review; treat vendor capability claims as unproven for high-stakes work",
+    "Cloud processing of connected-account data; review trust centre/data region before sensitive use"
+   ]
+  },
+  {
+   "slug": "martin",
+   "name": "Martin",
+   "lowest_documented_monthly_usd": 21.0,
+   "pricing_snapshot": [
+    "Basic: $21/month billed yearly or $35/month billed monthly \u2014 basic models, limited proactive actions, 2 tasks at a time",
+    "Pro: $30/month billed yearly or $49/month billed monthly \u2014 most advanced models, unlimited proactive actions and custom tasks",
+    "7-day free trial, cancel anytime; no permanent free plan listed",
+    "Business tier price/details did not render and secondary sources conflict \u2014 NOT VERIFIED"
+   ],
+   "documented_limits": [
+    "No free plan; Basic limited to 2 tasks at a time, limited proactive actions, basic models",
+    "Key background features are Pro-only",
+    "Contact texting/calling requires iOS contact sync; no Android app found",
+    "Continuity risk: secondary reporting says founders pivoted in Jan 2026 to another product while the site/app remained live and selling plans; no official status notice found \u2014 NOT VERIFIED",
+    "Model identities behind basic vs most advanced are not published"
+   ]
+  },
+  {
+   "slug": "maverick",
+   "name": "Maverick",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": []
+  },
+  {
+   "slug": "ohai",
+   "name": "Ohai",
+   "lowest_documented_monthly_usd": 9.99,
+   "pricing_snapshot": [
+    "Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished",
+    "Individual Premium: $9.99/month",
+    "Premium Plus (Duo): $19.99/month",
+    "Premium Group: $29.99/month",
+    "Free trial for new users; length not stated on the fetched page; no annual price published there",
+    "Secondary reports note higher US App Store in-app prices; verify at checkout"
+   ],
+   "documented_limits": [
+    "Shared household calendars and family task coordination are Premium features",
+    "Pricing scales by number of people; no published annual discount found",
+    "Exact free-tier limits and trial length unpublished on fetched pages",
+    "Independent security audit NOT VERIFIED",
+    "Booking appointments, paying bills or other external transactions NOT VERIFIED as current capabilities"
+   ]
+  },
+  {
+   "slug": "ollie",
+   "name": "Ollie",
+   "lowest_documented_monthly_usd": 0.0,
+   "pricing_snapshot": [
+    "No current price: Ollie shut down on 2026-11-06; billing was to be cancelled with refunds for partial/unused months",
+    "(Historical) Free: $0/month, 50 messages/month plus 6/day",
+    "(Historical) Everyday: $25/month, 150 messages/month plus 10/day, one subscription per family group, top-ups $0.30/message",
+    "(Historical) Always-On: $100/month, 1,000 messages/month plus 15/day, top-ups $0.25/message",
+    "A message counted as one reply from Ollie; daily allowances did not accumulate"
+   ],
+   "documented_limits": [
+    "Service is closed; it cannot be adopted as a current product",
+    "The shutdown is a continuity-risk lesson for hosted agents holding family memory",
+    "(Historical) Message metering could make chatty family use expensive",
+    "(Historical) Text only; no voice assistant",
+    "(Historical) Limited integrations beyond email/calendar",
+    "Post-shutdown data-deletion timing/format beyond the promised text export is NOT VERIFIED"
+   ]
+  },
+  {
+   "slug": "openai-dots",
+   "name": "OpenAI dots",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": []
+  },
+  {
+   "slug": "openclaw",
+   "name": "OpenClaw",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [
+    "OpenClaw software: $0 under the MIT licence",
+    "No official paid tier or hosted-service price identified",
+    "You may separately pay for model APIs/subscriptions, hosting/VPS, hardware, electricity and third-party services",
+    "Local-model use can avoid model-API charges, subject to hardware and electricity costs"
+   ],
+   "documented_limits": [
+    "You own installation, updates, configuration, backups and security hardening",
+    "Broad host/account access means mistakes or compromise can affect files, credentials, messages and connected services",
+    "Prompt injection through email, webpages and messages is a documented risk",
+    "Third-party skills are executable supply-chain risk and have included malicious submissions per security reporting",
+    "Exposing the Gateway beyond a trusted network without strong authentication is dangerous",
+    "One Gateway/agent is not a strong security boundary between mutually untrusted users",
+    "Rapid development can change commands, configuration and behaviour between releases"
+   ]
+  },
+  {
+   "slug": "orbits",
+   "name": "Orbits",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [
+    "**Homepage offer:** sign up today and use Orbits for free; subscriptions will be introduced for new users later, and people who join today are told Orbits will stay free for them. Conditions and duration of that promise are NOT VERIFIED beyond the homepage wording.",
+    "**App Store listing (US, checked 2026-12-25):** free download with in-app purchases; the listing says the described features require an Orbits subscription. Memberships listed at **$3.99**, **$9.99** and **$89.99**. Billing periods and trial lengths were not shown in the listing text fetched, so periods are NOT VERIFIED here; secondary listings have described weekly, monthly and yearly periods, which must be confirmed at checkout.",
+    "**Terms:** paid plans unlock premium features; features, prices, billing periods and any free trial are shown at purchase and may vary by region, platform or promotion. Subscriptions auto-renew unless cancelled before the period ends; a trial converts to paid unless cancelled in time. Manage or cancel through the platform where you bought it (App Store or Google Play). Payments are non-refundable except where law or store policy requires otherwise.",
+    "**No ads:** the company states Orbits does not show ads and does not sell personal information.",
+    "**Google Play pricing:** NOT VERIFIED from a fetched listing on the check date; Android users must confirm in Google Play."
+   ],
+   "documented_limits": [
+    "Users must be at least 18 (or legal age in their jurisdiction) under the terms.",
+    "Text features process registered phone numbers only.",
+    "No public agent API.",
+    "Not an emergency service, medical provider, financial adviser or fully autonomous agent, per product documentation.",
+    "The account holder is responsible for invited household members and required consents."
+   ]
+  },
+  {
+   "slug": "pally",
+   "name": "Pally",
+   "lowest_documented_monthly_usd": 95.0,
+   "pricing_snapshot": [
+    "Free: $0, described as almost unlimited usage; the limit refills through the week and chat continues at the limit",
+    "Cloud Mac add-on: $95/month",
+    "Pally VIP: $1,000/month or $10,000/year, invitation-only (pricing page updated 2026-10-27); current availability NOT VERIFIED",
+    "Older $25 Pro and $100 Max listings are discontinued",
+    "No card, waitlist or invitation required to start free, according to Pally"
+   ],
+   "documented_limits": [
+    "Numerical usage limit is unpublished",
+    "Privacy policy states data may train/evaluate Pally models unless you opt out (Google data excluded from generalised training)",
+    "Connecting WhatsApp, iMessage, email, banking and saved logins is extensive exposure",
+    "Cloud Mac means trusting Pally with an Apple Account on a Pally-operated Mac",
+    "Cloud Mac refunds are discretionary except where law requires otherwise"
+   ]
+  },
+  {
+   "slug": "poke",
+   "name": "Poke",
+   "lowest_documented_monthly_usd": 0.0,
+   "pricing_snapshot": [
+    "Free: $0/month, no credit card; connect apps/email/calendar; small usage allowance, then a lighter mode until refill",
+    "Pro: $19/month billed monthly; stronger models, real-time background automations, higher limits, priority support",
+    "Ultra: $199/month billed monthly; strongest models, highest automation limits, pay-as-you-go beyond included credits",
+    "Ultra credits: 1 credit = $1 of usage, reset monthly, no carry-over; top-ups/auto-reload available",
+    "Annual prices reported by secondary sources were NOT VERIFIED on the official pricing page checked"
+   ],
+   "documented_limits": [
+    "Free/Pro allowances are not published as exact numeric quotas; after the allowance Poke continues in a lighter/slower mode",
+    "Proactive/background automation value is mainly on paid plans",
+    "Ultra is expensive and human-task expenses/top-ups can add cost",
+    "Ownership changed via the Cognition acquisition; long-term direction is NOT VERIFIED",
+    "Messaging-channel availability depends on platform rules and country"
+   ]
+  },
+  {
+   "slug": "rabbit-os3",
+   "name": "rabbit OS3",
+   "lowest_documented_monthly_usd": 20.0,
+   "pricing_snapshot": [
+    "New accounts: one-time free rabbit-hosted usage plus 30 free phone minutes, no card/key required",
+    "Rabbit-hosted plans: $20/month (30 phone minutes/week), $99/month (60/week), $199/month (120/week)",
+    "Weekly usage allowance refreshes Friday 12:00 UTC, no carry-over; five-hour short-term limits also apply; exact task allowance unpublished",
+    "Extra usage credits: $5 for 250, $40 for 2,500, $120 for 10,000; lost on account deletion",
+    "Custom model/BYOK/local: rabbit does not charge for model usage; you pay the provider or use your hardware",
+    "r1 yearly pack: $199 first year including r1, then $240/year; tax extra, $15 shipping, largely non-refundable, limited stock"
+   ],
+   "documented_limits": [
+    "High-privilege local agent: terminal/file/app control is powerful and risky, especially in full-access modes",
+    "Hybrid cloud design: chats, memory and task content pass through rabbit/model provider even when execution is local",
+    "Terms were reported in Sep 2026 as technical preview/beta not for production/regulated/safety-critical use; current status NOT VERIFIED",
+    "Usage limits are opaque (weekly and five-hour caps, no task-equivalent allowance)",
+    "Phone calls limited to standard US/Canada numbers, max 15 minutes",
+    "r1 hardware limited stock; yearly pack largely non-refundable",
+    "Official r1 page warns AI output may be inaccurate; do not rely on it for legal/medical/financial/safety decisions"
+   ]
+  },
+  {
+   "slug": "rene",
+   "name": "Rene",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [
+    "Free to start, no credit card required (homepage)",
+    "No public pricing page with exact paid-plan prices was found on rene.co",
+    "Terms allow paid plans/subscriptions/credits with prices subject to change; app-store subscriptions are managed by Apple/Google",
+    "Secondary summaries list Pro/Premium figures with conflicting billing periods \u2014 NOT VERIFIED; check the checkout offer"
+   ],
+   "documented_limits": [
+    "Paid pricing, free limits, credits and entitlements are not clearly published on the official website",
+    "Terms describe Rene as new/experimental; features may change or be removed",
+    "Outputs can be incomplete or inaccurate; not a substitute for medical, legal, financial, safety or emergency advice",
+    "Features vary by platform, plan, region, device permissions and connected accounts",
+    "Homepage health positioning vs broader FAQ positioning may indicate a pivot; full current feature set is NOT VERIFIED"
+   ]
+  },
+  {
+   "slug": "simular-sai",
+   "name": "Simular Sai",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": []
+  },
+  {
+   "slug": "szn",
+   "name": "szn",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [
+    "Unpublished / NOT VERIFIED",
+    "Secondary sources reported free during early preview in Sep-Nov 2026; another audit found invitation gating and no readable price",
+    "Terms reportedly allow recurring paid plans billed in advance, but no paid price was found",
+    "Do not treat free preview as confirmed current pricing"
+   ],
+   "documented_limits": [
+    "Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented",
+    "Invitation/access-code gating; unclear country eligibility, usage caps and spending/approval rules",
+    "No published pricing, changelog, status page or integration catalogue found",
+    "Call recordings, transcripts, messages and task history retained until task/account deletion; operated in the United States",
+    "Claims such as a dedicated model per customer were reported but not independently audited \u2014 NOT VERIFIED"
+   ]
+  },
+  {
+   "slug": "tomo",
+   "name": "Tomo",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [],
+   "documented_limits": []
+  },
+  {
+   "slug": "town",
+   "name": "Town",
+   "lowest_documented_monthly_usd": 15.0,
+   "pricing_snapshot": [
+    "Free: $0 forever, no card; 30 chat messages/month, weekly morning briefing, 7-day Pro trial on signup",
+    "Starter: $15/month billed monthly; 1,250 credits/month, 2 custom daily routines",
+    "Pro: $49/month per user billed annually; 5,000 credits/month, unlimited custom routines, overage $0.044/credit",
+    "Power: $99/month per user billed annually; 12,000 credits/month, overage $0.038/credit",
+    "Power Plus: $199/month per user billed annually; 40,000 credits/month, overage $0.032/credit",
+    "Team/Business plans with pooled credits (docs list Team $59/seat/month, Team Plus $149/seat/month billed annually); Enterprise custom",
+    "Credits refill monthly and do not roll over"
+   ],
+   "documented_limits": [
+    "Credit metering makes real monthly cost hard to predict; per-task credit cost is not published in sources checked",
+    "Free tier is tightly capped; custom routines/triggers and assistant collaboration are paywalled",
+    "Sign-in documented mainly via Google/Microsoft accounts",
+    "Cloud-hosted; no self-hosted option documented",
+    "Data is exposed to connected mail/calendar/tools and model providers even with training off"
+   ]
+  }
+ ]
+}

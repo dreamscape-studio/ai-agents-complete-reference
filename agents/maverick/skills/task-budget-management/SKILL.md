@@ -1,3 +1,8 @@
+---
+name: task-budget-management
+description: "Task Budget Management skill."
+---
+
 # Managing the 500-task Pro budget
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

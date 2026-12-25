@@ -1,3 +1,8 @@
+---
+name: study-companion
+description: "Study Companion skill."
+---
+
 # Study companion skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

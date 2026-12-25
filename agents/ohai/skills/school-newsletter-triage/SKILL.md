@@ -1,3 +1,8 @@
+---
+name: school-newsletter-triage
+description: "School Newsletter Triage skill."
+---
+
 # School newsletter triage
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

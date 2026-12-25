@@ -1,11 +1,12 @@
-# Persistent Task Briefing
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-persistent-task-briefing
 description: Persistent Task Briefing for Comma, centred on in-progress / needs-review / done task states.
 ---
+
+# Persistent Task Briefing
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for a multi-hour research job that must survive closing the laptop. It exists because Comma work is organised around in-progress / needs-review / done task states, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

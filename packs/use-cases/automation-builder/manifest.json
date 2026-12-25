@@ -1,0 +1,208 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "automation-builder",
+ "title": "Automation builder",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "ask-proxy",
+   "skill": "homework-routine-reset",
+   "path": "agents/ask-proxy/skills/homework-routine-reset/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "pet-care-routine-coordination",
+   "path": "agents/caddy/skills/pet-care-routine-coordination/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "agpl-obligations-handoff-routine",
+   "path": "agents/comma/skills/agpl-obligations-handoff-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "calendar-integration-documentation-routine",
+   "path": "agents/comma/skills/calendar-integration-documentation-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "claude-code-worker-deep-dive-routine",
+   "path": "agents/comma/skills/claude-code-worker-deep-dive-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "credits-audit-routine",
+   "path": "agents/comma/skills/credits-audit-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "docker-self-host-quality-gate-routine",
+   "path": "agents/comma/skills/docker-self-host-quality-gate-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "free-tier-review-routine",
+   "path": "agents/comma/skills/free-tier-review-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "github-integration-optimisation-routine",
+   "path": "agents/comma/skills/github-integration-optimisation-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "gmail-integration-escalation-routine",
+   "path": "agents/comma/skills/gmail-integration-escalation-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "imessage-channel-archiving-routine",
+   "path": "agents/comma/skills/imessage-channel-archiving-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "linear-integration-onboarding-routine",
+   "path": "agents/comma/skills/linear-integration-onboarding-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "meeting-to-board-reporting-routine",
+   "path": "agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "notion-integration-maintenance-routine",
+   "path": "agents/comma/skills/notion-integration-maintenance-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "parallel-queue-exit-routine",
+   "path": "agents/comma/skills/parallel-queue-exit-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "personal-plan-planning-routine",
+   "path": "agents/comma/skills/personal-plan-planning-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "provider-registration-safeguard-routine",
+   "path": "agents/comma/skills/provider-registration-safeguard-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "signal-telegram-coordination-routine",
+   "path": "agents/comma/skills/signal-telegram-coordination-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "slack-channel-verification-routine",
+   "path": "agents/comma/skills/slack-channel-verification-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "team-workspace-recovery-routine",
+   "path": "agents/comma/skills/team-workspace-recovery-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "watch-mobile-triage-routine",
+   "path": "agents/comma/skills/watch-mobile-triage-routine/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "workspace-separation-continuity-routine",
+   "path": "agents/comma/skills/workspace-separation-continuity-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "appointment-watch-review-routine",
+   "path": "agents/doti/skills/appointment-watch-review-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "bookings-purchases-optimisation-routine",
+   "path": "agents/doti/skills/bookings-purchases-optimisation-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "disconnect-delete-exit-routine",
+   "path": "agents/doti/skills/disconnect-delete-exit-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "duplicate-retry-archiving-routine",
+   "path": "agents/doti/skills/duplicate-retry-archiving-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "fax-documents-onboarding-routine",
+   "path": "agents/doti/skills/fax-documents-onboarding-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "github-linear-quality-gate-routine",
+   "path": "agents/doti/skills/github-linear-quality-gate-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "granola-notes-handoff-routine",
+   "path": "agents/doti/skills/granola-notes-handoff-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "household-sharing-safeguard-routine",
+   "path": "agents/doti/skills/household-sharing-safeguard-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "ios-app-planning-routine",
+   "path": "agents/doti/skills/ios-app-planning-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "irreversible-actions-triage-routine",
+   "path": "agents/doti/skills/irreversible-actions-triage-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "line-channel-recovery-routine",
+   "path": "agents/doti/skills/line-channel-recovery-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "microsoft-yahoo-mail-audit-routine",
+   "path": "agents/doti/skills/microsoft-yahoo-mail-audit-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "news-briefing-routine",
+   "path": "agents/doti/skills/news-briefing-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "phone-number-reporting-routine",
+   "path": "agents/doti/skills/phone-number-reporting-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "pricing-value-verification-routine",
+   "path": "agents/doti/skills/pricing-value-verification-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "product-research-escalation-routine",
+   "path": "agents/doti/skills/product-research-escalation-routine/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "routine-design",
+   "path": "agents/doti/skills/routine-design/SKILL.md"
+  },
+  {
+   "agent": "doti",
+   "skill": "slack-catchup-deep-dive-routine",
+   "path": "agents/doti/skills/slack-catchup-deep-dive-routine/SKILL.md"
+  }
+ ]
+}

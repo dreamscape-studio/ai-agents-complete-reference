@@ -1,3 +1,8 @@
+---
+name: inbox-triage-scoping-brief
+description: "Inbox Triage Scoping Brief skill."
+---
+
 # Inbox triage — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

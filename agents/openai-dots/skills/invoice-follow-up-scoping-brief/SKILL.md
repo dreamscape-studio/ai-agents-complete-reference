@@ -1,3 +1,8 @@
+---
+name: invoice-follow-up-scoping-brief
+description: "Invoice Follow Up Scoping Brief skill."
+---
+
 # Invoice follow-up — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

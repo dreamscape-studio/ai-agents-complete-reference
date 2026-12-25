@@ -1,3 +1,8 @@
+---
+name: connected-account-permission-review
+description: "Connected Account Permission Review skill."
+---
+
 # Connected Account Permission Review — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

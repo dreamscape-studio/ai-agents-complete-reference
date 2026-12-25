@@ -1,3 +1,8 @@
+---
+name: post-travel-schedule-recovery
+description: "Post Travel Schedule Recovery skill."
+---
+
 # Post-Travel Schedule Recovery
 
 [Rene overview](../../README.md) | [Skills](../README.md)

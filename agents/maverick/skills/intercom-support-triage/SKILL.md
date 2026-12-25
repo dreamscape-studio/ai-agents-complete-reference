@@ -1,3 +1,8 @@
+---
+name: intercom-support-triage
+description: "Intercom Support Triage skill."
+---
+
 # Triaging Intercom conversations by text
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

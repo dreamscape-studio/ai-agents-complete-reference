@@ -1,11 +1,12 @@
-# Upgrading a Self-Host Safely
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-selfhost-upgrade-safely
 description: Upgrading a Self-Host Safely for Comma, centred on self-hosting with Docker Compose.
 ---
+
+# Upgrading a Self-Host Safely
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for an upstream update to your self-hosted Comma. It exists because Comma work is organised around self-hosting with Docker Compose, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

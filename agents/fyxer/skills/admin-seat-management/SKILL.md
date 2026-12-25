@@ -3,6 +3,9 @@ name: fyxer-admin-seat-management
 description: Control paid members and the approved paid-member limit so seats match real users. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Admin Seat Management
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

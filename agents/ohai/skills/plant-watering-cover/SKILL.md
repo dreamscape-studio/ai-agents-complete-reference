@@ -1,3 +1,8 @@
+---
+name: plant-watering-cover
+description: "Plant Watering Cover skill."
+---
+
 # Plant watering cover
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

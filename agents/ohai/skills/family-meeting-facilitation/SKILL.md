@@ -1,3 +1,8 @@
+---
+name: family-meeting-facilitation
+description: "Family Meeting Facilitation skill."
+---
+
 # Family meeting facilitation
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

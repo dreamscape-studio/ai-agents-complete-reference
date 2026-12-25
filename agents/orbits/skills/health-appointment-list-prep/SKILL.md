@@ -1,3 +1,8 @@
+---
+name: health-appointment-list-prep
+description: "Health Appointment List Prep skill."
+---
+
 # Health Appointment List Prep — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

@@ -1,3 +1,8 @@
+---
+name: proactive-change-alert-rules
+description: "Proactive Change Alert Rules skill."
+---
+
 # Proactive Change Alert Rules
 
 [Rene overview](../../README.md) | [Skills](../README.md)

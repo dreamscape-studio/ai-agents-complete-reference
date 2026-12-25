@@ -1,3 +1,8 @@
+---
+name: journal-prompt
+description: "Journal Prompt skill."
+---
+
 # Journal prompt skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

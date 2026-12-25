@@ -1,3 +1,8 @@
+---
+name: lunchbox-assembly-line
+description: "Lunchbox Assembly Line skill."
+---
+
 # Lunchbox assembly line
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

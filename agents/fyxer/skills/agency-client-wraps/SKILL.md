@@ -3,6 +3,9 @@ name: fyxer-agency-client-wraps
 description: Produce a Friday per-client wrap Flow for Slack or Teams without oversharing. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Agency Client Wraps
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

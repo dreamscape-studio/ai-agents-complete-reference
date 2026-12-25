@@ -1,3 +1,8 @@
+---
+name: weekly-revenue-review-recurring-watch
+description: "Weekly Revenue Review Recurring Watch skill."
+---
+
 # Weekly revenue review — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

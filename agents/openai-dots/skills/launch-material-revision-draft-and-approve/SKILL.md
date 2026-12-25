@@ -1,3 +1,8 @@
+---
+name: launch-material-revision-draft-and-approve
+description: "Launch Material Revision Draft And Approve skill."
+---
+
 # Launch material revision — draft and approve
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

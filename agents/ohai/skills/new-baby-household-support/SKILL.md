@@ -1,3 +1,8 @@
+---
+name: new-baby-household-support
+description: "New Baby Household Support skill."
+---
+
 # New baby household support
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

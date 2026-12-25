@@ -1,3 +1,8 @@
+---
+name: notes-linking-household-records
+description: "Notes Linking Household Records skill."
+---
+
 # Notes Linking Household Records — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

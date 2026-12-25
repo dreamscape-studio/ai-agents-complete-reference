@@ -1,3 +1,8 @@
+---
+name: invite-code-household-onboarding
+description: "Invite Code Household Onboarding skill."
+---
+
 # Invite Code Household Onboarding — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

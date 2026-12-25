@@ -1,3 +1,8 @@
+---
+name: overdue-chore-digest-review
+description: "Overdue Chore Digest Review skill."
+---
+
 # Overdue Chore Digest Review — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

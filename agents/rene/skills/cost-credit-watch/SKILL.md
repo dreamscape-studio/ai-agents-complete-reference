@@ -1,3 +1,8 @@
+---
+name: cost-credit-watch
+description: "Cost Credit Watch skill."
+---
+
 # Cost and Credit Watch
 
 [Rene overview](../../README.md) | [Skills](../README.md)

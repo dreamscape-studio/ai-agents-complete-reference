@@ -1,3 +1,8 @@
+---
+name: laundry-cycle-coordination
+description: "Laundry Cycle Coordination skill."
+---
+
 # Laundry cycle coordination
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

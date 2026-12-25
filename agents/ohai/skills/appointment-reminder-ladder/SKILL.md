@@ -1,3 +1,8 @@
+---
+name: appointment-reminder-ladder
+description: "Appointment Reminder Ladder skill."
+---
+
 # Appointment reminder ladder
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

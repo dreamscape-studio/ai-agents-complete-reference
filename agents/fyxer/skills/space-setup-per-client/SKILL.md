@@ -3,6 +3,9 @@ name: fyxer-space-setup-per-client
 description: Create one Space per client or deal with the right members, Viewers, and boundaries. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Space Setup Per Client
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

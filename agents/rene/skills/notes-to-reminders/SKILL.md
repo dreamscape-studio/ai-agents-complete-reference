@@ -1,3 +1,8 @@
+---
+name: notes-to-reminders
+description: "Notes To Reminders skill."
+---
+
 # Notes to Reminders
 
 [Rene overview](../../README.md) | [Skills](../README.md)

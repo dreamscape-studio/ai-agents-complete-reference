@@ -3,6 +3,9 @@ name: fyxer-historical-sorting
 description: Use paid historical labelling to clean an old inbox without losing searchable history. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Historical Sorting
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

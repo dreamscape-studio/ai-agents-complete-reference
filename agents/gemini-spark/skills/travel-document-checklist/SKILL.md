@@ -1,3 +1,8 @@
+---
+name: travel-document-checklist
+description: "Travel Document Checklist skill."
+---
+
 # Travel document checklist — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

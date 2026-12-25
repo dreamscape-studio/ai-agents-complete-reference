@@ -1,11 +1,12 @@
-# Deadline and Timezone Control
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-deadline-timezone-control
 description: Deadline and Timezone Control for Comma, centred on tasks across devices and channels.
 ---
+
+# Deadline and Timezone Control
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for a deadline stated in one timezone, executed in another. It exists because Comma work is organised around tasks across devices and channels, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

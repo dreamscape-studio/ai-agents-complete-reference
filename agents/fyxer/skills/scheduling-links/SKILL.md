@@ -3,6 +3,9 @@ name: fyxer-scheduling-links
 description: Share booking links synced to your calendar without exposing your whole diary. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Scheduling Links
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

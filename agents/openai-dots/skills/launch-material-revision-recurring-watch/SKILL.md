@@ -1,3 +1,8 @@
+---
+name: launch-material-revision-recurring-watch
+description: "Launch Material Revision Recurring Watch skill."
+---
+
 # Launch material revision — recurring watch
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

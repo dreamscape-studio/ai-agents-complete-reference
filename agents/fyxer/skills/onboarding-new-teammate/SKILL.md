@@ -3,6 +3,9 @@ name: fyxer-onboarding-new-teammate
 description: Bring a teammate onto Fyxer with labels, consent norms, and a first Space. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Onboarding New Teammate
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

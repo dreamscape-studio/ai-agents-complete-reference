@@ -1,3 +1,8 @@
+---
+name: calendar-availability-triage
+description: "Calendar Availability Triage skill."
+---
+
 # Calendar Availability Triage
 
 [Rene overview](../../README.md) | [Skills](../README.md)

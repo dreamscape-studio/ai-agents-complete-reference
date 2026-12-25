@@ -1,3 +1,8 @@
+---
+name: document-summary-to-action
+description: "Document Summary To Action skill."
+---
+
 # Lindy — Document summary to action
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

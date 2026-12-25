@@ -1,3 +1,8 @@
+---
+name: housing-search-handoff-and-escalation
+description: "Housing Search Handoff And Escalation skill."
+---
+
 # Housing search — handoff and escalation
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

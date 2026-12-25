@@ -1,0 +1,198 @@
+{
+ "schema": "ai-agents-complete-reference/use-case-pack@1",
+ "slug": "money-tracker",
+ "title": "Money tracker",
+ "checked": "2026-12-25",
+ "skills": [
+  {
+   "agent": "boardy",
+   "skill": "customer-cap-budgeting",
+   "path": "agents/boardy/skills/customer-cap-budgeting/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "bill-savings-verification",
+   "path": "agents/boski/skills/bill-savings-verification/SKILL.md"
+  },
+  {
+   "agent": "boski",
+   "skill": "savings-ledger-keeping",
+   "path": "agents/boski/skills/savings-ledger-keeping/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "expense-report-month-end",
+   "path": "agents/caddy/skills/expense-report-month-end/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "gift-research-with-a-budget",
+   "path": "agents/caddy/skills/gift-research-with-a-budget/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "household-expenses-sheet-upkeep",
+   "path": "agents/caddy/skills/household-expenses-sheet-upkeep/SKILL.md"
+  },
+  {
+   "agent": "caddy",
+   "skill": "receipt-screenshot-into-expense-log",
+   "path": "agents/caddy/skills/receipt-screenshot-into-expense-log/SKILL.md"
+  },
+  {
+   "agent": "comma",
+   "skill": "credit-budgeting",
+   "path": "agents/comma/skills/credit-budgeting/SKILL.md"
+  },
+  {
+   "agent": "fyxer",
+   "skill": "credit-budgeting",
+   "path": "agents/fyxer/skills/credit-budgeting/SKILL.md"
+  },
+  {
+   "agent": "gemini-spark",
+   "skill": "receipt-expense-report",
+   "path": "agents/gemini-spark/skills/receipt-expense-report/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "budget-forecast-sheet",
+   "path": "agents/genspark/skills/budget-forecast-sheet/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "budget-forecast-sheet-builder",
+   "path": "agents/genspark/skills/budget-forecast-sheet-builder/SKILL.md"
+  },
+  {
+   "agent": "genspark",
+   "skill": "credit-budget-plan",
+   "path": "agents/genspark/skills/credit-budget-plan/SKILL.md"
+  },
+  {
+   "agent": "grok-bot",
+   "skill": "usage-pool-budgeting",
+   "path": "agents/grok-bot/skills/usage-pool-budgeting/SKILL.md"
+  },
+  {
+   "agent": "hark-pro",
+   "skill": "usage-budget-for-pro-tiers",
+   "path": "agents/hark-pro/skills/usage-budget-for-pro-tiers/SKILL.md"
+  },
+  {
+   "agent": "instinct",
+   "skill": "dining-budget-guardrails",
+   "path": "agents/instinct/skills/dining-budget-guardrails/SKILL.md"
+  },
+  {
+   "agent": "lindy",
+   "skill": "credit-budget-guardrails",
+   "path": "agents/lindy/skills/credit-budget-guardrails/SKILL.md"
+  },
+  {
+   "agent": "manus",
+   "skill": "credit-budget-planning",
+   "path": "agents/manus/skills/credit-budget-planning/SKILL.md"
+  },
+  {
+   "agent": "martin",
+   "skill": "proactive-action-budget",
+   "path": "agents/martin/skills/proactive-action-budget/SKILL.md"
+  },
+  {
+   "agent": "maverick",
+   "skill": "task-budget-management",
+   "path": "agents/maverick/skills/task-budget-management/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "gift-budget-planning",
+   "path": "agents/ohai/skills/gift-budget-planning/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "household-budget-weekly-review",
+   "path": "agents/ohai/skills/household-budget-weekly-review/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "shared-expense-logging",
+   "path": "agents/ohai/skills/shared-expense-logging/SKILL.md"
+  },
+  {
+   "agent": "ohai",
+   "skill": "takeaway-night-budget",
+   "path": "agents/ohai/skills/takeaway-night-budget/SKILL.md"
+  },
+  {
+   "agent": "openai-dots",
+   "skill": "expense-receipt-table-skill",
+   "path": "agents/openai-dots/skills/expense-receipt-table-skill/SKILL.md"
+  },
+  {
+   "agent": "openclaw",
+   "skill": "context-budget-management",
+   "path": "agents/openclaw/skills/context-budget-management/SKILL.md"
+  },
+  {
+   "agent": "poke",
+   "skill": "background-automation-budgeting",
+   "path": "agents/poke/skills/background-automation-budgeting/SKILL.md"
+  },
+  {
+   "agent": "rabbit-os3",
+   "skill": "credit-budgeting",
+   "path": "agents/rabbit-os3/skills/credit-budgeting/SKILL.md"
+  },
+  {
+   "agent": "rabbit-os3",
+   "skill": "phone-minute-budgeting",
+   "path": "agents/rabbit-os3/skills/phone-minute-budgeting/SKILL.md"
+  },
+  {
+   "agent": "rene",
+   "skill": "quiet-hours-notification-budget",
+   "path": "agents/rene/skills/quiet-hours-notification-budget/SKILL.md"
+  },
+  {
+   "agent": "simular-sai",
+   "skill": "expense-receipt-filing",
+   "path": "agents/simular-sai/skills/expense-receipt-filing/SKILL.md"
+  },
+  {
+   "agent": "szn",
+   "skill": "unknown-pricing-budgeting",
+   "path": "agents/szn/skills/unknown-pricing-budgeting/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "budget-screenshot-review",
+   "path": "agents/tomo/skills/budget-screenshot-review/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "car-savings-tracker",
+   "path": "agents/tomo/skills/car-savings-tracker/SKILL.md"
+  },
+  {
+   "agent": "tomo",
+   "skill": "savings-goal-milestones",
+   "path": "agents/tomo/skills/savings-goal-milestones/SKILL.md"
+  },
+  {
+   "agent": "town",
+   "skill": "credit-budgeting",
+   "path": "agents/town/skills/credit-budgeting/SKILL.md"
+  },
+  {
+   "agent": "town",
+   "skill": "expense-exception-flagging",
+   "path": "agents/town/skills/expense-exception-flagging/SKILL.md"
+  },
+  {
+   "agent": "town",
+   "skill": "expense-receipt-organisation",
+   "path": "agents/town/skills/expense-receipt-organisation/SKILL.md"
+  }
+ ]
+}

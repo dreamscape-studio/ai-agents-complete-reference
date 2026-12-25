@@ -1,3 +1,8 @@
+---
+name: outbound-call-brief
+description: "Outbound Call Brief skill."
+---
+
 # Lindy — Outbound call brief
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

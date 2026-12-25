@@ -1,3 +1,8 @@
+---
+name: bill-due-date-reminders
+description: "Bill Due Date Reminders skill."
+---
+
 # Bill due-date reminders
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

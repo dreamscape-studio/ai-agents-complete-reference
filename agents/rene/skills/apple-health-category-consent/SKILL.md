@@ -1,3 +1,8 @@
+---
+name: apple-health-category-consent
+description: "Apple Health Category Consent skill."
+---
+
 # Apple Health Category Consent
 
 [Rene overview](../../README.md) | [Skills](../README.md)

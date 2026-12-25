@@ -1,3 +1,8 @@
+---
+name: notion-capture
+description: "Notion Capture skill."
+---
+
 # Capturing notes into Notion
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

@@ -1,3 +1,8 @@
+---
+name: pest-control-service-request
+description: "Pest Control Service Request skill."
+---
+
 # Pest Control Service Request — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

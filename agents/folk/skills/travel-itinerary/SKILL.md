@@ -1,3 +1,8 @@
+---
+name: travel-itinerary
+description: "Travel Itinerary skill."
+---
+
 # Travel itinerary skill
 
 [Folk reference](../../README.md) | [skills index](../README.md)

@@ -1,3 +1,8 @@
+---
+name: parent-teacher-meeting-prep
+description: "Parent Teacher Meeting Prep skill."
+---
+
 # Parent-teacher meeting prep
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

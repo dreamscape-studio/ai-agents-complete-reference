@@ -3,6 +3,9 @@ name: fyxer-enterprise-security-review
 description: Run a procurement review covering SSO, SCIM, audit logs, region, DPA, and HIPAA where needed. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Enterprise Security Review
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

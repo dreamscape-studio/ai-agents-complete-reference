@@ -1,3 +1,8 @@
+---
+name: weeknight-meal-planning
+description: "Weeknight Meal Planning skill."
+---
+
 # Weeknight meal planning
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

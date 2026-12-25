@@ -1,3 +1,8 @@
+---
+name: private-list-boundary-setting
+description: "Private List Boundary Setting skill."
+---
+
 # Private List Boundary Setting — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

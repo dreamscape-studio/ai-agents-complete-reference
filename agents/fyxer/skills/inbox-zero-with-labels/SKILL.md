@@ -3,6 +3,9 @@ name: fyxer-inbox-zero-with-labels
 description: Reach a short to-do inbox using Focused mode without archiving what still matters. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Inbox Zero With Labels
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

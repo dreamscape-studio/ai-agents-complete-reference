@@ -1,3 +1,8 @@
+---
+name: file-format-conversion-pack
+description: "File Format Conversion Pack skill."
+---
+
 # File format conversion pack — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

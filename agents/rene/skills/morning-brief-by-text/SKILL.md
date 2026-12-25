@@ -1,3 +1,8 @@
+---
+name: morning-brief-by-text
+description: "Morning Brief By Text skill."
+---
+
 # Morning Brief by Text
 
 [Rene overview](../../README.md) | [Skills](../README.md)

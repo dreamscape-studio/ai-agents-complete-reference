@@ -1,3 +1,8 @@
+---
+name: timezone-shift-planning
+description: "Timezone Shift Planning skill."
+---
+
 # Timezone Shift Planning
 
 [Rene overview](../../README.md) | [Skills](../README.md)

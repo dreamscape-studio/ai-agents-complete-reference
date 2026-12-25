@@ -1,3 +1,8 @@
+---
+name: voice-note-scheduling
+description: "Voice Note Scheduling skill."
+---
+
 # Scheduling meetings from voice notes
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

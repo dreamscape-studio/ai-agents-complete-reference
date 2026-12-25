@@ -3,6 +3,9 @@ name: fyxer-scheduling-conflict-handling
 description: Resolve double-bookings and time-zone errors from booking links. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Scheduling Conflict Handling
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

@@ -3,6 +3,9 @@ name: fyxer-uploaded-recording-notes
 description: Turn uploaded audio into notes at 30 credits per hour with consent and retention in mind. Use with Fyxer in Gmail or Outlook, Slack, Teams, calendar, and meetings.
 ---
 
+# Uploaded Recording Notes
+
+
 
 [Fyxer reference](../../README.md) | [skills index](../README.md)
 

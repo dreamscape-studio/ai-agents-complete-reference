@@ -1,3 +1,8 @@
+---
+name: prebuilt-skill-selection
+description: "Prebuilt Skill Selection skill."
+---
+
 # Lindy — Prebuilt skill selection
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

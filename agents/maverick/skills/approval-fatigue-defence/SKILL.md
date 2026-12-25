@@ -1,3 +1,8 @@
+---
+name: approval-fatigue-defence
+description: "Approval Fatigue Defence skill."
+---
+
 # Defending against approval fatigue
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

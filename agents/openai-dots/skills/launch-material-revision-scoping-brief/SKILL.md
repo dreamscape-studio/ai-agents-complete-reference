@@ -1,3 +1,8 @@
+---
+name: launch-material-revision-scoping-brief
+description: "Launch Material Revision Scoping Brief skill."
+---
+
 # Launch material revision — scoping brief
 
 [OpenAI dots reference](../../README.md) | [Skills index](../README.md)

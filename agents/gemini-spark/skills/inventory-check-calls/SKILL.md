@@ -1,3 +1,8 @@
+---
+name: inventory-check-calls
+description: "Inventory Check Calls skill."
+---
+
 # Inventory check phone calls — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

@@ -1,3 +1,8 @@
+---
+name: nano-banana-image-task
+description: "Nano Banana Image Task skill."
+---
+
 # Image generation inside a task — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

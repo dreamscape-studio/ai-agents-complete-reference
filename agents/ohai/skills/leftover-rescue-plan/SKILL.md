@@ -1,3 +1,8 @@
+---
+name: leftover-rescue-plan
+description: "Leftover Rescue Plan skill."
+---
+
 # Leftover rescue plan
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

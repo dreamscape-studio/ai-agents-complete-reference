@@ -1,3 +1,8 @@
+---
+name: outlook-alternative
+description: "Outlook Alternative skill."
+---
+
 # Outlook instead of Gmail
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

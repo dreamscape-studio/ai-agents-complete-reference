@@ -1,3 +1,8 @@
+---
+name: connected-app-inventory
+description: "Connected App Inventory skill."
+---
+
 # Keeping a connected-app inventory
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

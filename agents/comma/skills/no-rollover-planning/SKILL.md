@@ -1,11 +1,12 @@
-# No-Rollover Credit Planning
-
-[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
-
 ---
 name: comma-no-rollover-planning
 description: No-Rollover Credit Planning for Comma, centred on credits that do not roll over.
 ---
+
+# No-Rollover Credit Planning
+
+[Comma overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)
+
 
 ## When to use this skill
 Use it for end-of-month credits about to expire unused. It exists because Comma work is organised around credits that do not roll over, so the unit of work is a persistent, reviewable task rather than a single chat reply. Do not use it to bypass an approval gate: spending, sending in your name, booking, cancelling or widening access still waits for your explicit yes.

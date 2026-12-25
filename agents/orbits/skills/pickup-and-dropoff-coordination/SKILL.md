@@ -1,3 +1,8 @@
+---
+name: pickup-and-dropoff-coordination
+description: "Pickup And Dropoff Coordination skill."
+---
+
 # Pickup And Dropoff Coordination — Orbits skill
 
 [Orbits overview](../../README.md) | [Skills index](../README.md) | [Sources](../../sources.md)

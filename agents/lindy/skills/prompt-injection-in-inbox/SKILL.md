@@ -1,3 +1,8 @@
+---
+name: prompt-injection-in-inbox
+description: "Prompt Injection In Inbox skill."
+---
+
 # Lindy — Prompt injection in the inbox
 
 [Lindy overview](../../README.md) | [skills index](../../skills/README.md) | [Capabilities](../../capabilities.md) | [Safety and privacy](../../safety-and-privacy.md)

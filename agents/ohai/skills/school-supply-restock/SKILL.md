@@ -1,3 +1,8 @@
+---
+name: school-supply-restock
+description: "School Supply Restock skill."
+---
+
 # School supply restock
 
 [Ohai overview](../../README.md) | [Skills index](../README.md)

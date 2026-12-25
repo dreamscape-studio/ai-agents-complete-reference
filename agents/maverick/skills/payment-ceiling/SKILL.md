@@ -1,3 +1,8 @@
+---
+name: payment-ceiling
+description: "Payment Ceiling skill."
+---
+
 # Setting a payment ceiling
 
 [All agents](../../README.md) | [Repository home](../../../README.md) | [Maverick overview](../README.md)

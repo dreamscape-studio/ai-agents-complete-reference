@@ -1,3 +1,8 @@
+---
+name: study-guide-auto-update
+description: "Study Guide Auto Update skill."
+---
+
 # Self-updating study guide — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)

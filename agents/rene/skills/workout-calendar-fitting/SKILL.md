@@ -1,3 +1,8 @@
+---
+name: workout-calendar-fitting
+description: "Workout Calendar Fitting skill."
+---
+
 # Workout Calendar Fitting
 
 [Rene overview](../../README.md) | [Skills](../README.md)

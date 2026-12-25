@@ -1,3 +1,8 @@
+---
+name: inbox-newsletter-declutter
+description: "Inbox Newsletter Declutter skill."
+---
+
 # Inbox newsletter declutter — skill
 
 [Gemini Spark reference](../../README.md) | [All agents](../../../README.md) | [Repository home](../../../../README.md)
