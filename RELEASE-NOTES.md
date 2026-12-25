@@ -1,5 +1,14 @@
 # Release notes
 
+## v12.0.0 — 2026-12-25
+
+The number-one release: full SEO (titles, descriptions, canonical, Open
+Graph/Twitter, JSON-LD, robots.txt, 36-URL sitemap), 31 agent landing
+pages plus pricing/guides/updates hubs, weekly digest with RSS and a
+Monday workflow, faster catalog (6.68 MB to 5.20 MB, lazy load, debounced
+search, ?q= deep links), and strong internal linking throughout.
+Catalog 25,952 items, 26,332 files, verify PASS.
+
 ## v11.0.0 — 2026-12-25
 
 The everything-added release: 24 use-case guides, 465 pairwise comparisons, 16 use-case packs, skill-quality CI gate (6,697 skills, 659 repaired), 6-language site interface, interactive cost calculator, price-change alerts with RSS, public data API, roadmap, and 12 video shooting scripts (finished videos pending production). Catalog 25,952 items, 26,291 files, verify PASS.

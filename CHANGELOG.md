@@ -1,3 +1,16 @@
+## [12.0.0] - 2026-12-25
+
+- Number-one plan: full search setup for site and repo (unique titles and
+  descriptions, canonical URLs, Open Graph/Twitter cards, JSON-LD structured
+  data, robots.txt and a 36-URL sitemap), 31 crawlable agent landing pages
+  plus agents/pricing/guides/updates hub pages, weekly return content
+  (updates/ digest, RSS feed, Monday digest workflow beside the weekly
+  price-change detector), faster site (catalog data compacted from
+  6,683,820 to 5,204,556 bytes, loaded lazily after first paint, debounced
+  search over a precomputed index, ?q= deep links), and strong internal
+  linking between catalog, agents, comparisons, guides, packs and updates.
+  Catalog unchanged at 25,952 items; 26,332 files.
+
 ## [11.0.0] - 2026-12-25
 
 - Everything-added wave: 24 choose-agent use-case guides with trial plans, 465 pairwise comparison pages (every pair of the 31 agents), 16 installable use-case packs (agentref install-usecase), automatic skill-quality gate over all 6,697 skills in CI (659 skills repaired to standard frontmatter/H1 so the gate passes honestly), site interface translations in 6 languages (content stays English-only), interactive cost calculator on the site plus tools/cost_calculator.py, documented price-change alerts (price history, RSS feed, weekly detector workflow), public static data API (10 endpoints), roadmap and expanded contributing guide, and 12 explainer-video shooting scripts (finished videos not yet produced — stated limit). Catalog grows to 25,952 items; 26,291 files.

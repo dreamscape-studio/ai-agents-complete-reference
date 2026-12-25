@@ -2,7 +2,7 @@
 
 ![AI Agents - Complete - Reference banner](assets/banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v11.0.0-blue)](RELEASE-NOTES.md)
+[![Release](https://img.shields.io/badge/release-v12.0.0-blue)](RELEASE-NOTES.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![skills](https://img.shields.io/badge/skills-4216-purple)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
@@ -44,6 +44,14 @@ collects the full capability map and a searchable catalog of 25,952 items — co
 |---|---|---|---|---|---|---|
 | [Agent references](agents/README.md) | [Catalog search](site/index.html) | [Playbooks](playbooks/README.md) | [Troubleshooting](troubleshooting/README.md) | [Worksheets](worksheets/README.md) | [Message packs](message-packs/README.md) | [Comparisons](comparisons/README.md) |
 | [Guides](#guides) | [Checklists](checklists/README.md) | [Glossaries](glossaries/README.md) | [Decision trees](decision-trees/README.md) | [Rubrics](rubrics/README.md) | [Connectors](docs/connectors/README.md) | [Limits and safety](docs/06-limits-and-safety.md) |
+
+## Start on the web
+
+- [Searchable catalog](https://dreamscape-studio.github.io/ai-agents-complete-reference/site/) — every item, one search box, cost calculator.
+- [All 31 agents](https://dreamscape-studio.github.io/ai-agents-complete-reference/site/agents/) — one landing page per agent with pricing, skills and comparisons.
+- [Pricing compared](https://dreamscape-studio.github.io/ai-agents-complete-reference/site/pricing.html) — dated snapshots, NOT VERIFIED marked.
+- [Choose-agent guides](https://dreamscape-studio.github.io/ai-agents-complete-reference/site/guides.html) — 24 use-case shortlists with trial plans.
+- [Weekly updates](updates/README.md) — verified changes every week; subscribe by [RSS](site/feed.xml).
 
 ## Quick start
 

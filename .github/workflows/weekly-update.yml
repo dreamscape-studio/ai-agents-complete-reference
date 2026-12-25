@@ -1,0 +1,23 @@
+name: Weekly update digest
+
+on:
+  schedule:
+    - cron: "23 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open the weekly digest issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          week=$(date -u +%G-W%V)
+          gh issue create --title "Weekly update $week: verified changes" \
+            --body "Write updates/$week.md: new agents, verified price/limit changes with dates and sources (NOT VERIFIED until confirmed on official sites), and the next huge deep release. Update site/updates.html, site/feed.xml and site/sitemap.xml lastmod, then close this issue."
