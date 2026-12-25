@@ -2,7 +2,8 @@
 
 ## [Unreleased]
 
-- Added Google ADK for TypeScript (adk-js) framework reference under docs/frameworks/ with staging evaluation; catalog grows to 8,868 items.
+- Added Google ADK for TypeScript (adk-js) framework reference under docs/frameworks/ with staging evaluation; catalog grows to 8,869 items.
+- Added Pre-Mortem skill (failure stories, early warning signs, biggest hidden assumption, revised plan); skills grow to 4,182.
 
 ## [6.0.0] - 2026-12-25
 

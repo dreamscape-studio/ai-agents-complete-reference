@@ -3,7 +3,7 @@
  "version": "6.0.0",
  "unofficial": true,
  "counts": {
-  "skills": 4181,
+  "skills": 4182,
   "prompts": 1022,
   "templates": 1132,
   "scripts": 1002,
@@ -62102,6 +62102,13 @@
    "title": "Google ADK for TypeScript (adk-js) — agent framework reference",
    "path": "docs/frameworks/google-adk-js.md",
    "description": "Apache-2.0 TypeScript framework for building AI agents: capabilities, model cost boundary, staging test, integration risks. Checked 2026-12-25."
+  },
+  {
+   "type": "skills",
+   "category": "pre-mortem",
+   "title": "Pre-Mortem",
+   "path": "skills/pre-mortem/SKILL.md",
+   "description": "Before a major decision or plan, imagine six months have passed and it clearly failed, then write the failure stories, early warning signs, the single biggest hidden assumption, and a revised plan that closes the gaps."
   }
  ]
 }

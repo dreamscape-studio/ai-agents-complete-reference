@@ -2,7 +2,7 @@
 
 [← Repository home](../README.md)
 
-**Total skills: 4181** across 44 categories. Search everything in the [catalog site](../site/index.html) or with `python3 scripts/find_items.py <words>`.
+**Total skills: 4182** across 45 categories. Search everything in the [catalog site](../site/index.html) or with `python3 scripts/find_items.py <words>`.
 
 | Category | Items |
 |---|---:|
@@ -36,6 +36,7 @@
 | [parallel-lane-planning](#parallel-lane-planning-1) | 1 |
 | [personal](#personal-73) | 73 |
 | [platforms-tools](#platforms-tools-200) | 200 |
+| [pre-mortem](#pre-mortem-1) | 1 |
 | [product-comparison](#product-comparison-1) | 1 |
 | [productivity](#productivity-78) | 78 |
 | [professions](#professions-339) | 339 |
@@ -2833,6 +2834,12 @@
 | [Zoho CRM Operations](platforms-tools/zoho-crm-operations/SKILL.md) | Use when: operations in Zoho CRM Operations need setting up or improving, covering modules, blueprints, workfl |
 | [Zoho Sheet Workbook](platforms-tools/zoho-sheet-workbook/SKILL.md) | Use when: a workbook or base in Zoho Sheet Workbook needs building, cleaning, or sharing, especially around pi |
 | [Zoom Meeting Webinar Operations](platforms-tools/zoom-meeting-webinar-operations/SKILL.md) | Use when: operations in Zoom Meeting Webinar Operations need setting up or improving, covering webinar registr |
+
+## pre-mortem (1)
+
+| Item | Description |
+|---|---|
+| [Pre-Mortem](pre-mortem/SKILL.md) | Before a major decision or plan, imagine six months have passed and it clearly failed, then write the failure stories, early warning signs, the single biggest hidden assumption, and a revised plan that closes the gaps. |
 
 ## product-comparison (1)
 
