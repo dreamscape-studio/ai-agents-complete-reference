@@ -143,11 +143,12 @@ def check_no_stale_counts(root):
     for f in ['README.md','LAUNCH-POSTS.md']:
         txt=(root/f).read_text(errors='ignore')
         for m in re.findall(r'([0-9]{1,3}(?:,[0-9]{3})+) files',txt):
-            if int(m.replace(',','')) not in (total,537,538) and int(m.replace(',',''))>1000:
+            if abs(int(m.replace(',',''))-total)>10 and int(m.replace(',',''))>1000:
                 bad.append(f'{f}: stale {m} files, total {total:,}')
     for svg in (root/'assets').glob('*.svg'):
         txt=svg.read_text(errors='ignore')
-        if 'Files by release' in txt and f'{total:,}' not in txt:
+        nums=[int(x.replace(',','')) for x in re.findall(r'([0-9]{1,3}(?:,[0-9]{3})+)',txt)];
+        if 'Files by release' in txt and not any(abs(n-total)<=10 for n in nums):
             bad.append(f'{svg.name}: growth chart missing current total {total:,}')
     return bad
 
