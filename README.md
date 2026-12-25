@@ -53,6 +53,7 @@ collects the full capability map and a searchable catalog of 18,325 items — co
 3. Pick a ready-made [bundle](#featured-bundles) for your profession or
    situation, or try a complete example from [Workflows](docs/05-workflows.md).
 4. Search the whole catalog in your browser at [site/index.html](site/index.html), or from a terminal: `python3 scripts/find_items.py invoice` (add `--type skills` or `--type bundles` to narrow down).
+5. Install skills with the skills CLI: `npx skills add dreamscape-studio/ai-agents-complete-reference --skill red-team` (replace with any skill name; skills live under `skills/` in SKILL.md format).
 5. Download a [skill](skills/README.md), [prompt](prompts/README.md),
    [template](templates/README.md), or [script](scripts/README.md) and adapt it.
 6. Before any sensitive step, read [Limits and safety](docs/06-limits-and-safety.md).
