@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:04,000
+This is AI Agents - Complete - Reference.
+Episode 4: AgentRef CLI. Search the
+reference from your terminal.
+
+2
+00:00:04,000 --> 00:00:08,000
+Why it matters: Search the reference from
+your terminal. Guessing wastes time and
+money.
+
+3
+00:00:08,000 --> 00:00:12,000
+How it works: Query agents, skills, and
+prompts; Filter before you open a page;
+Script it into your workflow.
+
+4
+00:00:12,000 --> 00:00:16,000
+Everything shown is dated, sourced, and
+marked NOT VERIFIED where unconfirmed.
+
+5
+00:00:16,000 --> 00:00:20,000
+Fast lookup, no account needed. Repository
+link below. MIT licence. Corrections
+welcome.

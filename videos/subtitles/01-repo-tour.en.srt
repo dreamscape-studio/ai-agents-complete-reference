@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:04,000
+This is AI Agents - Complete - Reference.
+Episode 1: Repo Tour. One reference. Every
+agent topic, organised.
+
+2
+00:00:04,000 --> 00:00:08,000
+Why it matters: One reference. Every agent
+topic, organised. Guessing wastes time and
+money.
+
+3
+00:00:08,000 --> 00:00:12,000
+How it works: Start at the README map;
+Follow links by task, not by hype; Dated
+snapshots, honest labels.
+
+4
+00:00:12,000 --> 00:00:16,000
+Everything shown is dated, sourced, and
+marked NOT VERIFIED where unconfirmed.
+
+5
+00:00:16,000 --> 00:00:20,000
+Unofficial, MIT, corrections welcome.
+Repository link below. MIT licence.
+Corrections welcome.

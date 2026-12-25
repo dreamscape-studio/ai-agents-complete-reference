@@ -1,0 +1,62 @@
+name: UI translation
+description: Translate or fix the site interface strings in site/i18n.js
+title: "[UI translation] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Site interface labels only. The reference content itself stays
+        English. Placeholders and markup inside strings must be preserved
+        exactly, and the site must still load with the language selected.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: Language name and, if you know it, its language code as used in site/i18n.js.
+      placeholder: Language name (code)
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - New language, full string set
+        - Existing language, missing strings
+        - Existing language, corrections to current strings
+    validations:
+      required: true
+  - type: dropdown
+    id: fluency
+    attributes:
+      label: Your fluency
+      options:
+        - Native speaker
+        - Fluent speaker
+        - Learner, needs native review
+    validations:
+      required: true
+  - type: textarea
+    id: strings
+    attributes:
+      label: Strings involved
+      description: For corrections, list each string key with the current text and your proposed text. For a new language, say so and the full set will be taken from site/i18n.js.
+    validations:
+      required: true
+  - type: textarea
+    id: checking
+    attributes:
+      label: How you will check the result
+      description: How you will view the rendered site with this language selected and confirm labels fit and placeholders still work.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I understand only interface strings are translated; reference content stays English.
+          required: true
+        - label: I will preserve placeholders and markup inside strings exactly.
+          required: true

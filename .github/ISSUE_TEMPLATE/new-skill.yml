@@ -1,0 +1,69 @@
+name: New skill
+description: Propose a skill for skills/<category>/
+title: "[New skill] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose the skill before writing it. Accepted skills live in a new
+        folder with a SKILL.md under skills/<category>/, following the
+        structure of an existing skill.
+  - type: input
+    id: skill-name
+    attributes:
+      label: Proposed skill name and category
+      placeholder: category/skill-name
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Who it helps and when they would use it
+      description: The situation that triggers this skill, and the outcome it produces.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Outline of the steps
+      description: The main steps in order. A full draft can follow in the pull request.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits and failure modes
+      description: What the skill cannot do, and at least one way it can fail and how to recover.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example you actually ran
+      description: An example you tried through this skill, and the result. State honestly if you have not tried it yet.
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: Original or collected?
+      options:
+        - Original content I wrote
+        - Collected from elsewhere, permissively licensed
+    validations:
+      required: true
+  - type: textarea
+    id: licence
+    attributes:
+      label: Source, author, and licence (collected skills only)
+      description: Required if collected. Only MIT, Apache-2.0, BSD, or CC0 material is accepted.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched skills/ and existing issues; this skill does not already exist.
+          required: true
+        - label: This proposal contains no private data, keys, or invite links.
+          required: true

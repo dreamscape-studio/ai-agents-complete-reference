@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:04,000
+This is AI Agents - Complete - Reference.
+Episode 2: Choose Your Agent. Pick an
+agent by fit, not by noise.
+
+2
+00:00:04,000 --> 00:00:08,000
+Why it matters: Pick an agent by fit, not
+by noise. Guessing wastes time and money.
+
+3
+00:00:08,000 --> 00:00:12,000
+How it works: Name the job first; Compare
+autonomy, tools, and price; Check what is
+NOT VERIFIED.
+
+4
+00:00:12,000 --> 00:00:16,000
+Everything shown is dated, sourced, and
+marked NOT VERIFIED where unconfirmed.
+
+5
+00:00:16,000 --> 00:00:20,000
+Decide with evidence, then test small.
+Repository link below. MIT licence.
+Corrections welcome.

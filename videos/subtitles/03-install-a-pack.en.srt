@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:04,000
+This is AI Agents - Complete - Reference.
+Episode 3: Install a Pack. From browsing
+to working in minutes.
+
+2
+00:00:04,000 --> 00:00:08,000
+Why it matters: From browsing to working
+in minutes. Guessing wastes time and
+money.
+
+3
+00:00:08,000 --> 00:00:12,000
+How it works: Pick a bundle for your task;
+Copy the files into your project; Read the
+licence and attribution.
+
+4
+00:00:12,000 --> 00:00:16,000
+Everything shown is dated, sourced, and
+marked NOT VERIFIED where unconfirmed.
+
+5
+00:00:16,000 --> 00:00:20,000
+Original templates, ready to adapt.
+Repository link below. MIT licence.
+Corrections welcome.

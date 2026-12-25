@@ -1,3 +1,17 @@
+## [13.0.0] - 2026-12-25
+
+- Three-plans release. Community and contributors: community guide,
+  contributor ladder with opt-in recognition, reviewing guide, eight first
+  tasks, discussion and issue forms, CODEOWNERS, and a tested community
+  health check (52/52). Videos and content: 12 produced 20-second 720p
+  explainer MP4s with English subtitles, thumbnails, metadata, a reproducible
+  build tool and a 12-day content plan; silent slide editions, stated limit.
+  Partnerships: partner criteria, disclosed outreach templates, filled
+  list-rules checklist for 14 lists, tracking log, embed badge, and one new
+  rule-matched submission (jim-schwoebel/awesome_ai_agents#686) beside the
+  three open Awesome-list pull requests; unsuitable lists excluded with
+  measured reasons. Catalog unchanged at 25,952 items; 26,393 files.
+
 ## [12.0.0] - 2026-12-25
 
 - Number-one plan: full search setup for site and repo (unique titles and

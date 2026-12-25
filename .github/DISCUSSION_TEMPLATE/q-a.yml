@@ -1,0 +1,37 @@
+title: "[Q&A] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask how something in this reference works, or whether a workflow is
+        possible. Account, billing, and product problems belong to official
+        Muse support, not here. Search existing discussions first, and never
+        post private data, keys, or invite links.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and where exactly are you stuck?
+      placeholder: I am trying to ... and I expected ... but instead ...
+    validations:
+      required: true
+  - type: input
+    id: file-or-workflow
+    attributes:
+      label: File or workflow this is about
+      description: The exact file path and section, if your question is about one.
+      placeholder: docs/02-capabilities-map.md, section name
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you already tried
+      description: Steps you followed and what happened. This stops answers repeating what you already did.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: I searched existing discussions and issues for this question.
+          required: true
+        - label: This post contains no private data, keys, or invite links.
+          required: true

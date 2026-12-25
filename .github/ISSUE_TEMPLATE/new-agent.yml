@@ -1,0 +1,68 @@
+name: New agent reference
+description: Propose a personal AI agent that is not covered yet
+title: "[New agent] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose the agent before building the reference. Accepted proposals
+        follow the structure of an existing agent reference under agents/.
+        Vendor claims are labelled as vendor claims, not tested facts, and
+        prices or limits always carry a checked date.
+  - type: input
+    id: product
+    attributes:
+      label: Product name and official site
+      placeholder: Product name - https://official-site.example
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it is
+      description: What the agent does, who it is for, and how a person uses it day to day.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official sources
+      description: Links to official documentation, pricing, and limits pages. One per line, with the date you checked them.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Honest limits
+      description: What it cannot do, what requires an account or payment, and what is not verified.
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: How it differs from agents already covered
+      description: Name the closest existing references under agents/ and the real difference.
+    validations:
+      required: true
+  - type: dropdown
+    id: willing
+    attributes:
+      label: Are you willing to write the reference?
+      options:
+        - Yes, following an existing agent structure
+        - Yes, with guidance
+        - No, I am only proposing it
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched agents/ and existing issues; this agent is not already covered or proposed.
+          required: true
+        - label: All material will be original, or permissively licensed with source, author, and licence recorded.
+          required: true
+        - label: This proposal contains no private data, keys, or invite links.
+          required: true

@@ -1,0 +1,38 @@
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Float an idea before writing anything: a new guide, a better
+        structure, a missing comparison. If the idea is already a concrete
+        proposal for an agent reference, a skill, or a UI translation, use
+        the matching issue template instead.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What should exist, and what would a reader do with it?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem it solves
+      description: What is hard or impossible with the reference as it is today? Name the files involved.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits and open questions
+      description: What this idea cannot do, and what you are unsure about. Honest limits help more than a polished pitch.
+  - type: dropdown
+    id: willing
+    attributes:
+      label: Are you willing to work on it?
+      options:
+        - Yes, I can draft it
+        - Yes, with guidance
+        - No, I am only proposing it
+    validations:
+      required: true

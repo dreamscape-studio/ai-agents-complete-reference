@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:04,000
+This is AI Agents - Complete - Reference.
+Episode 6: Skill Quality. A skill is only
+as good as its tests.
+
+2
+00:00:04,000 --> 00:00:08,000
+Why it matters: A skill is only as good as
+its tests. Guessing wastes time and money.
+
+3
+00:00:08,000 --> 00:00:12,000
+How it works: Look for scope and limits;
+Check examples and failure modes; Prefer
+measured over claimed.
+
+4
+00:00:12,000 --> 00:00:16,000
+Everything shown is dated, sourced, and
+marked NOT VERIFIED where unconfirmed.
+
+5
+00:00:16,000 --> 00:00:20,000
+Quality is evidence, not adjectives.
+Repository link below. MIT licence.
+Corrections welcome.

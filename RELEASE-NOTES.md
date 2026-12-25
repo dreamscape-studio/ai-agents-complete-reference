@@ -1,5 +1,16 @@
 # Release notes
 
+## v13.0.0 — 2026-12-25
+
+The three-plans release: community and contributors (guide, ladder,
+reviewing, first tasks, forms, CODEOWNERS, 52/52 health check), videos and
+content (12 produced 720p explainer MP4s with subtitles and thumbnails,
+silent slide editions as stated), and partnerships (criteria, disclosed
+outreach, 14 list-rules evaluations, tracking log, badge, one new
+rule-matched Awesome-list submission). Catalog 25,952 items, 26,393 files,
+verify PASS.
+
+
 ## v12.0.0 — 2026-12-25
 
 The number-one release: full SEO (titles, descriptions, canonical, Open

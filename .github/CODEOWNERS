@@ -1,0 +1,49 @@
+# Code owners for this repository.
+# Every path routes review to the repository owners. When a reviewer role is
+# agreed for a specific area (see community/CONTRIBUTOR-LADDER.md), add that
+# reviewer to the matching line below in the same change that records the
+# role. The last matching pattern takes precedence on GitHub.
+
+# Catch-all: anything not listed below.
+* @dreamscape-studio
+
+# Community, conduct, and repository governance.
+/community/ @dreamscape-studio
+/.github/ @dreamscape-studio
+/CONTRIBUTING.md @dreamscape-studio
+/CODE_OF_CONDUCT.md @dreamscape-studio
+/SUPPORT.md @dreamscape-studio
+/SECURITY.md @dreamscape-studio
+/LICENSE @dreamscape-studio
+/ATTRIBUTION.md @dreamscape-studio
+
+# Reference content.
+/docs/ @dreamscape-studio
+/agents/ @dreamscape-studio
+/skills/ @dreamscape-studio
+/examples/ @dreamscape-studio
+/templates/ @dreamscape-studio
+/bundles/ @dreamscape-studio
+/playbooks/ @dreamscape-studio
+/prompts/ @dreamscape-studio
+/checklists/ @dreamscape-studio
+/decision-trees/ @dreamscape-studio
+/glossaries/ @dreamscape-studio
+/rubrics/ @dreamscape-studio
+/troubleshooting/ @dreamscape-studio
+/comparisons/ @dreamscape-studio
+/case-studies/ @dreamscape-studio
+/interview-kits/ @dreamscape-studio
+/message-packs/ @dreamscape-studio
+/study-plans/ @dreamscape-studio
+/worksheets/ @dreamscape-studio
+/guides/ @dreamscape-studio
+/packs/ @dreamscape-studio
+/data/ @dreamscape-studio
+
+# Code and site: scripts must stay offline and read-only by default.
+/scripts/ @dreamscape-studio
+/tools/ @dreamscape-studio
+/examples-runnable/ @dreamscape-studio
+/site/ @dreamscape-studio
+/assets/ @dreamscape-studio

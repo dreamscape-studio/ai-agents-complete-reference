@@ -2,7 +2,7 @@
 
 ![AI Agents - Complete - Reference banner](assets/banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v12.0.0-blue)](RELEASE-NOTES.md)
+[![Release](https://img.shields.io/badge/release-v13.0.0-blue)](RELEASE-NOTES.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![skills](https://img.shields.io/badge/skills-4216-purple)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
@@ -290,6 +290,15 @@ the real files. Counts in this README are therefore measured, not claimed.
 MIT is the licence for the original content in this repo; see
 [LICENSE](LICENSE). Collected items keep their original permissive licences —
 see [ATTRIBUTION.md](ATTRIBUTION.md).
+
+## Community, videos and partnerships
+
+- [Community](community/README.md): contributor ladder, reviewing guide,
+  first tasks and a community health check.
+- [Videos](videos/README.md): 12 produced explainer videos with subtitles,
+  thumbnails and a 12-day content plan.
+- [Partnerships](partnerships/README.md): partner criteria, disclosed
+  outreach templates, list-rules checklist and tracking log.
 
 ## Official sources
 

@@ -1,0 +1,36 @@
+title: "[Show and tell] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Show a workflow, skill, template, or result you built using this
+        reference. No referral or invite links, no promotion, and no
+        private data or private project material.
+  - type: textarea
+    id: built
+    attributes:
+      label: What you built
+      description: What it does, and which parts of this reference you used. Name the files.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How it works
+      description: The steps, in the order you actually do them, so someone else could repeat it.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What did not work
+      description: Failure modes, limits, and anything you had to work around. This is usually the most useful part.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: Everything shown here is mine to share, or permissively licensed with source and licence stated.
+          required: true
+        - label: This post contains no private data, keys, or invite links.
+          required: true

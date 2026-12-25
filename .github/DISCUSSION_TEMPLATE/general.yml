@@ -1,0 +1,21 @@
+title: "[General] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anything about this reference that does not fit Q&A, Ideas, or
+        Show and tell. If something is broken, use the Bug report issue
+        template; if a claim is wrong or outdated, use the Correction issue
+        template. Never post private data, keys, or invite links.
+  - type: textarea
+    id: topic
+    attributes:
+      label: Topic
+      description: What you want to discuss, and why it belongs in this repository.
+    validations:
+      required: true
+  - type: input
+    id: related
+    attributes:
+      label: Related files or threads
+      description: File paths, or links to the issues and discussions this connects to.

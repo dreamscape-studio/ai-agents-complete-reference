@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:04,000
+This is AI Agents - Complete - Reference.
+Episode 10: Price Alerts. Know when a plan
+changes price.
+
+2
+00:00:04,000 --> 00:00:08,000
+Why it matters: Know when a plan changes
+price. Guessing wastes time and money.
+
+3
+00:00:08,000 --> 00:00:12,000
+How it works: Watch the plans you use;
+Diff dated snapshots; Verify on the
+official page.
+
+4
+00:00:12,000 --> 00:00:16,000
+Everything shown is dated, sourced, and
+marked NOT VERIFIED where unconfirmed.
+
+5
+00:00:16,000 --> 00:00:20,000
+Alerts inform; officials confirm.
+Repository link below. MIT licence.
+Corrections welcome.

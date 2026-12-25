@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:04,000
+This is AI Agents - Complete - Reference.
+Episode 9: Pairwise Comparisons. Two
+options. One clear decision.
+
+2
+00:00:04,000 --> 00:00:08,000
+Why it matters: Two options. One clear
+decision. Guessing wastes time and money.
+
+3
+00:00:08,000 --> 00:00:12,000
+How it works: Compare the same criteria;
+Name trade-offs explicitly; Mark
+unconfirmed claims.
+
+4
+00:00:12,000 --> 00:00:16,000
+Everything shown is dated, sourced, and
+marked NOT VERIFIED where unconfirmed.
+
+5
+00:00:16,000 --> 00:00:20,000
+A tie is an honest answer too. Repository
+link below. MIT licence. Corrections
+welcome.
