@@ -18,16 +18,29 @@ import json
 import pathlib
 import shutil
 import sys
+import time
 import urllib.request
 
 RAW = "https://raw.githubusercontent.com/dreamscape-studio/ai-agents-complete-reference/main"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
+def fetch(url):
+    last = None
+    for attempt in range(5):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "agentref"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except Exception as exc:  # transient CDN limits: back off and retry
+            last = exc
+            time.sleep(2 * (attempt + 1))
+    raise last
+
+
 def load_json(rel, remote):
     if remote:
-        with urllib.request.urlopen(f"{RAW}/{rel}", timeout=30) as r:
-            return json.loads(r.read().decode("utf-8"))
+        return json.loads(fetch(f"{RAW}/{rel}").decode("utf-8"))
     return json.loads((ROOT / rel).read_text(encoding="utf-8"))
 
 
@@ -84,8 +97,7 @@ def cmd_install(args):
         dest.parent.mkdir(parents=True, exist_ok=True)
         if args.remote:
             url = f"{RAW}/agents/{args.agent}/skills/{skill}/SKILL.md"
-            with urllib.request.urlopen(url, timeout=30) as r:
-                dest.write_bytes(r.read())
+            dest.write_bytes(fetch(url))
         else:
             shutil.copyfile(ROOT / "agents" / args.agent / "skills" / skill / "SKILL.md", dest)
         installed.append(skill)
