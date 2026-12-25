@@ -1,3 +1,7 @@
+## [9.0.0] - 2026-12-25
+
+- Download-and-share layer: 31 one-command installable skill packs (2,481 skills) under packs/, the dependency-free agentref CLI (search, agents, compare, install; local and remote modes, never overwrites without --force), tested runnable examples over the structured data, a dated pricing-and-limits comparison for all 31 agents with NOT VERIFIED marked, and structured JSON data (data/agents.json, data/packs.json). Catalog grows to 25,398 items; 25,735 files.
+
 ## [8.0.0] - 2026-12-25
 
 - Second expansion wave: every one of the 31 agent references grew by 227 files (215 new items + 12 new category indexes) to 537-538 files each, 16,649 agent files in total. New categories per agent: workflows, integrations, automations, evaluations, migration guides, accessibility, localization, security audits, cost models, failure modes, user journeys and data exports, plus expanded skills, prompts, templates, examples, checklists, playbooks and troubleshooting. Catalog grows to 25,362 items.

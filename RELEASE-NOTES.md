@@ -1,3 +1,9 @@
+# Release notes
+
+## v9.0.0 — 2026-12-25
+
+The download-and-share release: 31 one-command skill packs, the agentref CLI (search/compare/install, local and remote), tested runnable examples, a dated 31-agent pricing-and-limits comparison, and structured JSON data. Catalog 25,398 items, 25,735 files, verify PASS.
+
 # Release notes — v8.0.0
 
 AI Agents - Complete - Reference, unofficial community reference, MIT

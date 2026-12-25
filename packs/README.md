@@ -1,0 +1,41 @@
+# One-command skill packs
+
+[Repository home](../README.md)
+
+Every agent reference ships as an installable skill pack. Clone the repository and run one command, or use the CLI in remote mode without cloning. The installer copies only SKILL.md skill folders, never overwrites existing files unless `--force` is given, and prints a manifest of what it installed.
+
+| Pack | Skills | Install |
+|---|---:|---|
+| [Ask Proxy](ask-proxy/README.md) | 80 | `python3 tools/agentref.py install ask-proxy --target ./agent-skills` |
+| [Boardy](boardy/README.md) | 80 | `python3 tools/agentref.py install boardy --target ./agent-skills` |
+| [Boski](boski/README.md) | 80 | `python3 tools/agentref.py install boski --target ./agent-skills` |
+| [Caddy](caddy/README.md) | 80 | `python3 tools/agentref.py install caddy --target ./agent-skills` |
+| [Comma](comma/README.md) | 80 | `python3 tools/agentref.py install comma --target ./agent-skills` |
+| [Doti](doti/README.md) | 80 | `python3 tools/agentref.py install doti --target ./agent-skills` |
+| [Fambot](fambot/README.md) | 80 | `python3 tools/agentref.py install fambot --target ./agent-skills` |
+| [Folk](folk/README.md) | 80 | `python3 tools/agentref.py install folk --target ./agent-skills` |
+| [Fyxer](fyxer/README.md) | 80 | `python3 tools/agentref.py install fyxer --target ./agent-skills` |
+| [Gemini Spark](gemini-spark/README.md) | 80 | `python3 tools/agentref.py install gemini-spark --target ./agent-skills` |
+| [Genspark](genspark/README.md) | 80 | `python3 tools/agentref.py install genspark --target ./agent-skills` |
+| [Grok Bot](grok-bot/README.md) | 80 | `python3 tools/agentref.py install grok-bot --target ./agent-skills` |
+| [Hark Pro](hark-pro/README.md) | 80 | `python3 tools/agentref.py install hark-pro --target ./agent-skills` |
+| [Instinct](instinct/README.md) | 80 | `python3 tools/agentref.py install instinct --target ./agent-skills` |
+| [Lindy](lindy/README.md) | 80 | `python3 tools/agentref.py install lindy --target ./agent-skills` |
+| [Manus](manus/README.md) | 80 | `python3 tools/agentref.py install manus --target ./agent-skills` |
+| [Martin](martin/README.md) | 80 | `python3 tools/agentref.py install martin --target ./agent-skills` |
+| [Maverick](maverick/README.md) | 80 | `python3 tools/agentref.py install maverick --target ./agent-skills` |
+| [Ohai](ohai/README.md) | 80 | `python3 tools/agentref.py install ohai --target ./agent-skills` |
+| [Ollie](ollie/README.md) | 80 | `python3 tools/agentref.py install ollie --target ./agent-skills` |
+| [OpenAI dots](openai-dots/README.md) | 80 | `python3 tools/agentref.py install openai-dots --target ./agent-skills` |
+| [OpenClaw](openclaw/README.md) | 80 | `python3 tools/agentref.py install openclaw --target ./agent-skills` |
+| [Orbits](orbits/README.md) | 80 | `python3 tools/agentref.py install orbits --target ./agent-skills` |
+| [Pally](pally/README.md) | 81 | `python3 tools/agentref.py install pally --target ./agent-skills` |
+| [Poke](poke/README.md) | 80 | `python3 tools/agentref.py install poke --target ./agent-skills` |
+| [rabbit OS3](rabbit-os3/README.md) | 80 | `python3 tools/agentref.py install rabbit-os3 --target ./agent-skills` |
+| [Rene](rene/README.md) | 80 | `python3 tools/agentref.py install rene --target ./agent-skills` |
+| [Simular Sai](simular-sai/README.md) | 80 | `python3 tools/agentref.py install simular-sai --target ./agent-skills` |
+| [szn](szn/README.md) | 80 | `python3 tools/agentref.py install szn --target ./agent-skills` |
+| [Tomo](tomo/README.md) | 80 | `python3 tools/agentref.py install tomo --target ./agent-skills` |
+| [Town](town/README.md) | 80 | `python3 tools/agentref.py install town --target ./agent-skills` |
+
+Machine-readable index: [data/packs.json](../data/packs.json). CLI reference: [tools/README.md](../tools/README.md).

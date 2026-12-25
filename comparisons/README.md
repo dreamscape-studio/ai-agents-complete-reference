@@ -3,12 +3,13 @@
 [← Repository home](../README.md)
 
 
-Forty side-by-side comparison tables for housing, money, transport, technology, business, education, home and creative decisions. Each comparison sets generic options against the same criteria, explains how to weight those criteria, and ends with a conditional recommendation tied to your circumstances rather than a universal winner. No current prices are claimed, because prices change; every table tells you what to verify locally and what traps to watch for.
+Forty-one side-by-side comparison tables for housing, money, transport, technology, business, education, home and creative decisions. Each comparison sets generic options against the same criteria, explains how to weight those criteria, and ends with a conditional recommendation tied to your circumstances rather than a universal winner. No current prices are claimed, because prices change; every table tells you what to verify locally and what traps to watch for.
 
-**Total: 40**
+**Total: 41**
 
 | Comparison | Area |
 |---|---|
+| [Personal AI agents — pricing and limits](live-agent-pricing-and-limits.md) | Agents |
 | [Accounting Software vs Spreadsheet vs Accountant-Led](accounting-software-vs-spreadsheet.md) | Business and money |
 | [Employee vs Contractor vs Agency](employee-vs-contractor-vs-agency.md) | Business and money |
 | [In-House vs Outsourced Customer Support](inhouse-vs-outsource-support.md) | Business and money |

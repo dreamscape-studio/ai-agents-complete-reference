@@ -2,7 +2,7 @@
 
 ![AI Agents - Complete - Reference banner](assets/banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v8.0.0-blue)](RELEASE-NOTES.md)
+[![Release](https://img.shields.io/badge/release-v9.0.0-blue)](RELEASE-NOTES.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![skills](https://img.shields.io/badge/skills-4216-purple)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
@@ -20,7 +20,7 @@
 [![interview-kits](https://img.shields.io/badge/interview--kits-40-purple)](interview-kits/README.md)
 [![study-plans](https://img.shields.io/badge/study--plans-40-purple)](study-plans/README.md)
 [![troubleshooting](https://img.shields.io/badge/troubleshooting-60-purple)](troubleshooting/README.md)
-[![comparisons](https://img.shields.io/badge/comparisons-40-purple)](comparisons/README.md)
+[![comparisons](https://img.shields.io/badge/comparisons-41-purple)](comparisons/README.md)
 [![worksheets](https://img.shields.io/badge/worksheets-60-purple)](worksheets/README.md)
 [![message-packs](https://img.shields.io/badge/message--packs-40-purple)](message-packs/README.md)
 [![agents](https://img.shields.io/badge/agents-31-purple)](agents/README.md)
@@ -38,7 +38,7 @@
 Muse is Meta's personal agent: each user gets an agent on its own dedicated
 computer that persists between conversations and can research, build,
 schedule, and act on connected accounts with the user's approval. This repo
-collects the full capability map and a searchable catalog of 25,362 items — complete references for 31 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
+collects the full capability map and a searchable catalog of 25,398 items — complete references for 31 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
 
 | [Quick start](#quick-start) | [Skills](skills/README.md) | [Prompts](prompts/README.md) | [Templates](templates/README.md) | [Scripts](scripts/README.md) | [Bundles](bundles/README.md) | [Examples](examples/README.md) |
 |---|---|---|---|---|---|---|
@@ -53,6 +53,7 @@ collects the full capability map and a searchable catalog of 25,362 items — co
 3. Pick a ready-made [bundle](#featured-bundles) for your profession or
    situation, or try a complete example from [Workflows](docs/05-workflows.md).
 4. Search the whole catalog in your browser at [site/index.html](site/index.html), or from a terminal: `python3 scripts/find_items.py invoice` (add `--type skills` or `--type bundles` to narrow down).
+5. Install a whole agent skill pack with one command: `python3 tools/agentref.py install instinct --target ./agent-skills` — or search and compare from the terminal: `python3 tools/agentref.py search invoice`, `python3 tools/agentref.py compare`. See [tools/README.md](tools/README.md) and [packs](packs/README.md).
 5. Install skills with the skills CLI: `npx skills add dreamscape-studio/ai-agents-complete-reference --skill red-team` (replace with any skill name; skills live under `skills/` in SKILL.md format).
 5. Download a [skill](skills/README.md), [prompt](prompts/README.md),
    [template](templates/README.md), or [script](scripts/README.md) and adapt it.
@@ -77,14 +78,18 @@ collects the full capability map and a searchable catalog of 25,362 items — co
 | [Interview kits](interview-kits/README.md) | 40 | Questions, scoring rubrics, and practical tasks |
 | [Study plans](study-plans/README.md) | 40 | Weekly study plans with self-tests |
 | [Troubleshooting](troubleshooting/README.md) | 60 | Symptom-first repair guides with safety limits |
-| [Comparisons](comparisons/README.md) | 40 | Criteria-based comparison tables, no stale prices |
+| [Comparisons](comparisons/README.md) | 41 | Criteria-based comparison tables, no stale prices |
 | [Worksheets](worksheets/README.md) | 60 | Paper calculators with worked examples |
 | [Message packs](message-packs/README.md) | 40 | Ready message sets in six tones |
 | [Checklists](checklists/README.md) | 140 | Actionable checklists by profession and situation |
 | [Glossaries](glossaries/README.md) | 100 | Specialised glossaries in plain English |
 | [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
 | [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
-| [Catalog](catalog.json) | 25,362 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+| [Catalog](catalog.json) | 25,398 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+| [Skill packs](packs/README.md) | 31 | One-command installable pack per agent (2,481 skills) via the agentref CLI |
+| [agentref CLI](tools/README.md) | 1 | Search, compare pricing/limits, install packs; local or remote mode |
+| [Structured data](data/README.md) | 2 | agents.json and packs.json for building on the reference |
+| [Runnable examples](examples-runnable/README.md) | 4 | Tested working code over the structured data |
 
 ![Skills by category](assets/skills-by-category.svg)
 

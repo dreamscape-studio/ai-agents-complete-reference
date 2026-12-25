@@ -1,0 +1,22 @@
+# agentref CLI — search, compare, install
+
+[Repository home](../README.md)
+
+One dependency-free Python tool for the whole reference:
+
+```bash
+python3 tools/agentref.py search invoice --type skills
+python3 tools/agentref.py agents
+python3 tools/agentref.py compare --agent instinct
+python3 tools/agentref.py install instinct --target ./agent-skills
+```
+
+No clone needed — fetch the tool and use remote mode:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/dreamscape-studio/ai-agents-complete-reference/main/tools/agentref.py -o agentref.py
+python3 agentref.py install instinct --target ./agent-skills --remote
+python3 agentref.py search invoice --remote
+```
+
+The installer copies only SKILL.md skill folders, never overwrites existing files unless `--force` is given, and writes a pack manifest next to the installed skills. Pricing output is a dated snapshot checked 2026-12-25 with NOT VERIFIED marked where unconfirmed; confirm before paying.
