@@ -94,7 +94,7 @@ def check_badges(root):
     failures = []
     readme = (root / "README.md").read_text(errors="ignore")
     for name, count in real_counts(root).items():
-        match = re.search(rf"badge/{name}-(\d+)-", readme)
+        match = re.search(rf"badge/{name.replace(chr(45), chr(45)*2)}-(\d+)-", readme)
         if not match:
             failures.append(f"README badge missing for {name}")
         elif int(match.group(1)) != count:
