@@ -6,7 +6,7 @@
 
 Fill-in templates for delegation, triage, follow-up ledgers, registers and reviews. Keep your copies outside Martin.
 
-**Count: 40** (measured at generation; recount before quoting).
+**Count: 60** (measured at generation; recount before quoting).
 
 - [Delegation Brief](delegation-brief.md)
 - [Standing Rules Card](standing-rules-card.md)
@@ -48,3 +48,26 @@ Fill-in templates for delegation, triage, follow-up ledgers, registers and revie
 - [Cost Log](cost-log.md)
 - [Injection Flag Log](injection-flag-log.md)
 - [Delegation Retrospective](delegation-retrospective.md)
+
+## Added in the 2026-12-25 expansion (20; category total 60)
+
+- [Template: CSV table parse record (Martin)](csv-table-parse-template.md)
+- [Template: image question record (Martin)](image-question-template.md)
+- [Template: research options brief record (Martin)](research-options-brief-template.md)
+- [Template: to-do review cycle record (Martin)](todo-review-cycle-template.md)
+- [Template: reminder trigger design record (Martin)](reminder-trigger-design-template.md)
+- [Template: notes retrieval record (Martin)](notes-retrieval-template.md)
+- [Template: location sync choice record (Martin)](location-sync-choice-template.md)
+- [Template: Basic two-task queue record (Martin)](basic-two-task-queue-template.md)
+- [Template: Pro custom task record (Martin)](pro-custom-task-template.md)
+- [Template: trial-week verdict record (Martin)](trial-week-verdict-template.md)
+- [Template: announced Drive/Notion/ClickUp integrations record (Martin)](announced-integrations-template.md)
+- [Template: Apple Calendar app-specific password record (Martin)](apple-calendar-password-template.md)
+- [Template: Business tier question record (Martin)](business-tier-question-template.md)
+- [Template: continuity and pivot risk record (Martin)](continuity-pivot-risk-template.md)
+- [Template: quiet-hours boundary record (Martin)](quiet-hours-boundary-template.md)
+- [Template: waiting-on ledger record (Martin)](waiting-on-ledger-template.md)
+- [Template: meeting prep pack record (Martin)](meeting-prep-pack-template.md)
+- [Template: day plan sequence record (Martin)](day-plan-sequence-template.md)
+- [Template: sensitive mail boundary record (Martin)](sensitive-mail-boundary-template.md)
+- [Template: Cc-to-schedule email thread record (Martin)](cc-to-schedule-thread-template.md)

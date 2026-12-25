@@ -58,6 +58,28 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+
+## Expansion library (2026-12-25)
+
+227 new files in this expansion: 215 new items plus 12 new category indexes, each item with when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED where unconfirmed. Expanded existing categories now total: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+
+| New category | Items |
+|---|---:|
+| [workflows](workflows/README.md) | 15 |
+| [integrations](integrations/README.md) | 12 |
+| [automations](automations/README.md) | 12 |
+| [evaluations](evaluations/README.md) | 10 |
+| [migration-guides](migration-guides/README.md) | 8 |
+| [accessibility](accessibility/README.md) | 8 |
+| [localization](localization/README.md) | 8 |
+| [security-audits](security-audits/README.md) | 10 |
+| [cost-models](cost-models/README.md) | 8 |
+| [failure-modes](failure-modes/README.md) | 10 |
+| [user-journeys](user-journeys/README.md) | 10 |
+| [data-exports](data-exports/README.md) | 8 |
+| **New items in expansion** | **215** |
+| New category indexes | 12 |
+
 ## Official links
 
 - [Homepage](https://hark.com/)
@@ -69,22 +91,22 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original MIT-licensed expansion grounded in the documented capabilities above (checked 2026-12-25): 282 new item files plus an index README in each category. Unconfirmed details are marked NOT VERIFIED.
+Original MIT-licensed expansion grounded in the documented capabilities above (checked 2026-12-25): 497 new item files plus an index README in each category. Unconfirmed details are marked NOT VERIFIED.
 
-- [Skills](skills/README.md) — 60 items: delegation skills per Hark surface with gates and evidence
-- [Prompts](prompts/README.md) — 40 items: copy-ready prompts keeping approval gates
-- [Templates](templates/README.md) — 40 items: fill-in briefs, cards, registers and evidence packs
+- [Skills](skills/README.md) — 80 items: delegation skills per Hark surface with gates and evidence
+- [Prompts](prompts/README.md) — 60 items: copy-ready prompts keeping approval gates
+- [Templates](templates/README.md) — 60 items: fill-in briefs, cards, registers and evidence packs
 - [Scripts](scripts/README.md) — 20 items: stdlib-only local helpers, --help on each
 - [Bundles](bundles/README.md) — 10 items: curated kits combining the above
-- [Examples](examples/README.md) — 16 items: worked delegations with checks
-- [Checklists](checklists/README.md) — 16 items: before/during/after checklists
+- [Examples](examples/README.md) — 26 items: worked delegations with checks
+- [Checklists](checklists/README.md) — 26 items: before/during/after checklists
 - [Glossaries](glossaries/README.md) — 8 items: plain-English term sets
 - [Decision trees](decision-trees/README.md) — 8 items: branching choices for tiers, channels, connections
 - [Rubrics](rubrics/README.md) — 8 items: 0-2 scoring criteria
-- [Playbooks](playbooks/README.md) — 10 items: ordered recurring-job playbooks
+- [Playbooks](playbooks/README.md) — 18 items: ordered recurring-job playbooks
 - [Case studies (illustrative)](case-studies/README.md) — 6 items: labelled illustrative composites
 - [Comparisons (dated)](comparisons/README.md) — 6 items: fair dated comparisons
-- [Troubleshooting](troubleshooting/README.md) — 10 items: failure fixes with evidence discipline
+- [Troubleshooting](troubleshooting/README.md) — 18 items: failure fixes with evidence discipline
 - [Message packs](message-packs/README.md) — 6 items: draft-first message sets
 - [Study plans](study-plans/README.md) — 5 items: short safe practice plans
 - [Interview kits](interview-kits/README.md) — 5 items: evaluation question kits

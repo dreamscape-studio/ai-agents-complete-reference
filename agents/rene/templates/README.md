@@ -2,7 +2,7 @@
 
 [Rene overview](../README.md)
 
-40 original templates written for Rene's documented surface: texting via Messages, WhatsApp, or Telegram; connected calendar; chosen Apple Health categories; email, notes, reminders, travel changes, and follow-ups; drafts held for approval before sensitive actions. Health-related items are general scheduling information only, not medical advice. Unconfirmed points are marked NOT VERIFIED.
+60 original templates written for Rene's documented surface: texting via Messages, WhatsApp, or Telegram; connected calendar; chosen Apple Health categories; email, notes, reminders, travel changes, and follow-ups; drafts held for approval before sensitive actions. Health-related items are general scheduling information only, not medical advice. Unconfirmed points are marked NOT VERIFIED.
 
 - [Health-Aware Delegation Brief](health-aware-delegation-brief.md) — Delegation brief that includes sleep or exercise constraints without sharing raw health detail.
 - [Sleep Window Card](sleep-window-card.md) — Card recording target sleep and wake windows and what may encroach on them.
@@ -44,6 +44,31 @@
 - [Experimental Trial Card](experimental-trial-card.md) — Trial card with low-stakes scope and pass/fail criterion set in advance.
 - [Voice Request Brief](voice-request-brief.md) — Brief structure for a spoken request so nothing important is lost.
 - [Appointment Prep Card](appointment-prep-card.md) — Appointment card: documents, questions, travel buffer, departure time.
+
+## Expansion items (added 2026-12-25)
+
+20 further original templates items, each grounded in Rene's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Appointment Chain Card](appointment-chain-card.md) — Card for appointment preparation chains: documents, buffers, departure, recovery
+- [Approval Code Card Rene](approval-code-card-rene.md) — Card recording approval codes, proposal numbering, and echo rules
+- [Calendar Load Review Sheet](calendar-load-review-sheet.md) — Sheet reviewing weekly load, density, and recovery taken
+- [Cascade Rules Card](cascade-rules-card.md) — Card defining travel-change cascades into sleep, meetings, and reminders
+- [Consent Category Register](consent-category-register.md) — Register of Apple Health categories, purposes, dates, and revocations
+- [Deadline Milestone Plan](deadline-milestone-plan.md) — Template for backward milestone plans from deadlines
+- [Digest Specification Rene](digest-specification-rene.md) — Specification for weekly digest sections, caps, and exclusions
+- [Energy Ordering Card](energy-ordering-card.md) — Card for ordering flexible tasks by self-reported energy
+- [Family Sharing Agreement](family-sharing-agreement.md) — Agreement template for household sharing boundaries and approval owners
+- [Follow Up Tracker Rene](follow-up-tracker-rene.md) — Tracker for follow-ups sent, silence thresholds, and chase outcomes
+- [Habit Anchor Card](habit-anchor-card.md) — Card anchoring a habit to an existing routine with fallback cue
+- [Load and Rest Ledger](load-and-rest-ledger.md) — Ledger balancing load taken against rest actually taken each week
+- [Open Loops Register Rene](open-loops-register-rene.md) — Register of open loops: decisions owed, follow-ups, paperwork, deadlines
+- [Renewal Decision Sheet Rene](renewal-decision-sheet-rene.md) — Sheet for renewal decisions with usage, alternatives, and cancellation path
+- [Reschedule Options Card](reschedule-options-card.md) — Card generating reschedule options from real gaps with trade-offs
+- [Routine Change Log Rene](routine-change-log-rene.md) — Log for routine changes with trial periods and adherence
+- [Sleep Window Agreement Card](sleep-window-agreement-card.md) — Card recording sleep window, exceptions, and negotiation outcomes
+- [Travel Timeline Template Rene](travel-timeline-template-rene.md) — Template for travel timelines with buffers and cascade rules
+- [Weekly Review Sheet Rene](weekly-review-sheet-rene.md) — Sheet for the ten-minute weekly review and one chosen change
+- [Workout Slot Plan Card](workout-slot-plan-card.md) — Card planning workout slots around fixed commitments with trade-offs
 
 ---
 Original writing for this unofficial reference under the repository MIT licence. Not affiliated with Rene or its maker; official sources win on conflict. Checked 2026-12-25.

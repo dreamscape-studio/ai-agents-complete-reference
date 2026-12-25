@@ -6,7 +6,7 @@
 
 Copy-ready prompts for a replacement assistant or general model. Never send these to Ollie; it shut down effective 2026-11-06.
 
-## Index (40)
+## Index (60)
 
 - [Shutdown notice triage](shutdown-notice-triage.md) - Separate what the farewell notice actually promised from what a household merely hopes it promised
 - [Data export request](data-export-request.md) - Ask for and capture whatever export was promised without inventing a format that was never documented
@@ -48,3 +48,26 @@ Copy-ready prompts for a replacement assistant or general model. Never send thes
 - [Household knowledge base](household-knowledge-base.md) - Build the small family knowledge base the assistant used to approximate
 - [Export file organization](export-file-organization.md) - File exports and archives so they can be found and trusted later
 - [Export redaction](export-redaction.md) - Redact exports before sharing them for help or keeping them long term
+
+## Added in the 2026-12-25 expansion (20; category total 60)
+
+- [Prompt: promised text export with the gate kept in (Ollie)](text-export-capture-prompt.md)
+- [Prompt: partial-month refund with the gate kept in (Ollie)](refund-partial-month-prompt.md)
+- [Prompt: message metering lesson with the gate kept in (Ollie)](message-metering-lesson-prompt.md)
+- [Prompt: daily allowance design with the gate kept in (Ollie)](daily-allowance-design-prompt.md)
+- [Prompt: top-up pricing with the gate kept in (Ollie)](top-up-pricing-prompt.md)
+- [Prompt: US/Canada terms scope with the gate kept in (Ollie)](us-canada-scope-prompt.md)
+- [Prompt: SMS/MMS/RCS/iMessage channels with the gate kept in (Ollie)](text-channels-prompt.md)
+- [Prompt: email access revocation with the gate kept in (Ollie)](email-access-revocation-prompt.md)
+- [Prompt: calendar access revocation with the gate kept in (Ollie)](calendar-access-revocation-prompt.md)
+- [Prompt: caregiver information slice with the gate kept in (Ollie)](caregiver-slice-prompt.md)
+- [Prompt: replacement trial with the gate kept in (Ollie)](replacement-trial-prompt.md)
+- [Prompt: parallel run with the gate kept in (Ollie)](parallel-run-prompt.md)
+- [Prompt: briefing rebuild by hand with the gate kept in (Ollie)](briefing-rebuild-prompt.md)
+- [Prompt: deadline system rebuild with the gate kept in (Ollie)](deadline-system-rebuild-prompt.md)
+- [Prompt: household knowledge base with the gate kept in (Ollie)](household-knowledge-base-prompt.md)
+- [Prompt: export archive and redaction with the gate kept in (Ollie)](export-archive-redaction-prompt.md)
+- [Prompt: data-deletion timing question with the gate kept in (Ollie)](deletion-timing-question-prompt.md)
+- [Prompt: farewell notice promises with the gate kept in (Ollie)](farewell-notice-promises-prompt.md)
+- [Prompt: one subscription per family group with the gate kept in (Ollie)](family-group-subscription-prompt.md)
+- [Prompt: text-only, no voice lesson with the gate kept in (Ollie)](text-only-lesson-prompt.md)

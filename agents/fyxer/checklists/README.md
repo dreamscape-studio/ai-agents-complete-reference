@@ -2,7 +2,7 @@
 
 [Fyxer reference](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-Unofficial, original, MIT-licensed checklist library for Fyxer, checked 2026-12-25. 16 items.
+Unofficial, original, MIT-licensed checklist library for Fyxer, checked 2026-12-25. 26 items.
 
 - [Before Connecting an Inbox](before-connecting-inbox.md) — Individual mailbox, approvals, filters, and consent norms checked before sign-in.
 - [Before Sending a Draft](before-sending-draft.md) — Five checks on every Fyxer draft before it leaves your mailbox.
@@ -20,3 +20,16 @@ Unofficial, original, MIT-licensed checklist library for Fyxer, checked 2026-12-
 - [Leaver Offboarding](leaver-offboarding.md) — Seat, Spaces, Viewers, integrations, and follow-up ownership transferred.
 - [Exit Checklist](exit-checklist.md) — Export keep-list, delete account, verify inbox revert, revoke connections.
 - [Regulated Thread Handling](regulated-thread.md) — Extra review for legal, health, or financial threads and drafts.
+
+## Added 2026-12-25
+
+- [Before enabling sorting checklist](before-enabling-sorting-checklist.md) — Checks before turning on inbox sorting: preset choice, escalation senders, historical volume, credit estimate.
+- [Before sharing a Space checklist](before-sharing-a-space-checklist.md) — Checks before sharing a Space: contents review, member list, Viewer need, sensitivity, expiry.
+- [Before recording client meetings checklist](before-recording-client-meetings-checklist.md) — Checks before notetaker joins client meetings: consent wording, join scope, decline handling, storage.
+- [Weekly credit and Flow review checklist](weekly-credit-and-flow-review-checklist.md) — Weekly review of credit pace, Flow output acted on, and chat habits worth batching.
+- [Monthly access review checklist](monthly-access-review-checklist.md) — Monthly review of seats, Space members, Viewers, MCP access, and admin grants.
+- [Draft sending final check](draft-sending-final-check.md) — Final check before sending a drafted email: facts, attachments, recipients, tone, commitments.
+- [New seat onboarding checklist](new-seat-onboarding-checklist.md) — Onboard a new seat: connect own inbox, label preset, consent scope, first supervised week.
+- [Leaver closure checklist](leaver-closure-checklist.md) — Close a leaver: reassign follow-ups, transfer Spaces, revoke Viewers, remove seat, verify.
+- [Enterprise procurement checklist](enterprise-procurement-checklist.md) — Procurement checks: security evidence, retention answers, regions, DPA, SSO and SCIM plan.
+- [Trial decision checklist](trial-decision-checklist.md) — Decide at trial end: criteria scores, credit burn, error rates, seat list, billing term.

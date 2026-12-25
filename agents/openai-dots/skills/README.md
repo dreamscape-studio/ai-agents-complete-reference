@@ -4,7 +4,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with OpenAI.
 
-Sixty original skills for delegating to an OpenAI dot: twelve documented workload domains, each with scoping, recurring watch, draft-and-approve, evidence pack, and handoff/escalation skills.
+Eighty original skills for delegating to an OpenAI dot: twelve documented workload domains, each with scoping, recurring watch, draft-and-approve, evidence pack, and handoff/escalation skills.
 
 - [Inbox triage — scoping brief](inbox-triage-scoping-brief/SKILL.md) — Write the delegation brief before any work starts for inbox triage.
 - [Inbox triage — recurring watch](inbox-triage-recurring-watch/SKILL.md) — Set up a scheduled, read-only watch with a silence rule for inbox triage.
@@ -66,3 +66,28 @@ Sixty original skills for delegating to an OpenAI dot: twelve documented workloa
 - [Weekly revenue review — draft and approve](weekly-revenue-review-draft-and-approve/SKILL.md) — Produce drafts that wait for your sign-off for weekly revenue review.
 - [Weekly revenue review — evidence pack](weekly-revenue-review-evidence-pack/SKILL.md) — Assemble an auditable evidence pack before a decision for weekly revenue review.
 - [Weekly revenue review — handoff and escalation](weekly-revenue-review-handoff-and-escalation/SKILL.md) — Define when the dot must stop and hand back to you for weekly revenue review.
+
+## Expansion — 20 more (total 80)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Skill: price-match refund window tracking](price-match-window-skill/SKILL.md) — Watching a purchase for a price drop inside the policy window.
+- [Skill: bill increase evidence pack](bill-increase-evidence-skill/SKILL.md) — Catching a bill rise and preparing questions for the provider.
+- [Skill: feedback into scoped, tested pull requests](feedback-to-pull-request-skill/SKILL.md) — Turning customer feedback into scoped fixes with videos.
+- [Skill: launch material revision after scope change](launch-scope-revision-skill/SKILL.md) — Listing launch assets made stale by a scope change and drafting revisions.
+- [Skill: proposal requirements cross-check](proposal-requirements-check-skill/SKILL.md) — Checking a sales proposal against customer requirements and product docs.
+- [Skill: weekly revenue review refresh](revenue-review-refresh-skill/SKILL.md) — Gathering figures and refreshing the review pack for sign-off.
+- [Skill: invoice preparation after approval](invoice-preparation-queue-skill/SKILL.md) — Preparing invoices for delivered work once you approve the list.
+- [Skill: onboarding buddy source boundary](onboarding-source-boundary-skill/SKILL.md) — Answering a new teammate only from documents you approve.
+- [Skill: spreadsheet and CRM data-quality sweep](data-quality-sweep-skill/SKILL.md) — Finding duplicates, missing fields, and stale dates without overwriting.
+- [Skill: policy page change monitor](policy-page-monitor-skill/SKILL.md) — Watching named policy pages and quoting changed lines with dates.
+- [Skill: decision log contradiction surfacing](decision-log-contradictions-skill/SKILL.md) — Recording decisions and surfacing later work that contradicts them.
+- [Skill: commitment tracker from mail and notes](commitment-tracker-skill/SKILL.md) — Tracking promises you made and drafting follow-ups before deadlines.
+- [Skill: quiet thread revival drafts](quiet-thread-revival-skill/SKILL.md) — Finding threads quiet past a threshold and drafting polite revivals.
+- [Skill: expense receipt monthly table](expense-receipt-table-skill/SKILL.md) — Collecting receipts from email into a categorised monthly table.
+- [Skill: hiring pipeline summary and next steps](hiring-pipeline-summary-skill/SKILL.md) — Summarising candidate stages and drafting next-step messages.
+- [Skill: procurement quote comparison](procurement-quote-comparison-skill/SKILL.md) — Comparing supplier quotes on total cost, terms, and risk.
+- [Skill: document staleness sweep](document-staleness-sweep-skill/SKILL.md) — Finding shared documents whose facts no longer match newer sources.
+- [Skill: Activity View audit](activity-view-audit-skill/SKILL.md) — Reviewing what a dot actually did between conversations.
+- [Skill: cloud browser takeover and hand-back](cloud-browser-takeover-skill/SKILL.md) — Inspecting or rescuing work on the dot's own cloud computer.
+- [Skill: optional local computer session](local-computer-session-skill/SKILL.md) — Using local files or local browser only while the desktop app stays open.

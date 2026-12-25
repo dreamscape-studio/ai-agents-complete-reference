@@ -130,8 +130,8 @@ def check_indexes(root):
             failures.append("agents index stated total does not match real count")
         for d in agent_dirs:
             pages = len([f for f in d.rglob("*") if f.is_file()])
-            if pages < 300:
-                failures.append(f"agent {d.name} has {pages} files, expected at least 300")
+            if pages < 500:
+                failures.append(f"agent {d.name} has {pages} files, expected at least 500")
     return failures
 
 

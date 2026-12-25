@@ -51,3 +51,28 @@ build tasks, credit budgeting or deliverable review - no name-swapped filler.
 ## Related
 
 - [Manus overview](../README.md)
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Dated pricing comparison](pricing-compare-dated.md) — Comparing pricing pages with capture dates and terms.
+- [Interview themes with quotes](interview-themes-quotes.md) — Synthesising interviews with checked quotes.
+- [Model error hunt](model-error-hunt.md) — Hunting formula and assumption errors in a model.
+- [SEO audit prompt](seo-audit-prompt.md) — Auditing content for search and accuracy.
+- [Accessibility defects prompt](accessibility-defects.md) — Listing accessibility defects by severity.
+- [Brand asset brief prompt](brand-asset-brief-prompt.md) — Briefing brand assets with usage rules.
+- [Podcast clip prompt](podcast-clip-prompt.md) — Selecting podcast clips with transcript evidence.
+- [Ebook proof prompt](ebook-proof-prompt.md) — Proofing ebook text and formatting.
+- [Deduplication rules prompt](dedupe-rules-prompt.md) — Specifying database deduplication rules.
+- [Map privacy prompt](map-privacy-prompt.md) — Mapping location data with aggregation.
+- [Sentiment caveats prompt](sentiment-caveats-prompt.md) — Reporting sentiment with bias caveats.
+- [Contract clause map prompt](contract-clause-map.md) — Summarising contracts by clause.
+- [Training pack prompt](training-pack-prompt.md) — Producing training from expert notes.
+- [Image rejection criteria](image-rejection-prompt.md) — Producing images with rejection criteria.
+- [Voiceover timing prompt](voiceover-timing-prompt.md) — Writing timed voiceover scripts.
+- [Listing claims check](listing-claims-prompt.md) — Drafting store listings with claims checked.
+- [Investor numbers prompt](investor-numbers-prompt.md) — Building investor decks with audited numbers.
+- [Policy draft prompt](policy-draft-prompt.md) — Drafting policy from requirements.
+- [Curriculum map prompt](curriculum-map-prompt.md) — Designing curricula from objectives.
+- [Usability test prompt](usability-test-prompt.md) — Planning prototype usability tests.
+
+[Back to Manus overview](../README.md)

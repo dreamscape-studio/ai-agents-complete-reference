@@ -2,7 +2,7 @@
 
 [Comma overview](../README.md) | [Sources](../sources.md)
 
-60 original skills written for Comma's documented mechanics: persistent tasks (in-progress / needs-review / done), Loops and briefings, cloud computer and connected Mac/Linux, Signal/Telegram/iMessage and apps, hosted free tier and Personal/Team plans, bring-your-own-key, Docker Compose self-hosting under AGPL-3.0, and credits documented as 1,000 = $1 with no rollover (snapshot 2026-12-25). Unconfirmed labels, quotas or channel parity: NOT VERIFIED.
+80 original skills written for Comma's documented mechanics: persistent tasks (in-progress / needs-review / done), Loops and briefings, cloud computer and connected Mac/Linux, Signal/Telegram/iMessage and apps, hosted free tier and Personal/Team plans, bring-your-own-key, Docker Compose self-hosting under AGPL-3.0, and credits documented as 1,000 = $1 with no rollover (snapshot 2026-12-25). Unconfirmed labels, quotas or channel parity: NOT VERIFIED.
 
 - [Persistent Task Briefing](persistent-task-briefing/SKILL.md) - in-progress / needs-review / done task states
 - [Needs-Review Triage](needs-review-triage/SKILL.md) - the needs-review pause
@@ -67,3 +67,28 @@
 
 ---
 Original material for this reference under the repository MIT licence. Comma itself is documented as AGPL-3.0; do not copy its code or text into MIT material. Exact UI labels, quotas and channel parity beyond the overview pages: NOT VERIFIED - check official Comma docs before relying on them.
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 80 content files plus this index. Original skills for documented mechanics, each with inputs, workflow, guardrails and a done checklist.
+
+- [Claude Code as Worker: Deep-dive Routine](claude-code-worker-deep-dive-routine/SKILL.md) - deep-dive routine for claude code as worker
+- [Docker Compose Self-Hosting: Quality Gate Routine](docker-self-host-quality-gate-routine/SKILL.md) - quality gate routine for docker compose self-hosting
+- [AGPL-3.0 Obligations: Handoff Routine](agpl-obligations-handoff-routine/SKILL.md) - handoff routine for agpl-3.0 obligations
+- [Credit Budgeting: Audit Routine](credits-audit-routine/SKILL.md) - audit routine for credit budgeting
+- [Team Workspace Pool: Recovery Routine](team-workspace-recovery-routine/SKILL.md) - recovery routine for team workspace pool
+- [Personal Plan Value: Planning Routine](personal-plan-planning-routine/SKILL.md) - planning routine for personal plan value
+- [Free Tier Evaluation: Review Routine](free-tier-review-routine/SKILL.md) - review routine for free tier evaluation
+- [Gmail Integration: Escalation Routine](gmail-integration-escalation-routine/SKILL.md) - escalation routine for gmail integration
+- [Calendar Integration: Documentation Routine](calendar-integration-documentation-routine/SKILL.md) - documentation routine for calendar integration
+- [GitHub Integration: Optimisation Routine](github-integration-optimisation-routine/SKILL.md) - optimisation routine for github integration
+- [Linear Integration: Onboarding Routine](linear-integration-onboarding-routine/SKILL.md) - onboarding routine for linear integration
+- [Notion Integration: Maintenance Routine](notion-integration-maintenance-routine/SKILL.md) - maintenance routine for notion integration
+- [Slack Channel Operations: Verification Routine](slack-channel-verification-routine/SKILL.md) - verification routine for slack channel operations
+- [Signal and Telegram Channels: Coordination Routine](signal-telegram-coordination-routine/SKILL.md) - coordination routine for signal and telegram channels
+- [iMessage Channel Operations: Archiving Routine](imessage-channel-archiving-routine/SKILL.md) - archiving routine for imessage channel operations
+- [Watch and Mobile Review: Triage Routine](watch-mobile-triage-routine/SKILL.md) - triage routine for watch and mobile review
+- [Meeting to Task Board: Reporting Routine](meeting-to-board-reporting-routine/SKILL.md) - reporting routine for meeting to task board
+- [Provider App Registration: Safeguard Routine](provider-registration-safeguard-routine/SKILL.md) - safeguard routine for provider app registration
+- [Workspace Separation: Continuity Routine](workspace-separation-continuity-routine/SKILL.md) - continuity routine for workspace separation
+- [Parallel Task Queue: Exit Routine](parallel-queue-exit-routine/SKILL.md) - exit routine for parallel task queue

@@ -4,7 +4,7 @@
 
 Step-by-step playbooks for onboarding, busy weeks, travel handoffs, school moves, incidents, and exit.
 
-**Count: 10** (measured at generation; recount before quoting).
+**Count: 18** (measured at generation; recount before quoting).
 
 - [First-Week Onboarding Playbook](first-week-onboarding.md) — from sign-up to a measured trust decision in seven days
 - [School Year Start Playbook](school-year-start.md) — September reset for returning families
@@ -19,3 +19,16 @@ Step-by-step playbooks for onboarding, busy weeks, travel handoffs, school moves
 
 ---
 *Unofficial community reference for Fambot (beta), original writing under the repository MIT licence. Documented capabilities are vendor claims checked 2026-12-25; anything unconfirmed is marked NOT VERIFIED. Fambot states it does not send email or edit calendars without permission — the parent always sends, signs, pays, and confirms.*
+
+## Expansion additions (2026-12-25)
+
+8 new files added; this category now holds 18 content files plus this index. Multi-phase operating playbooks with roles, cadence and exit criteria.
+
+- [Multiple Schools Inbox Mapping Playbook: First Month Operations](multiple-schools-first-month-operations.md) - first month operations for multiple schools inbox mapping
+- [Shared Both-Parent Plan Playbook: Busy-season Operations](shared-parents-busy-season-operations.md) - busy-season operations for shared both-parent plan
+- [Gmail Connection Scope Playbook: Incident Recovery](gmail-connection-incident-recovery.md) - incident recovery for gmail connection scope
+- [Google Calendar Connection Playbook: Team Rollout](calendar-connection-team-rollout.md) - team rollout for google calendar connection
+- [Read-Only Posture Playbook: Privacy Hardening](read-only-posture-privacy-hardening.md) - privacy hardening for read-only posture
+- [Beta Product Caution Playbook: Cost Discipline](beta-caution-cost-discipline.md) - cost discipline for beta product caution
+- [Free Beta and Future Pricing Playbook: Quality Improvement](free-beta-pricing-quality-improvement.md) - quality improvement for free beta and future pricing
+- [First-Week Accuracy Audit Playbook: Clean Exit](accuracy-first-week-clean-exit.md) - clean exit for first-week accuracy audit

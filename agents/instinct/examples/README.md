@@ -26,3 +26,18 @@ Items in this category: 16.
 - [Quarterly exit drill](exit-drill-quarterly.md) — Leaving rehearsed while everything still works.
 
 [Instinct overview](../README.md)
+
+## Expansion additions (2026-12-25) — 10 new items
+
+- [Anniversary saved](anniversary-saved.md) — An anniversary weekend rescued after a venue cancellation.
+- [Bill jump explained](bill-jump-explained.md) — A bill jump explained before payment, avoiding a dispute.
+- [Delay rebooked well](delay-rebooked-well.md) — A delay handled with ranked options and consent.
+- [Channel switch clean](channel-switch-clean.md) — Switching from WhatsApp to Signal without losing context.
+- [Document version caught](document-version-caught.md) — An outdated document version caught before submission.
+- [Fare true cost example](fare-true-cost.md) — A headline fare losing to a like-for-like alternative.
+- [Group deposit fair](group-deposit-fair.md) — Group deposits split fairly after no-shows.
+- [Quiet hours worked](quiet-hours-worked.md) — Quiet hours holding noise until a morning digest.
+- [Refund escalated successfully](refund-escalated.md) — A stale refund recovered after escalation.
+- [Exit rehearsed](exit-rehearsed.md) — Exit pack assembled while staying a customer.
+
+[Back to Instinct overview](../README.md)

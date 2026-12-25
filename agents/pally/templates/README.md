@@ -52,3 +52,28 @@ Fill-in cards and logs for delegating and reviewing.
 ---
 
 Original writing for this reference under the repository MIT licence. Product names belong to their owners; no affiliation or endorsement is implied.
+
+## Expansion — 20 more (total 60)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Template: incident response for a wrong action](templates-incident-response-pally.md) — Containing a wrong booking, message, or purchase.
+- [Template: prompt injection defence in messages](templates-prompt-injection-defence.md) — Instructions hidden in forwarded content treated as data.
+- [Template: channel selection per task type](templates-channel-selection.md) — Choosing whatsapp, imessage, telegram, rcs, call, or email per job.
+- [Template: Pally own phone number and email use](templates-own-number-email.md) — Giving businesses pally's number or email instead of yours.
+- [Template: VIP tier evaluation](templates-vip-tier-evaluation.md) — Weighing invitation-only vip pricing against actual use.
+- [Template: morning brief scope and cap](templates-morning-brief-scope.md) — One-screen brief from email, calendar, and messages, capped by deadline.
+- [Template: important-message alert rules](templates-important-message-alerts.md) — Alerts only for messages that change a decision today.
+- [Template: WhatsApp catch-up summaries](templates-whatsapp-catch-up.md) — Group and direct threads summarised with commitments extracted.
+- [Template: iMessage catch-up summaries](templates-imessage-catch-up.md) — Imessage threads summarised without inventing commitments.
+- [Template: Telegram delegation boundaries](templates-telegram-delegation.md) — Delegating from telegram with the same approval gates.
+- [Template: RCS with SMS fallback planning](templates-rcs-sms-fallback.md) — What changes when messages fall back to sms.
+- [Template: email triage rules and drafts](templates-email-triage-rules.md) — Inbox sorted by decision needed, drafts held for approval.
+- [Template: calendar briefing and conflicts](templates-calendar-briefing.md) — Today and tomorrow with conflicts and preparation needs.
+- [Template: meeting prep pack assembly](templates-meeting-prep-pack.md) — Attendees, last decisions, open actions, suggested questions.
+- [Template: reminder design that survives busy days](templates-reminder-design.md) — Reminders tied to place, person, or deadline, not just time.
+- [Template: task capture from any thread](templates-task-capture-inbox.md) — Turning messages into owned, dated tasks.
+- [Template: persistent memory hygiene](templates-memory-hygiene.md) — People, plans, and preferences kept accurate and deletable.
+- [Template: people memory boundaries](templates-people-memory.md) — What pally may remember about other people.
+- [Template: preference memory correction](templates-preference-memory.md) — Teaching preferences once and correcting them visibly.
+- [Template: web research with dated sources](templates-web-research-sources.md) — Research answers tied to sources you can open.

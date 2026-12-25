@@ -20,3 +20,16 @@ Items in this category: 10.
 - [Graceful exit](graceful-exit.md) — Leaving the service, or rehearsing departure.
 
 [Instinct overview](../README.md)
+
+## Expansion additions (2026-12-25) — 8 new items
+
+- [Travel disruption playbook](travel-disruption-playbook.md) — Handling a disrupted travel day from options to compensation.
+- [Bill control month](bill-control-month.md) — A month of presented-before-payment bill handling.
+- [Group event playbook](group-event-playbook.md) — Organising group dining or travel with deposits and splits.
+- [Channel migration playbook](channel-migration-playbook.md) — Moving channels without losing context or approvals.
+- [Errand trust ladder](errand-trust-ladder.md) — Building trust errand type by errand type.
+- [Household errands month](household-errands-month.md) — Running household errands within a monthly ceiling.
+- [Care errands playbook](care-errands-playbook.md) — Coordinating errands for a relative with consent.
+- [Exit playbook](exit-playbook.md) — Leaving cleanly with exports and revocations.
+
+[Back to Instinct overview](../README.md)

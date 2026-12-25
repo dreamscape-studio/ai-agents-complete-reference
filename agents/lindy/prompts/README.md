@@ -50,3 +50,28 @@ Copy-ready prompts written for Lindy's teammate model, approval gates included.
 ---
 
 Unofficial community reference, checked against the Lindy pages in this section (2026-12-25). Original writing under the repository MIT licence. Vendor claims are documented claims, not independently verified performance; anything unconfirmed is marked NOT VERIFIED. Official pricing pages conflicted on the check date — see [pricing and limits](../pricing-and-limits.md) and verify in workspace Billing/checkout before paying.
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Proposal from brief](proposal-from-brief.md) — Drafting a proposal from a brief and pricing sheet.
+- [Reference scheduling prompt](reference-scheduling.md) — Scheduling reference calls with consent wording.
+- [Webinar follow-up draft](webinar-followup-draft.md) — Drafting attendee follow-ups by engagement level.
+- [Grant report draft](grant-report-draft.md) — Drafting a grant report from programme records.
+- [Board pack summary](board-pack-summary.md) — Summarising board materials with decisions highlighted.
+- [Churn risk brief prompt](churn-risk-brief.md) — Briefing churn-risk accounts with evidence.
+- [Scorecard summary prompt](scorecard-summary.md) — Summarising interview scorecards without ranking bias.
+- [Vendor quote compare](vendor-quote-compare.md) — Comparing vendor quotes on total cost.
+- [Team travel options](team-travel-options.md) — Presenting team travel options within policy.
+- [Mention escalation prompt](mention-escalation.md) — Escalating brand mentions by severity.
+- [Partner update draft prompt](partner-update-draft.md) — Drafting partner updates from notes.
+- [Survey summary with bases](survey-summary-bases.md) — Summarising survey results with sample bases.
+- [Redline status prompt](redline-status.md) — Reporting contract redline status and blockers.
+- [Press holding line prompt](press-holding-line.md) — Drafting press holding lines for approval.
+- [Investor update draft prompt](investor-update-draft.md) — Drafting investor updates from metrics.
+- [Moderation draft queue prompt](moderation-draft-queue.md) — Drafting community moderation replies.
+- [Credit forecast prompt](credit-forecast-prompt.md) — Forecasting pool burn to month end.
+- [Seat activation report](seat-activation-report.md) — Reporting new seat activations and cost.
+- [Routine health report](routine-health-report.md) — Reporting routine success and failures.
+- [Approval queue triage](approval-queue-triage.md) — Triaging the approval queue by risk and age.
+
+[Back to Lindy overview](../README.md)

@@ -2,7 +2,7 @@
 
 [Tomo overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-> Unofficial, original guidance checked 2026-12-25. 16 items.
+> Unofficial, original guidance checked 2026-12-25. 26 items.
 
 - [Marathon progression check-ins](marathon-progression.md) — adapting check-ins as marathon training builds
 - [Car savings tracker](car-savings-tracker.md) — a savings tracker shaped around a target purchase
@@ -20,3 +20,16 @@
 - [Gmail triage by text](gmail-triage-by-text.md) — using connected Gmail to surface what needs a reply
 - [Google Drive document recall](drive-document-recall.md) — asking Tomo about a connected Drive document
 - [Notion goal notes](notion-goal-notes.md) — linking Notion notes to a goal Tomo tracks
+
+## Expansion additions (10 new, 26 total)
+
+- [Example: a calm taper week](taper-week-calm.md) — Race-week anxiety meets shrinking goals
+- [Example: study sprints recover a weak subject](exam-sprint-recovery.md) — One subject lags six weeks before exams
+- [Example: a savings milestone finally hit](savings-milestone-hit.md) — Boring months, then a tracker celebration
+- [Example: a sleep window repaired in two weeks](sleep-window-repaired.md) — Bedtime drifted, wind-down check-ins pull it back
+- [Example: a group trip split agreed without awkwardness](group-trip-split-agreed.md) — Five friends, one tally, no arguments
+- [Example: an application quota kept for eight weeks](application-quota-kept.md) — Quota, proof and follow-up reminders compound
+- [Example: a streak restarted the same day it broke](streak-restarted-same-day.md) — Illness breaks a forty-day streak
+- [Example: evening screen time trending down](screen-time-trending-down.md) — Lockdown check-ins plus weekly report review
+- [Example: a household rota rebalanced fairly](partner-rota-rebalanced.md) — One partner carried invisible chores
+- [Example: a memory error caught by read-back](memory-error-caught.md) — A wrong deadline repeats in check-ins

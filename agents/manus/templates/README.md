@@ -51,3 +51,28 @@ build tasks, credit budgeting or deliverable review - no name-swapped filler.
 ## Related
 
 - [Manus overview](../README.md)
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Pricing comparison sheet](pricing-comparison-sheet.md) — Comparing dated pricing pages.
+- [Interview theme sheet](interview-theme-sheet.md) — Recording themes and checked quotes.
+- [Model review sheet](model-review-sheet.md) — Recording model errors and assumptions.
+- [SEO audit sheet](seo-audit-sheet.md) — Recording content audit findings.
+- [Accessibility defect sheet](accessibility-defect-sheet.md) — Recording defects by severity.
+- [Brand asset brief template](brand-asset-brief.md) — Briefing brand assets and licences.
+- [Podcast clip sheet](podcast-clip-sheet.md) — Recording clips and transcript evidence.
+- [Ebook proof sheet](ebook-proof-sheet.md) — Recording proofing checks.
+- [Deduplication log template](dedupe-log.md) — Recording database cleaning changes.
+- [Map privacy sheet](map-privacy-sheet.md) — Recording aggregation and privacy choices.
+- [Sentiment report sheet](sentiment-report-sheet.md) — Reporting sentiment with caveats.
+- [Contract clause map sheet](contract-clause-map-sheet.md) — Mapping contract clauses.
+- [Training pack index](training-pack-index.md) — Indexing training materials and reviews.
+- [Image selection log](image-selection-log.md) — Recording image selection and rejections.
+- [Voiceover script sheet](voiceover-script-sheet.md) — Timing narration to cuts.
+- [Listing claims sheet](listing-claims-sheet.md) — Checking store listing claims.
+- [Investor numbers sheet](investor-numbers-sheet.md) — Auditing deck numbers to sources.
+- [Policy review sheet](policy-review-sheet.md) — Tracking policy draft reviews.
+- [Curriculum map sheet](curriculum-map-sheet.md) — Mapping objectives to lessons.
+- [Usability test sheet](usability-test-sheet.md) — Recording test tasks and results.
+
+[Back to Manus overview](../README.md)

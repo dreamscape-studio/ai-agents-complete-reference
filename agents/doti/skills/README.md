@@ -3,7 +3,7 @@
 [Doti overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Doti or
-> Wordbricks, Inc. 60 items, original writing under the repository MIT licence.
+> Wordbricks, Inc. 80 items, original writing under the repository MIT licence.
 
 Sixty Doti-specific skills: briefing, research, inbox/calendar, web actions, memory, privacy, and evaluation.
 
@@ -67,3 +67,28 @@ Sixty Doti-specific skills: briefing, research, inbox/calendar, web actions, mem
 - [Fax and Document Sending](fax-and-document-sending/SKILL.md) — Terms describe transmitting documents by fax at your direction.
 - [Outlook and Yahoo Mail Bridging](outlook-yahoo-mail-bridging/SKILL.md) — Privacy policy names Microsoft and Yahoo services depending on availability.
 - [Granola Meeting Notes](granola-meeting-notes/SKILL.md) — Privacy policy names Granola among possible connected services.
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 80 content files plus this index. Original skills for documented mechanics, each with inputs, workflow, guardrails and a done checklist.
+
+- [Slack Catch-Up: Deep-dive Routine](slack-catchup-deep-dive-routine/SKILL.md) - deep-dive routine for slack catch-up
+- [GitHub and Linear Summaries: Quality Gate Routine](github-linear-quality-gate-routine/SKILL.md) - quality gate routine for github and linear summaries
+- [Granola Meeting Notes: Handoff Routine](granola-notes-handoff-routine/SKILL.md) - handoff routine for granola meeting notes
+- [Microsoft and Yahoo Mail: Audit Routine](microsoft-yahoo-mail-audit-routine/SKILL.md) - audit routine for microsoft and yahoo mail
+- [LINE Channel: Recovery Routine](line-channel-recovery-routine/SKILL.md) - recovery routine for line channel
+- [Optional iOS App: Planning Routine](ios-app-planning-routine/SKILL.md) - planning routine for optional ios app
+- [Appointment Watching: Review Routine](appointment-watch-review-routine/SKILL.md) - review routine for appointment watching
+- [Product Comparison Research: Escalation Routine](product-research-escalation-routine/SKILL.md) - escalation routine for product comparison research
+- [Trip and Weekend Planning: Documentation Routine](trip-planning-documentation-routine/SKILL.md) - documentation routine for trip and weekend planning
+- [Bookings and Purchases: Optimisation Routine](bookings-purchases-optimisation-routine/SKILL.md) - optimisation routine for bookings and purchases
+- [Fax and Document Sending: Onboarding Routine](fax-documents-onboarding-routine/SKILL.md) - onboarding routine for fax and document sending
+- [Seven-Day Trial Evaluation: Maintenance Routine](trial-week-maintenance-routine/SKILL.md) - maintenance routine for seven-day trial evaluation
+- [Pricing and Value Review: Verification Routine](pricing-value-verification-routine/SKILL.md) - verification routine for pricing and value review
+- [Training Opt-Out: Coordination Routine](training-opt-out-coordination-routine/SKILL.md) - coordination routine for training opt-out
+- [Duplicate Action Prevention: Archiving Routine](duplicate-retry-archiving-routine/SKILL.md) - archiving routine for duplicate action prevention
+- [Irreversible Action Review: Triage Routine](irreversible-actions-triage-routine/SKILL.md) - triage routine for irreversible action review
+- [Phone Number Hygiene: Reporting Routine](phone-number-reporting-routine/SKILL.md) - reporting routine for phone number hygiene
+- [Household Shared Rules: Safeguard Routine](household-sharing-safeguard-routine/SKILL.md) - safeguard routine for household shared rules
+- [Support Escalation: Continuity Routine](support-escalation-continuity-routine/SKILL.md) - continuity routine for support escalation
+- [Disconnect and Delete: Exit Routine](disconnect-delete-exit-routine/SKILL.md) - exit routine for disconnect and delete

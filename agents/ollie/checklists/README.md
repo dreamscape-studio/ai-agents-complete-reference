@@ -6,7 +6,7 @@
 
 Tick-box checklists for shutdown week, export, revocation, rebuilding, and review.
 
-## Index (16)
+## Index (26)
 
 - [Shutdown week checklist](shutdown-week.md) - The first seven days after a farewell notice
 - [Export request checklist](export-request.md) - Asking for and receiving promised data
@@ -24,3 +24,16 @@ Tick-box checklists for shutdown week, export, revocation, rebuilding, and revie
 - [Exit readiness checklist](exit-readiness.md) - Being ready for the next shutdown
 - [Post-migration review checklist](post-migration-review.md) - One month after migration
 - [Source verification checklist](source-verification.md) - Keeping the historical record honest
+
+## Added in the 2026-12-25 expansion (10; category total 26)
+
+- [Checklist: roadmap features lesson (Ollie)](roadmap-features-lesson-checklist.md)
+- [Checklist: school sender mapping (Ollie)](school-sender-mapping-checklist.md)
+- [Checklist: partner briefing equity (Ollie)](partner-briefing-equity-checklist.md)
+- [Checklist: grocery routine preservation (Ollie)](grocery-routine-preservation-checklist.md)
+- [Checklist: shutdown week sequence (Ollie)](shutdown-week-sequence-checklist.md)
+- [Checklist: continuity drill (Ollie)](continuity-drill-checklist.md)
+- [Checklist: lessons into requirements (Ollie)](lessons-to-requirements-checklist.md)
+- [Checklist: historical pricing record (Ollie)](historical-pricing-record-checklist.md)
+- [Checklist: shared family briefing thread (Ollie)](family-briefing-thread-checklist.md)
+- [Checklist: email deadline alerts (Ollie)](email-deadline-alerts-checklist.md)

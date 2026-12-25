@@ -4,7 +4,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Folk, Nozomio Labs, or Nozomio, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. This section is original writing under the repository MIT licence; no vendor text is copied.
 
-60 original skills for Folk's messaging, memory, routine, watcher, skill, character, and connected-app behaviour. Checked 2026-12-25.
+80 original skills for Folk's messaging, memory, routine, watcher, skill, character, and connected-app behaviour. Checked 2026-12-25.
 
 - [Morning brief skill](morning-brief/SKILL.md) — Start the day with weather, first calendar event, and one stated priority in a single short text.
 - [Price and restock watch skill](price-restock-watch/SKILL.md) — Get one text when a named product drops below a threshold or returns to stock.
@@ -66,3 +66,28 @@
 - [Sleep wind-down skill](sleep-wind-down/SKILL.md) — Evening phone-away routine and tomorrow preview.
 - [Memory audit skill](memory-audit/SKILL.md) — Scheduled review of what Folk remembers, with corrections.
 - [Skill creator skill](skill-creator/SKILL.md) — Ask Folk to make a custom skill for a repeated job.
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 80 content files plus this index. Original skills for documented mechanics, each with inputs, workflow, guardrails and a done checklist.
+
+- [Private Cloud Sandbox: Deep-dive Routine](cloud-sandbox-deep-dive-routine/SKILL.md) - deep-dive routine for private cloud sandbox
+- [folk+ Add-On Value: Quality Gate Routine](folk-plus-quality-gate-routine/SKILL.md) - quality gate routine for folk+ add-on value
+- [Free Tier and Daily Limits: Handoff Routine](free-tier-limits-handoff-routine/SKILL.md) - handoff routine for free tier and daily limits
+- [Conflicting Pricing Reports: Audit Routine](pricing-history-audit-routine/SKILL.md) - audit routine for conflicting pricing reports
+- [Inbox Help: Recovery Routine](inbox-help-recovery-routine/SKILL.md) - recovery routine for inbox help
+- [Reminders and Routines: Planning Routine](reminders-planning-routine/SKILL.md) - planning routine for reminders and routines
+- [Screenshot Item Finding: Review Routine](screenshot-finder-review-routine/SKILL.md) - review routine for screenshot item finding
+- [Worlds and Story Plots: Escalation Routine](worlds-stories-escalation-routine/SKILL.md) - escalation routine for worlds and story plots
+- [Character and Skill Sharing: Documentation Routine](character-sharing-documentation-routine/SKILL.md) - documentation routine for character and skill sharing
+- [Group Plan Coordination: Optimisation Routine](group-coordination-optimisation-routine/SKILL.md) - optimisation routine for group plan coordination
+- [Flight and Price Tracking: Onboarding Routine](flight-price-tracking-onboarding-routine/SKILL.md) - onboarding routine for flight and price tracking
+- [Restaurant Booking: Maintenance Routine](restaurant-booking-maintenance-routine/SKILL.md) - maintenance routine for restaurant booking
+- [Code Writing Requests: Verification Routine](code-requests-verification-routine/SKILL.md) - verification routine for code writing requests
+- [Subscription and Money Watching: Coordination Routine](subscription-watch-coordination-routine/SKILL.md) - coordination routine for subscription and money watching
+- [Habit Accountability: Archiving Routine](habit-accountability-archiving-routine/SKILL.md) - archiving routine for habit accountability
+- [Wellbeing Boundaries: Triage Routine](not-therapist-triage-routine/SKILL.md) - triage routine for wellbeing boundaries
+- [Age and Content Safety: Reporting Routine](age-safety-reporting-routine/SKILL.md) - reporting routine for age and content safety
+- [Sponsored Cards on Free Accounts: Safeguard Routine](sponsored-cards-safeguard-routine/SKILL.md) - safeguard routine for sponsored cards on free accounts
+- [folk CRM Confusion: Continuity Routine](crm-confusion-continuity-routine/SKILL.md) - continuity routine for folk crm confusion
+- [Memory Erasure and Account Deletion: Exit Routine](memory-erasure-exit-routine/SKILL.md) - exit routine for memory erasure and account deletion

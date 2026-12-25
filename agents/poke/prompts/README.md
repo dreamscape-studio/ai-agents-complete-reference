@@ -2,7 +2,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Poke. Grounded in the documented boundary in [../README.md](../README.md): messaging-native, inbox/calendar watching, proactive messages and Recipes, human errands on Ultra. Poke does not browse the web or check out purchases in this boundary; prepare the decision with Poke and complete payment yourself. Anything unconfirmed is marked NOT VERIFIED.
 
-40 original prompts written specifically for Poke's messaging-native, inbox/calendar-watching, proactive model. Human errands are Ultra-only in this reference; browsing and checkout are out of scope.
+60 original prompts written specifically for Poke's messaging-native, inbox/calendar-watching, proactive model. Human errands are Ultra-only in this reference; browsing and checkout are out of scope.
 
 - [Morning Brief Request](morning-brief-request.md) — Ask for a five-line morning brief from calendar and overnight mail.
 - [Evening Shutdown Review](evening-shutdown-review.md) — Close the day: done, slipped, tomorrow's first move.
@@ -46,6 +46,31 @@
 - [New Integration Test Task](new-integration-test-task.md) — Harmless first task for a newly connected account.
 
 [Poke overview](../README.md)
+
+## Expansion items (added 2026-12-25)
+
+20 further original prompts items, each grounded in Poke's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Audit My Watches Prompt](audit-my-watches-prompt.md) — Ask Poke to audit every active watch and Recipe with last trigger and value
+- [Brief Me on This Thread](brief-me-on-this-thread.md) — Get a decision-ready brief on one long email thread
+- [Compare These Quotes Prompt](compare-these-quotes-prompt.md) — Compare vendor quotes from email into one table with exclusions visible
+- [Draft the Hard Reply](draft-the-hard-reply.md) — Draft a difficult reply that is firm, brief, and leaves the relationship intact
+- [Extract Every Commitment](extract-every-commitment.md) — Extract every commitment I made in sent mail this week
+- [Find the Missing Confirmation](find-the-missing-confirmation.md) — Find whether a confirmation for a booking or order ever arrived
+- [Inbox by Decision Type](inbox-by-decision-type.md) — Sort today's inbox by decision type instead of sender
+- [Monthly Renewals Forecast](monthly-renewals-forecast.md) — Forecast next month's renewals and likely charges from receipt history
+- [Negotiate This Slot](negotiate-this-slot.md) — Draft a negotiation to move a meeting without losing the relationship
+- [Prep Me for This Call](prep-me-for-this-call.md) — Prepare a call brief from the email thread and calendar invite
+- [Quiet Week Plan](quiet-week-plan.md) — Plan a quiet week: pause low-value watches and protect recovery time
+- [Recipe from This Example](recipe-from-this-example.md) — Turn one example message into a Recipe that catches its siblings
+- [Summarise This PDF with Pages](summarise-this-pdf-with-pages.md) — Summarise a PDF with page pointers for every claim
+- [Tell Me What Changed](tell-me-what-changed.md) — Report only what changed in a watched thread, contract, or plan since last check
+- [Triage My Attachments](triage-my-attachments.md) — Triage this week's attachments by deadline and required action
+- [Turn Notes into Reminders](turn-notes-into-reminders.md) — Turn pasted notes into dated reminders with owners
+- [Upgrade or Stay Analysis](upgrade-or-stay-analysis.md) — Analyse whether my measured use justifies upgrading, staying, or downgrading
+- [Verify This Claim Prompt](verify-this-claim-prompt.md) — Verify a claim from a message against its source before I act
+- [Weekly Wins and Slips](weekly-wins-and-slips.md) — Summarise the week's wins, slips, and next week's first moves
+- [Who Owes Me a Reply](who-owes-me-a-reply.md) — List who owes me a reply, for how long, and what I asked
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.

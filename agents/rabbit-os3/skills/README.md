@@ -4,7 +4,7 @@
 
 > Unofficial community reference for rabbit OS3, checked 2026-12-25. Original writing under the repository MIT licence. Documented capabilities are vendor claims, not independent proof; anything unconfirmed is marked NOT VERIFIED. Official sources win on conflict: see [sources](../sources.md).
 
-Sixty original skills specific to OS3's connected computers, teachable tasks, surfaces, models, r1 hardware and trust operations.
+80 original skills specific to OS3's connected computers, teachable tasks, surfaces, models, r1 hardware and trust operations.
 
 - [Connected computer inventory](connected-computer-inventory/SKILL.md) — use when you add or audit a machine reachable through rabbit agent
 - [Least privilege folder scope](least-privilege-folder-scope/SKILL.md) — use when a task needs files on a connected computer
@@ -66,3 +66,28 @@ Sixty original skills specific to OS3's connected computers, teachable tasks, su
 - [Privacy data map](privacy-data-map/SKILL.md) — use when you connect accounts, computers and channels
 - [Exit and export drill](exit-and-export-drill/SKILL.md) — use when you test leaving OS3 before you need to
 - [Weekly trust review](weekly-trust-review/SKILL.md) — use when you decide whether OS3 earns broader access
+
+## Expansion items (added 2026-12-25)
+
+20 further original skills items, each grounded in rabbit OS3's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Batch File Rename with Preview](batch-file-rename-with-preview/SKILL.md) — Rename files in batch only after a preview table maps every old name to its new name
+- [Checksum Verified Copying](checksum-verified-copying/SKILL.md) — Copy important files between machines with checksum verification, not hope
+- [Command Output Summarisation](command-output-summarisation/SKILL.md) — Summarise long terminal output into decisions, errors, and next steps without hiding failures
+- [Cross Machine Search](cross-machine-search/SKILL.md) — Search for a file or phrase across connected machines and report where each copy lives
+- [Desktop Screenshot Briefing](desktop-screenshot-briefing/SKILL.md) — Brief OS3 with a screenshot so it understands the exact screen state you mean
+- [Document Format Conversion](document-format-conversion/SKILL.md) — Convert documents between formats with fidelity checks on tables, images, and headings
+- [Duplicate File Adjudication](duplicate-file-adjudication/SKILL.md) — Adjudicate duplicate files across machines: which copy is canonical and which can go
+- [Folder Structure Design](folder-structure-design/SKILL.md) — Design a folder structure OS3 and you both navigate without ambiguity
+- [Image Alt Text Batch](image-alt-text-batch/SKILL.md) — Generate alt text for image batches with human review for accuracy and tone
+- [Log File Triage](log-file-triage/SKILL.md) — Triage log files into errors, warnings, and noise with timestamps preserved
+- [Meeting Agenda from Notes](meeting-agenda-from-notes/SKILL.md) — Build a meeting agenda from scattered notes, actions, and unresolved decisions
+- [Multi Step Task Decomposition](multi-step-task-decomposition/SKILL.md) — Decompose a large goal into checkpointed tasks OS3 can execute and you can verify
+- [PDF Annotation Extraction](pdf-annotation-extraction/SKILL.md) — Extract annotations and highlights from PDFs into a cited notes file
+- [Presentation from Report](presentation-from-report/SKILL.md) — Turn a written report into a presentation outline with speaker notes, facts unchanged
+- [r1 Micro Program Ideation](r1-micro-program-ideation/SKILL.md) — Generate r1 micro-program ideas constrained to one job, one screen, one button flow
+- [Scheduled Task Briefing](scheduled-task-briefing/SKILL.md) — Brief scheduled or recurring OS3 tasks with expiry, failure reporting, and value review
+- [Screen State Verification](screen-state-verification/SKILL.md) — Verify screen state before and after an action so automation does not click blind
+- [Spreadsheet Formula Audit](spreadsheet-formula-audit/SKILL.md) — Audit spreadsheet formulas for errors, hard-coded values, and broken references
+- [Voice Journal Tagging](voice-journal-tagging/SKILL.md) — Tag r1 voice journal entries by theme so weekly synthesis finds patterns
+- [Workspace Snapshot Restore](workspace-snapshot-restore/SKILL.md) — Snapshot a workspace before risky work and restore it cleanly if needed

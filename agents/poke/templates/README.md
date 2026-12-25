@@ -2,7 +2,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Poke. Grounded in the documented boundary in [../README.md](../README.md): messaging-native, inbox/calendar watching, proactive messages and Recipes, human errands on Ultra. Poke does not browse the web or check out purchases in this boundary; prepare the decision with Poke and complete payment yourself. Anything unconfirmed is marked NOT VERIFIED.
 
-40 original templates written specifically for Poke's messaging-native, inbox/calendar-watching, proactive model. Human errands are Ultra-only in this reference; browsing and checkout are out of scope.
+60 original templates written specifically for Poke's messaging-native, inbox/calendar-watching, proactive model. Human errands are Ultra-only in this reference; browsing and checkout are out of scope.
 
 - [Delegation Brief (Text Length)](delegation-brief-text.md) — A fill-in brief sized for one message.
 - [Standing Rules Card](standing-rules-card.md) — Your approval gates, ceilings, and never-list on one card.
@@ -46,6 +46,31 @@
 - [Handoff Note](handoff-note.md) — Hand a task from Poke back to you, or reverse, without loss.
 
 [Poke overview](../README.md)
+
+## Expansion items (added 2026-12-25)
+
+20 further original templates items, each grounded in Poke's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Automation Value Scorecard](automation-value-scorecard.md) — Score each automation's value per interruption to decide keep, demote, or delete
+- [Breakthrough List Card](breakthrough-list-card.md) — Record which events may break quiet hours and which never may
+- [Chase Ladder Template](chase-ladder-template.md) — Template for a three-rung chase ladder with wait times and stop rule
+- [Confirmation Verification Form](confirmation-verification-form.md) — Form to verify a confirmation against its source before relying on it
+- [Digest Specification Sheet](digest-specification-sheet.md) — Specify digest sections, order, caps, and breakthrough rules in one sheet
+- [Errand Fallback Brief](errand-fallback-brief.md) — Errand brief with fallbacks, ceilings, and substitution rules
+- [Household Shared Rules Card](household-shared-rules-card.md) — Record household-shared rules versus private rules for shared delegation
+- [Integration Test Record](integration-test-record.md) — Record harmless test results for a new integration before real use
+- [Memory Correction Batch Form](memory-correction-batch-form.md) — Batch memory corrections with dates so newer facts clearly replace older ones
+- [Monthly Cost Ceiling Sheet](monthly-cost-ceiling-sheet.md) — Set one monthly ceiling covering plan, credits, expenses, and top-ups
+- [Noise Budget Review Form](noise-budget-review-form.md) — Review proactive noise against a budget and cut the worst offenders
+- [People Context Update Card](people-context-update-card.md) — Update people context notes with dated, respectful, minimal facts
+- [Promise Log Template](promise-log-template.md) — Log promises made and received with dates, owners, and closure states
+- [Quote Comparison Sheet](quote-comparison-sheet.md) — Compare vendor quotes on price, timing, warranty, and exclusions
+- [Recipe Change Log](recipe-change-log.md) — Log Recipe changes with reason and observed effect
+- [Sender Priority Register](sender-priority-register.md) — Register sender priorities with watch, digest, or ignore assignments
+- [Sensitive Topic Exclusion Card](sensitive-topic-exclusion-card.md) — Record topics, senders, and keywords excluded from summaries and digests
+- [Subscription Register Template](subscription-register-template.md) — Register subscriptions with renewal dates, amounts, and keep or cancel decisions
+- [Travel Chain Template](travel-chain-template.md) — Template for a per-trip reminder chain from confirmation to return
+- [Weekly Review Scorecard](weekly-review-scorecard.md) — Score the week: decisions made, noise received, promises kept, cost spent
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.

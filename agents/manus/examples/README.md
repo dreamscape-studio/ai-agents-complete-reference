@@ -27,3 +27,18 @@ build tasks, credit budgeting or deliverable review - no name-swapped filler.
 ## Related
 
 - [Manus overview](../README.md)
+
+## Expansion additions (2026-12-25) — 10 new items
+
+- [Pricing scan decision](pricing-scan-decision.md) — A pricing scan that changed a packaging decision.
+- [Interview themes checked](interview-themes-checked.md) — Interview synthesis with every quote verified.
+- [Model errors found](model-errors-found.md) — A model review catching formula errors before a decision.
+- [Accessible build fixed](accessible-build-fixed.md) — Accessibility defects fixed before launch.
+- [Database cleaned safely](database-cleaned-safely.md) — Deduplication with a reversible change log.
+- [Contract summary used well](contract-summary-used.md) — A clause-mapped summary speeding legal review.
+- [Investor deck audited](investor-deck-audited.md) — An investor deck with every number traced.
+- [Automation reliability proven](automation-reliability-proven.md) — An automation measured for a month before depending on it.
+- [Credit variance measured](credit-variance-measured.md) — Credit variance measured across repeated tasks.
+- [Exit pack rehearsed](exit-pack-rehearsed.md) — Artefacts and specs exported while staying a customer.
+
+[Back to Manus overview](../README.md)

@@ -61,24 +61,24 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded library
 
-Original material written for Grok Bot's specific shape: named Bots, one persistent shared cloud computer, routines taught by demonstration, approval choices of allow once / allow always / deny, shared sign-ins that are not a security boundary, and the shared weekly usage pool. Counts below were measured from the files in this section; each category index is not counted in its content total. Total new content items: 282, plus 18 category indexes.
+Original material written for Grok Bot's specific shape: named Bots, one persistent shared cloud computer, routines taught by demonstration, approval choices of allow once / allow always / deny, shared sign-ins that are not a security boundary, and the shared weekly usage pool. Counts below were measured from the files in this section; each category index is not counted in its content total. Total content items before the 2026-12-25 expansion below: 282, plus 18 category indexes.
 
 | Category | Content items | Index |
 |---|---:|---|
-| Skills | 60 | [skills/README.md](skills/README.md) |
-| Prompts | 40 | [prompts/README.md](prompts/README.md) |
-| Templates | 40 | [templates/README.md](templates/README.md) |
+| Skills | 80 | [skills/README.md](skills/README.md) |
+| Prompts | 60 | [prompts/README.md](prompts/README.md) |
+| Templates | 60 | [templates/README.md](templates/README.md) |
 | Scripts (safe Python, standard library) | 20 | [scripts/README.md](scripts/README.md) |
 | Bundles | 10 | [bundles/README.md](bundles/README.md) |
-| Examples | 16 | [examples/README.md](examples/README.md) |
-| Checklists | 16 | [checklists/README.md](checklists/README.md) |
+| Examples | 26 | [examples/README.md](examples/README.md) |
+| Checklists | 26 | [checklists/README.md](checklists/README.md) |
 | Glossaries | 8 | [glossaries/README.md](glossaries/README.md) |
 | Decision trees | 8 | [decision-trees/README.md](decision-trees/README.md) |
 | Rubrics | 8 | [rubrics/README.md](rubrics/README.md) |
-| Playbooks | 10 | [playbooks/README.md](playbooks/README.md) |
+| Playbooks | 18 | [playbooks/README.md](playbooks/README.md) |
 | Case studies (illustrative) | 6 | [case-studies/README.md](case-studies/README.md) |
 | Comparisons | 6 | [comparisons/README.md](comparisons/README.md) |
-| Troubleshooting | 10 | [troubleshooting/README.md](troubleshooting/README.md) |
+| Troubleshooting | 18 | [troubleshooting/README.md](troubleshooting/README.md) |
 | Message packs | 6 | [message-packs/README.md](message-packs/README.md) |
 | Study plans | 5 | [study-plans/README.md](study-plans/README.md) |
 | Interview kits | 5 | [interview-kits/README.md](interview-kits/README.md) |
@@ -93,3 +93,29 @@ Original material written for Grok Bot's specific shape: named Bots, one persist
 - [Computer/apps documentation](https://docs.grok.com/grok-bot/computer-and-apps)
 - [Approvals documentation](https://docs.grok.com/grok-bot/security/approvals-and-auto-review)
 - [Team documentation](https://docs.grok.com/grok-bot/teams-and-enterprises)
+
+## Expansion library (2026-12-25)
+
+Original, unofficial, MIT-licensed expansion for Grok Bot: 215 new content items plus 12 new category indexes (227 new files), each item stating when to use it, inputs, steps, an approval gate, evidence of completion, and limits with NOT VERIFIED items. Counts below are measured from the files in this folder; category indexes are not counted in item totals.
+
+| Category | Items | Index |
+|---|---:|---|
+| workflows | 15 | [workflows/README.md](workflows/README.md) |
+| integrations | 12 | [integrations/README.md](integrations/README.md) |
+| automations | 12 | [automations/README.md](automations/README.md) |
+| evaluations | 10 | [evaluations/README.md](evaluations/README.md) |
+| migration-guides | 8 | [migration-guides/README.md](migration-guides/README.md) |
+| accessibility | 8 | [accessibility/README.md](accessibility/README.md) |
+| localization | 8 | [localization/README.md](localization/README.md) |
+| security-audits | 10 | [security-audits/README.md](security-audits/README.md) |
+| cost-models | 8 | [cost-models/README.md](cost-models/README.md) |
+| failure-modes | 10 | [failure-modes/README.md](failure-modes/README.md) |
+| user-journeys | 10 | [user-journeys/README.md](user-journeys/README.md) |
+| data-exports | 8 | [data-exports/README.md](data-exports/README.md) |
+| skills | 80 | [skills/README.md](skills/README.md) |
+| prompts | 60 | [prompts/README.md](prompts/README.md) |
+| templates | 60 | [templates/README.md](templates/README.md) |
+| examples | 26 | [examples/README.md](examples/README.md) |
+| checklists | 26 | [checklists/README.md](checklists/README.md) |
+| playbooks | 18 | [playbooks/README.md](playbooks/README.md) |
+| troubleshooting | 18 | [troubleshooting/README.md](troubleshooting/README.md) |

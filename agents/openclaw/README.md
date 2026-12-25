@@ -65,27 +65,44 @@ Original operator material specific to self-hosting OpenClaw: hardening, backups
 
 | Collection | Count | What it is |
 |---|---:|---|
-| [Skills](skills/README.md) | 60 | operator skills for self-hosting, hardening, backups, model routing, chat-channel setup and skill vetting |
-| [Prompts](prompts/README.md) | 40 | ready-to-copy operator prompts |
-| [Templates](templates/README.md) | 40 | operator records and registers |
+| [Skills](skills/README.md) | 80 | operator skills for self-hosting, hardening, backups, model routing, chat-channel setup and skill vetting |
+| [Prompts](prompts/README.md) | 60 | ready-to-copy operator prompts |
+| [Templates](templates/README.md) | 60 | operator records and registers |
 | [Scripts](scripts/README.md) | 20 | safe standard-library Python utilities, each with --help |
 | [Bundles](bundles/README.md) | 10 | curated packs by operator situation |
-| [Examples](examples/README.md) | 16 | worked operator scenarios |
-| [Checklists](checklists/README.md) | 16 | install, channel, skill, update and incident checklists |
+| [Examples](examples/README.md) | 26 | worked operator scenarios |
+| [Checklists](checklists/README.md) | 26 | install, channel, skill, update and incident checklists |
 | [Glossaries](glossaries/README.md) | 8 | plain-English operator vocabulary |
 | [Decision trees](decision-trees/README.md) | 8 | structured operator decisions |
 | [Rubrics](rubrics/README.md) | 8 | maturity rubrics with evidence |
-| [Playbooks](playbooks/README.md) | 10 | phased playbooks with checkpoints |
+| [Playbooks](playbooks/README.md) | 18 | phased playbooks with checkpoints |
 | [Case studies](case-studies/README.md) | 6 | illustrative composite stories |
 | [Comparisons](comparisons/README.md) | 6 | criteria-based comparisons |
-| [Troubleshooting](troubleshooting/README.md) | 10 | symptom-first repair guides |
+| [Troubleshooting](troubleshooting/README.md) | 18 | symptom-first repair guides |
 | [Message packs](message-packs/README.md) | 6 | disclosure, approval and incident messages |
 | [Study plans](study-plans/README.md) | 5 | weekly operator study plans |
 | [Interview kits](interview-kits/README.md) | 5 | role questions and practical tasks |
 | [Worksheets](worksheets/README.md) | 8 | paper calculators with worked examples |
 
-Total expanded items: 282, plus one index README per collection.
+Total expanded items: 282 before the 2026-12-25 expansion; see below, plus one index README per collection.
 
+
+## Expansion collections (added 2026-12-25)
+
+227 new original files: 119 entries in 12 new categories (plus 12 index READMEs) and 96 entries expanding existing categories (skills +20, prompts +20, templates +20, examples +10, checklists +10, playbooks +8, troubleshooting +8). Each entry states when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED where unconfirmed.
+
+- [Workflows](workflows/README.md) (15)
+- [Integrations](integrations/README.md) (12)
+- [Automations](automations/README.md) (12)
+- [Evaluations](evaluations/README.md) (10)
+- [Migration Guides](migration-guides/README.md) (8)
+- [Accessibility](accessibility/README.md) (8)
+- [Localization](localization/README.md) (8)
+- [Security Audits](security-audits/README.md) (10)
+- [Cost Models](cost-models/README.md) (8)
+- [Failure Modes](failure-modes/README.md) (10)
+- [User Journeys](user-journeys/README.md) (10)
+- [Data Exports](data-exports/README.md) (8)
 ## Official links
 
 - [Homepage](https://openclaw.ai/)

@@ -6,7 +6,7 @@
 
 Original skills for named Bots on the shared cloud computer: scoping, approvals, routines taught by demonstration, connectors, usage-pool budgeting, Team Bots, and retirement.
 
-Content items in this category: 60 (this index is not counted).
+Content items in this category: 80 (this index is not counted).
 
 - [Bot roster design](bot-roster-design/SKILL.md) — Decide how many named Bots you actually need before creating any.
 - [Naming and scoping a Bot](naming-and-scoping-bots/SKILL.md) — Give a Bot a name and boundary a teammate can predict from.
@@ -68,3 +68,26 @@ Content items in this category: 60 (this index is not counted).
 - [Top-up decisions](top-up-decision/SKILL.md) — Decide whether a usage top-up beats waiting or upgrading.
 - [Quality sampling of Bot work](quality-sampling/SKILL.md) — Sample outputs systematically instead of trusting or checking everything.
 - [Weekly Bot standup](weekly-bot-standup/SKILL.md) — A short weekly review of every Bot, routine, and approval.
+
+## Added 2026-12-25
+
+- [Access revocation drill skill](access-revocation-drill-skill/SKILL.md) — Run revocation drills for connectors, members, and grants with verification.
+- [Allow-always review skill](allow-always-review-skill/SKILL.md) — Review allow-always grants monthly and revoke stale or broad ones.
+- [Approval policy design skill](approval-policy-design-skill/SKILL.md) — Design approval policy by action risk: allow once, allow always, deny.
+- [Background task handoff skill](background-task-handoff-skill/SKILL.md) — Hand off background tasks with scope, checkpoints, and evidence requirements.
+- [Backup and export skill](backup-and-export-skill/SKILL.md) — Back up cloud computer files and Bot configuration on schedule.
+- [Bot retirement skill](bot-retirement-skill/SKILL.md) — Retire a Bot: export, revoke, reassign routines, delete, verify.
+- [Bot roster design skill](bot-roster-design-skill/SKILL.md) — Design a Bot roster by job, scope, owner, and pool budget.
+- [Browser task briefing skill](browser-task-briefing-skill/SKILL.md) — Brief browser tasks with site, goal, gate, and evidence required.
+- [Calendar briefing skill](calendar-briefing-skill/SKILL.md) — Brief the day from calendar and mail with conflicts flagged.
+- [Code review Bot skill](code-review-bot-skill/SKILL.md) — Review code changes for tests, risk, and scope before merge.
+- [Coding subagent brief skill](coding-subagent-brief-skill/SKILL.md) — Brief a coding subagent with scope, files, tests, and stop conditions.
+- [Competitor watch skill](competitor-watch-skill/SKILL.md) — Watch competitors and report changes with dated evidence.
+- [Connector onboarding skill](connector-onboarding-skill/SKILL.md) — Onboard a connector with scope review, test task, and revocation path.
+- [Cost tier selection skill](cost-tier-selection-skill/SKILL.md) — Select tier from pool use, Bot workload, and team size evidence.
+- [Customer support drafting skill](customer-support-drafting-skill/SKILL.md) — Draft support replies grounded in help docs with escalation rules.
+- [Data entry verification skill](data-entry-verification-skill/SKILL.md) — Verify data entry against source documents field by field.
+- [Deadline watch skill](deadline-watch-skill/SKILL.md) — Watch deadlines and remind owners with missing inputs named.
+- [Document summarisation skill](document-summarisation-skill/SKILL.md) — Summarise documents with decisions, obligations, and dates separated.
+- [Enterprise admin review skill](enterprise-admin-review-skill/SKILL.md) — Review enterprise admin controls and membership enforcement.
+- [File organisation skill](file-organisation-skill/SKILL.md) — Organise cloud computer files by Bot, project, and sensitivity.

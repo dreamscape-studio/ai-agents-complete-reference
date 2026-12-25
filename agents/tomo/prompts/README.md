@@ -1,8 +1,8 @@
-# Tomo — prompts
+# Tomo — prompts library
 
 [Tomo overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-> Unofficial, original guidance checked 2026-12-25. 40 items.
+> Unofficial, original guidance checked 2026-12-25. 60 items.
 
 - [Budget screenshot review](budget-screenshot-review.md) — using a bank-statement screenshot for budgeting conversation
 - [Meal photo logging](meal-photo-logging.md) — texting food photos for a meal log
@@ -44,3 +44,26 @@
 - [Job search accountability](job-search-accountability.md) — applications and follow-ups tracked by text
 - [Side project shipping](side-project-shipping.md) — shipping a side project with weekly proof
 - [Home organisation goal](home-organisation-goal.md) — one room at a time, checked in by text
+
+## Expansion additions (20 new, 60 total)
+
+- [Prompt: taper check-ins until race day](taper-checkin-prompt.md) — Race week needs calm, shrinking goals
+- [Prompt: exam countdown study sprints](exam-sprint-prompt.md) — Revision must fit real life until the exam
+- [Prompt: savings milestones with tracker updates](savings-milestone-prompt.md) — Boring months need visible milestones
+- [Prompt: repair my sleep window](sleep-window-prompt.md) — Bedtime drifted two hours late
+- [Prompt: split our group trip budget fairly](group-trip-split-prompt.md) — Friends need costs split without awkwardness
+- [Prompt: hold me to my application quota](job-pipeline-prompt.md) — Applications stall between tailoring and sending
+- [Prompt: daily language practice by text](language-week-prompt.md) — Practice must fit inside normal texting
+- [Prompt: home-move countdown reminders](move-countdown-prompt.md) — Forty small deadlines, one move date
+- [Prompt: pace my reading challenge](reading-pacing-prompt.md) — Long novels kill book-a-week goals
+- [Prompt: log my strength progression](strength-progression-prompt.md) — Overload needs numbers, not vibes
+- [Prompt: Sunday meal-prep loop](meal-prep-prompt.md) — Weekday eating depends on Sunday prep
+- [Prompt: evening screen-time lockdown](screen-lockdown-prompt.md) — Late scrolling destroys mornings
+- [Prompt: debt payoff milestones](debt-milestone-prompt.md) — The whole balance is too big to motivate
+- [Prompt: daily novel pages accountability](novel-pages-prompt.md) — Bad days still need pages
+- [Prompt: partner household rota](household-rota-prompt.md) — Chores split unfairly untracked
+- [Prompt: read back what you remember about my goals](memory-readback-prompt.md) — Memory errors compound silently
+- [Prompt: set my quiet hours and respect them](quiet-hours-prompt.md) — Proactive texts need hard boundaries
+- [Prompt: shrink my goal on missed days](shrink-rule-prompt.md) — Bad days need smaller goals
+- [Prompt: run my weekly review questions](weekly-review-prompt.md) — Reviews happen when Tomo starts them
+- [Prompt: announce yourself to my group honestly](group-consent-prompt.md) — Members deserve to know an assistant is listening

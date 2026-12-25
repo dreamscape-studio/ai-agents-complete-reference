@@ -2,7 +2,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Original writing under the repository MIT licence. Genspark capabilities below are documented claims, not independent proof; unconfirmed items are marked NOT VERIFIED. In-product pricing and limits win over this page.
 
-Measured count: 40 items in this category (index excluded).
+Measured count: 60 items in this category (index excluded).
 
 - [Super Agent Research Report.Md](super-agent-research-report.md) — Copy-ready prompt for an editable research report with a one-page executive summary.
 - [Slide Deck From Brief.Md](slide-deck-from-brief.md) — Copy-ready prompt for an editable slide deck with speaker notes and a source appendix.
@@ -44,3 +44,26 @@ Measured count: 40 items in this category (index excluded).
 - [Social Content Pack.Md](social-content-pack.md) — Copy-ready prompt for a week of social posts with hooks, captions, visuals brief and posting order.
 - [Newsletter Draft Issue.Md](newsletter-draft-issue.md) — Copy-ready prompt for a newsletter issue draft with subject lines, sections and one clear call to action.
 - [Grant Application Pack.Md](grant-application-pack.md) — Copy-ready prompt for a grant application pack: narrative draft, budget sheet and eligibility checklist.
+
+## Added 2026-12-25
+
+- [Claim evidence checker prompt](claim-evidence-checker-prompt.md) — Ask to check each claim in a draft against its cited source and flag unsupported lines.
+- [Deck outline challenger prompt](deck-outline-challenger-prompt.md) — Ask to challenge a deck outline: missing evidence, weak order, audience objections.
+- [Sheet anomaly finder prompt](sheet-anomaly-finder-prompt.md) — Ask to find anomalies, duplicates, and formula risks in a spreadsheet with cell references.
+- [Meeting decision extractor prompt](meeting-decision-extractor-prompt.md) — Ask to extract decisions, owners, and dates from a meeting transcript only.
+- [Competitor pricing evidence prompt](competitor-pricing-evidence-prompt.md) — Ask for competitor pricing evidence with dated sources, separating list price from discounts.
+- [Grant criteria mapper prompt](grant-criteria-mapper-prompt.md) — Ask to map a draft application against funder criteria and name the gaps.
+- [Investor ask sharpener prompt](investor-ask-sharpener-prompt.md) — Ask to sharpen investor asks with amount, use, and deadline from the update draft.
+- [Lesson differentiation prompt](lesson-differentiation-prompt.md) — Ask to differentiate a lesson for three levels without lowering the objective.
+- [Vendor risk prober prompt](vendor-risk-prober-prompt.md) — Ask to probe vendor risks: lock-in, data use, support, and exit terms with evidence.
+- [Policy obligation extractor prompt](policy-obligation-extractor-prompt.md) — Ask to extract obligations, owners, and deadlines from a policy document with quotes.
+- [Travel budget balancer prompt](travel-budget-balancer-prompt.md) — Ask to balance a trip itinerary against budget with trade-offs priced.
+- [FAQ gap finder prompt](faq-gap-finder-prompt.md) — Ask which support questions the FAQ does not answer, from ticket themes.
+- [Hiring bias check prompt](hiring-bias-check-prompt.md) — Ask to check interview questions and scorecards for bias and legal risk.
+- [Site claim auditor prompt](site-claim-auditor-prompt.md) — Ask to audit site claims for evidence, date, and pricing accuracy.
+- [SecondBrain correction prompt](secondbrain-correction-prompt.md) — Ask to list SecondBrain memories that conflict with recent mail or meetings.
+- [Credit saving router prompt](credit-saving-router-prompt.md) — Ask which queued jobs should run on Free Quota, cheaper models, or wait.
+- [Call script reviewer prompt](call-script-reviewer-prompt.md) — Ask to review a call script for disclosure, consent, and clarity before dialling.
+- [Video storyboard critic prompt](video-storyboard-critic-prompt.md) — Ask to critique a video storyboard for pacing, captions, and claim accuracy.
+- [Voice note cleanup prompt](voice-note-cleanup-prompt.md) — Ask to clean dictated notes into structured actions without inventing details.
+- [Workflow automation designer prompt](workflow-automation-designer-prompt.md) — Ask to design an automation with trigger, inputs, gate, and failure alert.

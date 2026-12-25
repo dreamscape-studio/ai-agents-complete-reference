@@ -87,3 +87,20 @@ There is no app to download for the core experience: public sources say to save 
 - [Homepage](https://askproxy.com/)
 - [Proxy for Personal Use](https://askproxy.com/ask-proxy-for-personal-use/)
 - [For Dads](https://askproxy.com/for-dads/)
+
+## New reference categories (added 2026-12-25)
+
+This section now contains 537 files in total. The categories below were added in the 2026-12-25 expansion; each has its own index README with links and counts. Expanded existing categories now hold: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+
+- [workflows](workflows/README.md) - 15 items plus index
+- [integrations](integrations/README.md) - 12 items plus index
+- [automations](automations/README.md) - 12 items plus index
+- [evaluations](evaluations/README.md) - 10 items plus index
+- [migration-guides](migration-guides/README.md) - 8 items plus index
+- [accessibility](accessibility/README.md) - 8 items plus index
+- [localization](localization/README.md) - 8 items plus index
+- [security-audits](security-audits/README.md) - 10 items plus index
+- [cost-models](cost-models/README.md) - 8 items plus index
+- [failure-modes](failure-modes/README.md) - 10 items plus index
+- [user-journeys](user-journeys/README.md) - 10 items plus index
+- [data-exports](data-exports/README.md) - 8 items plus index

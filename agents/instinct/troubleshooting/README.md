@@ -20,3 +20,16 @@ Items in this category: 10.
 - [Cannot find how to revoke access](access-cannot-revoke.md) — You want a connection gone and the path is unclear.
 
 [Instinct overview](../README.md)
+
+## Expansion additions (2026-12-25) — 8 new items
+
+- [Table booking not found](table-not-found.md) — Arriving to find no table booking in your name.
+- [Bill presented wrong](bill-presented-wrong.md) — A bill presented with wrong amount or payee.
+- [Rebooking options expired](options-expired.md) — Options expiring before you could approve.
+- [Context lost on switch](context-lost-switch.md) — Context lost after switching channels.
+- [Total changed after approval](total-changed-approval.md) — The charged total differing from the approved total.
+- [Wrong document sent](wrong-document-sent.md) — The wrong document version sent to a recipient.
+- [Double reschedule](double-reschedule.md) — Two reschedules colliding on the calendar.
+- [Refund to closed card](refund-to-closed-card.md) — A refund routed to a closed payment method.
+
+[Back to Instinct overview](../README.md)

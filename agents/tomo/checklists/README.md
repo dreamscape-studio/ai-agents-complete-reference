@@ -1,8 +1,8 @@
-# Tomo — checklists
+# Tomo — checklists library
 
 [Tomo overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-> Unofficial, original guidance checked 2026-12-25. 16 items.
+> Unofficial, original guidance checked 2026-12-25. 26 items.
 
 - [Google Drive document recall](drive-document-recall.md) — asking Tomo about a connected Drive document
 - [Notion goal notes](notion-goal-notes.md) — linking Notion notes to a goal Tomo tracks
@@ -20,3 +20,16 @@
 - [Memory audit](memory-audit.md) — reviewing what Tomo remembers about you
 - [Vent and reflect session](vent-and-reflect.md) — a judgement-free place to talk something through
 - [Web search by text](web-search-by-text.md) — asking Tomo to search the web from a text thread
+
+## Expansion additions (10 new, 26 total)
+
+- [Checklist: before adding Tomo to a group](before-adding-tomo-to-group.md) — Members deserve informed consent
+- [Checklist: before connecting Apple Health](before-connecting-health.md) — Consent per type per goal
+- [Checklist: before sharing a screenshot with Tomo](before-sharing-screenshot.md) — Screenshots leak account numbers and notifications
+- [Checklist: before Tomo renewal](before-renewal-tomo.md) — Auto-renewal punishes inattention
+- [Checklist: before a group health goal](before-group-health-goal.md) — Health detail needs consent and aggregation
+- [Checklist: before teen group use of Tomo](before-teen-group-use.md) — Ages 13 to 18 need supervision and consent
+- [Checklist: before a photo edit request](before-photo-edit-request.md) — People in photos have rights
+- [Checklist: before parking a goal](before-parking-goal.md) — Parked goals need restart dates
+- [Checklist: before cancelling Tomo](before-cancelling-tomo.md) — Records must survive cancellation
+- [Checklist: before trusting a tracker total](before-trusting-tracker-total.md) — Drift corrupts milestones silently

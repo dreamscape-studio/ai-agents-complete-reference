@@ -4,7 +4,7 @@
 
 > Original community material, checked 2026-12-25. Unofficial; not affiliated with Peacock Parent, Inc. NOT VERIFIED marks unconfirmed items.
 
-16 items:
+26 items:
 
 - [Before you text START](before-you-text-start.md) — checking country, carrier, trial terms and privacy basics first
 - [Profile setup checklist](profile-setup-checklist.md) — covering life stage, location, priorities, time value and decision style
@@ -22,3 +22,16 @@
 - [Cancel checklist](cancel-checklist.md) — records to keep, data questions, renewal timing
 - [Support request checklist](support-request-checklist.md) — timestamps, screenshots and account number ready
 - [Comparison shopping checklist](comparison-shopping-checklist.md) — channel, proactivity, integrations, privacy and price
+
+## Added in the 2026-12-25 expansion (10 new, 26 total)
+
+- [Household subscription renewal dates checklist](household-subscription-renewal-dates-checklist.md) - streaming, storage and app renewals renew silently across the year
+- [Insurance renewal review prompt checklist](insurance-renewal-review-prompt-checklist.md) - home or car insurance renews soon and the paperwork has not been read since last year
+- [Tax paperwork gathering season checklist](tax-paperwork-gathering-season-checklist.md) - tax season approaches and documents are spread across email, drawers and portals
+- [Family documents location conversation checklist](family-documents-location-talk-checklist.md) - nobody is sure where wills, deeds and insurance papers are, and the conversation keeps slipping
+- [Family photo session planning checklist](family-photo-session-planning-checklist.md) - a family photo session is wanted before grandparents visit and outfits always derail it
+- [Holiday card list and addresses checklist](holiday-card-list-and-addresses-checklist.md) - the holiday card list lives in three places and addresses are half out of date
+- [Teacher conference prep checklist](teacher-conference-prep-checklist.md) - a parent-teacher conference is coming and you want questions, not just nodding
+- [Childcare backup sick-day plan checklist](childcare-backup-sick-day-plan-checklist.md) - a child sick day collapses the work week because no backup plan exists
+- [Babysitter roster building checklist](babysitter-roster-building-checklist.md) - date nights die because finding a sitter starts from zero every time
+- [Friendship maintenance nudges checklist](friendship-maintenance-nudges-checklist.md) - good friendships are fading for lack of small, timely contact

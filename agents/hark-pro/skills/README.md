@@ -66,3 +66,28 @@ Original skills for delegating to Hark Pro: Handoff cloud-browser tasks, Project
 - [Returns Portal Navigation](returns-portal-navigation/SKILL.md) — Navigate merchant returns portals via Handoff to generate labels and track drop-off deadlines.
 
 [Back to Hark Pro overview](../README.md)
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Council tax band check](council-tax-band-check/SKILL.md) — Checking a council tax band and preparing a challenge via Handoff research.
+- [Energy tariff comparison](energy-tariff-comparison/SKILL.md) — Comparing energy tariffs on annual cost, exit fees and meter type.
+- [Broadband contract exit](broadband-contract-exit/SKILL.md) — Planning a broadband exit around contract end and equipment return.
+- [Dentist and optician admin](dentist-and-optician-admin/SKILL.md) — Coordinating dental and optical appointments, recalls and claims.
+- [Childcare booking admin](childcare-booking-admin/SKILL.md) — Booking childcare sessions with funding hours and cancellation terms.
+- [Driving test booking](driving-test-booking/SKILL.md) — Watching for driving test slots and preparing documents.
+- [Library reservations](library-and-reservations/SKILL.md) — Managing library reservations, renewals and fines via Handoff.
+- [Charity event organising](charity-event-organising/SKILL.md) — Organising a small charity event Project with permits and donations.
+- [Home maintenance schedule](home-maintenance-schedule/SKILL.md) — Scheduling boiler, alarm and appliance maintenance with service history.
+- [Family plan optimisation](subscription-family-plan/SKILL.md) — Optimising family subscription plans across household members.
+- [Travel insurance claim](travel-insurance-claim/SKILL.md) — Preparing a travel insurance claim with disruption evidence.
+- [Lost property chase](lost-property-chase/SKILL.md) — Chasing lost property with transport operators and venues.
+- [School trip admin](school-trip-admin/SKILL.md) — Handling school trip forms, payments and kit lists.
+- [Garden plan Project](allotment-and-garden-plan/SKILL.md) — Planning a garden or allotment season with seed orders and watering rota.
+- [Music lesson admin](music-lesson-admin/SKILL.md) — Coordinating music lessons, practice reminders and exam entries.
+- [Volunteering rota](volunteering-rota/SKILL.md) — Coordinating a volunteering rota with shift swaps and reminders.
+- [Home office setup](home-office-setup/SKILL.md) — Researching and ordering a home office setup within an ergonomic brief.
+- [Birthday party Project](birthday-party-project/SKILL.md) — Planning a birthday party with venue, cake and guest list admin.
+- [Car insurance renewal](car-insurance-renewal/SKILL.md) — Comparing car insurance renewals on cover, excess and mileage.
+- [Documents admin Project](will-and-documents-admin/SKILL.md) — Organising will, insurance and property documents into an index.
+
+[Back to Hark Pro overview](../README.md)

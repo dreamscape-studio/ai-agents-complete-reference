@@ -14,3 +14,14 @@ Original troubleshooting written specifically for Maverick's permission-first, t
 - [Troubleshooting: scheduled task messages too often](scheduled-task-noise.md) — trigger and silence rules tightened
 - [Troubleshooting: cancellation not confirmed](cancellation-not-confirmed.md) — verifying with the provider, not only the thread
 - [Troubleshooting: unexpected approval prompt](unexpected-prompt.md) — declining and demanding an explanation before continuing
+
+## Added in the 2026-12-25 expansion (8; category total 18)
+
+- [Troubleshooting: group gift coordination went wrong (Maverick)](group-gift-coordination-troubleshooting-guide.md)
+- [Troubleshooting: restaurant booking approval went wrong (Maverick)](restaurant-booking-approval-troubleshooting-guide.md)
+- [Troubleshooting: subscription cancellation went wrong (Maverick)](subscription-cancellation-troubleshooting-guide.md)
+- [Troubleshooting: typo fix in a thread went wrong (Maverick)](typo-fix-thread-troubleshooting-guide.md)
+- [Troubleshooting: voice-note meeting went wrong (Maverick)](voice-note-meeting-troubleshooting-guide.md)
+- [Troubleshooting: Gmail thread summary went wrong (Maverick)](gmail-thread-summary-troubleshooting-guide.md)
+- [Troubleshooting: Gmail send approval went wrong (Maverick)](gmail-send-approval-troubleshooting-guide.md)
+- [Troubleshooting: calendar invite change went wrong (Maverick)](calendar-invite-change-troubleshooting-guide.md)

@@ -2,7 +2,7 @@
 
 [Simular Sai overview](../README.md) | [Repository home](../../../README.md)
 
-> Unofficial community reference, checked 2026-12-25. 16 original items for Sai by Simular; vendor claims labelled vendor-reported, unconfirmed items NOT VERIFIED.
+> Unofficial community reference, checked 2026-12-25. 26 original items for Sai by Simular; vendor claims labelled vendor-reported, unconfirmed items NOT VERIFIED.
 
 - [Before your first Sai task](before-first-task.md) — Set up account, machine and a reversible first outcome.
 - [Task card review checklist](task-card-review.md) — Approve only plans you actually asked for.
@@ -20,3 +20,18 @@
 - [Data on a cloud machine checklist](data-on-cloud-check.md) — Decide what may live on Sai cloud computers.
 - [API key hygiene checklist](api-key-hygiene.md) — Handle Sai API keys safely.
 - [Routine retirement checklist](routine-retirement-check.md) — Retire routines cleanly.
+
+## Expansion items (added 2026-12-25)
+
+10 further original checklists items, each grounded in Simular Sai's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Before First Routine Sai](before-first-routine-sai.md) — Checks before promoting a proven task to a scheduled routine
+- [Before Cloud Machine Signin](before-cloud-machine-signin.md) — Checks before signing accounts into a new cloud machine
+- [Before Byod Unattended Run](before-byod-unattended-run.md) — Checks before an unattended BYOD run on your own device
+- [Before API Key Creation Sai](before-api-key-creation-sai.md) — Checks before creating a Sai API key for an integration
+- [Monthly Fleet Audit Sai](monthly-fleet-audit-sai.md) — Monthly checklist for machines, sessions, Skills, routines, and credits
+- [Before Regulated Data Pilot](before-regulated-data-pilot.md) — Checks before piloting Sai anywhere near regulated data
+- [After Portal Redesign](after-portal-redesign.md) — Checks after a target portal or app redesign
+- [Before Payment Batch Sai](before-payment-batch-sai.md) — Checks before a Sai-prepared payment batch is released
+- [Quarterly Approval Audit Sai](quarterly-approval-audit-sai.md) — Quarterly checklist matching consequential actions to approvals
+- [Before Retiring a Routine](before-retiring-a-routine.md) — Checks before retiring a routine and its machine sessions

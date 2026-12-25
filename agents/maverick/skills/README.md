@@ -64,3 +64,26 @@ Original skills written specifically for Maverick's permission-first, text-nativ
 - [Defending against approval fatigue](approval-fatigue-defence/SKILL.md) — slow lanes for money and sensitive recipients however routine prompts feel
 - [Triaging Intercom conversations by text](intercom-support-triage/SKILL.md) — support threads summarised, replies drafted and approved before sending
 - [Reviewing Pipedrive deals by text](pipedrive-deal-review/SKILL.md) — deal stage changes proposed with amounts shown before approval
+
+## Added in the 2026-12-25 expansion (20; category total 80)
+
+- [Group date poll discipline (Maverick)](group-date-poll-skill/SKILL.md)
+- [Group gift coordination discipline (Maverick)](group-gift-coordination-skill/SKILL.md)
+- [Restaurant booking approval discipline (Maverick)](restaurant-booking-approval-skill/SKILL.md)
+- [Subscription cancellation discipline (Maverick)](subscription-cancellation-skill/SKILL.md)
+- [Typo fix in a thread discipline (Maverick)](typo-fix-thread-skill/SKILL.md)
+- [Voice-note meeting discipline (Maverick)](voice-note-meeting-skill/SKILL.md)
+- [Gmail thread summary discipline (Maverick)](gmail-thread-summary-skill/SKILL.md)
+- [Gmail send approval discipline (Maverick)](gmail-send-approval-skill/SKILL.md)
+- [Calendar invite change discipline (Maverick)](calendar-invite-change-skill/SKILL.md)
+- [Drive sharing change discipline (Maverick)](drive-sharing-change-skill/SKILL.md)
+- [Docs edit approval discipline (Maverick)](docs-edit-approval-skill/SKILL.md)
+- [Sheets update approval discipline (Maverick)](sheets-update-approval-skill/SKILL.md)
+- [Slides draft review discipline (Maverick)](slides-draft-review-skill/SKILL.md)
+- [Meet space setup discipline (Maverick)](meet-space-setup-skill/SKILL.md)
+- [Forms response review discipline (Maverick)](forms-response-review-skill/SKILL.md)
+- [Slack mention brief discipline (Maverick)](slack-mention-brief-skill/SKILL.md)
+- [Discord community brief discipline (Maverick)](discord-community-brief-skill/SKILL.md)
+- [GitHub issue triage discipline (Maverick)](github-issue-triage-skill/SKILL.md)
+- [Jira ticket update discipline (Maverick)](jira-ticket-update-skill/SKILL.md)
+- [Linear cycle review discipline (Maverick)](linear-cycle-review-skill/SKILL.md)

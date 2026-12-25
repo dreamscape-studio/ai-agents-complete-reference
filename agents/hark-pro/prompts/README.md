@@ -1,4 +1,4 @@
-# Hark Pro — prompts
+# Hark Pro — prompts library
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Hark Pro or its maker. Vendor claims are documented claims, not independent proof. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. Confirm prices and availability on official pages before paying.
 
@@ -44,5 +44,30 @@ Original ready-to-copy prompts written for Hark Pro's documented surfaces: Hando
 - [Travel disruption options](disruption-options.md) — Options under pressure, decision stays yours.
 - [Exit and export drill](exit-drill.md) — Prove portability before you need it.
 - [Failure report request](incident-report-request.md) — Root cause over retry.
+
+[Back to Hark Pro overview](../README.md)
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Start a warranty claim](warranty-claim-start.md) — Opening a warranty claim with proof of purchase and fault description.
+- [Energy tariff true cost](tariff-true-cost.md) — Comparing tariffs on annualised cost including standing charges.
+- [Appointment slot watch](slot-watch-rules.md) — Watching for appointment slots inside named windows only.
+- [Landlord repair chase letter](repair-chase-letter.md) — Drafting a firm repair chase with dates and evidence.
+- [Panel headline number](panel-headline-number.md) — Re-specifying a Panel around one headline number and freshness.
+- [Memory contradictions](memory-contradictions.md) — Asking Hark to surface contradictions in what it remembers.
+- [Suggestion audit month](suggestion-audit-month.md) — Auditing a month of Action Buttons for value and noise.
+- [Handoff fee hunt](handoff-fee-hunt.md) — Asking Handoff to hunt every fee before checkout rehearsal ends.
+- [Family Project privacy](family-project-privacy.md) — Setting who sees what in a shared family Project.
+- [Quote expiry brief](quote-expiry-brief.md) — Briefing on quotes expiring this month with decision options.
+- [Document expiry list](document-expiry-list.md) — Listing documents expiring in the next year with lead times.
+- [Slack briefing redaction](slack-briefing-redact.md) — Drafting a Slack briefing with private context redacted.
+- [Tier usage diary](tier-usage-diary.md) — Keeping a usage diary to judge Pro2 or Pro3 value.
+- [Website fact check](website-fact-check.md) — Fact-checking a Hark-built website before publishing.
+- [Slides source check](slides-source-check.md) — Checking slide numbers back to sources before presenting.
+- [Grocery pantry check](grocery-pantry-check.md) — Building a grocery list from pantry gaps, not habit.
+- [Travel document check](travel-document-check.md) — Checking passport, visa and insurance validity for a trip.
+- [Insurance cover compare](insurance-cover-compare.md) — Comparing insurance on cover and excess before premium.
+- [Exit pack request](exit-pack-request.md) — Requesting the full exit pack while everything still works.
+- [Weekly errors review](weekly-errors-review.md) — Reviewing the week's Hark errors and rule changes needed.
 
 [Back to Hark Pro overview](../README.md)

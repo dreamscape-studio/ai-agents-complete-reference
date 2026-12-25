@@ -44,3 +44,26 @@
 - [Ask Your AI Assistant for a Boardy Brief](assistant-brief-request.md) — instructions that forbid invented numbers
 - [Ask Boardy a Privacy Question](privacy-question.md) — what is shared, with whom, and how to withdraw
 - [Offer to Help Others](give-first-offer.md) — tell Boardy who you can usefully meet for their benefit
+
+## Added in the 2026-12-25 expansion (20 new, 60 total)
+
+- [Third-party logistics partner introduction prompt](third-party-logistics-partner-prompt.md) - fulfilment outgrew the garage and a 3PL decision is due
+- [Startup insurance broker introduction prompt](startup-insurance-broker-prompt.md) - insurance renewals arrive with coverage nobody has reviewed since seed
+- [Office space broker introduction prompt](office-space-broker-prompt.md) - a team of fifteen needs its first real office and lease terms are opaque
+- [PR freelancer launch introduction prompt](pr-freelancer-launch-prompt.md) - a product launch needs press help for six weeks, not a retainer forever
+- [Creator video editor introduction prompt](creator-video-editor-prompt.md) - a creator's editing backlog is capping publishing cadence
+- [Creator sponsorship broker introduction prompt](creator-sponsorship-broker-prompt.md) - brand deals arrive randomly and a broker could systematise them
+- [Course platform partner introduction prompt](course-platform-partner-prompt.md) - a course creator wants distribution through a platform with the right learners
+- [Retreat venue partner introduction prompt](retreat-venue-partner-prompt.md) - an event organiser needs a venue partner for a founder retreat
+- [Coworking community host introduction prompt](coworking-community-host-prompt.md) - a coworking space wants a community host who makes members stay
+- [First enterprise sale mentor introduction prompt](enterprise-sale-mentor-prompt.md) - a startup is entering its first enterprise procurement and needs a guide
+- [Fintech licensing advisor introduction prompt](fintech-licensing-advisor-prompt.md) - a fintech roadmap depends on licensing timelines nobody on the team has lived
+- [Family office introduction prompt](family-office-intro-prompt.md) - a round could suit a family office with a long horizon and sector interest
+- [Strategic acquirer conversation introduction prompt](strategic-acquirer-conversation-prompt.md) - a founder wants an exploratory conversation with a potential acquirer
+- [Reference customer introduction prompt](reference-customer-intro-prompt.md) - investor diligence needs a customer willing to take a reference call
+- [Beta tester cohort introduction prompt](beta-tester-cohort-prompt.md) - a product needs twenty beta testers who match a narrow profile
+- [Accessibility auditor introduction prompt](accessibility-auditor-intro-prompt.md) - a product team needs an accessibility audit before enterprise deals require it
+- [Sustainability certification advisor introduction prompt](sustainability-certification-advisor-prompt.md) - customers ask for certification and the pathway is unclear
+- [Export distributor introduction prompt](export-distributor-intro-prompt.md) - a product sells at home and a distributor could open a neighbouring market
+- [Franchise partner exploration introduction prompt](franchise-partner-exploration-prompt.md) - a successful local business is exploring franchising with a partner
+- [First cheque angel introduction prompt](first-cheque-angel-prompt.md) - a founder needs a first angel who writes small cheques and moves fast

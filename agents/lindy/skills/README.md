@@ -70,3 +70,28 @@ Bounded Lindy workflows for Slack/Teams, inbox, meetings, CRM, phone, credits, a
 ---
 
 Unofficial community reference, checked against the Lindy pages in this section (2026-12-25). Original writing under the repository MIT licence. Vendor claims are documented claims, not independently verified performance; anything unconfirmed is marked NOT VERIFIED. Official pricing pages conflicted on the check date — see [pricing and limits](../pricing-and-limits.md) and verify in workspace Billing/checkout before paying.
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Proposal draft assembly](proposal-draft-assembly/SKILL.md) — Assembling proposal drafts from briefs, pricing and past wins.
+- [Reference check coordination](reference-check-coordination/SKILL.md) — Scheduling reference checks with consent and notes.
+- [Webinar follow-up](webinar-followup/SKILL.md) — Following up webinar attendees with approved sequences.
+- [Podcast booking outreach](podcast-booking-outreach/SKILL.md) — Researching and drafting podcast guest outreach.
+- [Grant report assembly](grant-report-assembly/SKILL.md) — Assembling grant reports from programme records.
+- [Board pack assembly](board-pack-assembly/SKILL.md) — Assembling board packs from finance, sales and ops sources.
+- [Customer success check-ins](customer-success-checkins/SKILL.md) — Preparing customer check-in briefs and follow-up drafts.
+- [Churn risk briefing](churn-risk-briefing/SKILL.md) — Briefing on churn-risk accounts from CRM and support signals.
+- [Hiring scorecard admin](hiring-scorecard-admin/SKILL.md) — Collecting interview scorecards and scheduling debriefs.
+- [Procurement comparison](procurement-comparison/SKILL.md) — Comparing vendor quotes on total cost and terms.
+- [Team travel booking](travel-booking-team/SKILL.md) — Coordinating team travel bookings with policy checks.
+- [Office supply ordering](office-supply-ordering/SKILL.md) — Ordering office supplies within budget and vendor rules.
+- [Social listening brief](social-listening-brief/SKILL.md) — Summarising brand mentions with escalation rules.
+- [Partner update drafts](partner-update-drafts/SKILL.md) — Drafting partner updates from pipeline and product notes.
+- [Training session admin](training-session-admin/SKILL.md) — Scheduling training with materials and attendance tracking.
+- [Survey results summary](survey-results-summary/SKILL.md) — Summarising survey results with bases and caveats.
+- [Contract redline tracking](contract-redline-tracking/SKILL.md) — Tracking contract redlines, owners and deadlines.
+- [Press enquiry triage](press-enquiry-triage/SKILL.md) — Triaging press enquiries with approved holding lines.
+- [Investor update assembly](investor-update-assembly/SKILL.md) — Assembling investor updates from metrics and milestones.
+- [Community moderation drafts](community-moderation-drafts/SKILL.md) — Drafting community replies with moderation rules.
+
+[Back to Lindy overview](../README.md)

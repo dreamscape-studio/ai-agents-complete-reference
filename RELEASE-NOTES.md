@@ -1,3 +1,21 @@
+# Release notes — v8.0.0
+
+AI Agents - Complete - Reference, unofficial community reference, MIT
+licence for original material; collected items keep their licences
+(ATTRIBUTION.md).
+
+## What is new
+
+- Second expansion wave across all 31 personal AI agent references: each
+  grew from 310-311 to 537-538 files (+227 per agent, 7,037 new files).
+- Twelve new categories per agent: workflows, integrations, automations,
+  evaluations, migration guides, accessibility, localization, security
+  audits, cost models, failure modes, user journeys and data exports.
+- Expanded skills (+20), prompts (+20), templates (+20), examples (+10),
+  checklists (+10), playbooks (+8) and troubleshooting (+8) per agent.
+- 16,649 agent files and a searchable catalog of 25,362 items.
+  Checked 2026-12-25; NOT VERIFIED marked where unconfirmed.
+
 # Release notes — v7.0.0
 
 AI Agents - Complete - Reference, unofficial community reference, MIT

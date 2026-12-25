@@ -26,3 +26,18 @@ Items in this category: 16.
 - [Standing rules review](standing-rules-review.md) — Rules drift; review them on evidence.
 
 [Instinct overview](../README.md)
+
+## Expansion additions (2026-12-25) — 10 new items
+
+- [Before first payment](before-first-payment.md) — Checking ceiling, merchant rules and approval format.
+- [Before a group booking](before-group-booking.md) — Checking deposits, splits and no-show rules.
+- [Before switching channels](before-channel-switch.md) — Checking context summary and identity tests.
+- [Bill presentation check](bill-presentation-check.md) — Verifying amount, payee, period and due date.
+- [Delay first hour check](delay-first-hour-check.md) — Gathering options, rights and costs after a delay.
+- [Document submission check](document-submission-check.md) — Verifying version, date and recipient.
+- [Fare purchase check](fare-purchase-check.md) — Verifying like-for-like fare and refund terms.
+- [Reschedule consent check](reschedule-consent-check.md) — Verifying other parties agree to new times.
+- [Monthly rules check](monthly-rules-check.md) — Reviewing standing rules, ceiling and quiet hours.
+- [Before closing the account](before-closing-account.md) — Verifying exports, revocations and payment removal.
+
+[Back to Instinct overview](../README.md)

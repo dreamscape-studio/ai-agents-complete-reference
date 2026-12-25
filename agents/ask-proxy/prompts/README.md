@@ -4,7 +4,7 @@
 
 > Original community material, checked 2026-12-25. Unofficial; not affiliated with Peacock Parent, Inc. NOT VERIFIED marks unconfirmed items.
 
-40 items:
+60 items:
 
 - [Gift one week out](gift-one-week-out.md) — a ready-to-send text: My niece turns 9 next Saturday, loves drawing, budget $35. Give me one gift idea I can order today and tell me the last safe order date.
 - [Packing list tonight](packing-list-tonight.md) — a ready-to-send text: We fly Friday for three nights in Chicago with a toddler. Send a packing list two days before and flag anything I should buy now.
@@ -46,3 +46,26 @@
 - [Privacy question](privacy-question.md) — a ready-to-send text: What exactly do you remember about me, who can see it, and how do I get something forgotten?
 - [Calendar question](calendar-question.md) — a ready-to-send text: If I connect my calendar, what can you read, can you change events, and how do I disconnect?
 - [One step only](one-step-only.md) — a ready-to-send text: I am overwhelmed by options. Based on my life, what is the single best next step, and why that one?
+
+## Added in the 2026-12-25 expansion (20 new, 60 total)
+
+- [Babysitter roster building prompt](babysitter-roster-building-prompt.md) - date nights die because finding a sitter starts from zero every time
+- [Friendship maintenance nudges prompt](friendship-maintenance-nudges-prompt.md) - good friendships are fading for lack of small, timely contact
+- [Book club hosting rotation prompt](book-club-hosting-rotation-prompt.md) - book club hosting, book choice and dates drift because nobody tracks the rotation
+- [Fitness routine restart after a break prompt](fitness-routine-restart-prompt.md) - exercise stopped during a busy season and restarting needs a ramp, not a resolution
+- [Adult sleep routine reset prompt](adult-sleep-routine-reset-prompt.md) - bedtime has drifted late and mornings are paying for it
+- [Morning routine bottleneck prompt](morning-routine-bottleneck-prompt.md) - school mornings fail at the same two points every day
+- [Evening shutdown routine prompt](evening-shutdown-routine-prompt.md) - work bleeds into the evening and tomorrow starts already behind
+- [Laundry system redesign prompt](laundry-system-redesign-prompt.md) - laundry piles up because the system, not the effort, is broken
+- [Cleaning rota fairness conversation prompt](cleaning-rota-fairness-talk-prompt.md) - cleaning feels unfair and the conversation keeps becoming an argument
+- [Grocery list from meal constraints prompt](grocery-list-from-meal-constraints-prompt.md) - the weekly shop needs a list built from meals, budget and what is already home
+- [Leftovers second-night plan prompt](leftovers-second-night-plan-prompt.md) - leftovers accumulate and get thrown away for lack of a second-night plan
+- [Restaurant choice for dietary needs prompt](restaurant-choice-dietary-needs-prompt.md) - eating out with mixed dietary needs turns into forty tabs and no decision
+- [Day trip with grandparents and mobility limits prompt](day-trip-grandparents-mobility-prompt.md) - a day trip with grandparents needs pacing, seating and toilet stops planned, not improvised
+- [Rainy holiday backup plan prompt](rainy-holiday-backup-plan-prompt.md) - a holiday week forecast turns wet and the outdoor plan collapses
+- [Lost item search pattern at home prompt](lost-item-search-pattern-prompt.md) - keys, documents or a child's comfort item vanish and searching becomes frantic
+- [Declutter one room decisions prompt](declutter-one-room-decisions-prompt.md) - one room has become storage and every item needs a decision nobody makes
+- [Wrapping and posting deadlines prompt](wrapping-and-posting-deadlines-prompt.md) - gifts are bought but wrapping and posting deadlines are where December actually fails
+- [School holiday childcare jigsaw prompt](school-holiday-childcare-jigsaw-prompt.md) - school holidays need cover stitched from leave, family, camps and swaps
+- [Partner work travel solo week prompt](partner-work-travel-solo-week-prompt.md) - a partner travels for work and the solo week needs lowering the bar in advance
+- [Difficult anniversary support planning prompt](difficult-anniversary-support-prompt.md) - an anniversary of a loss approaches and support needs planning, not surprise

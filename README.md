@@ -2,7 +2,7 @@
 
 ![AI Agents - Complete - Reference banner](assets/banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v7.0.0-blue)](RELEASE-NOTES.md)
+[![Release](https://img.shields.io/badge/release-v8.0.0-blue)](RELEASE-NOTES.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![skills](https://img.shields.io/badge/skills-4216-purple)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
@@ -38,7 +38,7 @@
 Muse is Meta's personal agent: each user gets an agent on its own dedicated
 computer that persists between conversations and can research, build,
 schedule, and act on connected accounts with the user's approval. This repo
-collects the full capability map and a searchable catalog of 18,325 items — complete references for 31 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
+collects the full capability map and a searchable catalog of 25,362 items — complete references for 31 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
 
 | [Quick start](#quick-start) | [Skills](skills/README.md) | [Prompts](prompts/README.md) | [Templates](templates/README.md) | [Scripts](scripts/README.md) | [Bundles](bundles/README.md) | [Examples](examples/README.md) |
 |---|---|---|---|---|---|---|
@@ -62,7 +62,7 @@ collects the full capability map and a searchable catalog of 18,325 items — co
 
 | Collection | Count | What it is |
 |---|---:|---|
-| [Agent references](agents/README.md) | 19 | Complete reference per personal AI agent: capabilities, channels, pricing, limits, prompts, templates, checklists, safety, sources (9612 files) |
+| [Agent references](agents/README.md) | 31 | Complete reference per personal AI agent: capabilities, channels, pricing, limits, prompts, templates, checklists, safety, sources (16,649 files) |
 | [Guides](docs/01-what-is-muse.md) | 24 | Muse explained area by area |
 | [Capability pages](docs/capabilities/README.md) | 78 | One page per capability, with examples and limits |
 | [Connector guides](docs/connectors/README.md) | 204 | One guide per service: what connecting enables, tasks, limits |
@@ -84,7 +84,7 @@ collects the full capability map and a searchable catalog of 18,325 items — co
 | [Glossaries](glossaries/README.md) | 100 | Specialised glossaries in plain English |
 | [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
 | [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
-| [Catalog](catalog.json) | 18,325 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+| [Catalog](catalog.json) | 25,362 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
 
 ![Skills by category](assets/skills-by-category.svg)
 
@@ -215,7 +215,7 @@ and rejected, and why.
 <summary><strong>Every index</strong></summary>
 
 - [Agent frameworks](docs/frameworks/README.md) — frameworks for building agents, starting with Google ADK for TypeScript
-- [Agent references index](agents/README.md) — 31 personal AI agents, 9612 files
+- [Agent references index](agents/README.md) — 31 personal AI agents, 16,649 files
 - [Skills index](skills/README.md) — every skill by category
 - [Prompts index](prompts/README.md) — 1022 ready-to-copy prompts by category
 - [Templates index](templates/README.md) — every template by category

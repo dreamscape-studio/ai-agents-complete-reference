@@ -6,7 +6,7 @@
 
 Worked illustrative examples of Town delegation.
 
-**Count: {len(items)}** (measured at generation; recount with `scripts/count_reference.py`).
+**Count: 26** (measured at generation; recount with `scripts/count_reference.py`).
 
 - [First Week Free Tier](first-week-free-tier.md) — A first week on Free: spending 30 monthly chat messages on triage and one weekly briefing, measuring value before any card is added.
 - [Starter Consultant Routines](starter-consultant-routines.md) — A solo consultant on Starter picks two daily routines (morning briefing, follow-up chase) and drops a vanity news digest.
@@ -24,3 +24,16 @@ Worked illustrative examples of Town delegation.
 - [Duplicate Meeting Cleanup](duplicate-meeting-cleanup.md) — Duplicate recurring meetings merged after a quarterly audit, reclaiming hours.
 - [Exit Drill Before Renewal](exit-drill-before-renewal.md) — An exit/export drill before renewal proves routines and records can leave with the user.
 - [Mcp Outside Agent Evaluation](mcp-outside-agent-evaluation.md) — Evaluating Town MCP for an outside agent on a paid plan, narrowest scope first, unknowns marked NOT VERIFIED.
+
+## Expansion additions (10 new, 26 total)
+
+- [Example: a board pack completed with gaps named](board-pack-complete.md) — Two inputs arrive late, the index shows it
+- [Example: an investor update with traceable figures](investor-update-traceable.md) — Every number links to its source
+- [Example: an interview loop without calendar chaos](interview-loop-smooth.md) — Five panelists, one candidate, one schedule
+- [Example: client onboarding unstuck by finite chasing](client-onboarding-unstuck.md) — Forms stall for two weeks
+- [Example: QBR prep that saves the meeting](qbr-prep-saves-meeting.md) — Open issues surface before the client raises them
+- [Example: expense exceptions caught before submission](expense-exceptions-caught.md) — Two receipts breach policy limits
+- [Example: a meeting series moved least-badly](series-moved-least-badly.md) — No slot suits everyone, one suits almost everyone
+- [Example: vendor renewal improved by usage evidence](vendor-renewal-evidence-wins.md) — Usage data contradicts the vendor's tier claim
+- [Example: pipeline hygiene fixes a forecast](pipeline-hygiene-forecast.md) — Stale deals inflated the quarter
+- [Example: incident communications stay calm](incident-comms-calm.md) — Approved updates on a fixed cadence

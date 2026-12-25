@@ -4,7 +4,7 @@
 
 > Unofficial community reference for rabbit OS3, checked 2026-12-25. Original writing under the repository MIT licence. Documented capabilities are vendor claims, not independent proof; anything unconfirmed is marked NOT VERIFIED. Official sources win on conflict: see [sources](../sources.md).
 
-Forty fill-in templates for machines, taught tasks, approvals, costs, calls, r1 programs and exit readiness.
+60 fill-in templates for machines, taught tasks, approvals, costs, calls, r1 programs and exit readiness.
 
 - [Connected-computer register](machine-register.md) — one row per machine reachable through rabbit agent
 - [New computer onboarding sheet](machine-onboarding.md) — before connecting an additional machine
@@ -46,3 +46,28 @@ Forty fill-in templates for machines, taught tasks, approvals, costs, calls, r1 
 - [Privacy data map](privacy-data-map.md) — who sees what
 - [Surface handover note](handover-note.md) — web to r1/messaging and back
 - [Near-miss log](near-miss-log.md) — almost went wrong
+
+## Expansion items (added 2026-12-25)
+
+20 further original templates items, each grounded in rabbit OS3's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Bulk Action Mapping Table](bulk-action-mapping-table.md) — Mapping table template for previewing bulk file actions before approval
+- [Call Script and Report Card](call-script-and-report-card.md) — Card combining phone-call script, boundaries, and report fields
+- [Checkpoint Plan Template](checkpoint-plan-template.md) — Template for checkpointed multi-stage tasks with evidence per stage
+- [Verified Copy Log Template](verified-copy-log-template.md) — Log template for copies between machines with checksum verification
+- [Data Path Map Template](data-path-map-template.md) — Map template showing which data transits cloud, provider, or stays local
+- [Folder Structure Spec](folder-structure-spec.md) — Specification template for folder structure, naming rules, and archive policy
+- [Machine Scope Card](machine-scope-card.md) — Card recording one machine's scope, access mode, and revocation steps
+- [Model Assignment Matrix](model-assignment-matrix.md) — Matrix assigning task types to hosted, BYOK, or local models with reasons
+- [Pacing Plan Template](pacing-plan-template.md) — Template for pacing tasks across weekly allowance and five-hour caps
+- [Program Test Sheet r1](program-test-sheet-r1.md) — Test sheet for r1 programs: tasks, timings, mis-taps, and iterations
+- [Reliability Scorecard Template](reliability-scorecard-template.md) — Scorecard for taught-task reliability over repeated runs
+- [Report Source Index](report-source-index.md) — Index template linking report claims to source files and pages
+- [Skill Assumption Register](skill-assumption-register.md) — Register of assumptions each skill makes about apps, folders, and formats
+- [Snapshot and Restore Card](snapshot-and-restore-card.md) — Card for workspace snapshots: location, verification, and restore triggers
+- [Standing Approval Rules Card](standing-approval-rules-card.md) — Card recording approval gates, ceilings, and never-list for OS3
+- [Task Brief Machine Named](task-brief-machine-named.md) — Task brief template that names machine, folder, outcome, and evidence
+- [Terminal Command Approval Log](terminal-command-approval-log.md) — Log template for terminal commands previewed, approved, and executed
+- [Weekly Fleet Review Sheet](weekly-fleet-review-sheet.md) — Weekly review sheet for machines, skills, allowance, and incidents
+- [Workflow Fallback Card](workflow-fallback-card.md) — Card recording manual fallback for a critical OS3 workflow
+- [Workspace Handover Note](workspace-handover-note.md) — Handover note for passing a machine or workflow to another person

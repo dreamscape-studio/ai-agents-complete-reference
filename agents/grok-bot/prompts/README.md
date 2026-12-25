@@ -6,7 +6,7 @@
 
 Original copy-ready prompts for Grok Bot, each with its approval gate and evidence expectation.
 
-Content items in this category: 40 (this index is not counted).
+Content items in this category: 60 (this index is not counted).
 
 - [Create a weekly reporter Bot](create-weekly-reporter-bot.md) — Starting your first named Bot for a recurring report.
 - [Scope repeat-back](scope-repeat-back.md) — After changing any Bot's instructions.
@@ -48,3 +48,26 @@ Content items in this category: 40 (this index is not counted).
 - [Voice brief read-back](voice-brief-readback.md) — After dictating instructions.
 - [X Chat quick task](x-chat-quick-task.md) — Low-sensitivity tasks via X Chat or @bot.
 - [Failure report](failure-report-prompt.md) — When a task fails or stalls.
+
+## Added 2026-12-25
+
+- [Allow-always audit prompt](allow-always-audit-prompt.md) — Ask to list allow-always grants with age, scope, and last use for revocation.
+- [Approval matrix setup prompt](approval-matrix-setup-prompt.md) — Ask to draft an approval matrix by action type and risk for owner approval.
+- [Background task contract prompt](background-task-contract-prompt.md) — Ask to write a background task contract: scope, checkpoints, evidence, stop rules.
+- [Bot retirement plan prompt](bot-retirement-plan-prompt.md) — Ask for a Bot retirement plan covering exports, revocations, and routine reassignment.
+- [Browser task gate prompt](browser-task-gate-prompt.md) — Ask to prepare a browser task with approval gate before any purchase or submit.
+- [Calendar conflict brief prompt](calendar-conflict-brief-prompt.md) — Ask for calendar conflicts this week with move options and costs.
+- [Coding brief prompt](coding-brief-prompt.md) — Ask to turn a feature idea into a coding brief with tests and stop conditions.
+- [Competitor change prompt](competitor-change-prompt.md) — Ask what changed on competitor pages since last check, with evidence.
+- [Connector impact prompt](connector-impact-prompt.md) — Ask what a new connector would expose and what it would enable, before connecting.
+- [Weekly reporter creation prompt](weekly-reporter-creation-prompt.md) — Ask to design a weekly reporter Bot: sources, format, gate, audience.
+- [Deadline register prompt](deadline-register-prompt.md) — Ask to build a deadline register from mail and calendar with owners.
+- [Restore verification drill prompt](restore-verification-drill-prompt.md) — Ask to run a restore drill from exports and verify files open and routines rebuild without the product.
+- [Routine exception report prompt](routine-exception-report-prompt.md) — Ask for a routine exception report: runs that deviated, impact, and the guardrail each one needs.
+- [File cleanup proposal prompt](file-cleanup-proposal-prompt.md) — Ask for a cleanup proposal with paths, ages, and sizes, deleting nothing.
+- [Gmail decision triage prompt](gmail-decision-triage-prompt.md) — Ask to triage Gmail into decisions needed, drafts ready, and FYI.
+- [Injection flag review prompt](injection-flag-review-prompt.md) — Ask to review flagged injection attempts and what the Bot did with each.
+- [Invoice chase drafts prompt](invoice-chase-drafts-prompt.md) — Ask to draft chasers for overdue invoices grouped by age and tone.
+- [Lead provenance prompt](lead-provenance-prompt.md) — Ask for lead research with provenance per field and unknowns labelled.
+- [Memory conflict resolution prompt](memory-conflict-resolution-prompt.md) — Ask to resolve conflicts between Bot memory and recent sources, deciding which source wins per fact.
+- [Notion cited answer prompt](notion-cited-answer-prompt.md) — Ask to answer from Notion with citations and stale pages flagged.

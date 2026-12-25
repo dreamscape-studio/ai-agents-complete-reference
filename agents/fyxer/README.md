@@ -53,3 +53,29 @@ Fyxer is a hosted AI assistant for work conversations: it connects to a person's
 - [Security](https://www.fyxer.com/security)
 - [Official information for AI assistants](https://www.fyxer.com/for-ai-assistants)
 - [Help centre: set up](https://support.fyxer.com/article/set-up-fyxer-in-2-minutes)
+
+## Expansion library (2026-12-25)
+
+Original, unofficial, MIT-licensed expansion for Fyxer: 215 new content items plus 12 new category indexes (227 new files), each item stating when to use it, inputs, steps, an approval gate, evidence of completion, and limits with NOT VERIFIED items. Counts below are measured from the files in this folder; category indexes are not counted in item totals.
+
+| Category | Items | Index |
+|---|---:|---|
+| workflows | 15 | [workflows/README.md](workflows/README.md) |
+| integrations | 12 | [integrations/README.md](integrations/README.md) |
+| automations | 12 | [automations/README.md](automations/README.md) |
+| evaluations | 10 | [evaluations/README.md](evaluations/README.md) |
+| migration-guides | 8 | [migration-guides/README.md](migration-guides/README.md) |
+| accessibility | 8 | [accessibility/README.md](accessibility/README.md) |
+| localization | 8 | [localization/README.md](localization/README.md) |
+| security-audits | 10 | [security-audits/README.md](security-audits/README.md) |
+| cost-models | 8 | [cost-models/README.md](cost-models/README.md) |
+| failure-modes | 10 | [failure-modes/README.md](failure-modes/README.md) |
+| user-journeys | 10 | [user-journeys/README.md](user-journeys/README.md) |
+| data-exports | 8 | [data-exports/README.md](data-exports/README.md) |
+| skills | 80 | [skills/README.md](skills/README.md) |
+| prompts | 60 | [prompts/README.md](prompts/README.md) |
+| templates | 60 | [templates/README.md](templates/README.md) |
+| examples | 26 | [examples/README.md](examples/README.md) |
+| checklists | 26 | [checklists/README.md](checklists/README.md) |
+| playbooks | 18 | [playbooks/README.md](playbooks/README.md) |
+| troubleshooting | 18 | [troubleshooting/README.md](troubleshooting/README.md) |

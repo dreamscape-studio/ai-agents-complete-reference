@@ -2,7 +2,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Original writing under the repository MIT licence. Genspark capabilities below are documented claims, not independent proof; unconfirmed items are marked NOT VERIFIED. In-product pricing and limits win over this page.
 
-Measured count: 16 items in this category (index excluded).
+Measured count: 26 items in this category (index excluded).
 
 - [Spreadsheet Cleaning.Md](spreadsheet-cleaning.md) — Before/during/after checks for a cleaned sheet plus a change log of every merge, dedupe and reformat.
 - [Fact Check Claims.Md](fact-check-claims.md) — Before/during/after checks for a claim-by-claim fact-check table with verdict, evidence and date checked.
@@ -20,3 +20,16 @@ Measured count: 16 items in this category (index excluded).
 - [Accessibility Review.Md](accessibility-review.md) — Before/during/after checks for an accessibility review of a document or site with fixes ranked by user impact.
 - [Source Citation Audit.Md](source-citation-audit.md) — Before/during/after checks for a citation audit verifying that sources exist, say what is claimed, and are current.
 - [Deliverable Export Handover](deliverable-export-handover.md) — Handover checks for finals, editable sources, credits and open risks.
+
+## Added 2026-12-25
+
+- [Before long job checklist](before-long-job-checklist.md) — Checks before a two-hour job: spec, sources, credit ceiling, checkpoints, gate.
+- [Before publishing deck checklist](before-publishing-deck-checklist.md) — Checks before publishing a deck: claims cited, numbers checked, design reviewed.
+- [Before connecting connector checklist](before-connecting-connector-checklist.md) — Checks before connecting: scope, owner, data classes, revocation test.
+- [Before call campaign checklist](before-call-campaign-checklist.md) — Checks before calls or texts: consent, disclosure, script, credits, opt-out.
+- [Weekly credit review checklist](weekly-credit-review-checklist.md) — Weekly review of credit burn, quota use, retries, and ceiling alerts.
+- [Research quality checklist](research-quality-checklist.md) — Checks for research: citations support claims, dates current, unknowns labelled.
+- [Sheet release checklist](sheet-release-checklist.md) — Checks before releasing a sheet: formulas tested, totals reconciled, access set.
+- [Team sharing checklist](team-sharing-checklist.md) — Checks before sharing with GenTeam: membership, sensitivity, ownership, expiry.
+- [Site launch checklist](site-launch-checklist.md) — Checks before site launch: claims audited, links tested, pricing dated, rollback ready.
+- [Exit archive checklist](exit-archive-checklist.md) — Checks for exit: exports complete, connectors closed, deletions evidenced.

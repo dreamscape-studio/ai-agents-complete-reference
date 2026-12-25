@@ -28,3 +28,18 @@ Before, during and after checks for safe delegation.
 ---
 
 Original writing for this reference under the repository MIT licence. Product names belong to their owners; no affiliation or endorsement is implied.
+
+## Expansion — 10 more (total 26)
+
+Added 2026-12-25: 10 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Checklist: restaurant booking approval gate](checklists-restaurant-booking-gate.md) — Table booked only after party, time, and terms are approved.
+- [Checklist: hotel booking research before payment](checklists-hotel-booking-research.md) — Shortlist on location, room, and full-stay price.
+- [Checklist: travel booking research and options](checklists-travel-booking-research.md) — Flights and stays compared before any purchase.
+- [Checklist: ticket booking seat and total gate](checklists-ticket-booking-gate.md) — Seats, fees, and delivery method approved before payment.
+- [Checklist: appointment booking by web or call](checklists-appointment-booking.md) — Booking services with confirmation evidence returned.
+- [Checklist: outbound call scripting for businesses](checklists-outbound-call-script.md) — Script, facts, and fallback lines before pally calls.
+- [Checklist: call to change an existing booking](checklists-call-change-booking.md) — Changing dates or details with fees stated first.
+- [Checklist: refund chasing with evidence](checklists-refund-chasing.md) — Following a refund through promises and deadlines.
+- [Checklist: subscription cancellation chase](checklists-subscription-cancellation.md) — Cancelling and proving the cancellation stuck.
+- [Checklist: delivery follow-up and escalation](checklists-delivery-follow-up.md) — Tracking a late delivery and escalating with evidence.

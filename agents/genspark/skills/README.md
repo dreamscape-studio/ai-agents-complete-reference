@@ -2,7 +2,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Original writing under the repository MIT licence. Genspark capabilities below are documented claims, not independent proof; unconfirmed items are marked NOT VERIFIED. In-product pricing and limits win over this page.
 
-Measured count: 60 items in this category (index excluded).
+Measured count: 80 items in this category (index excluded).
 
 - [Super Agent Research Report/Skill.Md](super-agent-research-report/SKILL.md) — Produce an editable research report with a one-page executive summary.
 - [Slide Deck From Brief/Skill.Md](slide-deck-from-brief/SKILL.md) — Produce an editable slide deck with speaker notes and a source appendix.
@@ -64,3 +64,26 @@ Measured count: 60 items in this category (index excluded).
 - [Long Job Checkpointing/Skill.Md](long-job-checkpointing/SKILL.md) — Produce a checkpoint plan for a long Super Agent job with staged deliverables.
 - [Source Citation Audit/Skill.Md](source-citation-audit/SKILL.md) — Produce a citation audit verifying that sources exist, say what is claimed, and are current.
 - [Deliverable Export Handover/Skill.Md](deliverable-export-handover/SKILL.md) — Produce an export handover pack: final files, editable sources, credits spent and open risks.
+
+## Added 2026-12-25
+
+- [Board update pack builder](board-update-pack-builder/SKILL.md) — Build a board update pack from metrics, wins, risks, and asks with citations.
+- [Browser research trail keeper](browser-research-trail-keeper/SKILL.md) — Keep a research trail of pages visited, facts taken, and dates for every job.
+- [Budget forecast sheet builder](budget-forecast-sheet-builder/SKILL.md) — Build a budget forecast sheet with assumptions, scenarios, and formula checks.
+- [Calendar briefing preparer](calendar-briefing-preparer/SKILL.md) — Prepare a calendar briefing with conflicts, travel time, and prep notes.
+- [Code prototype builder](code-prototype-builder/SKILL.md) — Build a runnable code prototype with README, setup steps, and known limits.
+- [Competitor scan analyst](competitor-scan-analyst/SKILL.md) — Scan competitors and report positioning, pricing evidence, and changes with dates.
+- [Contract clause summariser](contract-clause-summariser/SKILL.md) — Summarise contract clauses on payment, termination, liability, and dates with quotes.
+- [Data chart story teller](data-chart-story-teller/SKILL.md) — Turn data into charts and a narrative that states what changed and why it matters.
+- [Document redline summariser](document-redline-summariser/SKILL.md) — Summarise document redlines by impact, owner, and decision needed.
+- [Event plan pack builder](event-plan-pack-builder/SKILL.md) — Build an event plan pack: venue, budget, run sheet, and communications drafts.
+- [Grant application writer](grant-application-writer/SKILL.md) — Draft a grant application narrative and budget against funder criteria.
+- [Hiring scorecard designer](hiring-scorecard-designer/SKILL.md) — Design a hiring scorecard and interview briefs from a job specification.
+- [Image brief producer](image-brief-producer/SKILL.md) — Write image briefs and produce variants with brand and licensing checks.
+- [Interview brief pack builder](interview-brief-pack-builder/SKILL.md) — Build interview briefs with candidate summary, questions, and scoring sheet.
+- [Invoice reconciliation analyst](invoice-reconciliation-analyst/SKILL.md) — Reconcile invoices against payments and flag mismatches with evidence.
+- [Landing page site builder](landing-page-site-builder/SKILL.md) — Build a landing page site from brief, copy, and brand assets with audit before publish.
+- [Lesson plan pack builder](lesson-plan-pack-builder/SKILL.md) — Build lesson plan, slides, worksheet, and quiz from one objective.
+- [Literature review matrix builder](literature-review-matrix-builder/SKILL.md) — Build a literature matrix comparing methods, findings, and gaps.
+- [Market sizing sheet builder](market-sizing-sheet-builder/SKILL.md) — Build a market sizing sheet with assumptions and sensitivity ranges.
+- [Newsletter issue drafter](newsletter-issue-drafter/SKILL.md) — Draft a newsletter issue from themes, links, and brand voice for approval.

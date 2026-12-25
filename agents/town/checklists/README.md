@@ -6,7 +6,7 @@
 
 Pause-point checklists before, during and after delegation.
 
-**Count: {len(items)}** (measured at generation; recount with `scripts/count_reference.py`).
+**Count: 26** (measured at generation; recount with `scripts/count_reference.py`).
 
 - [Before Connecting Accounts](before-connecting-accounts.md) — Before connecting Google/Microsoft, Drive, Slack, GitHub, Linear or CRM accounts.
 - [Before First Send](before-first-send.md) — Before your Townie sends its first email in your name.
@@ -24,3 +24,16 @@ Pause-point checklists before, during and after delegation.
 - [Quarterly Audit](quarterly-audit.md) — Quarterly audit of routines, meetings, permissions and value.
 - [Incident Response](incident-response.md) — When your Townie sends, schedules or summarises wrongly.
 - [Exit And Cancel](exit-and-cancel.md) — Leaving Town: export, revoke, cancel, confirm.
+
+## Expansion additions (10 new, 26 total)
+
+- [Checklist: before sending a board pack](before-board-pack-send.md) — Gaps must be named, figures verified
+- [Checklist: before sending an investor update](before-investor-update-send.md) — Figures and recipients decide risk
+- [Checklist: before an interview loop](before-interview-loop.md) — Panel, stages and feedback discipline
+- [Checklist: before chasing client documents](before-client-onboarding-chase.md) — Finite, polite, logged
+- [Checklist: before a QBR meeting](before-qbr-meeting.md) — History, metrics and open issues ready
+- [Checklist: before expense submission](before-expense-submission.md) — Exceptions flagged, statements matched
+- [Checklist: before moving a meeting series](before-series-move.md) — Attendees consent to the least-bad slot
+- [Checklist: before vendor renewal negotiation](before-vendor-renewal.md) — Evidence before conversation
+- [Checklist: before enabling Town MCP access](before-enabling-mcp.md) — Outside agents need boundaries first
+- [Checklist: before team rollout of Town](before-team-rollout-town.md) — Policy before people

@@ -14,3 +14,14 @@ Original playbooks written specifically for Maverick's permission-first, text-na
 - [Playbook: onboarding Maverick's memory](memory-onboarding.md) — preferences stated, confirmed and corrected
 - [Playbook: recovering from a wrong approval](incident-recovery.md) — reverse, record and tighten one rule
 - [Playbook: leaving Maverick cleanly](exit-and-deletion.md) — disconnect, export confirmations and request deletion
+
+## Added in the 2026-12-25 expansion (8; category total 18)
+
+- [Playbook: group privacy disclosure from setup to review (Maverick)](group-privacy-disclosure-playbook.md)
+- [Playbook: approval fatigue from setup to review (Maverick)](approval-fatigue-playbook.md)
+- [Playbook: wrong-recipient catch from setup to review (Maverick)](wrong-recipient-catch-playbook.md)
+- [Playbook: payment approval ceiling from setup to review (Maverick)](payment-approval-ceiling-playbook.md)
+- [Playbook: first iMessage task from setup to review (Maverick)](imessage-first-task-playbook.md)
+- [Playbook: Telegram bot route from setup to review (Maverick)](telegram-bot-route-playbook.md)
+- [Playbook: group date poll from setup to review (Maverick)](group-date-poll-playbook.md)
+- [Playbook: group gift coordination from setup to review (Maverick)](group-gift-coordination-playbook.md)

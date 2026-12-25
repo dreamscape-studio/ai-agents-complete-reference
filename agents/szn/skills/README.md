@@ -6,7 +6,7 @@ Procedures for evaluating and safely operating szn as a messaging-first represen
 
 > Grounding: szn is documented as an early-preview / invitation-gated, messaging-first assistant (initially iMessage) with its own name, email address and phone number, meant to contact third parties by phone, email and text and to help with scheduling, bookings, purchases, follow-ups and monitoring. Pricing, country eligibility, usage caps and spending/approval rules were NOT VERIFIED in sources checked 2026-12-25; treat every unconfirmed capability below as conditional on it being available in your account.
 
-## Index (60 items)
+## Index (80 items)
 
 - [Check invite eligibility before planning around szn](invite-eligibility-check/SKILL.md) — Decide whether early-preview access is real for you before redesigning routines around it
 - [Handle an access code without leaking it](access-code-handling/SKILL.md) — Use an invitation/access code once, privately, with a record of where it came from
@@ -68,3 +68,26 @@ Procedures for evaluating and safely operating szn as a messaging-first represen
 - [Design deadlines and reminders](deadline-and-reminder-design/SKILL.md) — Make time-bound delegation report before it is too late
 - [Prepare vendor questions](vendor-question-preparation/SKILL.md) — Ask the maker the questions documentation does not answer
 - [Stay exit-ready](exit-and-shutdown-readiness/SKILL.md) — Be able to leave or survive a shutdown in an afternoon
+
+## Expansion additions (20 new, 80 total)
+
+- [Negotiate appointment windows without overcommitting](negotiating-appointment-windows/SKILL.md) — A business offers times that clash with your real availability
+- [Compare cancellation terms before booking](comparing-cancellation-terms/SKILL.md) — Two similar options differ mainly in cancellation pain
+- [Verify a business identity before szn calls](verifying-business-identity/SKILL.md) — Scam and lookalike businesses harvest details from callers
+- [Handle voicemail outcomes from szn calls](handling-voicemail-outcomes/SKILL.md) — A call ends in voicemail and the task stalls
+- [Manage callback numbers across szn tasks](managing-callback-numbers/SKILL.md) — Businesses must call back a number that reaches a decision-maker
+- [Split multi-recipient tasks into safe parts](splitting-multi-recipient-tasks/SKILL.md) — One ask touches several recipients with different consent
+- [Set task expiry so stale delegation dies](setting-task-expiry/SKILL.md) — An old instruction executes after circumstances changed
+- [Read quote fine print through szn](reading-quote-fine-print/SKILL.md) — Exclusions hide in quote footnotes and call summaries
+- [Confirm venue accessibility before booking](confirming-venue-accessibility/SKILL.md) — A guest's access needs decide whether a venue works
+- [Coordinate interpreter needs for appointments](coordinating-interpreter-needs/SKILL.md) — An appointment needs language support booked in advance
+- [Manage waitlists without missing the offer](managing-waitlists-szn/SKILL.md) — A waitlist offer expires in hours and arrives by phone or text
+- [Handle partial refunds and credits through szn](handling-partial-refunds/SKILL.md) — A business offers part-refund or credit instead of full refund
+- [Escalate to human support at the maker](escalating-to-human-support/SKILL.md) — Szn behaviour is wrong and the thread cannot fix it
+- [Document verbal agreements made by szn](documenting-verbal-agreements/SKILL.md) — A phone promise is worthless without a record
+- [Rotate contact channels when one fails](rotating-contact-channels/SKILL.md) — Email is ignored, calls are refused, or texts are blocked
+- [Pause all delegation for holidays or illness](pausing-all-delegation/SKILL.md) — You cannot approve anything for a week and tasks must wait
+- [Onboard a household member to shared szn use](onboarding-household-member/SKILL.md) — Two people delegating through one representative needs rules
+- [Review how szn name is used with recipients](reviewing-representative-name-use/SKILL.md) — Recipients should recognise the representative consistently
+- [Set per-task data expiry for sensitive tasks](per-task-data-expiry/SKILL.md) — A sensitive task's details should not live forever
+- [Audit monitoring noise and retune watches](auditing-monitoring-noise/SKILL.md) — Alerts outnumber actions and attention is draining

@@ -66,3 +66,28 @@ Original operator skills for self-hosting, hardening, backups, model routing, ch
 - [Interpret health checks and doctor output](health-check-interpretation/SKILL.md)
 - [Design roles for multiple agents](multi-agent-role-design/SKILL.md)
 - [Run the first hour of an incident](incident-response-first-hour/SKILL.md)
+
+## Expansion — 20 more (total 80)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Skill: API usage and cost anomaly review](api-usage-review-skill/SKILL.md) — Finding the task or schedule behind a cost spike.
+- [Skill: prompt injection triage in mail and pages](prompt-injection-triage-skill/SKILL.md) — Handling instructions hidden in email, webpages, and messages.
+- [Skill: untrusted content quarantine](untrusted-content-quarantine-skill/SKILL.md) — Isolating forwarded or pasted content before the agent acts on it.
+- [Skill: secret storage hygiene](secret-storage-hygiene-skill/SKILL.md) — Keeping keys and tokens out of chat, files, and logs.
+- [Skill: reverse proxy and TLS decision](reverse-proxy-decision-skill/SKILL.md) — Publishing the dashboard through a proxy with tls, or not at all.
+- [Skill: firewall rule review for the Gateway](firewall-rule-review-skill/SKILL.md) — Justifying every open port that reaches the host.
+- [Skill: update window planning](update-window-planning-skill/SKILL.md) — Updating in a present window with rollback ready.
+- [Skill: version pinning and rollback](version-pinning-rollback-skill/SKILL.md) — Pinning a known-good version and proving rollback works.
+- [Skill: threat model for your Gateway](threat-model-gateway-skill/SKILL.md) — Naming attackers, assets, and blast radius for your setup.
+- [Skill: least-privilege tool grants](least-privilege-tools-skill/SKILL.md) — Granting each agent only the tools its role needs.
+- [Skill: dedicated user account for the Gateway](dedicated-user-account-skill/SKILL.md) — Running the service as its own os user with narrow file access.
+- [Skill: Gateway bind address audit](gateway-bind-audit-skill/SKILL.md) — Proving the gateway listens only where you intend.
+- [Skill: log review routine](log-review-routine-skill/SKILL.md) — Reading gateway logs for anomalies on a schedule.
+- [Skill: schedule overlap and quiet-hours audit](schedule-overlap-audit-skill/SKILL.md) — Finding colliding jobs and night-time noise.
+- [Skill: skill update review before accepting](skill-update-review-skill/SKILL.md) — Diffing a skill update before it runs with old permissions.
+- [Skill: ClawHub listing evaluation](clawhub-listing-evaluation-skill/SKILL.md) — Judging a marketplace listing before downloading anything.
+- [Skill: incident response first hour](incident-first-hour-skill/SKILL.md) — Containing a compromised or misbehaving agent.
+- [Skill: host replacement migration](host-replacement-migration-skill/SKILL.md) — Moving the gateway to new hardware without losing state.
+- [Skill: travel mode operator settings](travel-mode-operator-skill/SKILL.md) — Running the gateway unattended while you travel.
+- [Skill: new household member onboarding](household-member-onboarding-skill/SKILL.md) — Giving a family member bounded access to a shared agent.

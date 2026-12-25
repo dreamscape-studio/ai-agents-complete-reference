@@ -1,0 +1,59 @@
+# Prompt: bill reminder, not payment with the gate kept in (Ohai)
+
+[Ohai overview](../README.md) | [All Ohai prompts](README.md) | [Capabilities](../capabilities.md) | [Safety and privacy](../safety-and-privacy.md)
+
+> Unofficial community reference, checked 2026-12-25. Original material under the repository MIT licence; not affiliated with Ohai or its maker. Documented capabilities are vendor claims, not independently verified performance; anything unconfirmed is marked NOT VERIFIED. See [sources](../sources.md).
+
+## When to use
+
+Use this copy-ready prompt when you want a bill due date tracked as a reminder while a human pays from a bill photo or forwarded email without surrendering the approval decision.
+
+Grounding: Ohai is a household/family assistant (assistant named O) for the adult coordinating a household: connect Google, Apple or Outlook calendars, send or forward texts, email, screenshots, PDFs and photos to extract events, tasks, reminders and notes, process school and sports updates, get a daily morning summary, share a household Circle with assigned to-dos and lists, plan meals with grocery lists and an Instacart connection, and use AI search/planning for options, hours, directions and trip checklists. This page stays inside those documented surfaces; anything beyond them is NOT VERIFIED here and must be confirmed in official sources before use.
+
+## Inputs
+
+- Source: a bill photo or forwarded email
+- Deliverable: a bill due date tracked as a reminder while a human pays
+- Constraints stated up front: date window with time zone, budget or approval ceiling, who may be contacted or changed, and what must never happen without approval
+- Evidence target agreed before starting: payment confirmation kept from the bank, not from Ohai
+
+## Steps
+
+1. Replace every bracket before sending; a prompt with brackets left in is an instruction to guess.
+2. Send the prompt below through your normal Ohai channel.
+3. Read the proposal against a bill photo or forwarded email yourself; verify payment confirmation kept from the bank, not from Ohai.
+4. Approve, edit or reject explicitly; silence is not approval.
+5. File the confirmation and note whether assuming Ohai paid a bill it only reminded about was avoided or merely lucky.
+
+## Prompt
+
+```text
+Help me with bill reminder, not payment. Source: a bill photo or forwarded email. I need a bill due date tracked as a reminder while a human pays by [date and time zone]. Constraints: [budget ceiling], [who may be contacted], and ask me before anything is sent, booked, paid, shared or changed. Mark anything you cannot verify as NOT VERIFIED instead of guessing. Show me the exact action you propose, then wait for my approval. When done, send confirmation I can check: payment confirmation kept from the bank, not from Ohai.
+```
+
+## Approval gate
+
+Stop and get an explicit human yes before anything is shared with the Circle, assigned to another person, added to a shared calendar, or sent to Instacart. For bill reminder, not payment specifically, the approval must show the exact recipient, amount, date and wording involved, because the failure this gate prevents is assuming Ohai paid a bill it only reminded about. A vague earlier instruction is not approval for a specific action.
+
+## Evidence of completion
+
+- Payment confirmation kept from the bank, not from Ohai.
+- The deliverable itself (a bill due date tracked as a reminder while a human pays) is visible and matches the approved proposal.
+- Confirmation, receipt or log entry is kept outside the chat or product, so cancellation or closure cannot erase it.
+- Anything that could not be confirmed is recorded as NOT VERIFIED, not smoothed over.
+
+## Limits and NOT VERIFIED
+
+- Exact free-tier limits and trial length are unpublished on fetched pages.
+- Booking appointments, paying bills or other external transactions are NOT VERIFIED as current capabilities, so payment stays human.
+- Direct inbox scanning scope beyond forwarding/upload is NOT VERIFIED
+- Pricing context: Free $0 (reminders, meal planning and lists described as core; exact limits unpublished); Individual Premium $9.99/month; Premium Plus (Duo) $19.99/month; Premium Group $29.99/month; free trial length and annual pricing not stated on fetched pages; secondary reports note higher US App Store in-app prices (snapshot 2026-12-25). Confirm current prices and entitlements in official sources; see [pricing and limits](../pricing-and-limits.md).
+
+## Related
+
+- [Ohai overview](../README.md)
+- [Capabilities](../capabilities.md)
+- [Channels and integrations](../channels-and-integrations.md)
+- [Pricing and limits](../pricing-and-limits.md)
+- [Safety and privacy](../safety-and-privacy.md)
+- [Sources](../sources.md)

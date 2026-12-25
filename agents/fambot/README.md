@@ -64,26 +64,53 @@ Original MIT material written for Fambot's documented job — school-email triag
 
 | Category | Count | What is inside |
 |---|---:|---|
-| [Skills](skills/README.md) | 60 | Newsletter triage, permission slips, RSVPs, digest tuning, two-parent assignment, privacy, beta exit |
-| [Prompts](prompts/README.md) | 40 | Ready-to-copy text replies: bring-lists, deadline checks, missed-item reports, noise tuning |
-| [Templates](templates/README.md) | 40 | Connection register, accuracy tally, trackers, handoff notes, privacy and exit sheets |
+| [Skills](skills/README.md) | 80 | Newsletter triage, permission slips, RSVPs, digest tuning, two-parent assignment, privacy, beta exit |
+| [Prompts](prompts/README.md) | 60 | Ready-to-copy text replies: bring-lists, deadline checks, missed-item reports, noise tuning |
+| [Templates](templates/README.md) | 60 | Connection register, accuracy tally, trackers, handoff notes, privacy and exit sheets |
 | [Scripts](scripts/README.md) | 20 | Safe offline Python utilities for digests, deadlines, assignments, conflicts, and registers |
 | [Bundles](bundles/README.md) | 10 | Curated packs: new family, two-parent, multi-school, digest tuning, privacy, camp and holidays |
-| [Examples](examples/README.md) | 16 | Illustrative scenarios: buried slips, early dismissal, duplicate recitals, noise diet |
-| [Checklists](checklists/README.md) | 16 | Connecting accounts, evening review, Sunday scan, privacy, beta caution, exit |
+| [Examples](examples/README.md) | 26 | Illustrative scenarios: buried slips, early dismissal, duplicate recitals, noise diet |
+| [Checklists](checklists/README.md) | 26 | Connecting accounts, evening review, Sunday scan, privacy, beta caution, exit |
 | [Glossaries](glossaries/README.md) | 8 | School email, digest, logistics, privacy, calendar, activity, beta, coordination terms |
 | [Decision trees](decision-trees/README.md) | 8 | Connect email, trust the digest, add key dates, assign tasks, stay or leave |
 | [Rubrics](rubrics/README.md) | 8 | Digest quality, trust, coordination, privacy posture, beta readiness, value |
-| [Playbooks](playbooks/README.md) | 10 | Onboarding, school-year start, busy weeks, travel handoff, incidents, exit |
+| [Playbooks](playbooks/README.md) | 18 | Onboarding, school-year start, busy weeks, travel handoff, incidents, exit |
 | [Case studies](case-studies/README.md) | 6 | Illustrative fictional families with lessons, not measured performance |
 | [Comparisons](comparisons/README.md) | 6 | Manual inbox, shared calendar, school app, general assistant, paper, forwarding |
-| [Troubleshooting](troubleshooting/README.md) | 10 | Missing digest, wrong child, duplicates, sync, shared-plan divergence, pricing confusion |
+| [Troubleshooting](troubleshooting/README.md) | 18 | Missing digest, wrong child, duplicates, sync, shared-plan divergence, pricing confusion |
 | [Message packs](message-packs/README.md) | 6 | Texts to Fambot, parent coordination, school drafts, carpool, beta feedback, family notes |
 | [Study plans](study-plans/README.md) | 5 | Digest literacy, privacy, coordination, beta evaluation, school systems |
 | [Interview kits](interview-kits/README.md) | 5 | Evaluating Fambot, parent needs, school office, beta reflection, caregiver handoff |
 | [Worksheets](worksheets/README.md) | 8 | Missed-deadline cost, evening time, digest score, balance, coverage, privacy inventory |
 
-Total expanded content: 282 items plus 18 category indexes, alongside the 10 overview pages above (310 files in this section).
+Total expanded content after the 2026-12-25 expansion: 497 content items plus 30 category indexes, alongside the 10 overview pages above (537 files in this section).
+
+
+## Expansion categories (added 2026-12-25)
+
+This section now holds 537 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
+
+- [Workflows](workflows/README.md) - 15 files plus index
+- [Integrations](integrations/README.md) - 12 files plus index
+- [Automations](automations/README.md) - 12 files plus index
+- [Evaluations](evaluations/README.md) - 10 files plus index
+- [Migration Guides](migration-guides/README.md) - 8 files plus index
+- [Accessibility](accessibility/README.md) - 8 files plus index
+- [Localization](localization/README.md) - 8 files plus index
+- [Security Audits](security-audits/README.md) - 10 files plus index
+- [Cost Models](cost-models/README.md) - 8 files plus index
+- [Failure Modes](failure-modes/README.md) - 10 files plus index
+- [User Journeys](user-journeys/README.md) - 10 files plus index
+- [Data Exports](data-exports/README.md) - 8 files plus index
+
+Expanded existing categories (new totals):
+- [Skills](skills/README.md) - 80 files plus index (+20)
+- [Prompts](prompts/README.md) - 60 files plus index (+20)
+- [Templates](templates/README.md) - 60 files plus index (+20)
+- [Examples](examples/README.md) - 26 files plus index (+10)
+- [Checklists](checklists/README.md) - 26 files plus index (+10)
+- [Playbooks](playbooks/README.md) - 18 files plus index (+8)
+- [Troubleshooting](troubleshooting/README.md) - 18 files plus index (+8)
 
 ## Official links
 

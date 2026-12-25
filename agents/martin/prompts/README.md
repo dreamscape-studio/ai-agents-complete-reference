@@ -6,7 +6,7 @@
 
 Ready-to-copy prompts written for Martin's documented surfaces, each keeping its approval gate.
 
-**Count: 40** (measured at generation; recount before quoting).
+**Count: 60** (measured at generation; recount before quoting).
 
 - [Morning Brief](morning-brief.md)
 - [Wake-Up Call Script](wake-up-call-script.md)
@@ -48,3 +48,26 @@ Ready-to-copy prompts written for Martin's documented surfaces, each keeping its
 - [Proactive Tuning](proactive-tuning.md)
 - [Plan Usage Log](plan-usage-log.md)
 - [Injection Flag Rule](injection-flag-test.md)
+
+## Added in the 2026-12-25 expansion (20; category total 60)
+
+- [Prompt: Slack mention queue with the gate kept in (Martin)](slack-mention-queue-prompt.md)
+- [Prompt: WhatsApp capture habit with the gate kept in (Martin)](whatsapp-capture-prompt.md)
+- [Prompt: Telegram route with the gate kept in (Martin)](telegram-route-prompt.md)
+- [Prompt: voice call capture with the gate kept in (Martin)](voice-call-capture-prompt.md)
+- [Prompt: SMS quick capture with the gate kept in (Martin)](sms-quick-capture-prompt.md)
+- [Prompt: email-to-Martin task with the gate kept in (Martin)](email-to-martin-task-prompt.md)
+- [Prompt: PDF brief parse with the gate kept in (Martin)](pdf-brief-parse-prompt.md)
+- [Prompt: CSV table parse with the gate kept in (Martin)](csv-table-parse-prompt.md)
+- [Prompt: image question with the gate kept in (Martin)](image-question-prompt.md)
+- [Prompt: research options brief with the gate kept in (Martin)](research-options-brief-prompt.md)
+- [Prompt: to-do review cycle with the gate kept in (Martin)](todo-review-cycle-prompt.md)
+- [Prompt: reminder trigger design with the gate kept in (Martin)](reminder-trigger-design-prompt.md)
+- [Prompt: notes retrieval with the gate kept in (Martin)](notes-retrieval-prompt.md)
+- [Prompt: location sync choice with the gate kept in (Martin)](location-sync-choice-prompt.md)
+- [Prompt: Basic two-task queue with the gate kept in (Martin)](basic-two-task-queue-prompt.md)
+- [Prompt: Pro custom task with the gate kept in (Martin)](pro-custom-task-prompt.md)
+- [Prompt: trial-week verdict with the gate kept in (Martin)](trial-week-verdict-prompt.md)
+- [Prompt: announced Drive/Notion/ClickUp integrations with the gate kept in (Martin)](announced-integrations-prompt.md)
+- [Prompt: Apple Calendar app-specific password with the gate kept in (Martin)](apple-calendar-password-prompt.md)
+- [Prompt: Business tier question with the gate kept in (Martin)](business-tier-question-prompt.md)

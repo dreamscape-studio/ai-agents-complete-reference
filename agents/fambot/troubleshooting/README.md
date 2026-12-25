@@ -4,7 +4,7 @@
 
 Symptom-first fixes for missing digests, wrong-child items, duplicates, sync problems, and beta pricing confusion.
 
-**Count: 10** (measured at generation; recount before quoting).
+**Count: 18** (measured at generation; recount before quoting).
 
 - [No Evening Digest Arrived](no-evening-digest.md) — the expected text plan never came
 - [Digest Missing One School](digest-missing-school.md) — one child items never appear
@@ -19,3 +19,16 @@ Symptom-first fixes for missing digests, wrong-child items, duplicates, sync pro
 
 ---
 *Unofficial community reference for Fambot (beta), original writing under the repository MIT licence. Documented capabilities are vendor claims checked 2026-12-25; anything unconfirmed is marked NOT VERIFIED. Fambot states it does not send email or edit calendars without permission — the parent always sends, signs, pays, and confirms.*
+
+## Expansion additions (2026-12-25)
+
+8 new files added; this category now holds 18 content files plus this index. Symptom-first diagnosis: likely causes, checks in order, fix, and when to escalate.
+
+- [Troubleshooting First-Week Accuracy Audit: Nothing Happened](accuracy-first-week-nothing-happened.md) - nothing happened for first-week accuracy audit
+- [Troubleshooting Child Data Privacy Review: Wrong Output](child-data-privacy-wrong-output.md) - wrong output for child data privacy review
+- [Troubleshooting OAuth Scope Review: Duplicate Result](oauth-scopes-duplicate-result.md) - duplicate result for oauth scope review
+- [Troubleshooting Disconnect and Delete Drill: Missing Notification](disconnect-delete-missing-notification.md) - missing notification for disconnect and delete drill
+- [Troubleshooting School Closure and Delay Alerts: Access Denied](school-closures-access-denied.md) - access denied for school closure and delay alerts
+- [Troubleshooting Field Trip Preparation: Unexpected Cost](field-trips-unexpected-cost.md) - unexpected cost for field trip preparation
+- [Troubleshooting Sports Practice Changes: Stale Status](sports-practice-stale-status.md) - stale status for sports practice changes
+- [Troubleshooting Music Lesson Schedule: Cannot Disconnect](music-lessons-cannot-disconnect.md) - cannot disconnect for music lesson schedule

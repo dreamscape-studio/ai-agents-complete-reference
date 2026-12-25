@@ -64,29 +64,51 @@ Original, Lindy-specific material expanding the ten overview pages above: Slack/
 
 | Category | Count |
 |---|---:|
-| [Skills](skills/README.md) | 60 |
-| [Prompts](prompts/README.md) | 40 |
-| [Templates](templates/README.md) | 40 |
+| [Skills](skills/README.md) | 80 |
+| [Prompts](prompts/README.md) | 60 |
+| [Templates](templates/README.md) | 60 |
 | [Scripts](scripts/README.md) | 20 |
 | [Bundles](bundles/README.md) | 10 |
-| [Examples](examples/README.md) | 16 |
-| [Checklists](checklists/README.md) | 16 |
+| [Examples](examples/README.md) | 26 |
+| [Checklists](checklists/README.md) | 26 |
 | [Glossaries](glossaries/README.md) | 8 |
 | [Decision trees](decision-trees/README.md) | 8 |
 | [Rubrics](rubrics/README.md) | 8 |
-| [Playbooks](playbooks/README.md) | 10 |
+| [Playbooks](playbooks/README.md) | 18 |
 | [Case studies](case-studies/README.md) | 6 |
 | [Comparisons](comparisons/README.md) | 6 |
-| [Troubleshooting](troubleshooting/README.md) | 10 |
+| [Troubleshooting](troubleshooting/README.md) | 18 |
 | [Message packs](message-packs/README.md) | 6 |
 | [Study plans](study-plans/README.md) | 5 |
 | [Interview kits](interview-kits/README.md) | 5 |
 | [Worksheets](worksheets/README.md) | 8 |
-| **New library items** | **282** |
-| Category indexes | 18 |
+| **New library items** | **497** |
+| Category indexes | 30 |
 | Overview pages (pre-existing) | 10 |
 
 Measured counts: each category index lists its items; recount with `find agents/lindy/<category> -type f | wc -l` from the repository root (skills and bundles contain one directory per item; scripts are `.py` files plus their index).
+
+
+## Expansion library (2026-12-25)
+
+227 new files in this expansion: 215 new items plus 12 new category indexes, each item with when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED where unconfirmed. Expanded existing categories now total: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+
+| New category | Items |
+|---|---:|
+| [workflows](workflows/README.md) | 15 |
+| [integrations](integrations/README.md) | 12 |
+| [automations](automations/README.md) | 12 |
+| [evaluations](evaluations/README.md) | 10 |
+| [migration-guides](migration-guides/README.md) | 8 |
+| [accessibility](accessibility/README.md) | 8 |
+| [localization](localization/README.md) | 8 |
+| [security-audits](security-audits/README.md) | 10 |
+| [cost-models](cost-models/README.md) | 8 |
+| [failure-modes](failure-modes/README.md) | 10 |
+| [user-journeys](user-journeys/README.md) | 10 |
+| [data-exports](data-exports/README.md) | 8 |
+| **New items in expansion** | **215** |
+| New category indexes | 12 |
 
 ## Official links
 

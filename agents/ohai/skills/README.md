@@ -4,7 +4,7 @@
 
 > Original community material for Ohai, the household/family assistant with a shared Circle, synced calendars, extracted school/sports updates, morning summaries, assigned to-dos, and meal/grocery help. Checked against the reference pages in this section (2026-12-25). Anything not documented there is marked NOT VERIFIED; paying bills and booking appointments are NOT VERIFIED, so this material treats them as reminders and preparation only.
 
-60 original household skills. Each is a self-contained SKILL.md with trigger, inputs, workflow, a copy-ready ask, done criteria and a named failure mode.
+80 original household skills. Each is a self-contained SKILL.md with trigger, inputs, workflow, a copy-ready ask, done criteria and a named failure mode.
 
 - [School newsletter triage](school-newsletter-triage/SKILL.md)
 - [Permission slip deadline tracking](permission-slip-deadline-tracking/SKILL.md)
@@ -66,3 +66,26 @@
 - [Neighbour help requests](neighbour-help-requests/SKILL.md)
 - [Family meeting facilitation](family-meeting-facilitation/SKILL.md)
 - [Privacy boundaries in the Circle](privacy-boundaries-in-circle/SKILL.md)
+
+## Added in the 2026-12-25 expansion (20; category total 80)
+
+- [Circle invite boundary discipline (Ohai)](circle-invite-boundary-skill/SKILL.md)
+- [Assigned to-do fairness discipline (Ohai)](assigned-todo-fairness-skill/SKILL.md)
+- [Prep list design discipline (Ohai)](prep-list-design-skill/SKILL.md)
+- [Packing list for a trip discipline (Ohai)](packing-list-trip-skill/SKILL.md)
+- [Weekly meal plan discipline (Ohai)](meal-plan-week-skill/SKILL.md)
+- [Grocery list build discipline (Ohai)](grocery-list-build-skill/SKILL.md)
+- [Instacart handoff discipline (Ohai)](instacart-handoff-skill/SKILL.md)
+- [Forwarded email extract discipline (Ohai)](forwarded-email-extract-skill/SKILL.md)
+- [Screenshot extract discipline (Ohai)](screenshot-extract-skill/SKILL.md)
+- [PDF schedule extract discipline (Ohai)](pdf-schedule-extract-skill/SKILL.md)
+- [Photo flyer extract discipline (Ohai)](photo-flyer-extract-skill/SKILL.md)
+- [Google/Apple/Outlook calendar sync discipline (Ohai)](calendar-sync-merge-skill/SKILL.md)
+- [Schedule conflict surfacing discipline (Ohai)](conflict-surface-skill/SKILL.md)
+- [Recurring to-do assigned to O discipline (Ohai)](recurring-todo-to-o-skill/SKILL.md)
+- [AI search options discipline (Ohai)](ai-search-options-skill/SKILL.md)
+- [Trip checklist build discipline (Ohai)](trip-checklist-build-skill/SKILL.md)
+- [Directions and hours check discipline (Ohai)](directions-and-hours-skill/SKILL.md)
+- [Bill reminder, not payment discipline (Ohai)](bill-reminder-not-payment-skill/SKILL.md)
+- [Pickup roster week discipline (Ohai)](pickup-roster-week-skill/SKILL.md)
+- [Carpool rotation discipline (Ohai)](carpool-rotation-skill/SKILL.md)

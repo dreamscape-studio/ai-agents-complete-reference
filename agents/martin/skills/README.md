@@ -6,7 +6,7 @@
 
 Original operating skills for delegating inbox triage, calendar control, follow-ups and briefing discipline to Martin. These are user-side playbooks, not a Martin plugin system; no such system is documented in this reference.
 
-**Count: 60** (measured at generation; recount before quoting).
+**Count: 80** (measured at generation; recount before quoting).
 
 - [Inbox Triage Sweep](inbox-triage-sweep/SKILL.md)
 - [Multi-Inbox Priority Merge](multi-inbox-priority-merge/SKILL.md)
@@ -68,3 +68,26 @@ Original operating skills for delegating inbox triage, calendar control, follow-
 - [Inbox Search Brief](inbox-search-brief/SKILL.md)
 - [Invite Response Diplomacy](invite-response-diplomacy/SKILL.md)
 - [Custom Task Scoping](custom-task-scoping/SKILL.md)
+
+## Added in the 2026-12-25 expansion (20; category total 80)
+
+- [Multi-inbox priority merge discipline (Martin)](multi-inbox-merge-skill/SKILL.md)
+- [Meet link sweep discipline (Martin)](meet-link-sweep-skill/SKILL.md)
+- [Recurring series prune discipline (Martin)](recurring-series-prune-skill/SKILL.md)
+- [Reschedule negotiation by email discipline (Martin)](reschedule-negotiation-skill/SKILL.md)
+- [Contact confirmation call discipline (Martin)](contact-confirmation-call-skill/SKILL.md)
+- [Contact text errand discipline (Martin)](contact-text-errand-skill/SKILL.md)
+- [IOS contact sync discipline (Martin)](ios-contact-sync-skill/SKILL.md)
+- [Slack mention queue discipline (Martin)](slack-mention-queue-skill/SKILL.md)
+- [WhatsApp capture habit discipline (Martin)](whatsapp-capture-skill/SKILL.md)
+- [Telegram route discipline (Martin)](telegram-route-skill/SKILL.md)
+- [Voice call capture discipline (Martin)](voice-call-capture-skill/SKILL.md)
+- [SMS quick capture discipline (Martin)](sms-quick-capture-skill/SKILL.md)
+- [Email-to-Martin task discipline (Martin)](email-to-martin-task-skill/SKILL.md)
+- [PDF brief parse discipline (Martin)](pdf-brief-parse-skill/SKILL.md)
+- [CSV table parse discipline (Martin)](csv-table-parse-skill/SKILL.md)
+- [Image question discipline (Martin)](image-question-skill/SKILL.md)
+- [Research options brief discipline (Martin)](research-options-brief-skill/SKILL.md)
+- [To-do review cycle discipline (Martin)](todo-review-cycle-skill/SKILL.md)
+- [Reminder trigger design discipline (Martin)](reminder-trigger-design-skill/SKILL.md)
+- [Location sync choice discipline (Martin)](location-sync-choice-skill/SKILL.md)

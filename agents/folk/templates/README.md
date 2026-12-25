@@ -4,7 +4,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Folk, Nozomio Labs, or Nozomio, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. This section is original writing under the repository MIT licence; no vendor text is copied.
 
-40 original templates for Folk's messaging, memory, routine, watcher, skill, character, and connected-app behaviour. Checked 2026-12-25.
+60 original templates for Folk's messaging, memory, routine, watcher, skill, character, and connected-app behaviour. Checked 2026-12-25.
 
 - [Inbox triage — template](inbox-triage-template.md) — A fill-in template for delegating and reviewing this job with Folk.
 - [Calendar guard — template](calendar-guard-template.md) — A fill-in template for delegating and reviewing this job with Folk.
@@ -46,3 +46,28 @@
 - [Gift ideas — template](gift-ideas-template.md) — A fill-in template for delegating and reviewing this job with Folk.
 - [Birthday keeper — template](birthday-keeper-template.md) — A fill-in template for delegating and reviewing this job with Folk.
 - [Bill due watch — template](bill-due-watch-template.md) — A fill-in template for delegating and reviewing this job with Folk.
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 60 content files plus this index. Original fill-in templates with field guidance and a worked mini-example.
+
+- [Habit Accountability Register Template](habit-accountability-register.md) - register for habit accountability
+- [Wellbeing Boundaries Log Sheet Template](not-therapist-log-sheet.md) - log sheet for wellbeing boundaries
+- [Age and Content Safety Decision Card Template](age-safety-decision-card.md) - decision card for age and content safety
+- [Sponsored Cards on Free Accounts Review Form Template](sponsored-cards-review-form.md) - review form for sponsored cards on free accounts
+- [folk CRM Confusion Handoff Card Template](crm-confusion-handoff-card.md) - handoff card for folk crm confusion
+- [Memory Erasure and Account Deletion Tracker Template](memory-erasure-tracker.md) - tracker for memory erasure and account deletion
+- [Night Quiet Behaviour Spec Sheet Template](quiet-night-spec-sheet.md) - spec sheet for night quiet behaviour
+- [Crew-Style Coordination Audit Form Template](crew-style-audit-form.md) - audit form for crew-style coordination
+- [Reaching a Human Plan Canvas Template](support-human-plan-canvas.md) - plan canvas for reaching a human
+- [Clean Exit Plan Incident Form Template](exit-plan-incident-form.md) - incident form for clean exit plan
+- [Texting Channels Inventory Sheet Template](texting-channels-inventory-sheet.md) - inventory sheet for texting channels
+- [AI Characters Scorecard Template](characters-scorecard.md) - scorecard for ai characters
+- [Shared Editable Memory Brief Form Template](shared-memory-brief-form.md) - brief form for shared editable memory
+- [Skills Gallery Check Sheet Template](skills-gallery-check-sheet.md) - check sheet for skills gallery
+- [Morning Brief Skill Report Form Template](morning-brief-report-form.md) - report form for morning brief skill
+- [Price Watch Skill Rule Card Template](price-watch-rule-card.md) - rule card for price watch skill
+- [Study Routine Skill Migration Sheet Template](study-routine-migration-sheet.md) - migration sheet for study routine skill
+- [Connected Apps Cost Sheet Template](connected-apps-cost-sheet.md) - cost sheet for connected apps
+- [Google Read-Only Access Risk Form Template](google-readonly-risk-form.md) - risk form for google read-only access
+- [Plaid Bank Link Exit Sheet Template](plaid-bank-exit-sheet.md) - exit sheet for plaid bank link

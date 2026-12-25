@@ -6,7 +6,7 @@
 
 Copy-ready prompts for your Townie; keep the approval gates.
 
-**Count: {len(items)}** (measured at generation; recount with `scripts/count_reference.py`).
+**Count: 60** (measured at generation; recount with `scripts/count_reference.py`).
 
 - [Morning briefing, my way](morning-briefing-my-way.md) — Give me a morning briefing: today's calendar with prep notes, overnight mail needing a dec...
 - [Triage the last 24 hours](triage-inbox-24h.md) — Review my inbox for the last 24 hours. Group into: decide today, draft reply for my approv...
@@ -48,3 +48,26 @@ Copy-ready prompts for your Townie; keep the approval gates.
 - [Briefing feedback loop](briefing-feedback.md) — Here is feedback on today's briefing: [too long/missed X/wrong priority]. Adjust future br...
 - [Contact tier review](contact-tier-review.md) — Propose priority tiers for my frequent contacts based on mail/calendar patterns. I will co...
 - [Quarterly value review](quarterly-value.md) — Prepare a quarterly review: tasks done, estimated time saved with your basis, credits and ...
+
+## Expansion additions (20 new, 60 total)
+
+- [Prompt: assemble my board pack index](board-pack-prompt.md) — Board materials scatter across sources
+- [Prompt: draft my investor update with sources](investor-update-prompt.md) — Monthly updates need traceable numbers
+- [Prompt: coordinate this interview loop](interview-loop-prompt.md) — Five interviewers, one candidate
+- [Prompt: chase client onboarding documents](client-onboarding-prompt.md) — Signed forms stall the start
+- [Prompt: prepare my QBR briefing pack](qbr-prep-prompt.md) — Account history in one pack
+- [Prompt: bundle my expenses and flag exceptions](expense-bundle-prompt.md) — Receipts hide in mail
+- [Prompt: move this meeting series least-badly](series-move-prompt.md) — A recurring series must move
+- [Prompt: prepare my vendor renewal brief](vendor-renewal-prompt.md) — Usage data is scattered
+- [Prompt: coordinate my conference meetings](conference-coordination-prompt.md) — Meetings and briefings collide
+- [Prompt: cluster all-hands questions](all-hands-qa-prompt.md) — Questions need owners
+- [Prompt: flag stale pipeline deals](pipeline-hygiene-prompt.md) — Forecasts distort on stale deals
+- [Prompt: draft incident updates for approval](incident-update-prompt.md) — Stakeholders need cadence during fixes
+- [Prompt: track my fundraising pipeline](fundraising-pipeline-prompt.md) — Investor conversations multiply
+- [Prompt: track my office move deadlines](office-move-prompt.md) — Vendors and staff updates interlock
+- [Prompt: compile offsite pre-reads](offsite-prep-prompt.md) — Inputs arrive from every team
+- [Prompt: alert me before credits run out](credit-alert-prompt.md) — Surprise overage is a governance failure
+- [Prompt: report routine failures by absence](routine-health-prompt.md) — Silent routine death is the risk
+- [Prompt: schedule with external guests across zones](external-scheduling-prompt.md) — Email ping-pong eats days
+- [Prompt: hunt documents and index them](document-hunt-prompt.md) — The same documents weekly
+- [Prompt: compile our standup digest](standup-digest-prompt.md) — Notes should compile themselves

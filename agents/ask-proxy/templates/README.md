@@ -4,7 +4,7 @@
 
 > Original community material, checked 2026-12-25. Unofficial; not affiliated with Peacock Parent, Inc. NOT VERIFIED marks unconfirmed items.
 
-40 items:
+60 items:
 
 - [Profile intake](profile-intake.md) — a fill-in template: a first text that teaches context in one message
 - [Important dates register](important-dates-register.md) — a fill-in template: dates handed to Ask Proxy with lead times
@@ -46,3 +46,26 @@
 - [Support message template](support-message-template.md) — a fill-in template: concise help requests
 - [Cancellation review template](cancellation-review-template.md) — a fill-in template: leaving without losing needed records
 - [Comparison scorecard](comparison-scorecard.md) — a fill-in template: fair SMS-assistant comparisons
+
+## Added in the 2026-12-25 expansion (20 new, 60 total)
+
+- [Car service and inspection dates template](car-service-date-tracking-template.md) - the car service, inspection and insurance renewal dates are scattered across stickers, emails and memory
+- [Dentist and optician recall cycle template](dentist-optician-recall-cycle-template.md) - six-month dental and two-year eye-test recalls slip because nobody owns the remembering
+- [Pet sitter handover notes template](pet-sitter-handover-notes-template.md) - a trip is booked and the pet sitter needs feeding, medication, vet and house details in one place
+- [Garden season start plan template](garden-season-start-plan-template.md) - spring arrives and seed ordering, soil prep and frost dates all compete with everything else
+- [Seasonal wardrobe changeover template](wardrobe-changeover-weekend-template.md) - season change means children's clothes no longer fit and storage boxes are unlabelled
+- [Pantry stocktake before a big shop template](pantry-stocktake-before-big-shop-template.md) - a big shop is planned but nobody knows what is already in the pantry, so duplicates pile up
+- [Homework routine reset template](homework-routine-reset-template.md) - homework has drifted into a nightly argument and the routine needs a calm reset
+- [Screen-time agreement revisit template](screen-time-agreement-revisit-template.md) - the family screen agreement was made for a younger child and no longer fits anyone
+- [Neighbour favour reciprocity template](neighbour-favour-reciprocity-template.md) - a neighbour keeps helping with parcels and plants and the favour balance feels one-sided
+- [Birthday party hosting run sheet template](birthday-party-hosting-runsheet-template.md) - you are hosting a child's birthday party and venue, food, favours and RSVPs span three weeks
+- [Wedding guest logistics template](wedding-guest-logistics-template.md) - a wedding invitation involves travel, outfit, gift and childcare decisions across two months
+- [New job first month home load template](new-job-first-month-home-load-template.md) - a new job starts and home logistics need to shrink to fit a smaller evening
+- [Return from parental leave template](return-from-parental-leave-template.md) - parental leave ends in six weeks and childcare, feeding, sleep and work clothes all need a plan
+- [Moving house countdown template](moving-house-countdown-template.md) - a move is eight weeks out and address changes, packing and utilities compete with daily life
+- [Home repair quote thinking template](home-repair-quote-thinking-template.md) - three repair quotes differ wildly and you need to think through scope, not just price
+- [Appliance replacement decision template](appliance-replacement-decision-template.md) - a washing machine is failing and repair-versus-replace needs numbers, not panic
+- [Household subscription renewal dates template](household-subscription-renewal-dates-template.md) - streaming, storage and app renewals renew silently across the year
+- [Insurance renewal review prompt template](insurance-renewal-review-prompt-template.md) - home or car insurance renews soon and the paperwork has not been read since last year
+- [Tax paperwork gathering season template](tax-paperwork-gathering-season-template.md) - tax season approaches and documents are spread across email, drawers and portals
+- [Family documents location conversation template](family-documents-location-talk-template.md) - nobody is sure where wills, deeds and insurance papers are, and the conversation keeps slipping

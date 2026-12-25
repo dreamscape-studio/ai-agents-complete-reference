@@ -4,7 +4,7 @@
 
 Parent skills for Fambot: school-email triage, evening digest review and tuning, two-parent coordination, privacy, and beta caution. Each skill is a SKILL.md with steps, grounding, and verification.
 
-**Count: 60** (measured at generation; recount before quoting).
+**Count: 80** (measured at generation; recount before quoting).
 
 - [School Newsletter Triage](school-newsletter-triage/SKILL.md) — a long school newsletter lands in the connected Gmail inbox and only three lines matter this week
 - [Permission Slip Deadline Tracking](permission-slip-deadline-tracking/SKILL.md) — a field-trip slip must be signed and returned by a date buried in an email
@@ -69,3 +69,28 @@ Parent skills for Fambot: school-email triage, evening digest review and tuning,
 
 ---
 *Unofficial community reference for Fambot (beta), original writing under the repository MIT licence. Documented capabilities are vendor claims checked 2026-12-25; anything unconfirmed is marked NOT VERIFIED. Fambot states it does not send email or edit calendars without permission — the parent always sends, signs, pays, and confirms.*
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 80 content files plus this index. Original skills for documented mechanics, each with inputs, workflow, guardrails and a done checklist.
+
+- [Shared Both-Parent Plan: Deep-dive Routine](shared-parents-deep-dive-routine/SKILL.md) - deep-dive routine for shared both-parent plan
+- [Gmail Connection Scope: Quality Gate Routine](gmail-connection-quality-gate-routine/SKILL.md) - quality gate routine for gmail connection scope
+- [Google Calendar Connection: Handoff Routine](calendar-connection-handoff-routine/SKILL.md) - handoff routine for google calendar connection
+- [Read-Only Posture: Audit Routine](read-only-posture-audit-routine/SKILL.md) - audit routine for read-only posture
+- [Beta Product Caution: Recovery Routine](beta-caution-recovery-routine/SKILL.md) - recovery routine for beta product caution
+- [Free Beta and Future Pricing: Planning Routine](free-beta-pricing-planning-routine/SKILL.md) - planning routine for free beta and future pricing
+- [First-Week Accuracy Audit: Review Routine](accuracy-first-week-review-routine/SKILL.md) - review routine for first-week accuracy audit
+- [Child Data Privacy Review: Escalation Routine](child-data-privacy-escalation-routine/SKILL.md) - escalation routine for child data privacy review
+- [OAuth Scope Review: Documentation Routine](oauth-scopes-documentation-routine/SKILL.md) - documentation routine for oauth scope review
+- [Disconnect and Delete Drill: Optimisation Routine](disconnect-delete-optimisation-routine/SKILL.md) - optimisation routine for disconnect and delete drill
+- [School Closure and Delay Alerts: Onboarding Routine](school-closures-onboarding-routine/SKILL.md) - onboarding routine for school closure and delay alerts
+- [Field Trip Preparation: Maintenance Routine](field-trips-maintenance-routine/SKILL.md) - maintenance routine for field trip preparation
+- [Sports Practice Changes: Verification Routine](sports-practice-verification-routine/SKILL.md) - verification routine for sports practice changes
+- [Music Lesson Schedule: Coordination Routine](music-lessons-coordination-routine/SKILL.md) - coordination routine for music lesson schedule
+- [Library Book Due Dates: Archiving Routine](library-books-archiving-routine/SKILL.md) - archiving routine for library book due dates
+- [Homework Mention Tracking: Triage Routine](homework-mentions-triage-routine/SKILL.md) - triage routine for homework mention tracking
+- [Parent-Teacher Meeting Prep: Reporting Routine](parent-teacher-reporting-routine/SKILL.md) - reporting routine for parent-teacher meeting prep
+- [Volunteer Slot Tracking: Safeguard Routine](volunteer-slots-safeguard-routine/SKILL.md) - safeguard routine for volunteer slot tracking
+- [Bake Sale and Contributions: Continuity Routine](bake-sale-continuity-routine/SKILL.md) - continuity routine for bake sale and contributions
+- [Carpool Change Coordination: Exit Routine](carpool-exit-routine/SKILL.md) - exit routine for carpool change coordination

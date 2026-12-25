@@ -1,3 +1,7 @@
+## [8.0.0] - 2026-12-25
+
+- Second expansion wave: every one of the 31 agent references grew by 227 files (215 new items + 12 new category indexes) to 537-538 files each, 16,649 agent files in total. New categories per agent: workflows, integrations, automations, evaluations, migration guides, accessibility, localization, security audits, cost models, failure modes, user journeys and data exports, plus expanded skills, prompts, templates, examples, checklists, playbooks and troubleshooting. Catalog grows to 25,362 items.
+
 # Changelog
 
 ## [7.0.0] - 2026-12-25

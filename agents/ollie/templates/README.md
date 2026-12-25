@@ -6,7 +6,7 @@
 
 Fill-in templates for migration records, registers, and replacement governance.
 
-## Index (40)
+## Index (60)
 
 - [Terms scope review](terms-scope-review.md) - Note the historical scope limits so replacement terms get read properly
 - [Channel fallback planning](channel-fallback-planning.md) - Plan how the family coordinates when the main channel is down, as it now permanently is
@@ -48,3 +48,26 @@ Fill-in templates for migration records, registers, and replacement governance.
 - [Parallel run management](parallel-run-management.md) - Run old habits and the replacement side by side briefly, then stop
 - [Post-migration review](post-migration-review.md) - Review the migration a month later against the original inventory
 - [Lessons learned capture](lessons-learned-capture.md) - Write the household's lessons from a hosted agent shutting down
+
+## Added in the 2026-12-25 expansion (20; category total 60)
+
+- [Template: email access revocation record (Ollie)](email-access-revocation-template.md)
+- [Template: calendar access revocation record (Ollie)](calendar-access-revocation-template.md)
+- [Template: caregiver information slice record (Ollie)](caregiver-slice-template.md)
+- [Template: replacement trial record (Ollie)](replacement-trial-template.md)
+- [Template: parallel run record (Ollie)](parallel-run-template.md)
+- [Template: briefing rebuild by hand record (Ollie)](briefing-rebuild-template.md)
+- [Template: deadline system rebuild record (Ollie)](deadline-system-rebuild-template.md)
+- [Template: household knowledge base record (Ollie)](household-knowledge-base-template.md)
+- [Template: export archive and redaction record (Ollie)](export-archive-redaction-template.md)
+- [Template: data-deletion timing question record (Ollie)](deletion-timing-question-template.md)
+- [Template: farewell notice promises record (Ollie)](farewell-notice-promises-template.md)
+- [Template: one subscription per family group record (Ollie)](family-group-subscription-template.md)
+- [Template: text-only, no voice lesson record (Ollie)](text-only-lesson-template.md)
+- [Template: limited integrations lesson record (Ollie)](limited-integrations-lesson-template.md)
+- [Template: roadmap features lesson record (Ollie)](roadmap-features-lesson-template.md)
+- [Template: school sender mapping record (Ollie)](school-sender-mapping-template.md)
+- [Template: partner briefing equity record (Ollie)](partner-briefing-equity-template.md)
+- [Template: grocery routine preservation record (Ollie)](grocery-routine-preservation-template.md)
+- [Template: shutdown week sequence record (Ollie)](shutdown-week-sequence-template.md)
+- [Template: continuity drill record (Ollie)](continuity-drill-template.md)

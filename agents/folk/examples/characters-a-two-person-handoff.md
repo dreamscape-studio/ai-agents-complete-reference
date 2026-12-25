@@ -1,0 +1,38 @@
+# Example: AI Characters With A Two-person Handoff
+
+[Folk overview](../README.md) | [Examples index](README.md) | [Capabilities](../capabilities.md) | [Pricing and limits](../pricing-and-limits.md) | [Safety and privacy](../safety-and-privacy.md) | [Sources](../sources.md)
+
+## When to use this
+Use it for a two-person handoff work centred on ai characters. Documented basis: characters have voice, look and lore; chats are 18+ and never explicit. Skip it when a one-line manual action is faster, or when the underlying connection has not been scoped yet.
+
+## Inputs to gather first
+- Character purpose: companion, coach or story partner
+- Boundaries you set for the character
+- Shared-memory awareness: characters share your one memory
+- Your ceiling for this run (money, time or message volume) and the deadline with its timezone.
+
+## Scenario
+An illustrative case of a two-person handoff involving ai characters. Original scenario written for this reference; not a transcript and not a performance claim.
+
+## You ask
+> Create one character with a one-line description Deadline and ceiling are stated; pause before anything consequential.
+
+## What should come back
+Test how it handles a topic you set as off-limits Unknowns are labelled, totals are shown, and the next decision is yours.
+
+## You verify
+Character card with boundaries and memory notes.
+
+## Lesson
+The win is not speed; it is that the risky step waited for you and the evidence survived outside the chat.
+
+## Approval gate
+Publishing a character by link is your decision after a privacy read. Nothing that spends money, sends in your name, books, cancels or widens access proceeds on a summary alone: you see the exact recipient, total or wording first and say yes explicitly.
+
+## Limits
+- Documented capability is a vendor claim, not independently tested performance in this reference.
+- Main risk for this topic: Telling a character something you would not want resurfaced elsewhere.
+- NOT VERIFIED: exact daily quotas, watcher and call allowances, current availability of earlier-reported assistant features, and security certifications.
+
+---
+Original material for this unofficial reference under the repository MIT licence; not affiliated with Folk. Folk is a hosted service; no vendor text is copied here, and it is not folk CRM. Checked 2026-12-25. Unconfirmed items: NOT VERIFIED - exact daily quotas, watcher and call allowances, current availability of earlier-reported assistant features, and security certifications. Confirm against official sources before relying on them.

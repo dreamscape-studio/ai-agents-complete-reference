@@ -1,0 +1,49 @@
+# Cognitive load inbox design — Fyxer
+
+[Fyxer reference](../README.md) | [accessibility index](README.md) | [Capabilities](../capabilities.md) | [Pricing and limits](../pricing-and-limits.md) | [Safety and privacy](../safety-and-privacy.md) | [Sources](../sources.md)
+
+> Unofficial, original, MIT-licensed guidance checked 2026-12-25. Fyxer drafts and labels; a human reviews and sends every email. Verify plan features, credits, and prices at fyxer.com/pricing before relying on them.
+
+## When to use
+
+Reduce decision load with fewer categories, one daily briefing, and follow-ups capped to a short owned list.
+
+## Inputs
+
+- category set
+- briefing time
+- list cap
+
+## Steps
+
+1. Start from the task the person must complete, then find where the low-load inbox configuration blocks it.
+2. Prefer native structure (headings, lists, labels, captions) over visual-only formatting.
+3. Verify with keyboard-only and screen-reader passes where the surface allows.
+4. Keep a plain-text or low-bandwidth fallback for the low-load inbox configuration.
+5. Re-test after product updates; accessibility regressions ship silently.
+
+## Access check
+
+| Need | Tested with | Works? | Workaround |
+|---|---|---|---|
+| Vision (screen reader, magnification) |  |  |  |
+| Hearing (captions, transcripts) |  |  |  |
+| Motor (keyboard, voice, switch) |  |  |  |
+| Cognitive (plain language, pacing) |  |  |  |
+
+## Approval gate
+
+Read-only ask: no approval needed to read the answer, but a human verifies it against the source thread or recording before acting on it.
+
+## Evidence of completion
+
+- The low-load inbox configuration exists, is dated, and names its owner and reviewer.
+- Sources for every date, amount, and name in the low-load inbox configuration were opened and checked, not trusted from a summary.
+- The instruction used, its inputs, and the final low-load inbox configuration are filed together so the run can be reproduced or audited.
+- Any correction made during review is recorded as an instruction or scope change, not only as an edited output.
+
+## Limits and NOT VERIFIED
+
+- Retrieval completeness across old mail and meetings is NOT VERIFIED; absence from an answer is not proof of absence.
+- Capability, pricing, and limit statements here reflect sources checked 2026-12-25; where this page and official or in-product sources conflict, the official source wins.
+- Anything about current plan gating, regional availability, or exact allowances that is not stated above should be treated as NOT VERIFIED until checked in-product.

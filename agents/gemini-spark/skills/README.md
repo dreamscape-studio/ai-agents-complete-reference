@@ -4,7 +4,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Google. Gemini Spark was renamed Task / Tasks in Gemini according to Google's help page; this folder keeps the launch name for findability. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
-60 original skills for Gemini Spark / Tasks in Gemini, each tied to a documented surface (Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, Tasks, Photos, Maps, Chrome, connected apps, schedules, skills, calls, or payments) with an explicit approval boundary.
+80 original skills for Gemini Spark / Tasks in Gemini, each tied to a documented surface (Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, Tasks, Photos, Maps, Chrome, connected apps, schedules, skills, calls, or payments) with an explicit approval boundary.
 
 - [Inbox newsletter declutter — skill](inbox-newsletter-declutter/SKILL.md)
 - [Post-vacation urgent list — skill](post-vacation-urgent-list/SKILL.md)
@@ -66,3 +66,26 @@
 - [Content calendar planning — skill](content-calendar-planning/SKILL.md)
 - [YouTube research brief — skill](youtube-research-brief/SKILL.md)
 - [Maps route day plan — skill](maps-route-day-plan/SKILL.md)
+
+## Added 2026-12-25
+
+- [Apartment viewing coordinator](apartment-viewing-coordinator/SKILL.md) — Coordinate apartment viewings from listings, calendar availability, and travel time, with questions per property.
+- [Bill anomaly investigator](bill-anomaly-investigator/SKILL.md) — Investigate a utility bill spike against usage history and tariff changes, drafting the supplier query.
+- [Canva flyer brief writer](canva-flyer-brief-writer/SKILL.md) — Turn an event brief into a Canva flyer task with sizes, text, and brand colours specified.
+- [Canvas document editor](canvas-document-editor/SKILL.md) — Edit long Markdown in Canvas with structure, links, and export format decided up front.
+- [Charger comparison buyer](charger-comparison-buyer/SKILL.md) — Compare chargers on wattage, ports, safety marks, and total price before any checkout.
+- [Client enquiry logger](client-enquiry-logger/SKILL.md) — Log client enquiries from Gmail into a lead sheet with source, need, and next action.
+- [Code file generator](code-file-generator/SKILL.md) — Generate small code files with tests, README, and licence notes, reviewed before use.
+- [Content calendar planner](content-calendar-planner/SKILL.md) — Plan a month of content from themes, assets, and publishing dates in Sheets.
+- [Dropbox share pack builder](dropbox-share-pack-builder/SKILL.md) — Assemble a Dropbox share pack with named recipients, expiry, and a contents list.
+- [Form filling preparer](form-filling-preparer/SKILL.md) — Prepare form answers from source documents for human entry, flagging fields needing judgement.
+- [Grocery list builder](grocery-list-builder/SKILL.md) — Build a grocery list from meal plans and household stock, ready for Instacart review.
+- [Insurance renewal quote comparison](insurance-renewal-quote-comparison/SKILL.md) — Track insurance renewals, documents, and quote comparisons before deadlines.
+- [Internship deadline pipeline](internship-deadline-pipeline/SKILL.md) — Track internship listings, deadlines, and application status in one sheet.
+- [Kids pickup conflict guard](kids-pickup-conflict-guard/SKILL.md) — Guard kids' schedules: school, clubs, pickups, and conflict alerts for parents.
+- [Maps route day planner](maps-route-day-planner/SKILL.md) — Plan a multi-stop day route with travel times, buffers, and opening hours checked.
+- [Medical bill dispute organiser](medical-bill-dispute-organiser/SKILL.md) — Organise medical bills, insurer letters, and payment deadlines into one tracker.
+- [Notebook synthesis writer](notebook-synthesis-writer/SKILL.md) — Synthesise Notebook sources into a structured brief with citations per claim.
+- [Photo album curator](photo-album-curator/SKILL.md) — Curate an event album from Photos with duplicates removed and share list approved.
+- [Restaurant reservation planner](restaurant-reservation-planner/SKILL.md) — Compare restaurants and prepare a reservation request with date, party size, and dietary needs.
+- [Wallet receipt archivist](wallet-receipt-archivist/SKILL.md) — Archive Wallet receipts by month and category for expenses and warranties.

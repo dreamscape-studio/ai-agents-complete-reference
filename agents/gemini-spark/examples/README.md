@@ -4,7 +4,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Google. Gemini Spark was renamed Task / Tasks in Gemini according to Google's help page; this folder keeps the launch name for findability. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
-16 original examples for Gemini Spark / Tasks in Gemini, each tied to a documented surface (Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, Tasks, Photos, Maps, Chrome, connected apps, schedules, skills, calls, or payments) with an explicit approval boundary.
+26 original examples for Gemini Spark / Tasks in Gemini, each tied to a documented surface (Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, Tasks, Photos, Maps, Chrome, connected apps, schedules, skills, calls, or payments) with an explicit approval boundary.
 
 - [Finance watch brief example](finance-watch-brief-example.md)
 - [Weather contingency planner example](weather-event-contingency-example.md)
@@ -22,3 +22,16 @@
 - [Fifteen-task capacity plan example](fifteen-task-capacity-plan-example.md)
 - [Compute limit budgeting example](compute-limit-budgeting-example.md)
 - [Region availability check example](region-availability-check-example.md)
+
+## Added 2026-12-25
+
+- [Family Sunday planning example](family-sunday-planning-example.md) — A family merges calendars and school mail into a Sunday plan with two conflicts decided by parents.
+- [Freelancer enquiry week example](freelancer-enquiry-week-example.md) — A freelancer logs enquiries, drafts replies, and prepares invoices in one Friday admin run.
+- [Trip delay rescue example](trip-delay-rescue-example.md) — A delayed flight triggers rebooking options and a hotel change approved by the traveller.
+- [Student exam month example](student-exam-month-example.md) — A student refreshes a study guide weekly and closes source gaps before exams.
+- [Household bill switch example](household-bill-switch-example.md) — A household audits tariffs and approves one switch with exit fees checked.
+- [Community event example](community-event-example.md) — A volunteer organises a community event with flyer, guest list, and run sheet.
+- [Job search month example](job-search-month-example.md) — A job seeker tracks listings and interviews without any auto-submitted applications.
+- [House move fortnight example](house-move-fortnight-example.md) — A mover coordinates viewings, quotes, and utility switches from one status doc.
+- [Research briefing example](research-briefing-example.md) — A researcher produces a cited briefing and verifies every citation before sharing.
+- [Safety-first first month example](safety-first-first-month-example.md) — A new user starts read-only, connects narrowly, and adds one approval-gated task at a time.

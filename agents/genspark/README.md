@@ -65,26 +65,26 @@ Original Genspark-specific material on deliverable production, credit budgeting 
 
 | Category | Items | Index |
 |---|---:|---|
-| Skills | 60 | [skills/README.md](skills/README.md) |
-| Prompts | 40 | [prompts/README.md](prompts/README.md) |
-| Templates | 40 | [templates/README.md](templates/README.md) |
+| Skills | 80 | [skills/README.md](skills/README.md) |
+| Prompts | 60 | [prompts/README.md](prompts/README.md) |
+| Templates | 60 | [templates/README.md](templates/README.md) |
 | Scripts (safe, standard-library Python, each with `--help`) | 20 | [scripts/README.md](scripts/README.md) |
 | Bundles | 10 | [bundles/README.md](bundles/README.md) |
 | Examples (illustrative) | 16 | [examples/README.md](examples/README.md) |
-| Checklists | 16 | [checklists/README.md](checklists/README.md) |
+| Checklists | 26 | [checklists/README.md](checklists/README.md) |
 | Glossaries | 8 | [glossaries/README.md](glossaries/README.md) |
 | Decision trees | 8 | [decision-trees/README.md](decision-trees/README.md) |
 | Rubrics | 8 | [rubrics/README.md](rubrics/README.md) |
-| Playbooks | 10 | [playbooks/README.md](playbooks/README.md) |
+| Playbooks | 18 | [playbooks/README.md](playbooks/README.md) |
 | Case studies (illustrative) | 6 | [case-studies/README.md](case-studies/README.md) |
 | Comparisons | 6 | [comparisons/README.md](comparisons/README.md) |
-| Troubleshooting | 10 | [troubleshooting/README.md](troubleshooting/README.md) |
+| Troubleshooting | 18 | [troubleshooting/README.md](troubleshooting/README.md) |
 | Message packs | 6 | [message-packs/README.md](message-packs/README.md) |
 | Study plans | 5 | [study-plans/README.md](study-plans/README.md) |
 | Interview kits | 5 | [interview-kits/README.md](interview-kits/README.md) |
 | Worksheets | 8 | [worksheets/README.md](worksheets/README.md) |
 
-Total expanded items: 282, plus 18 category index files, alongside the 10 overview pages above. Pricing is never invented in the library: plan figures cite the dated snapshot in [pricing-and-limits.md](pricing-and-limits.md), Team pricing remains NOT VERIFIED because official pages conflicted, and in-product pricing wins.
+Total expanded items before the 2026-12-25 expansion below: 282, plus 18 category index files, alongside the 10 overview pages above. Pricing is never invented in the library: plan figures cite the dated snapshot in [pricing-and-limits.md](pricing-and-limits.md), Team pricing remains NOT VERIFIED because official pages conflicted, and in-product pricing wins.
 
 ## Official links
 
@@ -92,3 +92,29 @@ Total expanded items: 282, plus 18 category index files, alongside the 10 overvi
 - [Membership plans / pricing](https://jpw.genspark.ai/helpcenter/membership-plans)
 - [Super Agent help](https://www.genspark.ai/helpcenter/super-agent)
 - [Connectors](https://jpw.genspark.ai/helpcenter/connectors-and-integrations)
+
+## Expansion library (2026-12-25)
+
+Original, unofficial, MIT-licensed expansion for Genspark: 215 new content items plus 12 new category indexes (227 new files), each item stating when to use it, inputs, steps, an approval gate, evidence of completion, and limits with NOT VERIFIED items. Counts below are measured from the files in this folder; category indexes are not counted in item totals.
+
+| Category | Items | Index |
+|---|---:|---|
+| workflows | 15 | [workflows/README.md](workflows/README.md) |
+| integrations | 12 | [integrations/README.md](integrations/README.md) |
+| automations | 12 | [automations/README.md](automations/README.md) |
+| evaluations | 10 | [evaluations/README.md](evaluations/README.md) |
+| migration-guides | 8 | [migration-guides/README.md](migration-guides/README.md) |
+| accessibility | 8 | [accessibility/README.md](accessibility/README.md) |
+| localization | 8 | [localization/README.md](localization/README.md) |
+| security-audits | 10 | [security-audits/README.md](security-audits/README.md) |
+| cost-models | 8 | [cost-models/README.md](cost-models/README.md) |
+| failure-modes | 10 | [failure-modes/README.md](failure-modes/README.md) |
+| user-journeys | 10 | [user-journeys/README.md](user-journeys/README.md) |
+| data-exports | 8 | [data-exports/README.md](data-exports/README.md) |
+| skills | 80 | [skills/README.md](skills/README.md) |
+| prompts | 60 | [prompts/README.md](prompts/README.md) |
+| templates | 60 | [templates/README.md](templates/README.md) |
+| examples | 26 | [examples/README.md](examples/README.md) |
+| checklists | 26 | [checklists/README.md](checklists/README.md) |
+| playbooks | 18 | [playbooks/README.md](playbooks/README.md) |
+| troubleshooting | 18 | [troubleshooting/README.md](troubleshooting/README.md) |

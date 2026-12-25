@@ -68,3 +68,26 @@ Original delegation skills for Boski money-saving errands: subscriptions, bills 
 - [Monthly money review](monthly-money-review/SKILL.md) - Run a monthly review of subscriptions, bills, refunds pending and price watches, ending in keep, cancel or chase decisions
 - [Approval gate discipline](approval-gate-discipline/SKILL.md) - Hold every payment, cancellation and message in the user's name at an explicit approval gate with totals shown
 - [Evidence pack assembly](evidence-pack-assembly/SKILL.md) - Assemble confirmations, screenshots, references and dates into one pack per errand that the user can re-check
+
+## Added in the 2026-12-25 expansion (20 new, 80 total)
+
+- [Cloud storage tier downgrade](cloud-storage-tier-downgrade/SKILL.md) - storage sits at forty percent of a tier bought for a finished project
+- [News subscription stack review](news-subscription-stack/SKILL.md) - four news subscriptions renew across the year and two go unread
+- [Meal kit pause mathematics](meal-kit-pause-math/SKILL.md) - the meal kit keeps arriving during travel weeks and food is wasted
+- [Pet insurance renewal comparison](pet-insurance-renewal-comparison/SKILL.md) - pet insurance renews higher each year as the pet ages
+- [Car insurance renewal negotiation prep](car-insurance-renewal-negotiation/SKILL.md) - the renewal quote jumped and loyalty is being taxed
+- [Home insurance excess decision](home-insurance-excess-decision/SKILL.md) - a higher excess would cut the premium but raise claim pain
+- [Appliance warranty extension decision](appliance-warranty-extension-decision/SKILL.md) - a warranty extension offer arrives priced like a second appliance
+- [Extended return window tracking](extended-return-window-tracking/SKILL.md) - holiday purchases carry extended return windows nobody tracks
+- [Price adjustment after purchase](price-adjustment-after-purchase/SKILL.md) - an item dropped in price a week after you bought it
+- [Student discount verification renewal](student-discount-renewal/SKILL.md) - student discounts lapse silently and full price returns
+- [Senior discount eligibility check](senior-discount-eligibility/SKILL.md) - age-based discounts exist across transport, retail and services unclaimed
+- [Loyalty points expiry rescue](loyalty-points-expiry-rescue/SKILL.md) - points worth real money expire at month end across three programmes
+- [Gift card balance sweep](gift-card-balance-sweep/SKILL.md) - gift cards with small balances sit in drawers and inboxes
+- [Cashback portal stacking check](cashback-portal-stacking-check/SKILL.md) - cashback, coupons and card rewards may or may not stack on a purchase
+- [Cross-border basket duty estimate](cross-border-duty-estimate/SKILL.md) - a foreign retailer's price ignores duty, tax and return shipping
+- [Refurbished versus new comparison](refurbished-versus-new-comparison/SKILL.md) - a refurbished model costs sixty percent of new with a shorter warranty
+- [Open-box deal inspection](open-box-deal-inspection/SKILL.md) - an open-box discount is tempting and condition is a gamble
+- [Rental versus buy tools decision](rental-versus-buy-tools/SKILL.md) - a tool is needed for one weekend a year and ownership has storage costs
+- [Lease versus buy phone comparison](lease-versus-buy-phone/SKILL.md) - a phone lease hides its total cost in monthly comfort
+- [Printer ink subscription fit](printer-ink-subscription-fit/SKILL.md) - ink subscription pages roll over or expire against real printing

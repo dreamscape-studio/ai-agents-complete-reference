@@ -6,7 +6,7 @@
 
 Gate checklists for connecting accounts, first sends and calls, daily rhythm, incidents and exit.
 
-**Count: 16** (measured at generation; recount before quoting).
+**Count: 26** (measured at generation; recount before quoting).
 
 - [Before Connecting Email](before-connecting-email.md)
 - [Before Connecting a Calendar](before-connecting-calendar.md)
@@ -24,3 +24,16 @@ Gate checklists for connecting accounts, first sends and calls, daily rhythm, in
 - [Sensitive Matter](sensitive-matter.md)
 - [Incident First Hour](incident-first-hour.md)
 - [Exit and Cancel](exit-and-cancel.md)
+
+## Added in the 2026-12-25 expansion (10; category total 26)
+
+- [Checklist: quiet-hours boundary (Martin)](quiet-hours-boundary-checklist.md)
+- [Checklist: waiting-on ledger (Martin)](waiting-on-ledger-checklist.md)
+- [Checklist: meeting prep pack (Martin)](meeting-prep-pack-checklist.md)
+- [Checklist: day plan sequence (Martin)](day-plan-sequence-checklist.md)
+- [Checklist: sensitive mail boundary (Martin)](sensitive-mail-boundary-checklist.md)
+- [Checklist: Cc-to-schedule email thread (Martin)](cc-to-schedule-thread-checklist.md)
+- [Checklist: Pro wake-up briefing call (Martin)](wake-up-briefing-call-checklist.md)
+- [Checklist: daily email digest (Martin)](daily-email-digest-checklist.md)
+- [Checklist: proactive draft queue (Martin)](proactive-draft-queue-checklist.md)
+- [Checklist: Gmail label backlog (Martin)](gmail-label-backlog-checklist.md)

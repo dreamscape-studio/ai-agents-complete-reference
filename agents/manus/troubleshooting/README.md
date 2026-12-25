@@ -21,3 +21,16 @@ build tasks, credit budgeting or deliverable review - no name-swapped filler.
 ## Related
 
 - [Manus overview](../README.md)
+
+## Expansion additions (2026-12-25) — 8 new items
+
+- [Deliverable wrong numbers](deliverable-wrong-numbers.md) — A polished deliverable with wrong numbers.
+- [Run out of credits mid-task](run-out-of-credits.md) — A long run exhausting credits before finishing.
+- [Research lanes contradict](lanes-contradict.md) — Parallel lanes returning contradictory findings.
+- [Browser on wrong site](browser-wrong-site.md) — Cloud browser acting on a wrong or lookalike site.
+- [Connector wrote too much](connector-wrote-too-much.md) — A connector writing beyond intended scope.
+- [Automation too noisy](automation-too-noisy.md) — An automation alerting far too often.
+- [Mail trigger spoofed](mail-trigger-spoofed.md) — Spoofed mail triggering tasks.
+- [Desktop access too broad](desktop-too-broad.md) — Studio access exposing unrelated folders.
+
+[Back to Manus overview](../README.md)

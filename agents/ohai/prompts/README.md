@@ -4,7 +4,7 @@
 
 > Original community material for Ohai, the household/family assistant with a shared Circle, synced calendars, extracted school/sports updates, morning summaries, assigned to-dos, and meal/grocery help. Checked against the reference pages in this section (2026-12-25). Anything not documented there is marked NOT VERIFIED; paying bills and booking appointments are NOT VERIFIED, so this material treats them as reminders and preparation only.
 
-40 original copy-ready prompts for household logistics, school information, meals, bills-as-reminders and Circle etiquette.
+60 original copy-ready prompts for household logistics, school information, meals, bills-as-reminders and Circle etiquette.
 
 - [Forward a newsletter, get dates](forward-newsletter-extract-dates.md)
 - [Photo of a slip to a task chain](photo-of-slip-to-task.md)
@@ -46,3 +46,26 @@
 - [Leftover second life](leftover-second-life.md)
 - [School fees batch](school-fees-batch.md)
 - [What did we forget](what-did-we-forget.md)
+
+## Added in the 2026-12-25 expansion (20; category total 60)
+
+- [Prompt: forwarded email extract with the gate kept in (Ohai)](forwarded-email-extract-prompt.md)
+- [Prompt: screenshot extract with the gate kept in (Ohai)](screenshot-extract-prompt.md)
+- [Prompt: PDF schedule extract with the gate kept in (Ohai)](pdf-schedule-extract-prompt.md)
+- [Prompt: photo flyer extract with the gate kept in (Ohai)](photo-flyer-extract-prompt.md)
+- [Prompt: Google/Apple/Outlook calendar sync with the gate kept in (Ohai)](calendar-sync-merge-prompt.md)
+- [Prompt: schedule conflict surfacing with the gate kept in (Ohai)](conflict-surface-prompt.md)
+- [Prompt: recurring to-do assigned to O with the gate kept in (Ohai)](recurring-todo-to-o-prompt.md)
+- [Prompt: AI search options with the gate kept in (Ohai)](ai-search-options-prompt.md)
+- [Prompt: trip checklist build with the gate kept in (Ohai)](trip-checklist-build-prompt.md)
+- [Prompt: directions and hours check with the gate kept in (Ohai)](directions-and-hours-prompt.md)
+- [Prompt: bill reminder, not payment with the gate kept in (Ohai)](bill-reminder-not-payment-prompt.md)
+- [Prompt: pickup roster week with the gate kept in (Ohai)](pickup-roster-week-prompt.md)
+- [Prompt: carpool rotation with the gate kept in (Ohai)](carpool-rotation-prompt.md)
+- [Prompt: grandparent Circle view with the gate kept in (Ohai)](grandparent-circle-view-prompt.md)
+- [Prompt: Circle privacy boundary with the gate kept in (Ohai)](circle-privacy-boundary-prompt.md)
+- [Prompt: Premium tier fit by household size with the gate kept in (Ohai)](premium-tier-fit-prompt.md)
+- [Prompt: free-tier limits probe with the gate kept in (Ohai)](free-tier-limits-probe-prompt.md)
+- [Prompt: trial length question with the gate kept in (Ohai)](trial-length-question-prompt.md)
+- [Prompt: App Store price check with the gate kept in (Ohai)](app-store-price-check-prompt.md)
+- [Prompt: voice/chat capture in app with the gate kept in (Ohai)](voice-chat-capture-prompt.md)

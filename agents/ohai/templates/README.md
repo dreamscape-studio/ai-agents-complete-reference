@@ -4,7 +4,7 @@
 
 > Original community material for Ohai, the household/family assistant with a shared Circle, synced calendars, extracted school/sports updates, morning summaries, assigned to-dos, and meal/grocery help. Checked against the reference pages in this section (2026-12-25). Anything not documented there is marked NOT VERIFIED; paying bills and booking appointments are NOT VERIFIED, so this material treats them as reminders and preparation only.
 
-40 original fill-in templates for school, meals, chores, money reminders and Circle etiquette.
+60 original fill-in templates for school, meals, chores, money reminders and Circle etiquette.
 
 - [School newsletter extract](school-newsletter-extract.md)
 - [Permission slip tracker](permission-slip-tracker.md)
@@ -46,3 +46,26 @@
 - [Appointment prep sheet](appointment-prep.md)
 - [Seasonal wardrobe record](wardrobe-swap-record.md)
 - [Household incident note](incident-note-household.md)
+
+## Added in the 2026-12-25 expansion (20; category total 60)
+
+- [Template: AI search options record (Ohai)](ai-search-options-template.md)
+- [Template: trip checklist build record (Ohai)](trip-checklist-build-template.md)
+- [Template: directions and hours check record (Ohai)](directions-and-hours-template.md)
+- [Template: bill reminder, not payment record (Ohai)](bill-reminder-not-payment-template.md)
+- [Template: pickup roster week record (Ohai)](pickup-roster-week-template.md)
+- [Template: carpool rotation record (Ohai)](carpool-rotation-template.md)
+- [Template: grandparent Circle view record (Ohai)](grandparent-circle-view-template.md)
+- [Template: Circle privacy boundary record (Ohai)](circle-privacy-boundary-template.md)
+- [Template: Premium tier fit by household size record (Ohai)](premium-tier-fit-template.md)
+- [Template: free-tier limits probe record (Ohai)](free-tier-limits-probe-template.md)
+- [Template: trial length question record (Ohai)](trial-length-question-template.md)
+- [Template: App Store price check record (Ohai)](app-store-price-check-template.md)
+- [Template: voice/chat capture in app record (Ohai)](voice-chat-capture-template.md)
+- [Template: text message intake record (Ohai)](text-message-intake-template.md)
+- [Template: caregiver handover slice record (Ohai)](caregiver-handover-slice-template.md)
+- [Template: children in two homes record (Ohai)](two-home-children-template.md)
+- [Template: subscription creep watch record (Ohai)](subscription-creep-watch-template.md)
+- [Template: school fees batch record (Ohai)](school-fees-batch-template.md)
+- [Template: leftover second life record (Ohai)](leftover-second-life-template.md)
+- [Template: homework window planning record (Ohai)](homework-window-template.md)

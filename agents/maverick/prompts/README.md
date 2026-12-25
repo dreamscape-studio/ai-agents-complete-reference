@@ -44,3 +44,26 @@ Original prompts written specifically for Maverick's permission-first, text-nati
 - [Quiet-hours prompt](quiet-hours.md) — proactive messages bounded to agreed hours
 - [Group removal prompt](group-removal.md) — Maverick leaves the chat and confirms what it retains
 - [Support escalation prompt](support-escalation.md) — issue summarised for contact@usemaverick.io
+
+## Added in the 2026-12-25 expansion (20; category total 60)
+
+- [Prompt: Gmail send approval with the gate kept in (Maverick)](gmail-send-approval-prompt.md)
+- [Prompt: calendar invite change with the gate kept in (Maverick)](calendar-invite-change-prompt.md)
+- [Prompt: Drive sharing change with the gate kept in (Maverick)](drive-sharing-change-prompt.md)
+- [Prompt: Docs edit approval with the gate kept in (Maverick)](docs-edit-approval-prompt.md)
+- [Prompt: Sheets update approval with the gate kept in (Maverick)](sheets-update-approval-prompt.md)
+- [Prompt: Slides draft review with the gate kept in (Maverick)](slides-draft-review-prompt.md)
+- [Prompt: Meet space setup with the gate kept in (Maverick)](meet-space-setup-prompt.md)
+- [Prompt: Forms response review with the gate kept in (Maverick)](forms-response-review-prompt.md)
+- [Prompt: Slack mention brief with the gate kept in (Maverick)](slack-mention-brief-prompt.md)
+- [Prompt: Discord community brief with the gate kept in (Maverick)](discord-community-brief-prompt.md)
+- [Prompt: GitHub issue triage with the gate kept in (Maverick)](github-issue-triage-prompt.md)
+- [Prompt: Jira ticket update with the gate kept in (Maverick)](jira-ticket-update-prompt.md)
+- [Prompt: Linear cycle review with the gate kept in (Maverick)](linear-cycle-review-prompt.md)
+- [Prompt: Notion page update with the gate kept in (Maverick)](notion-page-update-prompt.md)
+- [Prompt: HubSpot deal review with the gate kept in (Maverick)](hubspot-deal-review-prompt.md)
+- [Prompt: Salesforce record change with the gate kept in (Maverick)](salesforce-record-change-prompt.md)
+- [Prompt: Shopify order brief with the gate kept in (Maverick)](shopify-order-brief-prompt.md)
+- [Prompt: Stripe payment brief with the gate kept in (Maverick)](stripe-payment-brief-prompt.md)
+- [Prompt: QuickBooks expense brief with the gate kept in (Maverick)](quickbooks-expense-brief-prompt.md)
+- [Prompt: persistent memory with the gate kept in (Maverick)](persistent-memory-prompt.md)

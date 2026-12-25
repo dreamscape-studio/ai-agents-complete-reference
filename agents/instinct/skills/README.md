@@ -70,3 +70,28 @@ Items in this category: 60.
 - [Exit and export readiness](exit-and-export/SKILL.md) — You should be able to leave, or survive a shutdown, without losing your records.
 
 [Instinct overview](../README.md)
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Theatre ticket errand](theatre-ticket-errand/SKILL.md) — Booking theatre tickets with seat, access and exchange rules.
+- [Train journey booking](train-journey-booking/SKILL.md) — Booking trains with seat, luggage and refund terms checked.
+- [Hotel late checkout](hotel-late-checkout/SKILL.md) — Arranging late checkout and luggage storage after a stay.
+- [Airport lounge booking](airport-lounge-booking/SKILL.md) — Booking lounge access with guest and timing rules.
+- [Florist order errand](florist-order-errand/SKILL.md) — Ordering flowers with message card and delivery window.
+- [Cake order errand](cake-order-errand/SKILL.md) — Ordering a celebration cake with allergen and inscription checks.
+- [Dry cleaning errand](dry-cleaning-errand/SKILL.md) — Arranging dry cleaning pickup, care instructions and return.
+- [Pharmacy refill admin](pharmacy-refill-admin/SKILL.md) — Coordinating prescription refill reminders and pickup.
+- [Optician appointment](optician-appointment/SKILL.md) — Booking eye tests with prescription and lens options prepared.
+- [Hairdresser booking](hairdresser-booking/SKILL.md) — Booking hair appointments with stylist and service duration rules.
+- [Plumber callout](plumber-callout/SKILL.md) — Booking a plumber with callout fee and quote approval rules.
+- [Electrician booking](electrician-booking/SKILL.md) — Booking an electrician with certification and quote checks.
+- [Locksmith errand](locksmith-errand/SKILL.md) — Arranging a locksmith with identity and price agreed first.
+- [Removal quote errands](removal-quote-errands/SKILL.md) — Gathering removal quotes with inventory and insurance terms.
+- [Storage unit booking](storage-unit-booking/SKILL.md) — Booking storage with size, access hours and insurance checked.
+- [Pet grooming booking](pet-grooming-booking/SKILL.md) — Booking pet grooming with coat, temperament and pickup notes.
+- [Music ticket errand](music-ticket-errand/SKILL.md) — Booking concert tickets with entry, age and resale rules.
+- [Sports ticket errand](sports-ticket-errand/SKILL.md) — Booking sports tickets with membership and transfer rules.
+- [Conference registration](conference-registration/SKILL.md) — Registering for a conference with sessions, travel and receipts.
+- [Visa photo errand](visa-photo-errand/SKILL.md) — Arranging compliant visa photos and document copies.
+
+[Back to Instinct overview](../README.md)

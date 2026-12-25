@@ -2,7 +2,7 @@
 
 [Fyxer reference](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-Unofficial, original, MIT-licensed skill library for Fyxer, checked 2026-12-25. 60 items.
+Unofficial, original, MIT-licensed skill library for Fyxer, checked 2026-12-25. 80 items.
 
 - [Inbox Label Tuning](inbox-label-tuning/SKILL.md) — Tune To respond, FYI, and Marketing categories so client mail surfaces and bulk mail files away without hiding escalations.
 - [Draft Review Gate](draft-review-gate/SKILL.md) — Review tone-matched reply drafts for factual commitments before sending, since Fyxer never sends for you.
@@ -64,3 +64,26 @@ Unofficial, original, MIT-licensed skill library for Fyxer, checked 2026-12-25. 
 - [Multilingual Inbox Handling](multilingual-inbox/SKILL.md) — Work with drafts and categorisation across languages, verifying nuance yourself.
 - [Power-User Credit Optimisation](power-user-credit-optimisation/SKILL.md) — Cut credit burn for heavy users without losing labels, notes, or follow-ups.
 - [Calendar Briefing Prep](calendar-briefing-prep/SKILL.md) — Turn the daily dashboard briefing and calendar into a prepared day: meetings with prep lines, consent checks, and follow-ups due.
+
+## Added 2026-12-25
+
+- [Deadline label design](deadline-label-design/SKILL.md) — Design deadline-driven labels for filing, closing, or renewal dates so urgency is visible in the inbox.
+- [Escalation sender protection](escalation-sender-protection/SKILL.md) — Protect named escalation senders from ever being filed away, whatever category their mail resembles.
+- [Draft commitment scan](draft-commitment-scan/SKILL.md) — Scan every draft for dates, prices, and promises and check each against the source thread before sending.
+- [Meeting consent negotiation](meeting-consent-negotiation/SKILL.md) — Agree notetaker consent wording with a client before the first recorded meeting, including decline handling.
+- [Space naming and ownership](space-naming-and-ownership/SKILL.md) — Name Spaces so owners, clients, and sensitivity are obvious, and assign one owner per Space.
+- [Flow destination locking](flow-destination-locking/SKILL.md) — Lock each Flow to one approved destination and audience, with a test post before it goes live.
+- [Chat question batching](chat-question-batching/SKILL.md) — Batch related chat questions into one ask to save credits while keeping citations per answer.
+- [Follow-up ageing review](follow-up-ageing-review/SKILL.md) — Review follow-ups by age and owner weekly, closing only with evidence and escalating the oldest.
+- [Briefing to action conversion](briefing-to-action-conversion/SKILL.md) — Turn the daily briefing into three owned actions with dates before opening the inbox.
+- [HubSpot mismatch spotting](hubspot-mismatch-spotting/SKILL.md) — Compare HubSpot deal status against meeting agreements and flag mismatches for the owner.
+- [Scheduling link hygiene](scheduling-link-hygiene/SKILL.md) — Audit booking links for buffers, working hours, time zones, and stale meeting types.
+- [Organisation profile curation](organisation-profile-curation/SKILL.md) — Curate the Team organisation profile so shared context helps without leaking client specifics.
+- [Personal profile correction](personal-profile-correction/SKILL.md) — Correct a personal profile that misstates your role, clients, or writing habits, with examples.
+- [Document question discipline](document-question-discipline/SKILL.md) — Ask document questions with clause citations required, for payment, termination, and diary dates.
+- [Deep research scoping](deep-research-scoping/SKILL.md) — Scope a deep research ask with date window, source quality bar, and facts-estimates-unknowns separation.
+- [Uploaded recording intake](uploaded-recording-intake/SKILL.md) — Process an uploaded recording into summary and actions, checking consent and credit cost first.
+- [Historical mail sorting plan](historical-mail-sorting-plan/SKILL.md) — Plan historical sorting volume, credit cost, and label review so back mail becomes searchable context.
+- [Team reporting interpretation](team-reporting-interpretation/SKILL.md) — Read team reporting without turning it into surveillance: workload signals, not inbox contents.
+- [Admin seat lifecycle](admin-seat-lifecycle/SKILL.md) — Run seat joiner, mover, and leaver steps so access follows role changes automatically.
+- [Trial success criteria setting](trial-success-criteria-setting/SKILL.md) — Set measurable trial criteria before day one so the pay decision is evidence, not enthusiasm.

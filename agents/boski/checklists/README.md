@@ -24,3 +24,16 @@ Actionable checklists for connecting accounts, approving spend, auditing subscri
 - [Delivery problem checklist](delivery-problem-checklist.md) - Lost or late parcel steps
 - [Protection claim checklist](protection-claim-checklist.md) - Wrong-purchase protection readiness
 - [Exit checklist](exit-checklist.md) - Leaving the service cleanly
+
+## Added in the 2026-12-25 expansion (10 new, 26 total)
+
+- [Gift card balance sweep checklist](gift-card-balance-sweep-checklist.md) - gift cards with small balances sit in drawers and inboxes
+- [Cashback portal stacking check checklist](cashback-portal-stacking-check-checklist.md) - cashback, coupons and card rewards may or may not stack on a purchase
+- [Cross-border basket duty estimate checklist](cross-border-duty-estimate-checklist.md) - a foreign retailer's price ignores duty, tax and return shipping
+- [Refurbished versus new comparison checklist](refurbished-versus-new-comparison-checklist.md) - a refurbished model costs sixty percent of new with a shorter warranty
+- [Open-box deal inspection checklist](open-box-deal-inspection-checklist.md) - an open-box discount is tempting and condition is a gamble
+- [Rental versus buy tools decision checklist](rental-versus-buy-tools-checklist.md) - a tool is needed for one weekend a year and ownership has storage costs
+- [Lease versus buy phone comparison checklist](lease-versus-buy-phone-checklist.md) - a phone lease hides its total cost in monthly comfort
+- [Printer ink subscription fit checklist](printer-ink-subscription-fit-checklist.md) - ink subscription pages roll over or expire against real printing
+- [Coffee subscription cadence tuning checklist](coffee-subscription-cadence-checklist.md) - coffee arrives faster than it is drunk and freshness suffers
+- [Blade and grooming subscription pause checklist](blade-subscription-pause-checklist.md) - grooming supplies accumulate faster than they are used

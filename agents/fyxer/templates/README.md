@@ -2,7 +2,7 @@
 
 [Fyxer reference](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-Unofficial, original, MIT-licensed template library for Fyxer, checked 2026-12-25. 40 items.
+Unofficial, original, MIT-licensed template library for Fyxer, checked 2026-12-25. 60 items.
 
 - [Draft Review Stamp](draft-review-stamp.md) — A five-point stamp for checking Fyxer drafts before sending.
 - [Notetaker Consent Note](notetaker-consent-note.md) — Short client-facing wording for AI notetaker recording and removal.
@@ -44,3 +44,26 @@ Unofficial, original, MIT-licensed template library for Fyxer, checked 2026-12-2
 - [Vendor Exit Plan](vendor-exit-plan.md) — Exit plan covering notes export, account deletion, label revert check, and integration revocation.
 - [Training Opt-Out Record](training-opt-out-record.md) — Record the own-model training setting, who set it, and contract basis.
 - [Team Pilot Plan](pilot-plan.md) — Pilot Fyxer with one team, success measures, and a stop rule.
+
+## Added 2026-12-25
+
+- [Client Space charter](client-space-charter.md) — Charter for one client Space: purpose, members, Viewers, sensitivity, owner, and review date.
+- [Flow change request](flow-change-request.md) — Request to create or change a Flow: trigger, destination, audience, credit estimate, and approver.
+- [Draft approval stamp](draft-approval-stamp.md) — Stamp recording who reviewed a sensitive draft, what they checked, and when it was sent.
+- [Meeting consent exception log](meeting-consent-exception-log.md) — Log meetings where the notetaker was declined, removed, or specially agreed, with reasons.
+- [Credit exception request](credit-exception-request.md) — Request extra credits or a tier change with usage evidence and expected outcome.
+- [Label policy change note](label-policy-change-note.md) — Note proposing a category or preset change, affected senders, and rollback plan.
+- [Viewer invitation approval](viewer-invitation-approval.md) — Approval form for inviting a Viewer: Space, reason, expiry, and approver.
+- [HubSpot logging standard](hubspot-logging-standard.md) — Standard for what gets logged to HubSpot from meetings, by whom, and within what time.
+- [MCP access request](mcp-access-request.md) — Request MCP context access for Claude or ChatGPT with Spaces in scope and test plan.
+- [Enterprise security questionnaire](enterprise-security-questionnaire.md) — Questionnaire pack for Enterprise procurement: SSO, SCIM, retention, regions, subprocessors.
+- [Pilot success scorecard](pilot-success-scorecard.md) — Scorecard for a Fyxer pilot: adoption, accuracy, time saved, credit burn, and decision.
+- [Absence cover brief](absence-cover-brief.md) — Brief for cover during absence: urgent senders, live Spaces, meetings, and what not to draft.
+- [Complaint fact log](complaint-fact-log.md) — Log separating verified facts, client claims, remedy promised, and dates for one complaint.
+- [Renewal save plan sheet](renewal-save-plan-sheet.md) — Save plan for an at-risk renewal: signals, owner, actions, dates, and walk-away point.
+- [Interview panel pack](interview-panel-pack.md) — Panel pack: role brief, candidate summary, consent status, and scoring sheet.
+- [Property milestone tracker](property-milestone-tracker.md) — Tracker for viewings, offers, survey, mortgage, exchange, and completion per property.
+- [Board prep pack](board-prep-pack.md) — Board prep pack: metrics mentioned in mail, open investor promises, risks, and expected questions.
+- [Data retention decision record](data-retention-decision-record.md) — Record of retention choices for mail copies, recordings, and Spaces, with vendor answers attached.
+- [Admin monthly report](admin-monthly-report.md) — Monthly admin report: seats, credits, Spaces, Viewers, incidents, and changes made.
+- [Exit confirmation letter](exit-confirmation-letter.md) — Letter confirming exit steps: exports taken, access revoked, account deleted, labels verified.

@@ -67,27 +67,46 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 <!-- expanded-library:start -->
 ## Expanded library
 
-Beyond the ten overview pages above, this section holds 282 original items specific to rabbit OS3: connected-computer safety, teachable tasks and skills, hardware-plus-cloud boundaries, model and cost control, phone-call delegation and r1 creation. Counts below were measured from the files in this directory.
+Beyond the ten overview pages above, this section holds 497 original items specific to rabbit OS3: connected-computer safety, teachable tasks and skills, hardware-plus-cloud boundaries, model and cost control, phone-call delegation and r1 creation. Counts below were measured from the files in this directory.
 
 | Category | Items |
 |---|---:|
-| [Skills](skills/README.md) | 60 |
-| [Prompts](prompts/README.md) | 40 |
-| [Templates](templates/README.md) | 40 |
+| [Skills](skills/README.md) | 80 |
+| [Prompts](prompts/README.md) | 60 |
+| [Templates](templates/README.md) | 60 |
 | [Scripts](scripts/README.md) | 20 |
 | [Bundles](bundles/README.md) | 10 |
-| [Examples](examples/README.md) | 16 |
-| [Checklists](checklists/README.md) | 16 |
+| [Examples](examples/README.md) | 26 |
+| [Checklists](checklists/README.md) | 26 |
 | [Glossaries](glossaries/README.md) | 8 |
 | [Decision trees](decision-trees/README.md) | 8 |
 | [Rubrics](rubrics/README.md) | 8 |
-| [Playbooks](playbooks/README.md) | 10 |
+| [Playbooks](playbooks/README.md) | 18 |
 | [Case studies](case-studies/README.md) | 6 |
 | [Comparisons](comparisons/README.md) | 6 |
-| [Troubleshooting](troubleshooting/README.md) | 10 |
+| [Troubleshooting](troubleshooting/README.md) | 18 |
 | [Message packs](message-packs/README.md) | 6 |
 | [Study plans](study-plans/README.md) | 5 |
 | [Interview kits](interview-kits/README.md) | 5 |
 | [Worksheets](worksheets/README.md) | 8 |
-| **Total** | **282** |
+| **Total** | **497** |
 <!-- expanded-library:end -->
+
+## Expansion library (added 2026-12-25)
+
+215 further original items were added for rabbit OS3: 119 items in twelve new categories (each with its own index), plus 96 items expanding existing categories (skills +20 to 80, prompts +20 to 60, templates +20 to 60, examples +10 to 26, checklists +10 to 26, playbooks +8 to 18, troubleshooting +8 to 18). Every expansion item states when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED marks. Section totals after expansion: **497 library items**, 30 category index pages, 10 overview pages, **537 files**. Counts were measured from the files on disk.
+
+| New category | Items | Index |
+|---|---:|---|
+| Workflows | 15 | [workflows/README.md](workflows/README.md) |
+| Integrations | 12 | [integrations/README.md](integrations/README.md) |
+| Automations | 12 | [automations/README.md](automations/README.md) |
+| Evaluations | 10 | [evaluations/README.md](evaluations/README.md) |
+| Migration Guides | 8 | [migration-guides/README.md](migration-guides/README.md) |
+| Accessibility | 8 | [accessibility/README.md](accessibility/README.md) |
+| Localization | 8 | [localization/README.md](localization/README.md) |
+| Security Audits | 10 | [security-audits/README.md](security-audits/README.md) |
+| Cost Models | 8 | [cost-models/README.md](cost-models/README.md) |
+| Failure Modes | 10 | [failure-modes/README.md](failure-modes/README.md) |
+| User Journeys | 10 | [user-journeys/README.md](user-journeys/README.md) |
+| Data Exports | 8 | [data-exports/README.md](data-exports/README.md) |

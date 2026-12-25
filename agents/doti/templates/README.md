@@ -3,7 +3,7 @@
 [Doti overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Doti or
-> Wordbricks, Inc. 40 items, original writing under the repository MIT licence.
+> Wordbricks, Inc. 60 items, original writing under the repository MIT licence.
 
 Forty delegation, review, and record-keeping templates.
 
@@ -47,3 +47,28 @@ Forty delegation, review, and record-keeping templates.
 - [Digest Format](digest-format.md) — One batched text instead of many.
 - [Handoff to Human](handoff-to-human.md) — When Doti should stop and you take over.
 - [Vendor Questions](vendor-questions.md) — Questions for Wordbricks before paying.
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 60 content files plus this index. Original fill-in templates with field guidance and a worked mini-example.
+
+- [Duplicate Action Prevention Register Template](duplicate-retry-register.md) - register for duplicate action prevention
+- [Irreversible Action Review Log Sheet Template](irreversible-actions-log-sheet.md) - log sheet for irreversible action review
+- [Phone Number Hygiene Decision Card Template](phone-number-decision-card.md) - decision card for phone number hygiene
+- [Household Shared Rules Review Form Template](household-sharing-review-form.md) - review form for household shared rules
+- [Support Escalation Handoff Card Template](support-escalation-handoff-card.md) - handoff card for support escalation
+- [Disconnect and Delete Tracker Template](disconnect-delete-tracker.md) - tracker for disconnect and delete
+- [Errand Batching Spec Sheet Template](errand-batching-spec-sheet.md) - spec sheet for errand batching
+- [Event Planning Support Audit Form Template](event-planning-audit-form.md) - audit form for event planning support
+- [Home Maintenance Planning Plan Canvas Template](home-maintenance-plan-canvas.md) - plan canvas for home maintenance planning
+- [Gift Research Incident Form Template](gift-research-incident-form.md) - incident form for gift research
+- [Texting Intake Inventory Sheet Template](texting-intake-inventory-sheet.md) - inventory sheet for texting intake
+- [Background Cloud Work Scorecard Template](background-work-scorecard.md) - scorecard for background cloud work
+- [Web Form Filling Brief Form Template](web-forms-brief-form.md) - brief form for web form filling
+- [Fine Print Reading Check Sheet Template](fine-print-check-sheet.md) - check sheet for fine print reading
+- [Inbox Triage and Drafts Report Form Template](inbox-triage-report-form.md) - report form for inbox triage and drafts
+- [Calendar Slot Finding Rule Card Template](calendar-slots-rule-card.md) - rule card for calendar slot finding
+- [Scheduled Routines Migration Sheet Template](routines-migration-sheet.md) - migration sheet for scheduled routines
+- [Persistent Memory Cost Sheet Template](memory-cost-sheet.md) - cost sheet for persistent memory
+- [Vault Logins Risk Form Template](vault-risk-form.md) - risk form for vault logins
+- [Drive File Finding Exit Sheet Template](drive-files-exit-sheet.md) - exit sheet for drive file finding

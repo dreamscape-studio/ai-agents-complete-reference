@@ -46,3 +46,28 @@
 - [Household Member Roster](household-member-roster.md)
 - [Weekly Household Review](weekly-household-review.md)
 - [Exit And Archive Plan](exit-and-archive-plan.md)
+
+## Expansion — 20 more (total 60)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Template: shared calendar conflict resolution](templates-shared-calendar-conflicts.md) — Apple, google, and outlook calendars synced into home with conflict detection.
+- [Template: school email to calendar proposals](templates-school-email-calendar.md) — School changes and forms proposed as events or tasks for approval.
+- [Template: bill email to reminder proposals](templates-bill-email-reminders.md) — Bills found in household email becoming dated reminders.
+- [Template: delivery email tracking and receiver plan](templates-delivery-email-tracking.md) — Delivery notices becoming a who-is-home plan.
+- [Template: appointment email extraction review](templates-appointment-email-extraction.md) — Appointments proposed from email with names and times checked.
+- [Template: family group chat to task capture](templates-group-chat-capture.md) — Actions in group chat becoming owned, dated items.
+- [Template: direct text commands to Bit](templates-direct-text-commands.md) — Texting bit from a registered number with complete instructions.
+- [Template: invite-code household onboarding](templates-invite-code-onboarding.md) — Inviting members with visibility explained before they join.
+- [Template: grocery list generation from meals](templates-grocery-list-generation.md) — Smart lists with sections, quantities, and exclusions.
+- [Template: Instacart handoff review](templates-instacart-handoff.md) — Reviewing brands, sizes, substitutions, and total before paying.
+- [Template: meal week planning with check-ins](templates-meal-week-planning.md) — Breakfast, lunch, and dinner planning with follow-up check-ins.
+- [Template: recipe capture and reuse](templates-recipe-capture-reuse.md) — Storing recipes so future weeks reuse proven meals.
+- [Template: leftover-aware meal planning](templates-leftover-aware-meals.md) — Planning meals that consume leftovers before they spoil.
+- [Template: chore rotation design and fairness](templates-chore-rotation.md) — Recurring chores with one owner, a definition of done, and history.
+- [Template: overdue chore digest review](templates-overdue-chore-digest.md) — Using the digest to reset overdue chores without blame.
+- [Template: appliance records and warranties](templates-appliance-records.md) — Model, purchase date, warranty end, and repair history in one place.
+- [Template: vehicle maintenance reminders](templates-vehicle-maintenance.md) — Service intervals and records per vehicle.
+- [Template: property maintenance calendar](templates-property-maintenance.md) — Seasonal property tasks with provider links.
+- [Template: pet profiles and vet reminders](templates-pet-profiles-vet.md) — Breed, age, vet, vaccines, and care reminders per pet.
+- [Template: pet medication schedule and rota](templates-pet-medication-rota.md) — Medication name, dose, and who gives each dose.

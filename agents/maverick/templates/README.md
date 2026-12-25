@@ -44,3 +44,26 @@ Original templates written specifically for Maverick's permission-first, text-na
 - [Channel choice note](channel-choice-note.md) — iMessage versus Telegram for a given workflow
 - [Handoff note template](handoff-note.md) — open tasks and approvals when you go offline
 - [Exit plan template](exit-plan.md) — disconnect, delete and confirm before leaving the service
+
+## Added in the 2026-12-25 expansion (20; category total 60)
+
+- [Template: Forms response review record (Maverick)](forms-response-review-template.md)
+- [Template: Slack mention brief record (Maverick)](slack-mention-brief-template.md)
+- [Template: Discord community brief record (Maverick)](discord-community-brief-template.md)
+- [Template: GitHub issue triage record (Maverick)](github-issue-triage-template.md)
+- [Template: Jira ticket update record (Maverick)](jira-ticket-update-template.md)
+- [Template: Linear cycle review record (Maverick)](linear-cycle-review-template.md)
+- [Template: Notion page update record (Maverick)](notion-page-update-template.md)
+- [Template: HubSpot deal review record (Maverick)](hubspot-deal-review-template.md)
+- [Template: Salesforce record change record (Maverick)](salesforce-record-change-template.md)
+- [Template: Shopify order brief record (Maverick)](shopify-order-brief-template.md)
+- [Template: Stripe payment brief record (Maverick)](stripe-payment-brief-template.md)
+- [Template: QuickBooks expense brief record (Maverick)](quickbooks-expense-brief-template.md)
+- [Template: persistent memory record (Maverick)](persistent-memory-template.md)
+- [Template: scheduled task design record (Maverick)](scheduled-task-design-template.md)
+- [Template: follow-up when plans change record (Maverick)](follow-up-when-plans-change-template.md)
+- [Template: proactive first message record (Maverick)](proactive-first-message-template.md)
+- [Template: 500-task Pro budget record (Maverick)](five-hundred-task-budget-template.md)
+- [Template: 20 connected-app cap record (Maverick)](twenty-app-cap-template.md)
+- [Template: human-review opt-out record (Maverick)](human-review-opt-out-template.md)
+- [Template: operator identity check record (Maverick)](operator-identity-check-template.md)

@@ -77,13 +77,30 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Collections in this folder
 
-- [Skills](skills/README.md) (60) · [Prompts](prompts/README.md) (40) · [Templates](templates/README.md) (40) · [Scripts](scripts/README.md) (20)
-- [Bundles](bundles/README.md) (10) · [Examples](examples/README.md) (16) · [Checklists](checklists/README.md) (16)
+- [Skills](skills/README.md) (80) · [Prompts](prompts/README.md) (60) · [Templates](templates/README.md) (60) · [Scripts](scripts/README.md) (20)
+- [Bundles](bundles/README.md) (10) · [Examples](examples/README.md) (26) · [Checklists](checklists/README.md) (26)
 - [Glossaries](glossaries/README.md) (8) · [Decision trees](decision-trees/README.md) (8) · [Rubrics](rubrics/README.md) (8)
-- [Playbooks](playbooks/README.md) (10) · [Case studies](case-studies/README.md) (6, illustrative) · [Comparisons](comparisons/README.md) (6)
-- [Troubleshooting](troubleshooting/README.md) (10) · [Message packs](message-packs/README.md) (6)
+- [Playbooks](playbooks/README.md) (18) · [Case studies](case-studies/README.md) (6, illustrative) · [Comparisons](comparisons/README.md) (6)
+- [Troubleshooting](troubleshooting/README.md) (18) · [Message packs](message-packs/README.md) (6)
 - [Study plans](study-plans/README.md) (5) · [Interview kits](interview-kits/README.md) (5) · [Worksheets](worksheets/README.md) (8)
 
+
+## Expansion collections (added 2026-12-25)
+
+227 new original files: 119 entries in 12 new categories (plus 12 index READMEs) and 96 entries expanding existing categories (skills +20, prompts +20, templates +20, examples +10, checklists +10, playbooks +8, troubleshooting +8). Each entry states when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED where unconfirmed.
+
+- [Workflows](workflows/README.md) (15)
+- [Integrations](integrations/README.md) (12)
+- [Automations](automations/README.md) (12)
+- [Evaluations](evaluations/README.md) (10)
+- [Migration Guides](migration-guides/README.md) (8)
+- [Accessibility](accessibility/README.md) (8)
+- [Localization](localization/README.md) (8)
+- [Security Audits](security-audits/README.md) (10)
+- [Cost Models](cost-models/README.md) (8)
+- [Failure Modes](failure-modes/README.md) (10)
+- [User Journeys](user-journeys/README.md) (10)
+- [Data Exports](data-exports/README.md) (8)
 ## Official links
 
 - [Introducing dots](https://openai.com/index/introducing-dots/)

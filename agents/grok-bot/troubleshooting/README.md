@@ -6,7 +6,7 @@
 
 Troubleshooting for stalled routines, approval fatigue, wrong sends, empty usage pool, blocked sign-ins, wrong files, public Team Bot errors, connector failures, unread output, and stale memory.
 
-Content items in this category: 10 (this index is not counted).
+Content items in this category: 18 (this index is not counted).
 
 - [Routine did not run](bot-did-not-run.md) — A scheduled routine produced nothing.
 - [Too many approval prompts](approval-prompts-too-many.md) — Every small step asks for approval.
@@ -18,3 +18,14 @@ Content items in this category: 10 (this index is not counted).
 - [Connector stopped working](connector-stopped-working.md) — Gmail, Notion, Slack, or other connector fails.
 - [Routine output nobody reads](routine-output-unread.md) — A routine runs faithfully into the void.
 - [Outdated memory](memory-outdated.md) — Bot acts on old preferences, people, or projects.
+
+## Added 2026-12-25
+
+- [Approval prompts too many diagnosis](approval-prompts-too-many-diagnosis.md) — Prompts flood the owner; batch low-risk actions, keep sensitive gates.
+- [Bot did not run diagnosis](bot-did-not-run-diagnosis.md) — A Bot misses its run; check routine history, pool, and sign-in state.
+- [Bot used wrong file diagnosis](bot-used-wrong-file-diagnosis.md) — A Bot uses the wrong file; contain, check naming and folder discipline.
+- [Connector stopped diagnosis](connector-stopped-diagnosis.md) — A connector stops working; check auth, scope, and provider changes.
+- [Memory outdated diagnosis](memory-outdated-diagnosis.md) — Memory serves stale facts; correct entries and audit outputs.
+- [Pool empty midweek diagnosis](pool-empty-midweek-diagnosis.md) — Pool empties midweek; triage routines and decide top-up or tier.
+- [Routine output unread diagnosis](routine-output-unread-diagnosis.md) — Routine output goes unread; fix audience and format or retire it.
+- [Sign-in blocked diagnosis](sign-in-blocked-diagnosis.md) — Sign-in blocks on passkey or CAPTCHA; hand to human, redraw boundary.

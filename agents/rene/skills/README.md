@@ -2,7 +2,7 @@
 
 [Rene overview](../README.md)
 
-60 original skills written for Rene's documented surface: texting via Messages, WhatsApp, or Telegram; connected calendar; chosen Apple Health categories; email, notes, reminders, travel changes, and follow-ups; drafts held for approval before sensitive actions. Health-related items are general scheduling information only, not medical advice. Unconfirmed points are marked NOT VERIFIED.
+80 original skills written for Rene's documented surface: texting via Messages, WhatsApp, or Telegram; connected calendar; chosen Apple Health categories; email, notes, reminders, travel changes, and follow-ups; drafts held for approval before sensitive actions. Health-related items are general scheduling information only, not medical advice. Unconfirmed points are marked NOT VERIFIED.
 
 - [Sleep-Aware Day Planning](sleep-aware-day-planning/SKILL.md) — Build tomorrow's schedule backwards from a target wake time, using only the sleep category the user chose to share, and flag any plan that eats into the wind-down window.
 - [Workout Calendar Fitting](workout-calendar-fitting/SKILL.md) — Find realistic workout slots between fixed calendar commitments, treating exercise as a movable block that yields to meetings but not to vague intentions.
@@ -64,6 +64,31 @@
 - [Emergency Boundary Setting](emergency-boundary-setting/SKILL.md) — State clearly that Rene is not an emergency service: what to do instead, who to contact, and which alerts must never wait for an agent.
 - [Health Data Sharing Minimisation](health-data-sharing-minimisation/SKILL.md) — Share the least health information possible in any plan or message: scheduling conclusions without underlying sleep or heart-rate detail.
 - [Exit and Export Drill](exit-export-drill/SKILL.md) — Rehearse leaving: export open tasks, routines, and confirmations, revoke connections, and confirm nothing important lives only inside Rene.
+
+## Expansion items (added 2026-12-25)
+
+20 further original skills items, each grounded in Rene's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Appointment Buffer Calculation](appointment-buffer-calculation/SKILL.md) — Calculate preparation, travel, and recovery buffers per appointment type from your real history
+- [Calendar Load Balancing](calendar-load-balancing/SKILL.md) — Balance weekly calendar load by moving flexible blocks before overload lands
+- [Chase Timing Calibration](chase-timing-calibration/SKILL.md) — Calibrate follow-up chase timing by relationship and consequence, with stop rules
+- [Deadline Milestone Design](deadline-milestone-design/SKILL.md) — Design preparation milestones backwards from deadlines so work starts early enough
+- [Energy Aware Task Ordering](energy-aware-task-ordering/SKILL.md) — Order flexible tasks by self-reported energy without inferring health states
+- [Family Update Drafting](family-update-drafting/SKILL.md) — Draft family updates that inform without exposing private detail
+- [Focus and Rest Defence](focus-and-rest-defence/SKILL.md) — Defend focus and rest blocks with drafted declines and real alternatives
+- [Group Plan Decision Drafts](group-plan-decision-drafts/SKILL.md) — Draft group-plan decisions: options, deadlines, and a default if nobody replies
+- [Habit Anchor Design](habit-anchor-design/SKILL.md) — Anchor new habits to existing routines with cues that survive busy weeks
+- [Inbox Decision Extraction](inbox-decision-extraction/SKILL.md) — Extract decisions owed from email into a dated list, drafts held for approval
+- [Meeting Prep from Thread](meeting-prep-from-thread/SKILL.md) — Prepare for meetings from the email thread and calendar invite in five bullets
+- [Notes Capture Triage](notes-capture-triage/SKILL.md) — Triage captured notes into reminders, plans, reference, or delete
+- [Proactive Alert Tuning Skill](proactive-alert-tuning-skill/SKILL.md) — Tune proactive alert rules by measured value per interruption
+- [Recovery Day Planning](recovery-day-planning/SKILL.md) — Plan recovery days after travel, events, or peak load as deliberately as work days
+- [Renewal Decision Preparation](renewal-decision-preparation/SKILL.md) — Prepare renewal decisions before charges: usage, alternatives, and cancellation path
+- [Reschedule Option Generation](reschedule-option-generation/SKILL.md) — Generate reschedule options from real calendar gaps with trade-offs stated
+- [Routine Change Management](routine-change-management/SKILL.md) — Change an established routine gradually with trial periods and adherence checks
+- [Sleep Window Negotiation](sleep-window-negotiation/SKILL.md) — Negotiate sleep-window protection with household or work commitments realistically
+- [Travel Timeline Construction](travel-timeline-construction/SKILL.md) — Construct travel timelines from confirmations with buffers and cascade rules
+- [Weekly Review Facilitation](weekly-review-facilitation/SKILL.md) — Facilitate a ten-minute weekly review: load, sleep, exercise, open loops, one change
 
 ---
 Original writing for this unofficial reference under the repository MIT licence. Not affiliated with Rene or its maker; official sources win on conflict. Checked 2026-12-25.

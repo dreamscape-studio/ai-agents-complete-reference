@@ -68,25 +68,42 @@ Full list with delegation patterns: [capabilities.md](capabilities.md).
 
 ## Library inside this folder
 
-- [Skills](skills/README.md) — 60 household workflow skills
-- [Prompts library](prompts/README.md) — 40 prompts
-- [Templates library](templates/README.md) — 40 templates
+- [Skills](skills/README.md) — 80 household workflow skills
+- [Prompts library](prompts/README.md) — 60 prompts
+- [Templates library](templates/README.md) — 60 templates
 - [Scripts](scripts/README.md) — 20 safe offline helper scripts
 - [Bundles](bundles/README.md) — 10 household bundles
-- [Examples](examples/README.md) — 16 worked examples
-- [Checklists library](checklists/README.md) — 16 checklists
+- [Examples](examples/README.md) — 26 worked examples
+- [Checklists library](checklists/README.md) — 26 checklists
 - [Glossaries](glossaries/README.md) — 8 glossaries
 - [Decision trees](decision-trees/README.md) — 8 decision trees
 - [Rubrics](rubrics/README.md) — 8 rubrics
-- [Playbooks](playbooks/README.md) — 10 playbooks
+- [Playbooks](playbooks/README.md) — 18 playbooks
 - [Case studies](case-studies/README.md) — 6 illustrative case studies
 - [Comparisons](comparisons/README.md) — 6 fair, dated comparisons
-- [Troubleshooting](troubleshooting/README.md) — 10 troubleshooting guides
+- [Troubleshooting](troubleshooting/README.md) — 18 troubleshooting guides
 - [Message packs](message-packs/README.md) — 6 message packs
 - [Study plans](study-plans/README.md) — 5 study plans
 - [Interview kits](interview-kits/README.md) — 5 interview kits
 - [Worksheets](worksheets/README.md) — 8 worksheets
 
+
+## Expansion collections (added 2026-12-25)
+
+227 new original files: 119 entries in 12 new categories (plus 12 index READMEs) and 96 entries expanding existing categories (skills +20, prompts +20, templates +20, examples +10, checklists +10, playbooks +8, troubleshooting +8). Each entry states when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED where unconfirmed.
+
+- [Workflows](workflows/README.md) (15)
+- [Integrations](integrations/README.md) (12)
+- [Automations](automations/README.md) (12)
+- [Evaluations](evaluations/README.md) (10)
+- [Migration Guides](migration-guides/README.md) (8)
+- [Accessibility](accessibility/README.md) (8)
+- [Localization](localization/README.md) (8)
+- [Security Audits](security-audits/README.md) (10)
+- [Cost Models](cost-models/README.md) (8)
+- [Failure Modes](failure-modes/README.md) (10)
+- [User Journeys](user-journeys/README.md) (10)
+- [Data Exports](data-exports/README.md) (8)
 ## Official links
 
 - [Homepage](https://tryorbits.com/)

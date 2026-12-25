@@ -2,7 +2,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Poke. Grounded in the documented boundary in [../README.md](../README.md): messaging-native, inbox/calendar watching, proactive messages and Recipes, human errands on Ultra. Poke does not browse the web or check out purchases in this boundary; prepare the decision with Poke and complete payment yourself. Anything unconfirmed is marked NOT VERIFIED.
 
-60 original skills written specifically for Poke's messaging-native, inbox/calendar-watching, proactive model. Human errands are Ultra-only in this reference; browsing and checkout are out of scope.
+80 original skills written specifically for Poke's messaging-native, inbox/calendar-watching, proactive model. Human errands are Ultra-only in this reference; browsing and checkout are out of scope.
 
 - [Texting Brief Craft](texting-brief-craft/SKILL.md) — Compress a delegation into one phone-readable message Poke can act on without a follow-up round.
 - [One-Message Delegation](one-message-delegation/SKILL.md) — Hand over a complete small task in a single text instead of a drip-feed of corrections.
@@ -66,6 +66,31 @@
 - [Exit and Revocation](exit-and-revocation/SKILL.md) — Leave Poke cleanly: export, revoke, cancel, delete, confirm.
 
 [Poke overview](../README.md)
+
+## Expansion items (added 2026-12-25)
+
+20 further original skills items, each grounded in Poke's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Attachment Triage by Deadline](attachment-triage-by-deadline/SKILL.md) — Sort incoming attachments by the deadline hidden inside them, not by arrival order
+- [Calendar Invite Forensics](calendar-invite-forensics/SKILL.md) — Investigate a suspicious or confusing calendar invite before accepting it
+- [Chase Escalation Ladder](chase-escalation-ladder/SKILL.md) — Escalate unanswered mail through a ladder of tone and channel with hard stops
+- [Confirmation Number Capture](confirmation-number-capture/SKILL.md) — Capture confirmation numbers, references, and codes from mail into one verifiable list
+- [Digest Section Design](digest-section-design/SKILL.md) — Design digest sections around decisions you make, not around data sources
+- [Email Thread Summarisation Depth](email-thread-summarisation-depth/SKILL.md) — Choose summary depth per thread type so contracts get detail and newsletters get one line
+- [Errand Fallback Planning](errand-fallback-planning/SKILL.md) — Plan fallbacks for Human errands so a failed first option does not become an improvised spend
+- [Focus Time Negotiation](focus-time-negotiation/SKILL.md) — Negotiate meeting times that protect focus blocks without sounding obstructive
+- [Inbox Sender Audit](inbox-sender-audit/SKILL.md) — Audit inbox senders by volume and value to decide who gets watched, digested, or ignored
+- [Meeting Decline with Alternative](meeting-decline-with-alternative/SKILL.md) — Decline meetings with a useful alternative: async update, shorter slot, or delegate
+- [PDF Table Extraction Requests](pdf-table-extraction-requests/SKILL.md) — Request tables from PDFs as structured data you can check cell by cell
+- [Proactive Message Wording](proactive-message-wording/SKILL.md) — Word proactive messages so the decision, deadline, and default action are unmistakable
+- [Recipe Trigger Wording](recipe-trigger-wording/SKILL.md) — Write Recipe triggers with wording that fires on meaning, not on incidental keywords
+- [Recurring Chase Suppression](recurring-chase-suppression/SKILL.md) — Suppress chases and reminders for threads already resolved outside email
+- [Reference Code Readback](reference-code-readback/SKILL.md) — Get reference codes, amounts, and dates read back character by character before acting on them
+- [Sender Impersonation Spotting](sender-impersonation-spotting/SKILL.md) — Spot sender impersonation in mail Poke summarises before you act on a fake instruction
+- [Standing Rule Conflict Resolution](standing-rule-conflict-resolution/SKILL.md) — Resolve conflicts between standing rules before they produce contradictory behaviour
+- [Travel Document Readiness](travel-document-readiness/SKILL.md) — Check travel documents are valid and present well before departure, from confirmations and your own records
+- [Weekly Promise Review](weekly-promise-review/SKILL.md) — Review promises you made in sent mail so commitments do not silently expire
+- [Workload Signal Reporting](workload-signal-reporting/SKILL.md) — Report workload signals from calendar density and inbox decisions before overload becomes a crisis
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.

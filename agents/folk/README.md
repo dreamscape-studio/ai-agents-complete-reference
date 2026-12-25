@@ -102,6 +102,33 @@ as dated context, not as a promise of today's default experience.
   [message packs](message-packs/README.md), [study plans](study-plans/README.md),
   [interview kits](interview-kits/README.md), [worksheets](worksheets/README.md)
 
+
+## Expansion categories (added 2026-12-25)
+
+This section now holds 537 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
+
+- [Workflows](workflows/README.md) - 15 files plus index
+- [Integrations](integrations/README.md) - 12 files plus index
+- [Automations](automations/README.md) - 12 files plus index
+- [Evaluations](evaluations/README.md) - 10 files plus index
+- [Migration Guides](migration-guides/README.md) - 8 files plus index
+- [Accessibility](accessibility/README.md) - 8 files plus index
+- [Localization](localization/README.md) - 8 files plus index
+- [Security Audits](security-audits/README.md) - 10 files plus index
+- [Cost Models](cost-models/README.md) - 8 files plus index
+- [Failure Modes](failure-modes/README.md) - 10 files plus index
+- [User Journeys](user-journeys/README.md) - 10 files plus index
+- [Data Exports](data-exports/README.md) - 8 files plus index
+
+Expanded existing categories (new totals):
+- [Skills](skills/README.md) - 80 files plus index (+20)
+- [Prompts](prompts/README.md) - 60 files plus index (+20)
+- [Templates](templates/README.md) - 60 files plus index (+20)
+- [Examples](examples/README.md) - 26 files plus index (+10)
+- [Checklists](checklists/README.md) - 26 files plus index (+10)
+- [Playbooks](playbooks/README.md) - 18 files plus index (+8)
+- [Troubleshooting](troubleshooting/README.md) - 18 files plus index (+8)
+
 ## Official links
 
 - [Homepage](https://www.folk.com/)

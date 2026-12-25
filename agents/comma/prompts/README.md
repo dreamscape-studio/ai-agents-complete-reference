@@ -2,7 +2,7 @@
 
 [Comma overview](../README.md) | [Sources](../sources.md)
 
-40 original prompts written for Comma's documented mechanics: persistent tasks (in-progress / needs-review / done), Loops and briefings, cloud computer and connected Mac/Linux, Signal/Telegram/iMessage and apps, hosted free tier and Personal/Team plans, bring-your-own-key, Docker Compose self-hosting under AGPL-3.0, and credits documented as 1,000 = $1 with no rollover (snapshot 2026-12-25). Unconfirmed labels, quotas or channel parity: NOT VERIFIED.
+60 original prompts written for Comma's documented mechanics: persistent tasks (in-progress / needs-review / done), Loops and briefings, cloud computer and connected Mac/Linux, Signal/Telegram/iMessage and apps, hosted free tier and Personal/Team plans, bring-your-own-key, Docker Compose self-hosting under AGPL-3.0, and credits documented as 1,000 = $1 with no rollover (snapshot 2026-12-25). Unconfirmed labels, quotas or channel parity: NOT VERIFIED.
 
 - [Pause Before Paying](pause-before-paying.md) - needs-review state
 - [Loop Spec Prompt](loop-spec-prompt.md) - Loops
@@ -47,3 +47,28 @@
 
 ---
 Original material for this reference under the repository MIT licence. Comma itself is documented as AGPL-3.0; do not copy its code or text into MIT material. Exact UI labels, quotas and channel parity beyond the overview pages: NOT VERIFIED - check official Comma docs before relying on them.
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 60 content files plus this index. Original copy-ready prompts with fill-in guidance and the weaker version to avoid.
+
+- [Gmail Integration Prompt: Status without Retry](gmail-integration-status-without-retry.md) - status without retry for gmail integration
+- [Calendar Integration Prompt: Options with Totals](calendar-integration-options-with-totals.md) - options with totals for calendar integration
+- [GitHub Integration Prompt: Evidence Request](github-integration-evidence-request.md) - evidence request for github integration
+- [Linear Integration Prompt: Correction Request](linear-integration-correction-request.md) - correction request for linear integration
+- [Notion Integration Prompt: Boundary Restatement](notion-integration-boundary-restatement.md) - boundary restatement for notion integration
+- [Slack Channel Operations Prompt: Summary with Unknowns](slack-channel-summary-with-unknowns.md) - summary with unknowns for slack channel operations
+- [Signal and Telegram Channels Prompt: Comparison with Sources](signal-telegram-comparison-with-sources.md) - comparison with sources for signal and telegram channels
+- [iMessage Channel Operations Prompt: Plan before Action](imessage-channel-plan-before-action.md) - plan before action for imessage channel operations
+- [Watch and Mobile Review Prompt: Risk Scan Request](watch-mobile-risk-scan-request.md) - risk scan request for watch and mobile review
+- [Meeting to Task Board Prompt: Handoff Note Request](meeting-to-board-handoff-note-request.md) - handoff note request for meeting to task board
+- [Provider App Registration Prompt: Deadline Check](provider-registration-deadline-check.md) - deadline check for provider app registration
+- [Workspace Separation Prompt: Cost Report Request](workspace-separation-cost-report-request.md) - cost report request for workspace separation
+- [Parallel Task Queue Prompt: Memory Correction](parallel-queue-memory-correction.md) - memory correction for parallel task queue
+- [Memory Correction Prompt: Quiet-mode Request](memory-correction-quiet-mode-request.md) - quiet-mode request for memory correction
+- [Quiet Hours and Escalation Prompt: Escalation Request](quiet-hours-escalation-request.md) - escalation request for quiet hours and escalation
+- [Exit and Export Readiness Prompt: Verification Request](exit-export-verification-request.md) - verification request for exit and export readiness
+- [Agent Incident Response Prompt: Cleanup Proposal](incident-response-cleanup-proposal.md) - cleanup proposal for agent incident response
+- [Persistent Task Board Prompt: Weekly Recap](persistent-task-board-weekly-recap.md) - weekly recap for persistent task board
+- [Event-Watching Loops Prompt: Decision Brief](event-loops-decision-brief.md) - decision brief for event-watching loops
+- [Proactive Briefings Prompt: Exit Request](proactive-briefings-exit-request.md) - exit request for proactive briefings

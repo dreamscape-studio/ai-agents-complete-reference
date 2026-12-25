@@ -2,7 +2,7 @@
 
 [Rene overview](../README.md)
 
-16 original checklists written for Rene's documented surface: texting via Messages, WhatsApp, or Telegram; connected calendar; chosen Apple Health categories; email, notes, reminders, travel changes, and follow-ups; drafts held for approval before sensitive actions. Health-related items are general scheduling information only, not medical advice. Unconfirmed points are marked NOT VERIFIED.
+26 original checklists written for Rene's documented surface: texting via Messages, WhatsApp, or Telegram; connected calendar; chosen Apple Health categories; email, notes, reminders, travel changes, and follow-ups; drafts held for approval before sensitive actions. Health-related items are general scheduling information only, not medical advice. Unconfirmed points are marked NOT VERIFIED.
 
 - [Before Sharing Health Categories](before-sharing-health-categories.md) — Purpose, minimum categories, review date, and revocation path before any Apple Health sharing.
 - [Before Connecting Email](before-connecting-email.md) — Scope, purpose, and draft-only posture before delegating an inbox.
@@ -20,6 +20,21 @@
 - [Sensitive Draft Check](sensitive-draft-check.md) — Tone, facts, commitments, and redaction before approval.
 - [Incident Response Checklist](incident-response-checklist.md) — Stop, revoke, preserve evidence, correct, change the rule.
 - [Exit Checklist](exit-checklist-rene.md) — Export, revoke, cancel, delete, and confirm in writing.
+
+## Expansion items (added 2026-12-25)
+
+10 further original checklists items, each grounded in Rene's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Before Sharing a Health Category](before-sharing-a-health-category.md) — Checks before sharing any Apple Health category with Rene
+- [Before Connecting Calendar Rene](before-connecting-calendar-rene.md) — Checks before connecting calendar to Rene
+- [Before Connecting Email Rene](before-connecting-email-rene.md) — Checks before connecting email in draft-only posture
+- [Before a Travel Week Rene](before-a-travel-week-rene.md) — Checks before a travel week: timelines, cascades, sleep, and fallbacks
+- [Monthly Consent Audit Checklist](monthly-consent-audit-checklist.md) — Monthly checklist auditing health categories and connection scopes
+- [Before Household Sharing](before-household-sharing.md) — Checks before extending Rene to household coordination
+- [After a Channel Switch Rene](after-a-channel-switch-rene.md) — Checks after switching Rene channels
+- [Before a Peak Load Week](before-a-peak-load-week.md) — Checks before a peak-load week: buffers, declines, recovery
+- [Quarterly Memory Review Rene](quarterly-memory-review-rene.md) — Quarterly checklist reviewing Rene memory and routine drift
+- [Before Subscribing Paid Rene](before-subscribing-paid-rene.md) — Checks before subscribing to paid Rene when pricing is NOT VERIFIED
 
 ---
 Original writing for this unofficial reference under the repository MIT licence. Not affiliated with Rene or its maker; official sources win on conflict. Checked 2026-12-25.

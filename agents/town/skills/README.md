@@ -6,7 +6,7 @@
 
 Reusable Town skills (SKILL.md each): one governed workflow per skill.
 
-**Count: {len(items)}** (measured at generation; recount with `scripts/count_reference.py`).
+**Count: 80** (measured at generation; recount with `scripts/count_reference.py`).
 
 - [Inbox Zero Triage](inbox-zero-triage/SKILL.md) — Sort a work inbox into act-now, draft-reply, file and ignore using labels Town can apply, without sending anything.
 - [Morning Briefing Design](morning-briefing-design/SKILL.md) — Shape the documented morning briefing so it surfaces decisions, deadlines and overnight mail in under two minutes of reading.
@@ -68,3 +68,26 @@ Reusable Town skills (SKILL.md each): one governed workflow per skill.
 - [Approval Gate Design](approval-gate-design/SKILL.md) — Design approval gates for sending, scheduling, spending and account changes.
 - [Routine Failure Recovery](routine-failure-recovery/SKILL.md) — Recover when a routine misfires: stop, inspect, fix the rule, retest on low stakes.
 - [Quarterly Town Value Review](quarterly-town-value-review/SKILL.md) — Review Town's value quarterly: time saved, credits spent, errors, keep/downgrade/cancel.
+
+## Expansion additions (20 new, 80 total)
+
+- [Chase board materials to a deadline](board-materials-chase/SKILL.md) — Board packs fail on missing inputs
+- [Gather investor metrics with sources](investor-metrics-gathering/SKILL.md) — Update figures need traceability
+- [Brief an interview panel with Town](interview-panel-briefing/SKILL.md) — Panelists need consistent candidate context
+- [Chase client onboarding documents](client-document-chase/SKILL.md) — Forms stall starts
+- [Compile QBR account history](qbr-account-history-compile/SKILL.md) — Quarterly reviews need the whole story
+- [Flag expense policy exceptions](expense-exception-flagging/SKILL.md) — Bundles hide policy breaches
+- [Negotiate a meeting series move](series-reschedule-negotiation/SKILL.md) — Recurring series resist moving
+- [Compile vendor usage evidence for renewal](vendor-usage-evidence/SKILL.md) — Renewals need usage facts
+- [Coordinate conference meetings with Town](conference-meeting-coordination/SKILL.md) — Meeting targets in a compressed week
+- [Cluster all-hands questions for answers](all-hands-question-clustering/SKILL.md) — Questions need owners and sensitivity flags
+- [Flag stale pipeline deals](pipeline-staleness-flagging/SKILL.md) — Stale deals distort forecasts
+- [Draft incident stakeholder updates](incident-update-drafting/SKILL.md) — Updates must flow during fixes
+- [Track fundraising stages from mail](fundraising-stage-tracking/SKILL.md) — Investor conversations outgrow memory
+- [Track office move deadlines](office-move-deadline-tracking/SKILL.md) — Vendors and staff updates interlock
+- [Chase offsite inputs to a pack](offsite-input-chasing/SKILL.md) — Pre-reads fail on missing team inputs
+- [Set credit threshold alerts that prevent surprises](credit-threshold-alerting/SKILL.md) — Credits warn before they end
+- [Assign owners to every Town routine](routine-owner-assignment/SKILL.md) — Ownerless routines burn credits
+- [Assign shared inbox thread ownership](shared-inbox-ownership/SKILL.md) — Double replies damage trust
+- [Rehearse Town MCP revocation](mcp-revocation-rehearsal/SKILL.md) — Outside-agent access must be removable fast
+- [Export Town records before renewal decisions](exit-export-before-renewal-town/SKILL.md) — Renewal should follow evidence and exit readiness

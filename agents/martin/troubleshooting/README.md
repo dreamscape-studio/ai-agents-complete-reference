@@ -6,7 +6,7 @@
 
 Symptoms and fix sequences for tone, digest noise, double-booking, queue limits, wrong-person texts and missing features.
 
-**Count: 10** (measured at generation; recount before quoting).
+**Count: 18** (measured at generation; recount before quoting).
 
 - [Drafts Sound Wrong](drafts-wrong-tone.md)
 - [Digest Too Noisy](digest-too-noisy.md)
@@ -18,3 +18,14 @@ Symptoms and fix sequences for tone, digest noise, double-booking, queue limits,
 - [Wrong Person Texted](contact-texted-wrong-person.md)
 - [Repeated Calendar Write Errors](calendar-write-errors.md)
 - [Feature Not Available](feature-not-available.md)
+
+## Added in the 2026-12-25 expansion (8; category total 18)
+
+- [Troubleshooting: reschedule negotiation by email went wrong (Martin)](reschedule-negotiation-troubleshooting-guide.md)
+- [Troubleshooting: contact confirmation call went wrong (Martin)](contact-confirmation-call-troubleshooting-guide.md)
+- [Troubleshooting: contact text errand went wrong (Martin)](contact-text-errand-troubleshooting-guide.md)
+- [Troubleshooting: iOS contact sync went wrong (Martin)](ios-contact-sync-troubleshooting-guide.md)
+- [Troubleshooting: Slack mention queue went wrong (Martin)](slack-mention-queue-troubleshooting-guide.md)
+- [Troubleshooting: WhatsApp capture habit went wrong (Martin)](whatsapp-capture-troubleshooting-guide.md)
+- [Troubleshooting: Telegram route went wrong (Martin)](telegram-route-troubleshooting-guide.md)
+- [Troubleshooting: voice call capture went wrong (Martin)](voice-call-capture-troubleshooting-guide.md)

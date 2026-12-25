@@ -6,7 +6,7 @@
 
 Fill-in delegation, review and governance templates.
 
-**Count: {len(items)}** (measured at generation; recount with `scripts/count_reference.py`).
+**Count: 60** (measured at generation; recount with `scripts/count_reference.py`).
 
 - [Delegation brief](delegation-brief.md) — Original fill-in template for Town delegation and review.
 - [Standing rules card](standing-rules-card.md) — Original fill-in template for Town delegation and review.
@@ -48,3 +48,26 @@ Fill-in delegation, review and governance templates.
 - [Incident note](incident-note.md) — Original fill-in template for Town delegation and review.
 - [Exit and export checklist](exit-checklist-template.md) — Original fill-in template for Town delegation and review.
 - [Quarterly value review](quarterly-value-review.md) — Original fill-in template for Town delegation and review.
+
+## Expansion additions (20 new, 60 total)
+
+- [Template: board pack index](board-pack-index-template.md) — Packs fail on missing inputs
+- [Template: investor update with sources](investor-update-template-town.md) — Figures need traceability
+- [Template: interview loop plan](interview-loop-plan-template.md) — Loops need stages and owners
+- [Template: client onboarding tracker](client-onboarding-tracker.md) — Forms stall starts
+- [Template: QBR briefing pack](qbr-briefing-pack-template.md) — Account history in one place
+- [Template: expense bundle index](expense-bundle-index-template.md) — Receipts need policy checks
+- [Template: meeting series move plan](series-move-plan.md) — Series moves need attendee consent
+- [Template: vendor renewal brief](vendor-renewal-brief-template.md) — Usage evidence wins renewals
+- [Template: conference trip plan](conference-trip-plan-town.md) — Meetings and briefings collide
+- [Template: all-hands Q and A sheet](all-hands-qa-sheet.md) — Questions need owners
+- [Template: pipeline hygiene report](pipeline-hygiene-report.md) — Stale deals distort forecasts
+- [Template: incident update log](incident-update-log.md) — Updates need send records
+- [Template: fundraising pipeline sheet](fundraising-pipeline-sheet.md) — Conversations outgrow memory
+- [Template: office move log](office-move-log.md) — Deadlines interlock
+- [Template: offsite pre-read index](offsite-pre-read-index.md) — Inputs arrive unevenly
+- [Template: credit threshold card](credit-threshold-card.md) — Credits warn before ending
+- [Template: routine health log](routine-health-log.md) — Silent death is the risk
+- [Template: external scheduling note](external-scheduling-note.md) — Zones and approvals
+- [Template: document index](document-index-template-town.md) — Hunts repeat weekly
+- [Template: standup digest](standup-digest-template.md) — Blockers need owners

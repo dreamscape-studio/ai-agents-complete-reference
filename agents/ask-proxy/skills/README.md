@@ -4,7 +4,7 @@
 
 > Original community material, checked 2026-12-25. Unofficial; not affiliated with Peacock Parent, Inc. NOT VERIFIED marks unconfirmed items.
 
-60 items:
+80 items:
 
 - [Profile setup that teaches context](profile-setup-that-teaches-context/SKILL.md) — the roughly 20-minute profile covering life stage, location, priorities, value of time and decision style
 - [First 30 free texts trial plan](first-30-free-texts-trial-plan/SKILL.md) — using the reported first 30 free messages as a measured trial, not random chat
@@ -66,3 +66,26 @@
 - [Support and contact route](support-and-contact-route/SKILL.md) — reaching the company when texts misbehave
 - [Accessibility and texting comfort](accessibility-and-texting-comfort/SKILL.md) — making SMS work for low vision, tremor or low tech confidence
 - [US and Canada availability check](canada-us-availability-check/SKILL.md) — confirming reported US/Canada availability before relying on it
+
+## Added in the 2026-12-25 expansion (20 new, 80 total)
+
+- [Seasonal wardrobe changeover](wardrobe-changeover-weekend/SKILL.md) - season change means children's clothes no longer fit and storage boxes are unlabelled
+- [Pantry stocktake before a big shop](pantry-stocktake-before-big-shop/SKILL.md) - a big shop is planned but nobody knows what is already in the pantry, so duplicates pile up
+- [Homework routine reset](homework-routine-reset/SKILL.md) - homework has drifted into a nightly argument and the routine needs a calm reset
+- [Screen-time agreement revisit](screen-time-agreement-revisit/SKILL.md) - the family screen agreement was made for a younger child and no longer fits anyone
+- [Neighbour favour reciprocity](neighbour-favour-reciprocity/SKILL.md) - a neighbour keeps helping with parcels and plants and the favour balance feels one-sided
+- [Birthday party hosting run sheet](birthday-party-hosting-runsheet/SKILL.md) - you are hosting a child's birthday party and venue, food, favours and RSVPs span three weeks
+- [Wedding guest logistics](wedding-guest-logistics/SKILL.md) - a wedding invitation involves travel, outfit, gift and childcare decisions across two months
+- [New job first month home load](new-job-first-month-home-load/SKILL.md) - a new job starts and home logistics need to shrink to fit a smaller evening
+- [Return from parental leave](return-from-parental-leave/SKILL.md) - parental leave ends in six weeks and childcare, feeding, sleep and work clothes all need a plan
+- [Moving house countdown](moving-house-countdown/SKILL.md) - a move is eight weeks out and address changes, packing and utilities compete with daily life
+- [Home repair quote thinking](home-repair-quote-thinking/SKILL.md) - three repair quotes differ wildly and you need to think through scope, not just price
+- [Appliance replacement decision](appliance-replacement-decision/SKILL.md) - a washing machine is failing and repair-versus-replace needs numbers, not panic
+- [Household subscription renewal dates](household-subscription-renewal-dates/SKILL.md) - streaming, storage and app renewals renew silently across the year
+- [Insurance renewal review prompt](insurance-renewal-review-prompt/SKILL.md) - home or car insurance renews soon and the paperwork has not been read since last year
+- [Tax paperwork gathering season](tax-paperwork-gathering-season/SKILL.md) - tax season approaches and documents are spread across email, drawers and portals
+- [Family documents location conversation](family-documents-location-talk/SKILL.md) - nobody is sure where wills, deeds and insurance papers are, and the conversation keeps slipping
+- [Family photo session planning](family-photo-session-planning/SKILL.md) - a family photo session is wanted before grandparents visit and outfits always derail it
+- [Holiday card list and addresses](holiday-card-list-and-addresses/SKILL.md) - the holiday card list lives in three places and addresses are half out of date
+- [Teacher conference prep](teacher-conference-prep/SKILL.md) - a parent-teacher conference is coming and you want questions, not just nodding
+- [Childcare backup sick-day plan](childcare-backup-sick-day-plan/SKILL.md) - a child sick day collapses the work week because no backup plan exists

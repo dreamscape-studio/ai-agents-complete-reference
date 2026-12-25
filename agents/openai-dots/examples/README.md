@@ -4,7 +4,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with OpenAI.
 
-Sixteen worked examples based on documented dots workloads. Illustrative walkthroughs, not performance guarantees.
+Twenty-six worked examples based on documented dots workloads. Illustrative walkthroughs, not performance guarantees.
 
 - [Example: forgotten invoice recovered](example-forgotten-invoice-recovered.md) — A freelancer's dot notices delivered work with no invoice, drafts it, and sends only after approval.
 - [Example: price-match refund](example-price-match-refund.md) — A TV drops in price; the dot checks the store policy and prepares the refund request for approval.
@@ -22,3 +22,18 @@ Sixteen worked examples based on documented dots workloads. Illustrative walkthr
 - [Example: quiet deal revived](example-quiet-deal-revived.md) — A deal with no activity is flagged and a next-step draft waits for the owner.
 - [Example: portfolio site then client watch](example-portfolio-site-then-client-watch.md) — A site is built, then the dot watches for client signals you defined.
 - [Example: meeting notes to follow-up](example-meeting-notes-to-follow-up.md) — Notes save privately in Space; the follow-up draft waits for approval before sending.
+
+## Expansion — 10 more (total 26)
+
+Added 2026-12-25: 10 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Example: deeper-work allowance budgeting](examples-allowance-budgeting.md) — Planning work against an unpublished allowance and a temporarily raised plus limit.
+- [Example: Enterprise admin policy alignment](examples-enterprise-admin-policy.md) — Workspace tool availability and approval policy set by admins.
+- [Example: grant deadline watch](examples-grant-deadline-watch.md) — Tracking a grant call, eligibility, and document readiness over weeks.
+- [Example: conference submission preparation](examples-conference-submission-prep.md) — Assembling abstract, figures, and forms before a submission deadline.
+- [Example: vendor contract renewal preparation](examples-vendor-contract-renewal.md) — Comparing usage, price change, and alternatives before renewal.
+- [Example: website accessibility audit in the cloud browser](examples-accessibility-site-audit.md) — Checking pages you own for keyboard, contrast, and heading problems.
+- [Example: quarter-end close preparation](examples-quarter-end-close.md) — Gathering receipts, invoices, and reconciliations into a close pack.
+- [Example: job search pipeline upkeep](examples-job-search-pipeline.md) — Tracking roles, tailoring drafts, and watching reply threads.
+- [Example: relocation planning across listings and dates](examples-relocation-planning.md) — Coordinating housing, school, and moving dates over months.
+- [Example: literature watch with changed conclusions](examples-research-literature-watch.md) — Rerunning a research summary as new papers or data arrive.

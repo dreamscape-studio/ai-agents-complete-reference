@@ -27,3 +27,18 @@ build tasks, credit budgeting or deliverable review - no name-swapped filler.
 ## Related
 
 - [Manus overview](../README.md)
+
+## Expansion additions (2026-12-25) — 10 new items
+
+- [Wide Research lane check](wide-research-lane-check.md) — Checking lane overlap, source classes and contradiction handling before a Wide Research run.
+- [Before a build brief](before-build-brief.md) — Checking acceptance criteria, data and deploy rules.
+- [Before granting a connector](before-connector-grant.md) — Checking scope, writes and revocation.
+- [Automation cap and silence check](automation-cap-and-silence-check.md) — Checking per-run credit caps, silence conditions and failure alerts before an automation goes live.
+- [Output claims and licence check](output-claims-and-licence-check.md) — Checking claims, numbers, captions and asset licences before publishing Manus output.
+- [Studio folder boundary check](studio-folder-boundary-check.md) — Checking folder boundaries, terminal scope and permission mode before a Studio session.
+- [Credit ceiling check](credit-ceiling-check.md) — Checking burn, variance and overflow rules.
+- [Citation sample check](citation-sample-check.md) — Sampling citations for support and recency.
+- [Numbers recompute check](numbers-recompute-check.md) — Recomputing headline numbers from raw data.
+- [Before closing the account](before-closing-account.md) — Verifying artefacts, specs and revocations.
+
+[Back to Manus overview](../README.md)

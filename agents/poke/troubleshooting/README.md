@@ -2,7 +2,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Poke. Grounded in the documented boundary in [../README.md](../README.md): messaging-native, inbox/calendar watching, proactive messages and Recipes, human errands on Ultra. Poke does not browse the web or check out purchases in this boundary; prepare the decision with Poke and complete payment yourself. Anything unconfirmed is marked NOT VERIFIED.
 
-10 original troubleshooting written specifically for Poke's messaging-native, inbox/calendar-watching, proactive model. Human errands are Ultra-only in this reference; browsing and checkout are out of scope.
+18 original troubleshooting written specifically for Poke's messaging-native, inbox/calendar-watching, proactive model. Human errands are Ultra-only in this reference; browsing and checkout are out of scope.
 
 - [Too Many Proactive Alerts](alerts-too-many.md) — Symptom-first fix for alert overload.
 - [Expected Alerts Never Arrive](alerts-never-arrive.md) — Watch exists but silence follows.
@@ -16,6 +16,19 @@
 - [Human Errand Result Is Wrong](errand-result-wrong.md) — Reservation, call, or order outcome does not match the brief.
 
 [Poke overview](../README.md)
+
+## Expansion items (added 2026-12-25)
+
+8 further original troubleshooting items, each grounded in Poke's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Digest Arrives at Wrong Time](digest-arrives-at-wrong-time.md) — Symptom: the digest arrives hours early or late after travel or a clock change
+- [Watch Fires on Wrong Sender](watch-fires-on-wrong-sender.md) — Symptom: a watch fires on a similar sender or subject that is not the event you meant
+- [Drafts Ignore My Tone Rules](drafts-ignore-my-tone-rules.md) — Symptom: reply drafts keep ignoring tone and length rules you set
+- [Errand Cost Exceeds Ceiling](errand-cost-exceeds-ceiling.md) — Symptom: a Human errand's total cost exceeded the ceiling you approved
+- [Confirmation Never Filed](confirmation-never-filed.md) — Symptom: a booking confirmation arrived but never appeared in your confirmation log
+- [Memory Corrections Do Not Stick](memory-corrections-do-not-stick.md) — Symptom: corrected facts revert to old values in later messages
+- [Proactive Messages Stop Entirely](proactive-messages-stop-entirely.md) — Symptom: proactive messages and digests stop without any error
+- [Allowance Degrades Mid Month](allowance-degrades-mid-month.md) — Symptom: responses get lighter or slower mid-month and watches degrade
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.

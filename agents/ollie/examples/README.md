@@ -6,7 +6,7 @@
 
 Illustrative worked examples of preserving or rebuilding family workflows.
 
-## Index (16)
+## Index (26)
 
 - [A morning briefing rebuilt by hand](morning-briefing-rebuilt.md) - Two partners, two children, one school run
 - [Flyer photo becomes a calendar event](flyer-photo-to-calendar.md) - A crumpled school concert flyer
@@ -24,3 +24,16 @@ Illustrative worked examples of preserving or rebuilding family workflows.
 - [A read-only trial that earned trust slowly](trial-read-only.md) - A candidate agent given calendar read access only
 - [Parallel run ended on schedule](parallel-run-ended.md) - Paper sheet and candidate briefing side by side
 - [Lessons page written while memory was fresh](lessons-page-written.md) - A household a month after migration
+
+## Added in the 2026-12-25 expansion (10; category total 26)
+
+- [Example: household knowledge base, checked by hand (Ollie)](household-knowledge-base-example.md)
+- [Example: export archive and redaction, checked by hand (Ollie)](export-archive-redaction-example.md)
+- [Example: data-deletion timing question, checked by hand (Ollie)](deletion-timing-question-example.md)
+- [Example: farewell notice promises, checked by hand (Ollie)](farewell-notice-promises-example.md)
+- [Example: one subscription per family group, checked by hand (Ollie)](family-group-subscription-example.md)
+- [Example: text-only, no voice lesson, checked by hand (Ollie)](text-only-lesson-example.md)
+- [Example: limited integrations lesson, checked by hand (Ollie)](limited-integrations-lesson-example.md)
+- [Example: roadmap features lesson, checked by hand (Ollie)](roadmap-features-lesson-example.md)
+- [Example: school sender mapping, checked by hand (Ollie)](school-sender-mapping-example.md)
+- [Example: partner briefing equity, checked by hand (Ollie)](partner-briefing-equity-example.md)

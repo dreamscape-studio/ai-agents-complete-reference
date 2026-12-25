@@ -71,3 +71,28 @@ build tasks, credit budgeting or deliverable review - no name-swapped filler.
 ## Related
 
 - [Manus overview](../README.md)
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Pricing page analysis](pricing-page-analysis/SKILL.md) — Analysing competitor pricing pages into a checked comparison.
+- [User interview synthesis](user-interview-synthesis/SKILL.md) — Synthesising interview transcripts into themes with quotes checked.
+- [Financial model review](financial-model-review/SKILL.md) — Reviewing a spreadsheet model for formula and assumption errors.
+- [SEO content audit](seo-content-audit/SKILL.md) — Auditing website content for search and accuracy issues.
+- [Accessibility audit of a build](accessibility-audit-build/SKILL.md) — Auditing a built site or app for accessibility defects.
+- [Brand asset production](brand-asset-production/SKILL.md) — Producing brand assets from a brief with usage rules.
+- [Podcast production support](podcast-production-support/SKILL.md) — Transcribing, summarising and clipping podcast episodes.
+- [Ebook production](ebook-production/SKILL.md) — Turning a manuscript into a formatted ebook with checks.
+- [Database cleaning delegation](database-cleaning/SKILL.md) — Cleaning a database extract with deduplication rules.
+- [Geospatial analysis brief](geospatial-analysis/SKILL.md) — Analysing location data into maps with privacy aggregation.
+- [Sentiment analysis review](sentiment-analysis-review/SKILL.md) — Reviewing sentiment analysis for bias and sample issues.
+- [Contract summary review](contract-summary-review/SKILL.md) — Summarising contracts with clause-level references.
+- [Training material production](training-material-production/SKILL.md) — Producing training materials from expert notes.
+- [Image batch production](image-batch-production/SKILL.md) — Producing image batches from briefs with rejection criteria.
+- [Voiceover script production](voiceover-script-production/SKILL.md) — Writing voiceover scripts timed to video cuts.
+- [App store listing draft](app-store-listing-draft/SKILL.md) — Drafting app store listings from build features and screenshots.
+- [Investor deck production](investor-deck-production/SKILL.md) — Producing investor decks from metrics with source discipline.
+- [Policy document draft](policy-document-draft/SKILL.md) — Drafting policy documents from requirements and examples.
+- [Curriculum design support](curriculum-design-support/SKILL.md) — Designing course curricula from learning objectives.
+- [Prototype usability test plan](prototype-usability-test/SKILL.md) — Planning usability tests for a Manus-built prototype.
+
+[Back to Manus overview](../README.md)

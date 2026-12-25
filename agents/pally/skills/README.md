@@ -73,3 +73,28 @@ Reusable Pally workflows, one per documented capability area.
 ---
 
 Original writing for this reference under the repository MIT licence. Product names belong to their owners; no affiliation or endorsement is implied.
+
+## Expansion — 20 more (total 81)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Skill: follow-up automation sequences](follow-up-automation-skill/SKILL.md) — Polite chases that stop on reply or after n tries.
+- [Skill: Trusted Pals coordination boundaries](trusted-pals-coordination-skill/SKILL.md) — Your pally coordinating with another user's pally.
+- [Skill: group plan coordination in chat](group-plan-coordination-skill/SKILL.md) — Dinner or trip plans converged from a group thread.
+- [Skill: Slack digest by channel](slack-digest-skill/SKILL.md) — Channel summaries with decisions and mentions separated.
+- [Skill: Notion capture and filing rules](notion-capture-skill/SKILL.md) — Notes filed to the right notion place with tags.
+- [Skill: Linear issue brief drafting](linear-issue-brief-skill/SKILL.md) — Turning a bug report into a scoped linear issue.
+- [Skill: GitHub digest of reviews and failures](github-digest-skill/SKILL.md) — Pull requests, reviews, and ci failures summarised.
+- [Skill: Jira digest by project](jira-digest-skill/SKILL.md) — Ticket movement and blockers summarised per project.
+- [Skill: Todoist review and rescheduling](todoist-review-skill/SKILL.md) — Overdue tasks triaged with realistic new dates.
+- [Skill: Drive document search with citations](drive-doc-search-skill/SKILL.md) — Finding the right document and quoting the relevant part.
+- [Skill: Sheets summary with formula checks](sheets-summary-skill/SKILL.md) — Answering from a spreadsheet with totals recomputed.
+- [Skill: bank read-only review boundaries](bank-read-only-review-skill/SKILL.md) — Read-only account review with no payment authority.
+- [Skill: saved-login website tasks](saved-login-website-skill/SKILL.md) — Website tasks using saved logins behind approval gates.
+- [Skill: Cloud Mac decision and trial](cloud-mac-decision-skill/SKILL.md) — Weighing the paid always-on mac against need.
+- [Skill: Cloud Mac website tasks](cloud-mac-website-tasks-skill/SKILL.md) — Apple-ecosystem website work on the cloud mac.
+- [Skill: Cloud Mac terminal scope](cloud-mac-terminal-skill/SKILL.md) — Terminal work on the cloud mac with command guardrails.
+- [Skill: MCP integration planning](mcp-integration-planning-skill/SKILL.md) — Scoping an mcp connection before granting it.
+- [Skill: custom integration scoping](custom-integration-scoping-skill/SKILL.md) — Defining a bespoke integration's data and actions.
+- [Skill: training opt-out verification](privacy-opt-out-skill/SKILL.md) — Checking the opt-out that stops data training or evaluation.
+- [Skill: connection register upkeep](connection-register-skill/SKILL.md) — Every connected account, scope, and revocation route in one list.

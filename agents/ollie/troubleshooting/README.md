@@ -6,7 +6,7 @@
 
 Migration problems: missing exports, refunds, ignored briefings, alert fatigue, stale access.
 
-## Index (10)
+## Index (18)
 
 - [The promised export never arrived](export-never-arrived.md) - Request sent to a closing service; scope and timing NOT VERIFIED.
 - [The export is too thin to use](export-too-thin.md) - A text export may omit meals, routines, or preferences; its documented scope is limited.
@@ -18,3 +18,14 @@ Migration problems: missing exports, refunds, ignored briefings, alert fatigue, 
 - [A caregiver missed a change](caregiver-out-of-loop.md) - Route changes announced once, or sent to the closed service.
 - [Access still granted to the closed service](access-still-granted.md) - Revocation done inside the service but not at the provider.
 - [The replacement missed a deadline](replacement-missed-deadline.md) - Trial trust outran the error log; sender or trigger was unmapped.
+
+## Added in the 2026-12-25 expansion (8; category total 18)
+
+- [Troubleshooting: meal planning routine went wrong (Ollie)](meal-plan-routine-troubleshooting-guide.md)
+- [Troubleshooting: grocery list routine went wrong (Ollie)](grocery-list-routine-troubleshooting-guide.md)
+- [Troubleshooting: Ollie for Meals app went wrong (Ollie)](ollie-for-meals-app-troubleshooting-guide.md)
+- [Troubleshooting: family memory: schools and routines went wrong (Ollie)](family-memory-schools-troubleshooting-guide.md)
+- [Troubleshooting: household routines went wrong (Ollie)](household-routines-troubleshooting-guide.md)
+- [Troubleshooting: promised text export went wrong (Ollie)](text-export-capture-troubleshooting-guide.md)
+- [Troubleshooting: partial-month refund went wrong (Ollie)](refund-partial-month-troubleshooting-guide.md)
+- [Troubleshooting: message metering lesson went wrong (Ollie)](message-metering-lesson-troubleshooting-guide.md)

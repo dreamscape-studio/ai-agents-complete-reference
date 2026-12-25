@@ -74,22 +74,39 @@ Original workflows specific to Boski's documented focus - consumer messaging-fir
 
 | Category | Files | Count |
 |---|---|---:|
-| [Skills](skills/README.md) | `skills/<name>/SKILL.md` | 60 |
-| [Prompts](prompts/README.md) | `prompts/*.md` | 40 |
-| [Templates](templates/README.md) | `templates/*.md` | 40 |
+| [Skills](skills/README.md) | `skills/<name>/SKILL.md` | 80 |
+| [Prompts](prompts/README.md) | `prompts/*.md` | 60 |
+| [Templates](templates/README.md) | `templates/*.md` | 60 |
 | [Scripts](scripts/README.md) | `scripts/*.py` | 20 |
 | [Bundles](bundles/README.md) | `bundles/<name>/README.md` | 10 |
-| [Examples](examples/README.md) | `examples/*.md` | 16 |
-| [Checklists](checklists/README.md) | `checklists/*.md` | 16 |
+| [Examples](examples/README.md) | `examples/*.md` | 26 |
+| [Checklists](checklists/README.md) | `checklists/*.md` | 26 |
 | [Glossaries](glossaries/README.md) | `glossaries/*.md` | 8 |
 | [Decision trees](decision-trees/README.md) | `decision-trees/*.md` | 8 |
 | [Rubrics](rubrics/README.md) | `rubrics/*.md` | 8 |
-| [Playbooks](playbooks/README.md) | `playbooks/*.md` | 10 |
+| [Playbooks](playbooks/README.md) | `playbooks/*.md` | 18 |
 | [Case studies](case-studies/README.md) | `case-studies/*.md` | 6 |
 | [Comparisons](comparisons/README.md) | `comparisons/*.md` | 6 |
-| [Troubleshooting](troubleshooting/README.md) | `troubleshooting/*.md` | 10 |
+| [Troubleshooting](troubleshooting/README.md) | `troubleshooting/*.md` | 18 |
 | [Message packs](message-packs/README.md) | `message-packs/*.md` | 6 |
 | [Study plans](study-plans/README.md) | `study-plans/*.md` | 5 |
 | [Interview kits](interview-kits/README.md) | `interview-kits/*.md` | 5 |
 | [Worksheets](worksheets/README.md) | `worksheets/*.md` | 8 |
-| **Total new content files** | plus one index README per category | **282** |
+| **Total content files in the table above** | plus one index README per category | **378** |
+
+## New reference categories (added 2026-12-25)
+
+This section now contains 537 files in total. The categories below were added in the 2026-12-25 expansion; each has its own index README with links and counts. Expanded existing categories now hold: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+
+- [workflows](workflows/README.md) - 15 items plus index
+- [integrations](integrations/README.md) - 12 items plus index
+- [automations](automations/README.md) - 12 items plus index
+- [evaluations](evaluations/README.md) - 10 items plus index
+- [migration-guides](migration-guides/README.md) - 8 items plus index
+- [accessibility](accessibility/README.md) - 8 items plus index
+- [localization](localization/README.md) - 8 items plus index
+- [security-audits](security-audits/README.md) - 10 items plus index
+- [cost-models](cost-models/README.md) - 8 items plus index
+- [failure-modes](failure-modes/README.md) - 10 items plus index
+- [user-journeys](user-journeys/README.md) - 10 items plus index
+- [data-exports](data-exports/README.md) - 8 items plus index

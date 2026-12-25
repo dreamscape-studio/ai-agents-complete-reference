@@ -58,3 +58,22 @@ Simular reports OSWorld 2.1 partial score 77.3% on a single run (79.38%/79.4% co
 
 - [Sai](https://www.sai.work/) · [Pricing](https://www.sai.work/pricing) · [App](https://sai.simular.ai/)
 - [Simular](https://www.simular.ai/) · [Academy guides](https://academy.simular.ai/guides) · [Sai API platform](https://platform.simular.ai/)
+
+## Expansion library (added 2026-12-25)
+
+215 further original items were added for Simular Sai: 119 items in twelve new categories (each with its own index), plus 96 items expanding existing categories (skills +20 to 80, prompts +20 to 60, templates +20 to 60, examples +10 to 26, checklists +10 to 26, playbooks +8 to 18, troubleshooting +8 to 18). Every expansion item states when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED marks. Section totals after expansion: **497 library items**, 30 category index pages, 10 overview pages, **537 files**. Counts were measured from the files on disk.
+
+| New category | Items | Index |
+|---|---:|---|
+| Workflows | 15 | [workflows/README.md](workflows/README.md) |
+| Integrations | 12 | [integrations/README.md](integrations/README.md) |
+| Automations | 12 | [automations/README.md](automations/README.md) |
+| Evaluations | 10 | [evaluations/README.md](evaluations/README.md) |
+| Migration Guides | 8 | [migration-guides/README.md](migration-guides/README.md) |
+| Accessibility | 8 | [accessibility/README.md](accessibility/README.md) |
+| Localization | 8 | [localization/README.md](localization/README.md) |
+| Security Audits | 10 | [security-audits/README.md](security-audits/README.md) |
+| Cost Models | 8 | [cost-models/README.md](cost-models/README.md) |
+| Failure Modes | 10 | [failure-modes/README.md](failure-modes/README.md) |
+| User Journeys | 10 | [user-journeys/README.md](user-journeys/README.md) |
+| Data Exports | 8 | [data-exports/README.md](data-exports/README.md) |

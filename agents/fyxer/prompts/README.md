@@ -2,7 +2,7 @@
 
 [Fyxer reference](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-Unofficial, original, MIT-licensed prompt library for Fyxer, checked 2026-12-25. 40 items.
+Unofficial, original, MIT-licensed prompt library for Fyxer, checked 2026-12-25. 60 items.
 
 - [Unanswered Client Mail](unanswered-client-mail.md) — List emails from the last 7 days still needing my reply, grouped by client, oldest first, one line on what each sender waits for.
 - [Open Promises Audit](open-promises.md) — Which follow-ups did I promise this week that are still open? Show owner, due date if stated, and the source message for each.
@@ -44,3 +44,26 @@ Unofficial, original, MIT-licensed prompt library for Fyxer, checked 2026-12-25.
 - [Document Questions Ask](document-questions-ask.md) — About the attached [document]: what are the payment terms, termination notice, and any dates I must diary? Quote the clauses.
 - [Deep Research Client Ask](deep-research-client-ask.md) — Research [client/market question] with sources from the last 90 days; separate facts, estimates, and unknowns.
 - [End-of-Day Wrap Flow](end-of-day-wrap-flow.md) — Weekdays at 17:30 email me commitments completed today, still open, and tomorrow's first meeting with one prep line.
+
+## Added 2026-12-25
+
+- [Silent client detector](silent-client-detector.md) — Ask which clients have had no two-way contact in thirty days, with last contact date and owner for each.
+- [Promise contradiction check](promise-contradiction-check.md) — Ask where recent drafts or summaries contradict what was previously told to a named client.
+- [Meeting load audit ask](meeting-load-audit-ask.md) — Ask how many meeting hours were recorded this month, by type, and what they cost in credits.
+- [Draft queue prioritisation](draft-queue-prioritisation.md) — Ask to rank today's draft queue by deadline and client importance, with one-line reasons.
+- [Space risk summary ask](space-risk-summary-ask.md) — Ask for the biggest risk, next dated commitment, and who waits on whom in a named Space.
+- [Unowned follow-up hunt](unowned-follow-up-hunt.md) — Ask which shared follow-ups have no owner or no date, grouped by client, oldest first.
+- [Label exception report](label-exception-report.md) — Ask which senders changed category this week and which replies came from filed-away mail.
+- [Investor question preparation](investor-question-preparation.md) — Ask for likely investor questions from recent mail and meetings, with evidence for each answer.
+- [Candidate comparison ask](candidate-comparison-ask.md) — Ask to compare candidates against the role brief using interview summaries only, flagging missing evidence.
+- [Property offer comparison](property-offer-comparison.md) — Ask to compare offers on a property exactly as stated in mail, with figures and conditions side by side.
+- [Tax document gap ask](tax-document-gap-ask.md) — Ask which clients still owe which documents, grouped by filing deadline, oldest request first.
+- [Renewal save brief ask](renewal-save-brief-ask.md) — Ask for a save brief on an at-risk account: history, complaints, usage signals, and open promises.
+- [Handover completeness ask](handover-completeness-ask.md) — Ask what a handover brief is missing: unowned follow-ups, unshared Spaces, unbriefed meetings.
+- [Credit forecast ask](credit-forecast-ask.md) — Ask to forecast month-end credit use from current pace by action, and what to pause first.
+- [Consent status ask](consent-status-ask.md) — Ask which recurring meetings lack agreed notetaker consent and who declined recently.
+- [Viewer stale access ask](viewer-stale-access-ask.md) — Ask which Viewers have not opened shared material in ninety days, by Space.
+- [Flow value ask](flow-value-ask.md) — Ask which Flows produced output nobody acted on this month, with run counts and credit cost.
+- [Tone drift check ask](tone-drift-check-ask.md) — Ask where recent drafts drift from three example sent emails in formality, length, and sign-off.
+- [Deadline collision ask](deadline-collision-ask.md) — Ask which dated commitments collide in the next fourteen days across Spaces and calendar.
+- [Client praise collector](client-praise-collector.md) — Ask to collect client praise and outcomes from the quarter with source threads, for reviews and cases.

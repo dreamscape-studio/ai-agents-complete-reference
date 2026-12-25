@@ -28,3 +28,18 @@ Worked, illustrative examples of delegating to Pally.
 ---
 
 Original writing for this reference under the repository MIT licence. Product names belong to their owners; no affiliation or endorsement is implied.
+
+## Expansion — 10 more (total 26)
+
+Added 2026-12-25: 10 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Example: meeting prep pack assembly](examples-meeting-prep-pack.md) — Attendees, last decisions, open actions, suggested questions.
+- [Example: reminder design that survives busy days](examples-reminder-design.md) — Reminders tied to place, person, or deadline, not just time.
+- [Example: task capture from any thread](examples-task-capture-inbox.md) — Turning messages into owned, dated tasks.
+- [Example: persistent memory hygiene](examples-memory-hygiene.md) — People, plans, and preferences kept accurate and deletable.
+- [Example: people memory boundaries](examples-people-memory.md) — What pally may remember about other people.
+- [Example: preference memory correction](examples-preference-memory.md) — Teaching preferences once and correcting them visibly.
+- [Example: web research with dated sources](examples-web-research-sources.md) — Research answers tied to sources you can open.
+- [Example: price comparison on delivered total](examples-price-comparison-total.md) — Comparing options on total price, fees, and terms.
+- [Example: restaurant booking approval gate](examples-restaurant-booking-gate.md) — Table booked only after party, time, and terms are approved.
+- [Example: hotel booking research before payment](examples-hotel-booking-research.md) — Shortlist on location, room, and full-stay price.

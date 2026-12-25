@@ -6,7 +6,7 @@
 
 Illustrative worked examples of Martin's documented capabilities in real-shaped weeks. Not real customer reports.
 
-**Count: 16** (measured at generation; recount before quoting).
+**Count: 26** (measured at generation; recount before quoting).
 
 - [Founder Inbox Morning](founder-inbox-morning.md)
 - [Consultant Cc-to-Schedule](consultant-cc-schedule.md)
@@ -24,3 +24,16 @@ Illustrative worked examples of Martin's documented capabilities in real-shaped 
 - [Sensitive Mail Boundary](sensitive-mail-boundary.md)
 - [Recurring Meeting Prune](recurring-meeting-prune.md)
 - [Exit Drill Before Renewal](exit-drill-before-renewal.md)
+
+## Added in the 2026-12-25 expansion (10; category total 26)
+
+- [Example: Basic two-task queue, checked by hand (Martin)](basic-two-task-queue-example.md)
+- [Example: Pro custom task, checked by hand (Martin)](pro-custom-task-example.md)
+- [Example: trial-week verdict, checked by hand (Martin)](trial-week-verdict-example.md)
+- [Example: announced Drive/Notion/ClickUp integrations, checked by hand (Martin)](announced-integrations-example.md)
+- [Example: Apple Calendar app-specific password, checked by hand (Martin)](apple-calendar-password-example.md)
+- [Example: Business tier question, checked by hand (Martin)](business-tier-question-example.md)
+- [Example: continuity and pivot risk, checked by hand (Martin)](continuity-pivot-risk-example.md)
+- [Example: quiet-hours boundary, checked by hand (Martin)](quiet-hours-boundary-example.md)
+- [Example: waiting-on ledger, checked by hand (Martin)](waiting-on-ledger-example.md)
+- [Example: meeting prep pack, checked by hand (Martin)](meeting-prep-pack-example.md)

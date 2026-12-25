@@ -65,26 +65,43 @@ Original, MIT-licensed material written for Pally's messaging-native shape: book
 
 | Category | Items | What it contains |
 |---|---:|---|
-| [Skills](skills/README.md) | 61 | Reusable Pally workflows, one per documented capability area. |
-| [Prompts](prompts/README.md) | 40 | Copy-ready messages to send Pally, each with its approval gate. |
-| [Templates](templates/README.md) | 40 | Fill-in cards and logs for delegating and reviewing. |
+| [Skills](skills/README.md) | 81 | Reusable Pally workflows, one per documented capability area. |
+| [Prompts](prompts/README.md) | 60 | Copy-ready messages to send Pally, each with its approval gate. |
+| [Templates](templates/README.md) | 60 | Fill-in cards and logs for delegating and reviewing. |
 | [Scripts](scripts/README.md) | 20 | Safe standard-library Python helpers for costs, logs and checks. |
 | [Bundles](bundles/README.md) | 10 | Workflow bundles for a kind of user or a recurring job. |
-| [Examples](examples/README.md) | 16 | Worked, illustrative examples of delegating to Pally. |
-| [Checklists](checklists/README.md) | 16 | Before, during and after checks for safe delegation. |
+| [Examples](examples/README.md) | 26 | Worked, illustrative examples of delegating to Pally. |
+| [Checklists](checklists/README.md) | 26 | Before, during and after checks for safe delegation. |
 | [Glossaries](glossaries/README.md) | 8 | Plain-language terms for channels, bookings, privacy and pricing. |
 | [Decision Trees](decision-trees/README.md) | 8 | Branching questions for connect, book, approve and cancel choices. |
 | [Rubrics](rubrics/README.md) | 8 | Scoring guides for briefs, bookings, call reports and value. |
-| [Playbooks](playbooks/README.md) | 10 | End-to-end sequences for recurring jobs. |
+| [Playbooks](playbooks/README.md) | 18 | End-to-end sequences for recurring jobs. |
 | [Case Studies](case-studies/README.md) | 6 | Illustrative fictional cases; not customer stories or measured results. |
 | [Comparisons](comparisons/README.md) | 6 | Pally against manual work, apps, humans and direct booking. |
-| [Troubleshooting](troubleshooting/README.md) | 10 | Fixes for noisy briefs, stalled refunds, broken connections and more. |
+| [Troubleshooting](troubleshooting/README.md) | 18 | Fixes for noisy briefs, stalled refunds, broken connections and more. |
 | [Message Packs](message-packs/README.md) | 6 | Sets of messages for one job, from opening to close. |
 | [Study Plans](study-plans/README.md) | 5 | Short plans to learn Pally safely in steps. |
 | [Interview Kits](interview-kits/README.md) | 5 | Question sets for vendors, households, teams and yourself. |
 | [Worksheets](worksheets/README.md) | 8 | Fill-in sheets for ceilings, usage, price tests and audits. |
-| **Total** | **283** | Plus one index README per category. |
+| **Total before 2026-12-25 expansion** | **283** | Plus one index README per category. |
 
+
+## Expansion collections (added 2026-12-25)
+
+227 new original files: 119 entries in 12 new categories (plus 12 index READMEs) and 96 entries expanding existing categories (skills +20, prompts +20, templates +20, examples +10, checklists +10, playbooks +8, troubleshooting +8). Each entry states when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED where unconfirmed.
+
+- [Workflows](workflows/README.md) (15)
+- [Integrations](integrations/README.md) (12)
+- [Automations](automations/README.md) (12)
+- [Evaluations](evaluations/README.md) (10)
+- [Migration Guides](migration-guides/README.md) (8)
+- [Accessibility](accessibility/README.md) (8)
+- [Localization](localization/README.md) (8)
+- [Security Audits](security-audits/README.md) (10)
+- [Cost Models](cost-models/README.md) (8)
+- [Failure Modes](failure-modes/README.md) (10)
+- [User Journeys](user-journeys/README.md) (10)
+- [Data Exports](data-exports/README.md) (8)
 ## Official links
 
 - [Product overview](https://pally.com/ai)

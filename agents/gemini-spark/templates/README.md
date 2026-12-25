@@ -4,7 +4,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Google. Gemini Spark was renamed Task / Tasks in Gemini according to Google's help page; this folder keeps the launch name for findability. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
-40 original templates for Gemini Spark / Tasks in Gemini, each tied to a documented surface (Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, Tasks, Photos, Maps, Chrome, connected apps, schedules, skills, calls, or payments) with an explicit approval boundary.
+60 original templates for Gemini Spark / Tasks in Gemini, each tied to a documented surface (Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, Tasks, Photos, Maps, Chrome, connected apps, schedules, skills, calls, or payments) with an explicit approval boundary.
 
 - [Photo library event album — template](photo-library-event-album-template.md)
 - [Trip inbox master plan — template](trip-inbox-master-plan-template.md)
@@ -46,3 +46,26 @@
 - [Content calendar planning — template](content-calendar-planning-template.md)
 - [YouTube research brief — template](youtube-research-brief-template.md)
 - [Maps route day plan — template](maps-route-day-plan-template.md)
+
+## Added 2026-12-25
+
+- [Trip master plan template](trip-master-plan-template.md) — Template for a trip master plan: bookings, documents, budget, contingency, and receipts.
+- [Family week plan template](family-week-plan-template.md) — Template for the family week: calendars merged, conflicts, meals, pickups, decisions.
+- [Client enquiry log template](client-enquiry-log-template.md) — Template for logging enquiries: source, need, value, next action, owner, date.
+- [Research briefing template](research-briefing-template.md) — Template for a cited briefing: question, findings, evidence, unknowns, recommendation.
+- [Bill audit template](bill-audit-template.md) — Template for auditing household bills: provider, tariff, usage, renewal, switch decision.
+- [Job application tracker template](job-application-tracker-template.md) — Template for applications: role, deadline, materials, status, interview notes.
+- [Home maintenance log template](home-maintenance-log-template.md) — Template for maintenance: appliance, warranty, service dates, provider, cost.
+- [Event run sheet template](event-run-sheet-template.md) — Template for an event run sheet: venue, guests, timings, roles, contingency.
+- [Study programme template](study-programme-template.md) — Template for a revision programme: topics, sources, blocks, self-tests, gaps.
+- [Expense report template](expense-report-template.md) — Template for expenses from receipts: date, merchant, amount, category, evidence link.
+- [Connected app register template](connected-app-register-template.md) — Template for connected apps: scope, data, last use, owner, revocation step.
+- [Skill specification template](skill-specification-template.md) — Template for specifying a skill: trigger, inputs, steps, gate, evidence, version.
+- [Schedule register template](schedule-register-template.md) — Template for schedules: trigger, action, approval, sensitivity, owner, review date.
+- [Approval boundary template](approval-boundary-template.md) — Template for approval boundaries by action type: send, share, spend, delete, connect.
+- [House move tracker template](house-move-tracker-template.md) — Template for a house move: viewings, offers, providers, address changes, dates.
+- [Volunteer rota template](volunteer-rota-template.md) — Template for a volunteer rota: shifts, availability, gaps, reminder rules.
+- [Medical coordination template](medical-coordination-template.md) — Template for medical coordination: referrals, appointments, preparation, documents.
+- [Photo sharing record template](photo-sharing-record-template.md) — Template for photo sharing: album, audience, metadata check, expiry, revocation.
+- [Subscription register template](subscription-register-template.md) — Template for subscriptions: cost, renewal, usage, cancel path, decision.
+- [Exit checklist template](exit-checklist-template.md) — Template for exiting Task: exports, disconnects, deletions, schedule pauses, evidence.

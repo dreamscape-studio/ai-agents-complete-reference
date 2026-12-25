@@ -22,3 +22,18 @@ Operator checklists for installs, channels, skills, updates, backups and inciden
 - [Skill update review](skill-update.md)
 - [Decommissioning](decommissioning.md)
 - [Quarterly access audit](quarterly-access-audit.md)
+
+## Expansion — 10 more (total 26)
+
+Added 2026-12-25: 10 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Checklist: iMessage channel considerations](checklists-imessage-considerations.md) — Weighing imessage access against apple account risk.
+- [Checklist: channel allowlist design](checklists-channel-allowlist-design.md) — Deciding who may instruct the agent on each channel.
+- [Checklist: group chat boundary enforcement](checklists-group-chat-boundary.md) — Keeping group chatter from becoming operator instructions.
+- [Checklist: backup and restore drill](checklists-backup-restore-drill.md) — Proving backups restore the gateway, workspace, and config.
+- [Checklist: config snapshot before upgrade](checklists-config-snapshot-upgrade.md) — Snapshotting configuration and versions before updating.
+- [Checklist: workspace versioning with git](checklists-workspace-versioning.md) — Versioning workspace files without committing secrets.
+- [Checklist: disaster recovery after host loss](checklists-disaster-recovery-host-loss.md) — Rebuilding on a new host from backups and records.
+- [Checklist: export and exit to plain files](checklists-export-exit-plain-files.md) — Leaving openclaw with workspace and memory as plain files.
+- [Checklist: cost ceiling routing across models](checklists-cost-ceiling-routing.md) — Routing cheap tasks to cheap or local models under a ceiling.
+- [Checklist: fallback model chain design](checklists-fallback-model-chain.md) — What happens when the primary model or provider fails.

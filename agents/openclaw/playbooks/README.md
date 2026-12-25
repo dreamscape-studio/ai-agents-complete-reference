@@ -16,3 +16,16 @@ Phased operator playbooks with checkpoints for installs, channels, skills and in
 - [Migrate to a new host](migrate-host.md)
 - [Split one agent into bounded roles](split-agents.md)
 - [Decommission cleanly](decommission-cleanly.md)
+
+## Expansion — 8 more (total 18)
+
+Added 2026-12-25: 8 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Playbook: cost ceiling routing across models](playbooks-cost-ceiling-routing.md) — Routing cheap tasks to cheap or local models under a ceiling.
+- [Playbook: fallback model chain design](playbooks-fallback-model-chain.md) — What happens when the primary model or provider fails.
+- [Playbook: context budget management](playbooks-context-budget.md) — Keeping long sessions useful without runaway token cost.
+- [Playbook: API usage and cost anomaly review](playbooks-api-usage-review.md) — Finding the task or schedule behind a cost spike.
+- [Playbook: prompt injection triage in mail and pages](playbooks-prompt-injection-triage.md) — Handling instructions hidden in email, webpages, and messages.
+- [Playbook: untrusted content quarantine](playbooks-untrusted-content-quarantine.md) — Isolating forwarded or pasted content before the agent acts on it.
+- [Playbook: secret storage hygiene](playbooks-secret-storage-hygiene.md) — Keeping keys and tokens out of chat, files, and logs.
+- [Playbook: reverse proxy and TLS decision](playbooks-reverse-proxy-decision.md) — Publishing the dashboard through a proxy with tls, or not at all.

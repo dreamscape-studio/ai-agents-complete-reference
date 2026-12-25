@@ -68,20 +68,20 @@ Full list: [capabilities.md](capabilities.md).
 
 ## Library
 
-- [Skills](skills/README.md) — 60 focused networking skills
-- [Prompt library](prompts/README.md) — 40 copy-ready asks
-- [Template library](templates/README.md) — 40 fill-in documents
+- [Skills](skills/README.md) — 80 focused networking skills
+- [Prompt library](prompts/README.md) — 60 copy-ready asks
+- [Template library](templates/README.md) — 60 fill-in documents
 - [Scripts](scripts/README.md) — 20 safe local helper scripts
 - [Bundles](bundles/README.md) — 10 themed packs
-- [Examples](examples/README.md) — 16 worked examples
-- [Checklist library](checklists/README.md) — 16 checklists
+- [Examples](examples/README.md) — 26 worked examples
+- [Checklist library](checklists/README.md) — 26 checklists
 - [Glossaries](glossaries/README.md) — 8 glossaries
 - [Decision trees](decision-trees/README.md) — 8 decision trees
 - [Rubrics](rubrics/README.md) — 8 scoring rubrics
-- [Playbooks](playbooks/README.md) — 10 end-to-end playbooks
+- [Playbooks](playbooks/README.md) — 18 end-to-end playbooks
 - [Case studies](case-studies/README.md) — 6 illustrative cases
 - [Comparisons](comparisons/README.md) — 6 fair, dated comparisons
-- [Troubleshooting](troubleshooting/README.md) — 10 problem guides
+- [Troubleshooting](troubleshooting/README.md) — 18 problem guides
 - [Message packs](message-packs/README.md) — 6 message packs
 - [Study plans](study-plans/README.md) — 5 study plans
 - [Interview kits](interview-kits/README.md) — 5 interview kits
@@ -93,3 +93,20 @@ Full list: [capabilities.md](capabilities.md).
 - [FAQ](https://www.boardy.ai/faq)
 - [Privacy policy](https://www.boardy.ai/privacy-policy)
 - [Terms](https://www.boardy.ai/terms-and-conditions)
+
+## New reference categories (added 2026-12-25)
+
+This section now contains 537 files in total. The categories below were added in the 2026-12-25 expansion; each has its own index README with links and counts. Expanded existing categories now hold: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+
+- [workflows](workflows/README.md) - 15 items plus index
+- [integrations](integrations/README.md) - 12 items plus index
+- [automations](automations/README.md) - 12 items plus index
+- [evaluations](evaluations/README.md) - 10 items plus index
+- [migration-guides](migration-guides/README.md) - 8 items plus index
+- [accessibility](accessibility/README.md) - 8 items plus index
+- [localization](localization/README.md) - 8 items plus index
+- [security-audits](security-audits/README.md) - 10 items plus index
+- [cost-models](cost-models/README.md) - 8 items plus index
+- [failure-modes](failure-modes/README.md) - 10 items plus index
+- [user-journeys](user-journeys/README.md) - 10 items plus index
+- [data-exports](data-exports/README.md) - 8 items plus index

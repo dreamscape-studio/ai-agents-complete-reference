@@ -61,30 +61,30 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 <!-- poke-expansion:start -->
 ## Expanded reference library
 
-Beyond the 10 overview pages above, this section now holds **282 original items** written specifically for Poke's documented model: messaging-native use, inbox and calendar watching, proactive messages and Recipes, and human errands on Ultra. Browsing the web and checking out purchases are out of scope in this boundary — Poke prepares the decision, you complete payment. Unconfirmed details are marked NOT VERIFIED. Counts below were measured from the files on disk.
+Beyond the 10 overview pages above, this section now holds **497 original items** written specifically for Poke's documented model: messaging-native use, inbox and calendar watching, proactive messages and Recipes, and human errands on Ultra. Browsing the web and checking out purchases are out of scope in this boundary — Poke prepares the decision, you complete payment. Unconfirmed details are marked NOT VERIFIED. Counts below were measured from the files on disk.
 
 | Category | Items | Index |
 |---|---:|---|
-| Skills | 60 | [skills/README.md](skills/README.md) |
-| Prompts | 40 | [prompts/README.md](prompts/README.md) |
-| Templates | 40 | [templates/README.md](templates/README.md) |
+| Skills | 80 | [skills/README.md](skills/README.md) |
+| Prompts | 60 | [prompts/README.md](prompts/README.md) |
+| Templates | 60 | [templates/README.md](templates/README.md) |
 | Scripts | 20 | [scripts/README.md](scripts/README.md) |
 | Bundles | 10 | [bundles/README.md](bundles/README.md) |
-| Examples | 16 | [examples/README.md](examples/README.md) |
-| Checklists | 16 | [checklists/README.md](checklists/README.md) |
+| Examples | 26 | [examples/README.md](examples/README.md) |
+| Checklists | 26 | [checklists/README.md](checklists/README.md) |
 | Glossaries | 8 | [glossaries/README.md](glossaries/README.md) |
 | Decision trees | 8 | [decision-trees/README.md](decision-trees/README.md) |
 | Rubrics | 8 | [rubrics/README.md](rubrics/README.md) |
-| Playbooks | 10 | [playbooks/README.md](playbooks/README.md) |
+| Playbooks | 18 | [playbooks/README.md](playbooks/README.md) |
 | Case studies (illustrative) | 6 | [case-studies/README.md](case-studies/README.md) |
 | Comparisons | 6 | [comparisons/README.md](comparisons/README.md) |
-| Troubleshooting | 10 | [troubleshooting/README.md](troubleshooting/README.md) |
+| Troubleshooting | 18 | [troubleshooting/README.md](troubleshooting/README.md) |
 | Message packs | 6 | [message-packs/README.md](message-packs/README.md) |
 | Study plans | 5 | [study-plans/README.md](study-plans/README.md) |
 | Interview kits | 5 | [interview-kits/README.md](interview-kits/README.md) |
 | Worksheets | 8 | [worksheets/README.md](worksheets/README.md) |
 
-Total new items: **282**, plus 18 category index pages. Scripts are safe, offline, standard-library Python; run any with `--help`.
+Total items: **497**, plus 30 category index pages. Scripts are safe, offline, standard-library Python; run any with `--help`.
 <!-- poke-expansion:end -->
 ## Official links
 
@@ -94,3 +94,22 @@ Total new items: **282**, plus 18 category index pages. Scripts are safe, offlin
 - [Release notes](https://poke.com/docs/release-notes)
 - [Privacy](https://poke.com/privacy)
 - [Terms](https://poke.com/terms)
+
+## Expansion library (added 2026-12-25)
+
+215 further original items were added for Poke: 119 items in twelve new categories (each with its own index), plus 96 items expanding existing categories (skills +20 to 80, prompts +20 to 60, templates +20 to 60, examples +10 to 26, checklists +10 to 26, playbooks +8 to 18, troubleshooting +8 to 18). Every expansion item states when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED marks. Section totals after expansion: **497 library items**, 30 category index pages, 10 overview pages, **537 files**. Counts were measured from the files on disk.
+
+| New category | Items | Index |
+|---|---:|---|
+| Workflows | 15 | [workflows/README.md](workflows/README.md) |
+| Integrations | 12 | [integrations/README.md](integrations/README.md) |
+| Automations | 12 | [automations/README.md](automations/README.md) |
+| Evaluations | 10 | [evaluations/README.md](evaluations/README.md) |
+| Migration Guides | 8 | [migration-guides/README.md](migration-guides/README.md) |
+| Accessibility | 8 | [accessibility/README.md](accessibility/README.md) |
+| Localization | 8 | [localization/README.md](localization/README.md) |
+| Security Audits | 10 | [security-audits/README.md](security-audits/README.md) |
+| Cost Models | 8 | [cost-models/README.md](cost-models/README.md) |
+| Failure Modes | 10 | [failure-modes/README.md](failure-modes/README.md) |
+| User Journeys | 10 | [user-journeys/README.md](user-journeys/README.md) |
+| Data Exports | 8 | [data-exports/README.md](data-exports/README.md) |

@@ -64,26 +64,49 @@ Original English material under the repository MIT licence, specific to family l
 
 | Category | Count | Index |
 |---|---:|---|
-| Skills (`skills/<name>/SKILL.md`) | 60 | [skills/README.md](skills/README.md) |
-| Prompts | 40 | [prompts/README.md](prompts/README.md) |
-| Templates | 40 | [templates/README.md](templates/README.md) |
+| Skills (`skills/<name>/SKILL.md`) | 80 | [skills/README.md](skills/README.md) |
+| Prompts | 60 | [prompts/README.md](prompts/README.md) |
+| Templates | 60 | [templates/README.md](templates/README.md) |
 | Scripts (safe stdlib Python, `--help`) | 20 | [scripts/README.md](scripts/README.md) |
 | Bundles (`bundles/<name>/README.md`) | 10 | [bundles/README.md](bundles/README.md) |
-| Examples | 16 | [examples/README.md](examples/README.md) |
-| Checklists | 16 | [checklists/README.md](checklists/README.md) |
+| Examples | 26 | [examples/README.md](examples/README.md) |
+| Checklists | 26 | [checklists/README.md](checklists/README.md) |
 | Glossaries | 8 | [glossaries/README.md](glossaries/README.md) |
 | Decision trees | 8 | [decision-trees/README.md](decision-trees/README.md) |
 | Rubrics | 8 | [rubrics/README.md](rubrics/README.md) |
-| Playbooks | 10 | [playbooks/README.md](playbooks/README.md) |
+| Playbooks | 18 | [playbooks/README.md](playbooks/README.md) |
 | Case studies (illustrative) | 6 | [case-studies/README.md](case-studies/README.md) |
 | Comparisons | 6 | [comparisons/README.md](comparisons/README.md) |
-| Troubleshooting | 10 | [troubleshooting/README.md](troubleshooting/README.md) |
+| Troubleshooting | 18 | [troubleshooting/README.md](troubleshooting/README.md) |
 | Message packs | 6 | [message-packs/README.md](message-packs/README.md) |
 | Study plans | 5 | [study-plans/README.md](study-plans/README.md) |
 | Interview kits | 5 | [interview-kits/README.md](interview-kits/README.md) |
 | Worksheets | 8 | [worksheets/README.md](worksheets/README.md) |
 
-Total expanded files: 282 content files plus 18 category indexes = 300 new files, alongside the 10 overview pages above.
+Total expanded files: 497 content files plus 30 category indexes = 527 expansion files, alongside the 10 overview pages above.
+
+
+## Expansion library — 2026-12-25 addition
+
+Added 215 new original English files under the repository MIT licence, grounded in Ohai's documented capabilities, plus 12 new category index pages. Anything unconfirmed remains NOT VERIFIED. Counts measured at generation; recount before quoting.
+
+| New category | Items |
+|---|---:|
+| [workflows](workflows/README.md) | 15 |
+| [integrations](integrations/README.md) | 12 |
+| [automations](automations/README.md) | 12 |
+| [evaluations](evaluations/README.md) | 10 |
+| [migration guides](migration-guides/README.md) | 8 |
+| [accessibility](accessibility/README.md) | 8 |
+| [localization](localization/README.md) | 8 |
+| [security audits](security-audits/README.md) | 10 |
+| [cost models](cost-models/README.md) | 8 |
+| [failure modes](failure-modes/README.md) | 10 |
+| [user journeys](user-journeys/README.md) | 10 |
+| [data exports](data-exports/README.md) | 8 |
+
+Expanded existing categories: [skills](skills/README.md) +20 , [prompts](prompts/README.md) +20 , [templates](templates/README.md) +20 , [examples](examples/README.md) +10 , [checklists](checklists/README.md) +10 , [playbooks](playbooks/README.md) +8 , [troubleshooting](troubleshooting/README.md) +8.
+Updated category totals: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
 
 ## Official links
 

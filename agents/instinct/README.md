@@ -61,28 +61,50 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 <!-- library:start -->
 ## Reference library
 
-Original, Instinct-specific material grounded in the documented capabilities, channels, pricing, and limits above (checked 2026-12-25). 283 items across 18 categories, each category with its own index. Unconfirmed behaviour is marked NOT VERIFIED; no feature or price is invented.
+Original, Instinct-specific material grounded in the documented capabilities, channels, pricing, and limits above (checked 2026-12-25). 498 items across 30 categories, each category with its own index. Unconfirmed behaviour is marked NOT VERIFIED; no feature or price is invented.
 
-- [Skills](skills/README.md) — 60 items
-- [Prompts](prompts/README.md) — 41 items
-- [Templates](templates/README.md) — 40 items
+- [Skills](skills/README.md) — 80 items
+- [Prompts](prompts/README.md) — 61 items
+- [Templates](templates/README.md) — 60 items
 - [Scripts](scripts/README.md) — 20 items
 - [Bundles](bundles/README.md) — 10 items
-- [Examples](examples/README.md) — 16 items
-- [Checklists](checklists/README.md) — 16 items
+- [Examples](examples/README.md) — 26 items
+- [Checklists](checklists/README.md) — 26 items
 - [Glossaries](glossaries/README.md) — 8 items
 - [Decision trees](decision-trees/README.md) — 8 items
 - [Rubrics](rubrics/README.md) — 8 items
-- [Playbooks](playbooks/README.md) — 10 items
+- [Playbooks](playbooks/README.md) — 18 items
 - [Case studies](case-studies/README.md) — 6 items
 - [Comparisons](comparisons/README.md) — 6 items
-- [Troubleshooting](troubleshooting/README.md) — 10 items
+- [Troubleshooting](troubleshooting/README.md) — 18 items
 - [Message packs](message-packs/README.md) — 6 items
 - [Study plans](study-plans/README.md) — 5 items
 - [Interview kits](interview-kits/README.md) — 5 items
 - [Worksheets](worksheets/README.md) — 8 items
 
 <!-- library:end -->
+
+
+## Expansion library (2026-12-25)
+
+227 new files in this expansion: 215 new items plus 12 new category indexes, each item with when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED where unconfirmed. Expanded existing categories now total: skills 80, prompts 61, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+
+| New category | Items |
+|---|---:|
+| [workflows](workflows/README.md) | 15 |
+| [integrations](integrations/README.md) | 12 |
+| [automations](automations/README.md) | 12 |
+| [evaluations](evaluations/README.md) | 10 |
+| [migration-guides](migration-guides/README.md) | 8 |
+| [accessibility](accessibility/README.md) | 8 |
+| [localization](localization/README.md) | 8 |
+| [security-audits](security-audits/README.md) | 10 |
+| [cost-models](cost-models/README.md) | 8 |
+| [failure-modes](failure-modes/README.md) | 10 |
+| [user-journeys](user-journeys/README.md) | 10 |
+| [data-exports](data-exports/README.md) | 8 |
+| **New items in expansion** | **215** |
+| New category indexes | 12 |
 
 ## Official links
 

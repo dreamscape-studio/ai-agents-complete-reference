@@ -64,3 +64,26 @@
 - [Geographic Fit](geographic-fit/SKILL.md) — state city, market, and travel reality so matches are useful in the right place
 - [Timezone-Aware Scheduling](timezone-scheduling/SKILL.md) — propose meeting times with explicit timezones and humane hours for both sides
 - [Introduction Outcome Tracking](outcome-tracking/SKILL.md) — log asks, opt-ins, meetings, and outcomes locally to learn what actually works
+
+## Added in the 2026-12-25 expansion (20 new, 80 total)
+
+- [Community manager hire introduction](community-manager-hire/SKILL.md) - a product community is growing faster than the founder can moderate
+- [Angel syndicate lead introduction](angel-syndicate-lead/SKILL.md) - a pre-seed round needs a syndicate lead who brings other angels
+- [Venture debt lender introduction](venture-debt-lender/SKILL.md) - a company with revenue wants to compare venture debt against extending runway with equity
+- [Nonprofit grant writer introduction](nonprofit-grant-writer/SKILL.md) - a small nonprofit keeps missing grant deadlines for lack of writing capacity
+- [Small-batch manufacturer introduction](small-batch-manufacturer/SKILL.md) - a hardware product needs a first run of five hundred units, not fifty thousand
+- [Packaging designer introduction](packaging-designer-intro/SKILL.md) - retail-ready packaging is the blocker between product and shelf
+- [Retail buyer introduction](retail-buyer-intro/SKILL.md) - a consumer brand wants a first retail listing and does not know the buyer landscape
+- [Hospital innovation pilot introduction](hospital-innovation-pilot/SKILL.md) - a health startup needs a clinical pilot partner and cold outreach goes nowhere
+- [University research partner introduction](university-research-partner/SKILL.md) - a company wants academic validation and does not know which lab fits
+- [Conference speaker swap introduction](conference-speaker-swap/SKILL.md) - two event organisers could swap speakers and audiences if introduced
+- [Newsletter cross-promotion introduction](newsletter-cross-promotion/SKILL.md) - a newsletter writer wants a cross-promotion partner with overlapping readers
+- [Open source maintainer collaboration introduction](open-source-maintainer-collab/SKILL.md) - a maintainer wants a co-maintainer for a growing project
+- [Data engineer hire introduction](data-engineer-hire/SKILL.md) - pipelines break weekly and the first data engineer hire is overdue
+- [Chief of staff hire introduction](chief-of-staff-hire/SKILL.md) - a founder's calendar and follow-ups need a chief of staff, a role defined by trust
+- [Sales coach introduction](sales-coach-intro/SKILL.md) - founder-led sales works but does not scale to the first two account executives
+- [Customer success leader peer introduction](customer-success-leader-peer/SKILL.md) - a first CS hire wants a peer who has built onboarding from scratch
+- [Independent board member introduction](independent-board-member/SKILL.md) - a board needs an independent member with operating experience in the sector
+- [Interim COO introduction](interim-coo-intro/SKILL.md) - operations need senior cover for six months during a transition
+- [New market localisation partner introduction](new-market-localisation-partner/SKILL.md) - entering a new country needs a partner who knows local channels
+- [Payment processor partnership introduction](payment-processor-partnership/SKILL.md) - a platform wants a payments partnership and does not know the partner teams

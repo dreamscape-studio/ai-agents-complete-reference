@@ -22,3 +22,18 @@ Worked examples of Hark Pro delegation with approvals and evidence. Illustrative
 - [Disruption Rebooking Options](disruption-rebooking-options.md) — Cancelled leg, options table, decision kept human.
 
 [Back to Hark Pro overview](../README.md)
+
+## Expansion additions (2026-12-25) — 10 new items
+
+- [Warranty replacement won](warranty-replacement-won.md) — A warranty claim that ended in replacement after evidence was organised.
+- [Tariff switch saved](tariff-switch-saved.md) — An energy switch decided on annualised cost, not unit rate.
+- [Panel staleness caught](panel-staleness-caught.md) — A stale Panel caught by its updated-at warning before a decision.
+- [Memory contradiction fixed](memory-contradiction-fixed.md) — Contradictory memory surfaced and corrected before a booking.
+- [Suggestion diet worked](suggestion-diet.md) — Cutting Action Button noise with a morning digest and never-suggest rules.
+- [Fee hunt changed the booking](fee-hunt-saved-booking.md) — A fee hunt that reversed which hotel was actually cheaper.
+- [Family sharing fixed](family-sharing-fixed.md) — A sharing matrix that stopped payment Projects leaking to the household.
+- [Quote expiry decision](quote-expiry-decision.md) — A quote accepted calmly before expiry after like-for-like checks.
+- [Document expiry saved a trip](document-expiry-saved-trip.md) — An expiring passport caught months before travel.
+- [Exit pack rehearsed](exit-pack-rehearsed.md) — A full exit pack assembled and verified while staying a customer.
+
+[Back to Hark Pro overview](../README.md)

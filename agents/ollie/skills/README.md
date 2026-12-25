@@ -6,7 +6,7 @@
 
 Reusable historical/migration skills: preserving family workflows, exporting and archiving, securing accounts, and evaluating replacements after the 2026-11-06 shutdown.
 
-## Index (60)
+## Index (80)
 
 - [Shutdown notice triage](shutdown-notice-triage/SKILL.md) - Separate what the farewell notice actually promised from what a household merely hopes it promised
 - [Data export request](data-export-request/SKILL.md) - Ask for and capture whatever export was promised without inventing a format that was never documented
@@ -68,3 +68,26 @@ Reusable historical/migration skills: preserving family workflows, exporting and
 - [Parallel run management](parallel-run-management/SKILL.md) - Run old habits and the replacement side by side briefly, then stop
 - [Post-migration review](post-migration-review/SKILL.md) - Review the migration a month later against the original inventory
 - [Lessons learned capture](lessons-learned-capture/SKILL.md) - Write the household's lessons from a hosted agent shutting down
+
+## Added in the 2026-12-25 expansion (20; category total 80)
+
+- [Calendar from PDFs discipline (Ollie)](pdf-event-intake-skill/SKILL.md)
+- [Schedule-conflict warnings discipline (Ollie)](conflict-warnings-skill/SKILL.md)
+- [Meal planning routine discipline (Ollie)](meal-plan-routine-skill/SKILL.md)
+- [Grocery list routine discipline (Ollie)](grocery-list-routine-skill/SKILL.md)
+- [Ollie for Meals app discipline (Ollie)](ollie-for-meals-app-skill/SKILL.md)
+- [Family memory: schools and routines discipline (Ollie)](family-memory-schools-skill/SKILL.md)
+- [Household routines discipline (Ollie)](household-routines-skill/SKILL.md)
+- [Promised text export discipline (Ollie)](text-export-capture-skill/SKILL.md)
+- [Partial-month refund discipline (Ollie)](refund-partial-month-skill/SKILL.md)
+- [Message metering lesson discipline (Ollie)](message-metering-lesson-skill/SKILL.md)
+- [Daily allowance design discipline (Ollie)](daily-allowance-design-skill/SKILL.md)
+- [Top-up pricing discipline (Ollie)](top-up-pricing-skill/SKILL.md)
+- [US/Canada terms scope discipline (Ollie)](us-canada-scope-skill/SKILL.md)
+- [SMS/MMS/RCS/iMessage channels discipline (Ollie)](text-channels-skill/SKILL.md)
+- [Email access revocation discipline (Ollie)](email-access-revocation-skill/SKILL.md)
+- [Calendar access revocation discipline (Ollie)](calendar-access-revocation-skill/SKILL.md)
+- [Caregiver information slice discipline (Ollie)](caregiver-slice-skill/SKILL.md)
+- [Replacement trial discipline (Ollie)](replacement-trial-skill/SKILL.md)
+- [Parallel run discipline (Ollie)](parallel-run-skill/SKILL.md)
+- [Briefing rebuild by hand discipline (Ollie)](briefing-rebuild-skill/SKILL.md)

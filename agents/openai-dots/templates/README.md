@@ -4,7 +4,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with OpenAI.
 
-Forty original fill-in templates for delegating to, approving, and reviewing an OpenAI dot.
+Sixty original fill-in templates for delegating to, approving, and reviewing an OpenAI dot.
 
 - [Delegation brief template](delegation-brief-template.md) — One-page brief: outcome, sources, change scope, approval line, evidence, check-ins, and stop condition.
 - [Custom Rules starter template](custom-rules-starter-template.md) — Allow, ask-first, and block lists you adapt before connecting apps to your dot.
@@ -46,3 +46,28 @@ Forty original fill-in templates for delegating to, approving, and reviewing an 
 - [Rule change proposal template](rule-change-proposal-template.md) — Current rule, proposed wording, reason, risk, and your approval decision.
 - [Source quality scorecard template](source-quality-scorecard-template.md) — Source, owner, freshness, reliability, and whether your dot may act on it alone.
 - [First week plan template](first-week-plan-template.md) — Day-by-day low-risk tasks, reviews, and scope widening for a new dot.
+
+## Expansion — 20 more (total 60)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Template: voice call briefing in ChatGPT](templates-voice-call-briefing.md) — Talking through a decision while the dot holds the evidence.
+- [Template: limited-beta texting setup](templates-texting-beta-limits.md) — Texting a dot where the beta is available.
+- [Template: ChatGPT Work delegation handoff](templates-work-delegation-handoff.md) — A dot starts or manages a work task that counts toward work limits.
+- [Template: Codex cloud environment delegation](templates-codex-cloud-environment.md) — A dot delegates coding into a codex cloud environment you created first.
+- [Template: secure sign-in with saved passwords](templates-secure-sign-in-flow.md) — 1password or chatgpt password manager filling supported sites.
+- [Template: meeting notes consent and retention](templates-meeting-notes-consent.md) — Macos meeting notes from your microphone and system audio, business/enterprise rollout.
+- [Template: specialist dot for procurement (preview)](templates-specialist-dot-procurement.md) — Organisation pilot dot with its own identity for procurement.
+- [Template: specialist dot for invoice processing (preview)](templates-specialist-dot-invoicing.md) — Organisation pilot dot handling invoice intake.
+- [Template: specialist dot for customer support (preview)](templates-specialist-dot-support.md) — Organisation pilot dot drafting support replies.
+- [Template: specialist dot for commercial contracting (preview)](templates-specialist-dot-contracting.md) — Organisation pilot dot preparing contract comparisons.
+- [Template: scheduled task pause and resume](templates-scheduled-task-pause.md) — Pausing one recurring check without stopping separate work or codex tasks.
+- [Template: memory deletion versus app disconnect](templates-memory-deletion-reset.md) — Disconnecting an app stops new sharing but learned context remains.
+- [Template: model-training setting review](templates-training-setting-review.md) — The personal-plan setting controlling whether dot work may be used for training.
+- [Template: deeper-work allowance budgeting](templates-allowance-budgeting.md) — Planning work against an unpublished allowance and a temporarily raised plus limit.
+- [Template: Enterprise admin policy alignment](templates-enterprise-admin-policy.md) — Workspace tool availability and approval policy set by admins.
+- [Template: grant deadline watch](templates-grant-deadline-watch.md) — Tracking a grant call, eligibility, and document readiness over weeks.
+- [Template: conference submission preparation](templates-conference-submission-prep.md) — Assembling abstract, figures, and forms before a submission deadline.
+- [Template: vendor contract renewal preparation](templates-vendor-contract-renewal.md) — Comparing usage, price change, and alternatives before renewal.
+- [Template: website accessibility audit in the cloud browser](templates-accessibility-site-audit.md) — Checking pages you own for keyboard, contrast, and heading problems.
+- [Template: quarter-end close preparation](templates-quarter-end-close.md) — Gathering receipts, invoices, and reconciliations into a close pack.

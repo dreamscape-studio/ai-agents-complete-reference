@@ -58,6 +58,29 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+
+## Expansion library — 2026-12-25 addition
+
+Added 215 new original English files under the repository MIT licence, grounded in Martin's documented capabilities, plus 12 new category index pages. Anything unconfirmed remains NOT VERIFIED. Counts measured at generation; recount before quoting.
+
+| New category | Items |
+|---|---:|
+| [workflows](workflows/README.md) | 15 |
+| [integrations](integrations/README.md) | 12 |
+| [automations](automations/README.md) | 12 |
+| [evaluations](evaluations/README.md) | 10 |
+| [migration guides](migration-guides/README.md) | 8 |
+| [accessibility](accessibility/README.md) | 8 |
+| [localization](localization/README.md) | 8 |
+| [security audits](security-audits/README.md) | 10 |
+| [cost models](cost-models/README.md) | 8 |
+| [failure modes](failure-modes/README.md) | 10 |
+| [user journeys](user-journeys/README.md) | 10 |
+| [data exports](data-exports/README.md) | 8 |
+
+Expanded existing categories: [skills](skills/README.md) +20 , [prompts](prompts/README.md) +20 , [templates](templates/README.md) +20 , [examples](examples/README.md) +10 , [checklists](checklists/README.md) +10 , [playbooks](playbooks/README.md) +8 , [troubleshooting](troubleshooting/README.md) +8.
+Updated category totals: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+
 ## Official links
 
 - [Homepage/pricing](https://www.trymartin.com/pricing)
@@ -71,24 +94,24 @@ Original expansion material for Martin's documented executive-assistant work —
 
 | Category | Items |
 |---|---:|
-| [skills](skills/README.md) | 60 |
-| [prompts](prompts/README.md) | 40 |
-| [templates](templates/README.md) | 40 |
+| [skills](skills/README.md) | 80 |
+| [prompts](prompts/README.md) | 60 |
+| [templates](templates/README.md) | 60 |
 | [scripts](scripts/README.md) | 20 |
 | [bundles](bundles/README.md) | 10 |
-| [examples](examples/README.md) | 16 |
-| [checklists](checklists/README.md) | 16 |
+| [examples](examples/README.md) | 26 |
+| [checklists](checklists/README.md) | 26 |
 | [glossaries](glossaries/README.md) | 8 |
 | [decision-trees](decision-trees/README.md) | 8 |
 | [rubrics](rubrics/README.md) | 8 |
-| [playbooks](playbooks/README.md) | 10 |
+| [playbooks](playbooks/README.md) | 18 |
 | [case-studies](case-studies/README.md) | 6 |
 | [comparisons](comparisons/README.md) | 6 |
-| [troubleshooting](troubleshooting/README.md) | 10 |
+| [troubleshooting](troubleshooting/README.md) | 18 |
 | [message-packs](message-packs/README.md) | 6 |
 | [study-plans](study-plans/README.md) | 5 |
 | [interview-kits](interview-kits/README.md) | 5 |
 | [worksheets](worksheets/README.md) | 8 |
-| **Total expansion items** | **282** |
+| **Total expansion items** | **497** |
 
-Plus one README index per category (18 index pages). Skills and bundles are user-side playbooks and reading paths in this reference, not Martin product features. Case studies and examples are illustrative. Anything not confirmed from official sources remains NOT VERIFIED, including Telegram scope, announced Drive/ClickUp/Notion integrations, Business tier details and continuity reporting.
+Plus one README index per category (30 index pages). Skills and bundles are user-side playbooks and reading paths in this reference, not Martin product features. Case studies and examples are illustrative. Anything not confirmed from official sources remains NOT VERIFIED, including Telegram scope, announced Drive/ClickUp/Notion integrations, Business tier details and continuity reporting.

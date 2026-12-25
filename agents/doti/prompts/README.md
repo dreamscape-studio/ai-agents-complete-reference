@@ -3,7 +3,7 @@
 [Doti overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Doti or
-> Wordbricks, Inc. 40 items, original writing under the repository MIT licence.
+> Wordbricks, Inc. 60 items, original writing under the repository MIT licence.
 
 Forty ready-to-text prompts with expected replies and cautions.
 
@@ -47,3 +47,28 @@ Forty ready-to-text prompts with expected replies and cautions.
 - [Support Question Draft](support-question-draft.md) — Ask the vendor precise questions.
 - [Exit Plan Request](exit-plan-request.md) — Leaving cleanly.
 - [Quiet Hours Setup](quiet-hours-setup.md) — Reduce ill-timed texts.
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 60 content files plus this index. Original copy-ready prompts with fill-in guidance and the weaker version to avoid.
+
+- [Product Comparison Research Prompt: Status without Retry](product-research-status-without-retry.md) - status without retry for product comparison research
+- [Trip and Weekend Planning Prompt: Options with Totals](trip-planning-options-with-totals.md) - options with totals for trip and weekend planning
+- [Bookings and Purchases Prompt: Evidence Request](bookings-purchases-evidence-request.md) - evidence request for bookings and purchases
+- [Fax and Document Sending Prompt: Correction Request](fax-documents-correction-request.md) - correction request for fax and document sending
+- [Seven-Day Trial Evaluation Prompt: Boundary Restatement](trial-week-boundary-restatement.md) - boundary restatement for seven-day trial evaluation
+- [Pricing and Value Review Prompt: Summary with Unknowns](pricing-value-summary-with-unknowns.md) - summary with unknowns for pricing and value review
+- [Training Opt-Out Prompt: Comparison with Sources](training-opt-out-comparison-with-sources.md) - comparison with sources for training opt-out
+- [Duplicate Action Prevention Prompt: Plan before Action](duplicate-retry-plan-before-action.md) - plan before action for duplicate action prevention
+- [Irreversible Action Review Prompt: Risk Scan Request](irreversible-actions-risk-scan-request.md) - risk scan request for irreversible action review
+- [Phone Number Hygiene Prompt: Handoff Note Request](phone-number-handoff-note-request.md) - handoff note request for phone number hygiene
+- [Household Shared Rules Prompt: Deadline Check](household-sharing-deadline-check.md) - deadline check for household shared rules
+- [Support Escalation Prompt: Cost Report Request](support-escalation-cost-report-request.md) - cost report request for support escalation
+- [Disconnect and Delete Prompt: Memory Correction](disconnect-delete-memory-correction.md) - memory correction for disconnect and delete
+- [Errand Batching Prompt: Quiet-mode Request](errand-batching-quiet-mode-request.md) - quiet-mode request for errand batching
+- [Event Planning Support Prompt: Escalation Request](event-planning-escalation-request.md) - escalation request for event planning support
+- [Home Maintenance Planning Prompt: Verification Request](home-maintenance-verification-request.md) - verification request for home maintenance planning
+- [Gift Research Prompt: Cleanup Proposal](gift-research-cleanup-proposal.md) - cleanup proposal for gift research
+- [Texting Intake Prompt: Weekly Recap](texting-intake-weekly-recap.md) - weekly recap for texting intake
+- [Background Cloud Work Prompt: Decision Brief](background-work-decision-brief.md) - decision brief for background cloud work
+- [Web Form Filling Prompt: Exit Request](web-forms-exit-request.md) - exit request for web form filling

@@ -6,7 +6,7 @@
 
 Sequenced playbooks from first week to inbox recovery, calendar cleanup, outward-action ramp and exit readiness.
 
-**Count: 10** (measured at generation; recount before quoting).
+**Count: 18** (measured at generation; recount before quoting).
 
 - [First Week Playbook](first-week.md)
 - [Inbox Recovery Playbook](inbox-recovery.md)
@@ -18,3 +18,14 @@ Sequenced playbooks from first week to inbox recovery, calendar cleanup, outward
 - [Cost and Plan Control Playbook](cost-and-plan-control.md)
 - [Travel and Timezones Playbook](travel-and-timezones.md)
 - [Exit Readiness Playbook](exit-readiness.md)
+
+## Added in the 2026-12-25 expansion (8; category total 18)
+
+- [Playbook: daily email digest from setup to review (Martin)](daily-email-digest-playbook.md)
+- [Playbook: proactive draft queue from setup to review (Martin)](proactive-draft-queue-playbook.md)
+- [Playbook: Gmail label backlog from setup to review (Martin)](gmail-label-backlog-playbook.md)
+- [Playbook: Outlook folder backlog from setup to review (Martin)](outlook-folder-backlog-playbook.md)
+- [Playbook: multi-inbox priority merge from setup to review (Martin)](multi-inbox-merge-playbook.md)
+- [Playbook: Meet link sweep from setup to review (Martin)](meet-link-sweep-playbook.md)
+- [Playbook: recurring series prune from setup to review (Martin)](recurring-series-prune-playbook.md)
+- [Playbook: reschedule negotiation by email from setup to review (Martin)](reschedule-negotiation-playbook.md)

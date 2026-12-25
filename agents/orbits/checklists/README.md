@@ -22,3 +22,18 @@
 - [Weekly Home Review](weekly-home-review.md)
 - [Monthly Privacy Review](monthly-privacy-review.md)
 - [Before Deleting Account](before-deleting-account.md)
+
+## Expansion — 10 more (total 26)
+
+Added 2026-12-25: 10 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Checklist: plumber quote coordination](checklists-plumber-quote-coordination.md) — Scope, access times, budget ceiling, and itemised quotes.
+- [Checklist: HVAC repair-or-replace quote comparison](checklists-hvac-quote-comparison.md) — Comparing repair and replacement quotes on total cost.
+- [Checklist: restaurant reservation phone call brief](checklists-restaurant-reservation-call.md) — Bit calls after you confirm restaurant, party, date, and fallbacks.
+- [Checklist: appointment rescheduling brief](checklists-appointment-rescheduling.md) — Moving an appointment with acceptable windows stated.
+- [Checklist: authorised purchase approval gate](checklists-authorized-purchase-gate.md) — Item, seller, total, and cancellation terms before any spend.
+- [Checklist: web research for a household decision](checklists-web-research-household.md) — Research with sources for a purchase or provider choice.
+- [Checklist: babysitter coordination beyond the household](checklists-babysitter-coordination.md) — Agreeing who may be contacted and what may be shared.
+- [Checklist: cleaner visit coordination](checklists-cleaner-visit-coordination.md) — Scope, access, and visit rhythm agreed in advance.
+- [Checklist: moving service request and quotes](checklists-moving-service-request.md) — Inventory, dates, and quote comparison for a move.
+- [Checklist: snow removal service plan](checklists-snow-removal-plan.md) — Seasonal contract versus per-visit decisions.

@@ -46,3 +46,28 @@ Operator records for hosts, channels, skills, backups, models, schedules and inc
 - [Exit inventory](exit-inventory.md)
 - [Household agent agreement](household-agreement.md)
 - [Travel mode card](travel-mode-card.md)
+
+## Expansion — 20 more (total 60)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Template: shell execution guardrails](templates-shell-command-guardrails.md) — Deciding which commands run freely, ask first, or never run.
+- [Template: web search source rules](templates-web-search-source-rules.md) — Ranking sources the agent may trust for operator decisions.
+- [Template: third-party skill vetting before install](templates-skill-install-vetting.md) — Reading a skill's code and permissions before it runs on your host.
+- [Template: plugin permission review](templates-plugin-permission-review.md) — Checking what a plugin can read, write, and send.
+- [Template: workspace memory file curation](templates-workspace-memory-curation.md) — Keeping memory files accurate, deduplicated, and reviewable.
+- [Template: scheduled background operation](templates-scheduled-background-jobs.md) — Recurring checks that run through the gateway while you are away.
+- [Template: iPhone or iPad pairing scope](templates-iphone-pairing.md) — Pairing a device for notifications or control with narrow scope.
+- [Template: model provider sign-in and API keys](templates-model-provider-keys.md) — Choosing provider sign-in, api keys, or cli login reuse.
+- [Template: local model routing for private tasks](templates-local-model-routing.md) — Running a local model for tasks that must not leave the host.
+- [Template: Docker install path upkeep](templates-docker-install-path.md) — Running openclaw in docker with volumes and updates planned.
+- [Template: Nix install path upkeep](templates-nix-install-path.md) — Reproducible installs and rollbacks through nix.
+- [Template: npm install path upkeep](templates-npm-install-path.md) — Installing and updating through npm with version pinning.
+- [Template: native installer path upkeep](templates-native-installer-path.md) — Using the native installer and keeping the host tidy.
+- [Template: health checks and doctor triage](templates-health-check-doctor.md) — Interpreting doctor output before changing configuration.
+- [Template: Telegram channel scope](templates-telegram-channel-scope.md) — Connecting telegram with an allowlist and group boundaries.
+- [Template: WhatsApp channel scope](templates-whatsapp-channel-scope.md) — Connecting whatsapp without exposing your personal number to strangers.
+- [Template: Discord channel scope](templates-discord-channel-scope.md) — Connecting discord servers with per-channel rules.
+- [Template: Slack channel scope](templates-slack-channel-scope.md) — Connecting slack workspaces with channel-level boundaries.
+- [Template: Signal channel scope](templates-signal-channel-scope.md) — Connecting signal with registered-number discipline.
+- [Template: Matrix channel scope](templates-matrix-channel-scope.md) — Connecting matrix rooms with homeserver trust decided.

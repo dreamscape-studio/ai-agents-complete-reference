@@ -20,3 +20,16 @@ Original examples written specifically for Maverick's permission-first, text-nat
 - [Example: CRM diff approved](crm-diff-approved.md) — field-by-field change shown before applying
 - [Example: a prompt declined](declined-prompt.md) — a wrong recipient caught at the approval step
 - [Example: Telegram bot setup](telegram-setup.md) — own bot created from the web app with rules restated
+
+## Added in the 2026-12-25 expansion (10; category total 26)
+
+- [Example: HubSpot deal review, checked by hand (Maverick)](hubspot-deal-review-example.md)
+- [Example: Salesforce record change, checked by hand (Maverick)](salesforce-record-change-example.md)
+- [Example: Shopify order brief, checked by hand (Maverick)](shopify-order-brief-example.md)
+- [Example: Stripe payment brief, checked by hand (Maverick)](stripe-payment-brief-example.md)
+- [Example: QuickBooks expense brief, checked by hand (Maverick)](quickbooks-expense-brief-example.md)
+- [Example: persistent memory, checked by hand (Maverick)](persistent-memory-example.md)
+- [Example: scheduled task design, checked by hand (Maverick)](scheduled-task-design-example.md)
+- [Example: follow-up when plans change, checked by hand (Maverick)](follow-up-when-plans-change-example.md)
+- [Example: proactive first message, checked by hand (Maverick)](proactive-first-message-example.md)
+- [Example: 500-task Pro budget, checked by hand (Maverick)](five-hundred-task-budget-example.md)

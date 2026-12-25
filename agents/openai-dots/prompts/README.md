@@ -4,7 +4,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with OpenAI.
 
-Forty original, copy-ready prompts for an OpenAI dot. Each states outcome, sources, approval line, and evidence to return.
+Sixty original, copy-ready prompts for an OpenAI dot. Each states outcome, sources, approval line, and evidence to return.
 
 - [Morning calendar brief prompt](morning-calendar-brief-prompt.md) — Ask your dot to review today and tomorrow each weekday, flag conflicts and unprepared meetings, and message no one.
 - [Quiet inbox digest prompt](quiet-inbox-digest-prompt.md) — Get one daily digest of email that needs a decision, grouped by sender, with drafts held for approval.
@@ -46,3 +46,28 @@ Forty original, copy-ready prompts for an OpenAI dot. Each states outcome, sourc
 - [Procurement comparison prompt](procurement-comparison-prompt.md) — Compare supplier quotes you provide on total cost, terms, and risks; recommend, never order.
 - [Contract renewal prep prompt](contract-renewal-prep-prompt.md) — Prepare a renewal brief: usage, cost history, alternatives, and negotiation points, before the deadline.
 - [Stop and report prompt](stop-and-report-prompt.md) — Pause a project cleanly: report done, running, scheduled, and separate Work or Codex tasks before anything new starts.
+
+## Expansion — 20 more (total 60)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Prompt: expense receipt monthly table](prompts-expense-receipt-table.md) — Collecting receipts from email into a categorised monthly table.
+- [Prompt: hiring pipeline summary and next steps](prompts-hiring-pipeline-summary.md) — Summarising candidate stages and drafting next-step messages.
+- [Prompt: procurement quote comparison](prompts-procurement-quote-comparison.md) — Comparing supplier quotes on total cost, terms, and risk.
+- [Prompt: document staleness sweep](prompts-document-staleness-sweep.md) — Finding shared documents whose facts no longer match newer sources.
+- [Prompt: Activity View audit](prompts-activity-view-audit.md) — Reviewing what a dot actually did between conversations.
+- [Prompt: cloud browser takeover and hand-back](prompts-cloud-browser-takeover.md) — Inspecting or rescuing work on the dot's own cloud computer.
+- [Prompt: optional local computer session](prompts-local-computer-session.md) — Using local files or local browser only while the desktop app stays open.
+- [Prompt: plugin permission scoping](prompts-plugin-permission-scope.md) — Separating read access from write or send access in connected apps.
+- [Prompt: proactive research private notes](prompts-proactive-research-notes.md) — Read-only background review of connected apps that saves private notes.
+- [Prompt: Custom Rules conflict resolution](prompts-custom-rules-conflict.md) — Allow, require-approval, or block rules that overlap on one action.
+- [Prompt: auto-review block handling](prompts-auto-review-block.md) — A separate check blocks or routes a planned action to approval.
+- [Prompt: dot email address triage](prompts-dot-email-inbox.md) — Mail sent to the dot's own email address on eligible plans.
+- [Prompt: Slack delegation boundaries](prompts-slack-channel-delegation.md) — Giving a dot work from slack without widening its authority.
+- [Prompt: voice call briefing in ChatGPT](prompts-voice-call-briefing.md) — Talking through a decision while the dot holds the evidence.
+- [Prompt: limited-beta texting setup](prompts-texting-beta-limits.md) — Texting a dot where the beta is available.
+- [Prompt: ChatGPT Work delegation handoff](prompts-work-delegation-handoff.md) — A dot starts or manages a work task that counts toward work limits.
+- [Prompt: Codex cloud environment delegation](prompts-codex-cloud-environment.md) — A dot delegates coding into a codex cloud environment you created first.
+- [Prompt: secure sign-in with saved passwords](prompts-secure-sign-in-flow.md) — 1password or chatgpt password manager filling supported sites.
+- [Prompt: meeting notes consent and retention](prompts-meeting-notes-consent.md) — Macos meeting notes from your microphone and system audio, business/enterprise rollout.
+- [Prompt: specialist dot for procurement (preview)](prompts-specialist-dot-procurement.md) — Organisation pilot dot with its own identity for procurement.

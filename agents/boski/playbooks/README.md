@@ -18,3 +18,14 @@ Step-by-step playbooks for subscription cleanouts, bill seasons, refund sprints 
 - [Student money setup](student-money-setup.md) - First subscriptions and bills on a tight budget
 - [Freelancer expense errands](freelancer-expense-errands.md) - Tools, subscriptions and receipts for solo work
 - [Exit without losing money](exit-without-losing-money.md) - Leaving the agent service cleanly
+
+## Added in the 2026-12-25 expansion (8 new, 18 total)
+
+- [Dating app subscription exit playbook](dating-app-subscription-exit-playbook.md) - a dating subscription renews through an app store maze
+- [Recurring charity donation review playbook](charity-donation-review-playbook.md) - charitable donations deserve the same review as subscriptions, respectfully
+- [Professional membership renewal value playbook](professional-membership-renewal-playbook.md) - a professional membership renews at a price its benefits may not justify
+- [Magazine subscription renewal trap playbook](magazine-subscription-renewal-trap-playbook.md) - a cheap introductory magazine deal renews at full price automatically
+- [Box subscription skip versus cancel playbook](box-subscription-skip-versus-cancel-playbook.md) - a subscription box delights twice a year and wastes money ten times
+- [Car wash membership break-even playbook](car-wash-membership-breakeven-playbook.md) - an unlimited car wash membership needs more washes than life allows
+- [Parking permit comparison playbook](parking-permit-comparison-playbook.md) - parking permits and apps charge differently for the same street
+- [Storage unit downsizing playbook](storage-unit-downsizing-playbook.md) - a storage unit holds things worth less than a year of rent

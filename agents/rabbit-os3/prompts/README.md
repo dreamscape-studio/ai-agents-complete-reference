@@ -4,7 +4,7 @@
 
 > Unofficial community reference for rabbit OS3, checked 2026-12-25. Original writing under the repository MIT licence. Documented capabilities are vendor claims, not independent proof; anything unconfirmed is marked NOT VERIFIED. Official sources win on conflict: see [sources](../sources.md).
 
-Forty copy-ready prompts that name the machine, scope, approval gate and evidence OS3 needs.
+60 copy-ready prompts that name the machine, scope, approval gate and evidence OS3 needs.
 
 - [Name the machine for every task](name-the-machine.md) — any task touching a connected computer
 - [Preview terminal commands before they run](command-preview-request.md) — OS3 proposes terminal work
@@ -46,3 +46,28 @@ Forty copy-ready prompts that name the machine, scope, approval gate and evidenc
 - [Review r1 journal entries](r1-journal-review.md) — voice journal in use
 - [Audit reminders and alarms](reminder-audit.md) — reminders accumulate on r1
 - [Check a taught task on another machine](teach-handover-check.md) — skill moving computers
+
+## Expansion items (added 2026-12-25)
+
+20 further original prompts items, each grounded in rabbit OS3's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Audit My Machines Prompt](audit-my-machines-prompt.md) — Ask OS3 to audit connected machines, scopes, and last activity
+- [Build Me a Report from These Files](build-me-a-report-from-these-files.md) — Commission a sourced report from named files on a named machine
+- [Compare These Two Folders](compare-these-two-folders.md) — Compare two folders across machines and report differences without changing anything
+- [Convert and Verify These Documents](convert-and-verify-these-documents.md) — Convert documents with a sample-first fidelity check
+- [Design an r1 Program for This](design-an-r1-program-for-this.md) — Design an r1 program for one daily friction, button-first
+- [Diagnose This Error Log](diagnose-this-error-log.md) — Diagnose an error log into likely causes and safe next steps
+- [Find Every Copy of This File](find-every-copy-of-this-file.md) — Find every copy of a file across machines with dates and sizes
+- [Make Me a Morning Brief r1](make-me-a-morning-brief-r1.md) — Create an r1 morning brief format readable in ten seconds
+- [Plan This Migration Prompt](plan-this-migration-prompt.md) — Plan a file or machine migration with inventory, risks, and rollback
+- [Preview This Bulk Action](preview-this-bulk-action.md) — Preview a bulk file action as a mapping table before anything executes
+- [Research This with Sources](research-this-with-sources.md) — Research a question with sources listed before conclusions
+- [Review My Skills Library](review-my-skills-library.md) — Review the skill library for duplicates, staleness, and missing tests
+- [Script This Phone Call](script-this-phone-call.md) — Script a delegated phone call inside fifteen minutes with boundary lines
+- [Summarise This Meeting Recording](summarise-this-meeting-recording.md) — Summarise a meeting recording into decisions, actions, and open questions
+- [Teach Me What You Did](teach-me-what-you-did.md) — Get a plain-language explanation of what OS3 did and why, after a task
+- [Test This Skill Safely](test-this-skill-safely.md) — Test a skill on harmless inputs and report reliability honestly
+- [Tidy This Folder by Proposal](tidy-this-folder-by-proposal.md) — Propose a folder tidy as a mapping table, executing nothing yet
+- [Turn This Sketch into a Program](turn-this-sketch-into-a-program.md) — Turn a sketch into an r1 program specification with screens and button flows
+- [Verify My Backups Prompt](verify-my-backups-prompt.md) — Verify backups across machines with restore tests, not just ages
+- [What Can You See on This Machine](what-can-you-see-on-this-machine.md) — Ask OS3 to report exactly what it can access on a named machine

@@ -20,3 +20,16 @@ Original checklists written specifically for Maverick's permission-first, text-n
 - [Monthly hygiene check](monthly-hygiene.md) — apps, memory, tasks and renewal date reviewed
 - [Incident response check](incident-response.md) — decline, explain, reverse, change one rule
 - [Exit check](exit-check.md) — disconnect apps, request deletion, keep confirmations
+
+## Added in the 2026-12-25 expansion (10; category total 26)
+
+- [Checklist: follow-up when plans change (Maverick)](follow-up-when-plans-change-checklist.md)
+- [Checklist: proactive first message (Maverick)](proactive-first-message-checklist.md)
+- [Checklist: 500-task Pro budget (Maverick)](five-hundred-task-budget-checklist.md)
+- [Checklist: 20 connected-app cap (Maverick)](twenty-app-cap-checklist.md)
+- [Checklist: human-review opt-out (Maverick)](human-review-opt-out-checklist.md)
+- [Checklist: operator identity check (Maverick)](operator-identity-check-checklist.md)
+- [Checklist: auto-renew cancellation (Maverick)](auto-renew-cancellation-checklist.md)
+- [Checklist: group privacy disclosure (Maverick)](group-privacy-disclosure-checklist.md)
+- [Checklist: approval fatigue (Maverick)](approval-fatigue-checklist.md)
+- [Checklist: wrong-recipient catch (Maverick)](wrong-recipient-catch-checklist.md)

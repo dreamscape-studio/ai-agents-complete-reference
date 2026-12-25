@@ -65,6 +65,29 @@ Full list with workflow patterns: [capabilities.md](capabilities.md).
 
 Beyond the ten base pages, this folder contains original skills, prompts, templates, scripts, bundles, examples, checklists, glossaries, decision trees, rubrics, playbooks, case studies, comparisons, troubleshooting guides, message packs, study plans, interview kits and worksheets, each indexed from its category README and written specifically for Maverick's permission-first, text-native model.
 
+
+## Expansion library — 2026-12-25 addition
+
+Added 215 new original English files under the repository MIT licence, grounded in Maverick's documented capabilities, plus 12 new category index pages. Anything unconfirmed remains NOT VERIFIED. Counts measured at generation; recount before quoting.
+
+| New category | Items |
+|---|---:|
+| [workflows](workflows/README.md) | 15 |
+| [integrations](integrations/README.md) | 12 |
+| [automations](automations/README.md) | 12 |
+| [evaluations](evaluations/README.md) | 10 |
+| [migration guides](migration-guides/README.md) | 8 |
+| [accessibility](accessibility/README.md) | 8 |
+| [localization](localization/README.md) | 8 |
+| [security audits](security-audits/README.md) | 10 |
+| [cost models](cost-models/README.md) | 8 |
+| [failure modes](failure-modes/README.md) | 10 |
+| [user journeys](user-journeys/README.md) | 10 |
+| [data exports](data-exports/README.md) | 8 |
+
+Expanded existing categories: [skills](skills/README.md) +20 , [prompts](prompts/README.md) +20 , [templates](templates/README.md) +20 , [examples](examples/README.md) +10 , [checklists](checklists/README.md) +10 , [playbooks](playbooks/README.md) +8 , [troubleshooting](troubleshooting/README.md) +8.
+Updated category totals: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+
 ## Official links
 
 - [Messages page (iMessage and Telegram)](https://usemaverick.io/messages)

@@ -1,0 +1,39 @@
+# New seat onboarding checklist — Fyxer
+
+[Fyxer reference](../README.md) | [checklists index](README.md) | [Capabilities](../capabilities.md) | [Pricing and limits](../pricing-and-limits.md) | [Safety and privacy](../safety-and-privacy.md) | [Sources](../sources.md)
+
+> Unofficial, original, MIT-licensed guidance checked 2026-12-25. Fyxer drafts and labels; a human reviews and sends every email. Verify plan features, credits, and prices at fyxer.com/pricing before relying on them.
+
+## When to use
+
+Onboard a new seat: connect own inbox, label preset, consent scope, first supervised week.
+
+## Inputs
+
+- starter details
+- buddy
+
+## Steps
+
+- [ ] Work top to bottom; the order is deliberate, with irreversible steps last.
+- [ ] Tick only what you have actually verified, not what you intend to verify.
+- [ ] Stop at the approval gate if any earlier item failed; fix, then continue.
+- [ ] File the completed checklist with the seat onboarding checklist it cleared.
+- [ ] Add the item that would have caught your last mistake.
+
+## Approval gate
+
+The account owner connects only their own Gmail or Outlook inbox and calendar. Shared or group mailboxes are unsupported; do not work around that by connecting a shared account as if it were personal.
+
+## Evidence of completion
+
+- The seat onboarding checklist exists, is dated, and names its owner and reviewer.
+- Sources for every date, amount, and name in the seat onboarding checklist were opened and checked, not trusted from a summary.
+- The instruction used, its inputs, and the final seat onboarding checklist are filed together so the run can be reproduced or audited.
+- Any correction made during review is recorded as an instruction or scope change, not only as an edited output.
+
+## Limits and NOT VERIFIED
+
+- Exact OAuth scopes are NOT VERIFIED from public official pages; review them on the consent screen during procurement.
+- Capability, pricing, and limit statements here reflect sources checked 2026-12-25; where this page and official or in-product sources conflict, the official source wins.
+- Anything about current plan gating, regional availability, or exact allowances that is not stated above should be treated as NOT VERIFIED until checked in-product.

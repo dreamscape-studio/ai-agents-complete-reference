@@ -22,3 +22,16 @@ End-to-end sequences for recurring jobs.
 ---
 
 Original writing for this reference under the repository MIT licence. Product names belong to their owners; no affiliation or endorsement is implied.
+
+## Expansion — 8 more (total 18)
+
+Added 2026-12-25: 8 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Playbook: subscription cancellation chase](playbooks-subscription-cancellation.md) — Cancelling and proving the cancellation stuck.
+- [Playbook: delivery follow-up and escalation](playbooks-delivery-follow-up.md) — Tracking a late delivery and escalating with evidence.
+- [Playbook: merchant dispute evidence pack](playbooks-merchant-dispute-evidence.md) — Assembling receipts, chats, and timelines for a dispute.
+- [Playbook: purchase approval gate with exact total](playbooks-purchase-approval-gate.md) — Item, seller, total, and terms quoted before your yes.
+- [Playbook: merchant fee and funding-model check](playbooks-merchant-fee-check.md) — Asking how fees affect the price you pay.
+- [Playbook: direct versus agent price test](playbooks-direct-vs-agent-price.md) — Comparing the price pally gets with booking direct.
+- [Playbook: custom automation design](playbooks-custom-automation-design.md) — Trigger, condition, action, and stop rule written before enabling.
+- [Playbook: event-triggered alert tuning](playbooks-event-triggered-alerts.md) — Alerts fired by events, tuned against false positives.

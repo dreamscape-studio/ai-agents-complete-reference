@@ -4,7 +4,7 @@
 
 Family-side templates kept outside Fambot: registers, trackers, handoff notes, privacy sheets, and value reviews.
 
-**Count: 40** (measured at generation; recount before quoting).
+**Count: 60** (measured at generation; recount before quoting).
 
 - [Family Connection Register](family-connection-register.md) — record every account connected to Fambot
 - [Digest Accuracy Tally](digest-accuracy-tally.md) — first-week audit sheet
@@ -49,3 +49,28 @@ Family-side templates kept outside Fambot: registers, trackers, handoff notes, p
 
 ---
 *Unofficial community reference for Fambot (beta), original writing under the repository MIT licence. Documented capabilities are vendor claims checked 2026-12-25; anything unconfirmed is marked NOT VERIFIED. Fambot states it does not send email or edit calendars without permission — the parent always sends, signs, pays, and confirms.*
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 60 content files plus this index. Original fill-in templates with field guidance and a worked mini-example.
+
+- [Library Book Due Dates Register Template](library-books-register.md) - register for library book due dates
+- [Homework Mention Tracking Log Sheet Template](homework-mentions-log-sheet.md) - log sheet for homework mention tracking
+- [Parent-Teacher Meeting Prep Decision Card Template](parent-teacher-decision-card.md) - decision card for parent-teacher meeting prep
+- [Volunteer Slot Tracking Review Form Template](volunteer-slots-review-form.md) - review form for volunteer slot tracking
+- [Bake Sale and Contributions Handoff Card Template](bake-sale-handoff-card.md) - handoff card for bake sale and contributions
+- [Carpool Change Coordination Tracker Template](carpool-tracker.md) - tracker for carpool change coordination
+- [Caregiver Handoff Notes Spec Sheet Template](caregiver-handoff-spec-sheet.md) - spec sheet for caregiver handoff notes
+- [Summer Camp Email Triage Audit Form Template](camp-summer-audit-form.md) - audit form for summer camp email triage
+- [Holiday Break Transitions Plan Canvas Template](holiday-transitions-plan-canvas.md) - plan canvas for holiday break transitions
+- [New School Year Onboarding Incident Form Template](new-school-year-incident-form.md) - incident form for new school year onboarding
+- [Evening Daily-Plan Text Inventory Sheet Template](evening-digest-inventory-sheet.md) - inventory sheet for evening daily-plan text
+- [Permission Slip Deadlines Scorecard Template](permission-slips-scorecard.md) - scorecard for permission slip deadlines
+- [RSVP Deadline Tracking Brief Form Template](rsvp-deadlines-brief-form.md) - brief form for rsvp deadline tracking
+- [Early Dismissal Planning Check Sheet Template](early-dismissal-check-sheet.md) - check sheet for early dismissal planning
+- [Theme Day Preparation Report Form Template](theme-days-report-form.md) - report form for theme day preparation
+- [Bring-List Extraction Rule Card Template](bring-lists-rule-card.md) - rule card for bring-list extraction
+- [Key Dates to Calendar Migration Sheet Template](key-dates-migration-sheet.md) - migration sheet for key dates to calendar
+- [Week-Ahead View Cost Sheet Template](week-ahead-cost-sheet.md) - cost sheet for week-ahead view
+- [Check-Off and Assignment Risk Form Template](task-assignment-risk-form.md) - risk form for check-off and assignment
+- [Schedule-Change Push Alerts Exit Sheet Template](schedule-changes-exit-sheet.md) - exit sheet for schedule-change push alerts

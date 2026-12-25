@@ -16,3 +16,16 @@ Fixes for common Hark Pro delegation failures: Handoff blocks, totals, suggestio
 - [Usage Limit Hit Mid-Task](usage-limit-hit.md) — Unpublished cap reached at a bad moment.
 
 [Back to Hark Pro overview](../README.md)
+
+## Expansion additions (2026-12-25) — 8 new items
+
+- [Panel values wrong](panel-values-wrong.md) — A Panel showing values that disagree with the source app.
+- [Handoff login loop](handoff-login-loop.md) — Handoff looping on a website login or verification step.
+- [Suggestions ignoring rules](suggestions-ignoring-rules.md) — Action Buttons suggesting items on the never-suggest list.
+- [Memory keeps reverting](memory-keeps-reverting.md) — Corrected memory reverting to the wrong fact.
+- [Approval card incomplete](approval-card-incomplete.md) — An approval card missing fees, terms or recipient detail.
+- [Slack briefing leaked context](slack-briefing-leaked.md) — A Slack briefing including private Project detail.
+- [Tier cap surprise](tier-cap-surprise.md) — Hitting an unpublished usage cap without warning.
+- [Duplicate order via Handoff](duplicate-order-handoff.md) — The same order placed twice after an unclear confirmation.
+
+[Back to Hark Pro overview](../README.md)

@@ -1,4 +1,4 @@
-# Hark Pro — templates
+# Hark Pro — templates library
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with Hark Pro or its maker. Vendor claims are documented claims, not independent proof. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. Confirm prices and availability on official pages before paying.
 
@@ -44,5 +44,30 @@ Original fill-in templates for delegating to Hark Pro and auditing its work: bri
 - [Slack channel rules](slack-channel-rules.md) — Team surface boundaries.
 - [Channel routing card](channel-routing-card.md) — Right channel per consequence.
 - [Hark Card envelope (if invited)](hark-card-envelope.md) — Bound invited-card spending.
+
+[Back to Hark Pro overview](../README.md)
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Warranty claim sheet](warranty-claim-sheet.md) — Tracking a warranty claim from fault to decision.
+- [Tariff comparison sheet](tariff-comparison-sheet.md) — Comparing energy tariffs on annualised cost.
+- [Repair chase log](repair-chase-log.md) — Logging landlord repair requests and responses.
+- [Slot watch spec](slot-watch-spec.md) — Specifying appointment slot windows and alert rules.
+- [Panel freshness card](panel-freshness-card.md) — Recording Panel source, refresh and stale behaviour.
+- [Memory contradiction log](memory-contradiction-log.md) — Logging memory contradictions and corrections.
+- [Suggestion audit sheet](suggestion-audit-sheet.md) — Scoring Action Buttons over a month.
+- [Fee breakdown sheet](fee-breakdown-sheet.md) — Recording every checkout fee before approval.
+- [Sharing matrix](sharing-matrix.md) — Recording who sees each shared Project and Panel.
+- [Quote expiry register](quote-expiry-register.md) — Tracking quote expiry dates and decisions.
+- [Document expiry register](document-expiry-register.md) — Tracking passport, licence and policy expiries.
+- [Briefing redaction check](briefing-redaction-check.md) — Checking Slack briefings for private context.
+- [Usage diary sheet](usage-diary-sheet.md) — Recording weekly usage against tier multiples.
+- [Website fact-check sheet](website-fact-check-sheet.md) — Checking built website claims, links and layout.
+- [Pantry gap list](pantry-gap-list.md) — Building grocery lists from actual gaps.
+- [Travel document sheet](travel-document-sheet.md) — Checking travel document validity per trip.
+- [Cover comparison sheet](cover-comparison-sheet.md) — Comparing insurance cover before premium.
+- [Exit pack manifest](exit-pack-manifest.md) — Listing exit pack contents and verification.
+- [Error review log](error-review-log.md) — Logging weekly errors and rule changes.
+- [Care coordination sheet](care-coordination-sheet.md) — Coordinating a parent's care appointments and updates.
 
 [Back to Hark Pro overview](../README.md)

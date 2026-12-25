@@ -16,3 +16,16 @@ Step-by-step playbooks for recurring Hark Pro jobs.
 - [Quarterly Audit Playbook](quarterly-audit.md) — Memory, vault, connections, tier, exit.
 
 [Back to Hark Pro overview](../README.md)
+
+## Expansion additions (2026-12-25) — 8 new items
+
+- [Household admin month](household-admin-month.md) — Running a month of household bills, renewals and Panels as one system.
+- [Travel Project lifecycle](travel-project-lifecycle.md) — Running a trip from shortlist to post-trip receipts in one Project.
+- [Job search quarter](job-search-quarter.md) — Running a quarter of job search with human submission.
+- [Small business week](small-business-week.md) — A week of small-business admin with Panels and draft approvals.
+- [Care coordination month](care-coordination-month.md) — Coordinating a parent's care for a month with consent and updates.
+- [Move house playbook](move-house-playbook.md) — Moving house with dependency-ordered Project phases.
+- [Renewal season playbook](renewal-season.md) — Handling clustered insurance, subscription and contract renewals.
+- [Trust rebuild playbook](trust-rebuild.md) — Rebuilding trust after a Hark error with narrowed scope and tests.
+
+[Back to Hark Pro overview](../README.md)

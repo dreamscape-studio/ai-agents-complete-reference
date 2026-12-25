@@ -26,3 +26,18 @@ Before/during/after checklists for seats, credits, channels, approvals, and exit
 ---
 
 Unofficial community reference, checked against the Lindy pages in this section (2026-12-25). Original writing under the repository MIT licence. Vendor claims are documented claims, not independently verified performance; anything unconfirmed is marked NOT VERIFIED. Official pricing pages conflicted on the check date — see [pricing and limits](../pricing-and-limits.md) and verify in workspace Billing/checkout before paying.
+
+## Expansion additions (2026-12-25) — 10 new items
+
+- [Before sending a proposal](before-proposal-send.md) — Checking pricing, terms and client facts.
+- [Before board pack release](before-board-pack.md) — Checking sources, numbers and distribution.
+- [Before a CRM write](before-crm-write.md) — Checking fields, source thread and overwrite risk.
+- [Before phone launch](before-phone-launch.md) — Checking script, escalation and consent wording.
+- [Before a routine goes live](before-routine-live.md) — Checking trigger, silence, cap and off switch.
+- [Before seat rollout](before-seat-rollout.md) — Checking who activates seats and training.
+- [Credit pool check](credit-pool-check.md) — Checking burn, forecast and top-up rules.
+- [Meeting notes release check](meeting-notes-release.md) — Checking consent, accuracy and distribution.
+- [Injection response check](injection-response-check.md) — Handling planted instructions in inbox or docs.
+- [Before closing the workspace](before-closing-workspace.md) — Verifying exports and revocations.
+
+[Back to Lindy overview](../README.md)

@@ -2,7 +2,7 @@
 
 [Tomo overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-> Unofficial, original guidance checked 2026-12-25. 60 items.
+> Unofficial, original guidance checked 2026-12-25. 80 items.
 
 - [Goal intake interview](goal-intake-interview/SKILL.md) — turning a vague wish into one measurable goal Tomo can remember and check in on
 - [Habit streak design](habit-streak-design/SKILL.md) — building a habit streak tracker in the companion app
@@ -64,3 +64,26 @@
 - [Quiet hours and opt-out controls](quiet-hours-and-optout/SKILL.md) — controlling when messages arrive and how to stop them
 - [Data deletion request](data-deletion-request/SKILL.md) — requesting deletion of personal data
 - [Community sharing opt-out](community-sharing-optout/SKILL.md) — controlling Tomo community insight sharing
+
+## Expansion additions (20 new, 80 total)
+
+- [Design a goal shrink rule Tomo can apply](goal-shrink-rule-design/SKILL.md) — Bad days need a pre-agreed smaller version
+- [Design proof formats Tomo check-ins can use](proof-format-design/SKILL.md) — Proof must be quick to send and hard to fake
+- [Design check-in questions that get honest answers](checkin-question-design/SKILL.md) — Yes-or-no questions invite lying by omission
+- [Run a group consent conversation before adding Tomo](group-consent-conversation/SKILL.md) — Members deserve to know an assistant is listening
+- [Correct Tomo memory with a verification loop](memory-correction-protocol/SKILL.md) — A wrong fact repeats across check-ins
+- [Design generated tracker fields that stay useful](tracker-field-design/SKILL.md) — Fields chosen in week one must fit month six
+- [Negotiate quiet hours Tomo must respect](quiet-hours-negotiation/SKILL.md) — Proactive texts need hard boundaries
+- [Set partner goal boundaries in Tomo groups](partner-goal-boundaries/SKILL.md) — Shared goals need private space beside them
+- [Hold an Apple Health consent conversation with yourself](health-consent-conversation/SKILL.md) — Consent should be per data type and per goal
+- [Build a screenshot redaction habit for Tomo](screenshot-redaction-habit/SKILL.md) — Budget and screen-time screenshots leak extras
+- [Build a weekly review question set for Tomo](weekly-review-question-set/SKILL.md) — The same questions make weeks comparable
+- [Design a streak restart ritual](streak-restart-ritual/SKILL.md) — The day after a break decides the habit
+- [Keep group tallies Tomo polls produce](group-tally-keeping/SKILL.md) — Polls without tallies become arguments
+- [Verify Tomo video summaries at timestamps](video-summary-verification/SKILL.md) — Decisive claims need checking in the source
+- [Check consent before Tomo photo edits](photo-edit-consent-check/SKILL.md) — People in photos have rights over edits
+- [Decide Tomo renewal on evidence](subscription-renewal-decision/SKILL.md) — Auto-renewal punishes inattention
+- [Park goals with restart dates in Tomo](goal-parking-and-restart/SKILL.md) — Too many goals kill completion
+- [Retune Tomo tone after a missed goal](tone-retuning-after-missed-goal/SKILL.md) — Tone under failure decides retention
+- [Schedule groups on busy times only with Tomo](busy-time-group-scheduling/SKILL.md) — Availability without exposure
+- [Export before cancelling Tomo](exit-export-before-cancel/SKILL.md) — Records must survive the subscription

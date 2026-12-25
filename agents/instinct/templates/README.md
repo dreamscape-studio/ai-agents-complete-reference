@@ -50,3 +50,28 @@ Items in this category: 40.
 - [Monthly value review](monthly-value-review.md) — Keep, downgrade, or cancel, decided on evidence.
 
 [Instinct overview](../README.md)
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Errand brief card](errand-brief-card.md) — Briefing any errand with constraints and stop point.
+- [Bill presentation card](bill-presentation-card.md) — Presenting a bill for approval with comparison.
+- [Delay options table](delay-options-table.md) — Comparing rebooking options by time and cost.
+- [Reschedule proposal sheet](reschedule-proposal.md) — Proposing new times with consent tracking.
+- [Document request card](document-request-card.md) — Requesting a document with version requirements.
+- [Fare comparison sheet](fare-comparison-sheet.md) — Comparing fares like for like.
+- [Group deposit split sheet](group-deposit-split-sheet.md) — Recording who paid deposits, split shares and no-show liability.
+- [Digest format card](digest-format-card.md) — Specifying digest timing and contents.
+- [Refund escalation log](refund-escalation-log.md) — Tracking refund age and escalation steps.
+- [Channel switch note](channel-switch-note.md) — Recording context before switching channels.
+- [Rules audit sheet](rules-audit-sheet.md) — Auditing standing rules against errands.
+- [Ceiling tracker sheet](ceiling-tracker.md) — Tracking spend against monthly ceiling.
+- [Allergy booking card](allergy-booking-card.md) — Recording allergy requirements for bookings.
+- [Hotel total sheet](hotel-total-sheet.md) — Recording hotel true total and terms.
+- [Buffer schedule sheet](buffer-schedule-sheet.md) — Planning appointments with travel buffers.
+- [Invoice quote variance sheet](invoice-quote-variance-sheet.md) — Recording invoice-versus-quote variances and who approved each difference.
+- [Open items list template](open-items-list.md) — Listing open errands and next steps.
+- [Exit manifest template](exit-manifest.md) — Listing exit pack contents.
+- [Error pattern log](error-pattern-log.md) — Logging errors and rule changes.
+- [Value log sheet](value-log-sheet.md) — Logging value to judge future fees.
+
+[Back to Instinct overview](../README.md)

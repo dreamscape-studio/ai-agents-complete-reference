@@ -2,7 +2,7 @@
 
 [Simular Sai overview](../README.md) | [Repository home](../../../README.md)
 
-> Unofficial community reference, checked 2026-12-25. 60 original items for Sai by Simular; vendor claims labelled vendor-reported, unconfirmed items NOT VERIFIED.
+> Unofficial community reference, checked 2026-12-25. 80 original items for Sai by Simular; vendor claims labelled vendor-reported, unconfirmed items NOT VERIFIED.
 
 - [Morning commitment sweep](morning-commitment-sweep/SKILL.md) — Collect explicit commitments across chat, email and trackers into one prioritised list each weekday.
 - [Invoice intake as drafts](invoice-intake-drafts/SKILL.md) — Enter supplier invoices into accounting software as drafts with discrepancy stops.
@@ -64,3 +64,28 @@
 - [API task handoff design](api-task-handoff/SKILL.md) — Design Sai API handoffs from code or a coding agent.
 - [MCP delegation from a coding agent](mcp-coding-agent-delegation/SKILL.md) — Delegate GUI steps from a coding agent via the Sai MCP server.
 - [Multi-portal form batch](multi-portal-form-batch/SKILL.md) — Fill the same form across many portals in parallel.
+
+## Expansion items (added 2026-12-25)
+
+20 further original skills items, each grounded in Simular Sai's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Access Review Evidence Pack](access-review-evidence-pack/SKILL.md) — Build an access-review evidence pack from admin consoles with per-user screenshots
+- [Accounts Payable Exception Handling](accounts-payable-exception-handling/SKILL.md) — Handle accounts-payable exceptions: mismatched amounts, missing purchase orders, duplicate invoices
+- [Audit Evidence Capture](audit-evidence-capture/SKILL.md) — Capture audit evidence from GUIs with timestamps, context, and before-and-after states
+- [Bank Reconciliation Support](bank-reconciliation-support/SKILL.md) — Support bank reconciliation by matching statement lines to ledger entries, exceptions first
+- [Candidate Screening Support](candidate-screening-support/SKILL.md) — Support candidate screening administration: pipeline updates, scheduling drafts, status hygiene
+- [Contract Renewal Extraction](contract-renewal-extraction/SKILL.md) — Extract renewal dates, notice periods, and price clauses from contract documents into a register
+- [Customer Onboarding Checks](customer-onboarding-checks/SKILL.md) — Run customer onboarding checks across CRM, billing, and product admin in one pass
+- [Data Quality Sampling](data-quality-sampling/SKILL.md) — Sample data quality across systems and quantify error rates by field
+- [Document Redaction Preparation](document-redaction-preparation/SKILL.md) — Prepare documents for redaction by flagging sensitive passages for human review
+- [Ecommerce Listing Quality Check](ecommerce-listing-quality-check/SKILL.md) — Check marketplace and store listings for errors, stale prices, and missing attributes
+- [Grant Deadline Monitoring](grant-deadline-monitoring/SKILL.md) — Monitor grant and tender deadlines across portals with eligibility flags
+- [Hr Document Filing](hr-document-filing/SKILL.md) — File HR documents into employee records with naming, privacy, and completeness checks
+- [Invoice Duplicate Detection](invoice-duplicate-detection/SKILL.md) — Detect duplicate invoices across periods and suppliers before payment runs
+- [Lead Qualification Research](lead-qualification-research/SKILL.md) — Research and qualify leads against criteria with source-backed scoring
+- [Meeting Action Tracking](meeting-action-tracking/SKILL.md) — Track meeting actions across notes, tickets, and chat into one register with owners
+- [Payroll Variance Check](payroll-variance-check/SKILL.md) — Check payroll inputs for variances against prior period before submission
+- [Portal Form Validation](portal-form-validation/SKILL.md) — Validate portal form submissions by re-reading saved records against source data
+- [Price Book Update Verification](price-book-update-verification/SKILL.md) — Verify price-book updates landed correctly across store, CRM, and quoting tools
+- [Support Macro Quality Review](support-macro-quality-review/SKILL.md) — Review support macros and canned replies for accuracy, tone, and stale links
+- [Vendor Bank Detail Change Check](vendor-bank-detail-change-check/SKILL.md) — Verify vendor bank-detail changes through second-channel confirmation before updating records

@@ -44,3 +44,26 @@
 - [Meeting Notes](meeting-notes.md) — decisions, promises, owners, dates
 - [Give-First List](give-first-list.md) — people you can help and how
 - [Annual Network Audit](annual-network-audit.md) — relationship health and stale asks
+
+## Added in the 2026-12-25 expansion (20 new, 60 total)
+
+- [Immigration lawyer introduction for a hire template](immigration-lawyer-hiring-template.md) - a key hire needs work authorisation and timelines are unclear
+- [UX researcher peer introduction template](ux-researcher-peer-template.md) - a solo UX researcher wants a peer who has built research practice inside a product team
+- [Pricing consultant introduction template](pricing-consultant-intro-template.md) - pricing has not changed in two years and churn data says the tiers are wrong
+- [CISO peer conversation introduction template](ciso-peer-conversation-template.md) - a first security lead wants a peer who has survived enterprise security reviews
+- [Community manager hire introduction template](community-manager-hire-template.md) - a product community is growing faster than the founder can moderate
+- [Angel syndicate lead introduction template](angel-syndicate-lead-template.md) - a pre-seed round needs a syndicate lead who brings other angels
+- [Venture debt lender introduction template](venture-debt-lender-template.md) - a company with revenue wants to compare venture debt against extending runway with equity
+- [Nonprofit grant writer introduction template](nonprofit-grant-writer-template.md) - a small nonprofit keeps missing grant deadlines for lack of writing capacity
+- [Small-batch manufacturer introduction template](small-batch-manufacturer-template.md) - a hardware product needs a first run of five hundred units, not fifty thousand
+- [Packaging designer introduction template](packaging-designer-intro-template.md) - retail-ready packaging is the blocker between product and shelf
+- [Retail buyer introduction template](retail-buyer-intro-template.md) - a consumer brand wants a first retail listing and does not know the buyer landscape
+- [Hospital innovation pilot introduction template](hospital-innovation-pilot-template.md) - a health startup needs a clinical pilot partner and cold outreach goes nowhere
+- [University research partner introduction template](university-research-partner-template.md) - a company wants academic validation and does not know which lab fits
+- [Conference speaker swap introduction template](conference-speaker-swap-template.md) - two event organisers could swap speakers and audiences if introduced
+- [Newsletter cross-promotion introduction template](newsletter-cross-promotion-template.md) - a newsletter writer wants a cross-promotion partner with overlapping readers
+- [Open source maintainer collaboration introduction template](open-source-maintainer-collab-template.md) - a maintainer wants a co-maintainer for a growing project
+- [Data engineer hire introduction template](data-engineer-hire-template.md) - pipelines break weekly and the first data engineer hire is overdue
+- [Chief of staff hire introduction template](chief-of-staff-hire-template.md) - a founder's calendar and follow-ups need a chief of staff, a role defined by trust
+- [Sales coach introduction template](sales-coach-intro-template.md) - founder-led sales works but does not scale to the first two account executives
+- [Customer success leader peer introduction template](customer-success-leader-peer-template.md) - a first CS hire wants a peer who has built onboarding from scratch

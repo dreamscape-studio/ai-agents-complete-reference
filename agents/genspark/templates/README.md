@@ -2,7 +2,7 @@
 
 > Unofficial community reference, checked 2026-12-25. Original writing under the repository MIT licence. Genspark capabilities below are documented claims, not independent proof; unconfirmed items are marked NOT VERIFIED. In-product pricing and limits win over this page.
 
-Measured count: 40 items in this category (index excluded).
+Measured count: 60 items in this category (index excluded).
 
 - [Code Prototype Build Brief.Md](code-prototype-build-brief.md) — Brief and review template for a runnable code prototype with README, setup steps and known limits.
 - [Browser Research Trail Brief.Md](browser-research-trail-brief.md) — Brief and review template for a browser research trail listing pages visited, facts taken and dates.
@@ -44,3 +44,26 @@ Measured count: 40 items in this category (index excluded).
 - [Long Job Checkpointing Brief.Md](long-job-checkpointing-brief.md) — Brief and review template for a checkpoint plan for a long Super Agent job with staged deliverables.
 - [Source Citation Audit Brief.Md](source-citation-audit-brief.md) — Brief and review template for a citation audit verifying that sources exist, say what is claimed, and are current.
 - [Deliverable Export Handover Brief.Md](deliverable-export-handover-brief.md) — Brief and review template for an export handover pack: final files, editable sources, credits spent and open risks.
+
+## Added 2026-12-25
+
+- [Research brief template](research-brief-template.md) — Template for a research brief: question, scope, sources, deliverable, gate.
+- [Deck brief template](deck-brief-template.md) — Template for a deck brief: audience, argument, evidence, slides, design rules.
+- [Sheet analysis brief template](sheet-analysis-brief-template.md) — Template for sheet analysis: data, questions, formulas, checks, output.
+- [Meeting action pack template](meeting-action-pack-template.md) — Template for meeting actions: decisions, owners, dates, follow-up drafts.
+- [Competitor scan template](competitor-scan-template.md) — Template for competitor scans: scope, evidence, pricing, changes, implications.
+- [Grant application template](grant-application-template.md) — Template for grant applications: criteria, narrative, budget, evidence, deadline.
+- [Investor update template](investor-update-template.md) — Template for investor updates: metrics, wins, risks, asks, runway.
+- [Lesson pack template](lesson-pack-template.md) — Template for lesson packs: objective, plan, slides, worksheet, quiz.
+- [Vendor dossier template](vendor-dossier-template.md) — Template for vendor dossiers: requirements, evidence, pricing, risk, recommendation.
+- [Policy brief template](policy-brief-template.md) — Template for policy briefs: summary, obligations, deadlines, owners.
+- [Itinerary document template](itinerary-document-template.md) — Template for itineraries: days, bookings, budget, contingency, contacts.
+- [Support FAQ template](support-faq-template.md) — Template for FAQ packs: question, grounded answer, source, review date.
+- [Hiring scorecard template](hiring-scorecard-template.md) — Template for scorecards: criteria, evidence, scoring, panel decision.
+- [Site launch template](site-launch-template.md) — Template for site launches: pages, claims, audit, publish gate, rollback.
+- [Custom agent spec template](custom-agent-spec-template.md) — Template for custom agents: purpose, tools, data, gates, tests, owner.
+- [Credit budget template](credit-budget-template.md) — Template for credit budgets: ceiling, job types, quota routing, alerts.
+- [Call campaign template](call-campaign-template.md) — Template for call campaigns: consent, script, disclosure, outcomes, follow-up.
+- [Image production template](image-production-template.md) — Template for image production: brief, variants, brand check, licensing, delivery.
+- [SecondBrain review template](secondbrain-review-template.md) — Template for memory reviews: entries, conflicts, corrections, exclusions.
+- [Exit archive template](exit-archive-template.md) — Template for exit archives: exports, closures, deletions, evidence, dates.

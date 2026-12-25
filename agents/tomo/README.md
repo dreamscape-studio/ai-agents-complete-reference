@@ -48,6 +48,40 @@ Tomo is a personal AI assistant by Mapo Labs, Inc. that lives in text messages. 
 - [Troubleshooting](troubleshooting/README.md) (10) | [Message packs](message-packs/README.md) (6)
 - [Study plans](study-plans/README.md) (5) | [Interview kits](interview-kits/README.md) (5) | [Worksheets](worksheets/README.md) (8)
 
+
+## Second expansion (2026-12-25)
+
+227 new files added in this expansion (215 content items plus 12 new category index READMEs), taking this section from 310 to 537 files. All material is original, English-only and MIT-licensed; unconfirmed capabilities are marked NOT VERIFIED.
+
+### New categories (119 items + 12 indexes)
+
+| Category | Items | Index |
+|---|---:|---|
+| Workflows | 15 | [workflows/README.md](workflows/README.md) |
+| Integrations | 12 | [integrations/README.md](integrations/README.md) |
+| Automations | 12 | [automations/README.md](automations/README.md) |
+| Evaluations | 10 | [evaluations/README.md](evaluations/README.md) |
+| Migration Guides | 8 | [migration-guides/README.md](migration-guides/README.md) |
+| Accessibility | 8 | [accessibility/README.md](accessibility/README.md) |
+| Localization | 8 | [localization/README.md](localization/README.md) |
+| Security Audits | 10 | [security-audits/README.md](security-audits/README.md) |
+| Cost Models | 8 | [cost-models/README.md](cost-models/README.md) |
+| Failure Modes | 10 | [failure-modes/README.md](failure-modes/README.md) |
+| User Journeys | 10 | [user-journeys/README.md](user-journeys/README.md) |
+| Data Exports | 8 | [data-exports/README.md](data-exports/README.md) |
+
+### Expanded existing categories (96 new items)
+
+| Category | New | Total now | Index |
+|---|---:|---:|---|
+| Skills | 20 | 80 | [skills/README.md](skills/README.md) |
+| Prompts | 20 | 60 | [prompts/README.md](prompts/README.md) |
+| Templates | 20 | 60 | [templates/README.md](templates/README.md) |
+| Examples | 10 | 26 | [examples/README.md](examples/README.md) |
+| Checklists | 10 | 26 | [checklists/README.md](checklists/README.md) |
+| Playbooks | 8 | 18 | [playbooks/README.md](playbooks/README.md) |
+| Troubleshooting | 8 | 18 | [troubleshooting/README.md](troubleshooting/README.md) |
+
 ## Official links
 - Website: https://www.tomo.ai/
 - Privacy: https://www.tomo.ai/privacy

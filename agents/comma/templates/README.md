@@ -2,7 +2,7 @@
 
 [Comma overview](../README.md) | [Sources](../sources.md)
 
-40 original templates written for Comma's documented mechanics: persistent tasks (in-progress / needs-review / done), Loops and briefings, cloud computer and connected Mac/Linux, Signal/Telegram/iMessage and apps, hosted free tier and Personal/Team plans, bring-your-own-key, Docker Compose self-hosting under AGPL-3.0, and credits documented as 1,000 = $1 with no rollover (snapshot 2026-12-25). Unconfirmed labels, quotas or channel parity: NOT VERIFIED.
+60 original templates written for Comma's documented mechanics: persistent tasks (in-progress / needs-review / done), Loops and briefings, cloud computer and connected Mac/Linux, Signal/Telegram/iMessage and apps, hosted free tier and Personal/Team plans, bring-your-own-key, Docker Compose self-hosting under AGPL-3.0, and credits documented as 1,000 = $1 with no rollover (snapshot 2026-12-25). Unconfirmed labels, quotas or channel parity: NOT VERIFIED.
 
 - [Persistent Task Brief](persistent-task-brief.md) - task states
 - [Needs-Review Decision Card](needs-review-decision.md) - needs-review pause
@@ -47,3 +47,28 @@
 
 ---
 Original material for this reference under the repository MIT licence. Comma itself is documented as AGPL-3.0; do not copy its code or text into MIT material. Exact UI labels, quotas and channel parity beyond the overview pages: NOT VERIFIED - check official Comma docs before relying on them.
+
+## Expansion additions (2026-12-25)
+
+20 new files added; this category now holds 60 content files plus this index. Original fill-in templates with field guidance and a worked mini-example.
+
+- [iMessage Channel Operations Register Template](imessage-channel-register.md) - register for imessage channel operations
+- [Watch and Mobile Review Log Sheet Template](watch-mobile-log-sheet.md) - log sheet for watch and mobile review
+- [Meeting to Task Board Decision Card Template](meeting-to-board-decision-card.md) - decision card for meeting to task board
+- [Provider App Registration Review Form Template](provider-registration-review-form.md) - review form for provider app registration
+- [Workspace Separation Handoff Card Template](workspace-separation-handoff-card.md) - handoff card for workspace separation
+- [Parallel Task Queue Tracker Template](parallel-queue-tracker.md) - tracker for parallel task queue
+- [Memory Correction Spec Sheet Template](memory-correction-spec-sheet.md) - spec sheet for memory correction
+- [Quiet Hours and Escalation Audit Form Template](quiet-hours-audit-form.md) - audit form for quiet hours and escalation
+- [Exit and Export Readiness Plan Canvas Template](exit-export-plan-canvas.md) - plan canvas for exit and export readiness
+- [Agent Incident Response Incident Form Template](incident-response-incident-form.md) - incident form for agent incident response
+- [Persistent Task Board Inventory Sheet Template](persistent-task-board-inventory-sheet.md) - inventory sheet for persistent task board
+- [Event-Watching Loops Scorecard Template](event-loops-scorecard.md) - scorecard for event-watching loops
+- [Proactive Briefings Brief Form Template](proactive-briefings-brief-form.md) - brief form for proactive briefings
+- [Cloud Computer Workspace Check Sheet Template](cloud-computer-check-sheet.md) - check sheet for cloud computer workspace
+- [Connected Mac and Linux Report Form Template](connected-mac-linux-report-form.md) - report form for connected mac and linux
+- [Meeting Recording to Actions Rule Card Template](meeting-recording-rule-card.md) - rule card for meeting recording to actions
+- [Plugins Migration Sheet Template](plugins-migration-sheet.md) - migration sheet for plugins
+- [MCP Servers Cost Sheet Template](mcp-servers-cost-sheet.md) - cost sheet for mcp servers
+- [Comma Skills Library Risk Form Template](comma-skills-risk-form.md) - risk form for comma skills library
+- [Model Choice per Role Exit Sheet Template](model-role-routing-exit-sheet.md) - exit sheet for model choice per role

@@ -26,3 +26,18 @@ Illustrative worked examples from documented capabilities; not vendor case studi
 ---
 
 Unofficial community reference, checked against the Lindy pages in this section (2026-12-25). Original writing under the repository MIT licence. Vendor claims are documented claims, not independently verified performance; anything unconfirmed is marked NOT VERIFIED. Official pricing pages conflicted on the check date — see [pricing and limits](../pricing-and-limits.md) and verify in workspace Billing/checkout before paying.
+
+## Expansion additions (2026-12-25) — 10 new items
+
+- [Proposal won clean](proposal-won-clean.md) — A proposal assembled from sources and approved before sending.
+- [Board pack on time](board-pack-on-time.md) — A board pack assembled without last-minute chasing.
+- [Churn save brief example](churn-save-brief.md) — A churn-risk brief that led to a save conversation.
+- [Hiring loop tightened](hiring-loop-tightened.md) — Scorecards and debriefs coordinated without bias.
+- [Vendor cost cut](vendor-cost-cut.md) — Vendor comparison cutting total cost on renewal.
+- [Webinar follow-up worked](webinar-followup-worked.md) — Attendee follow-up converting without spam.
+- [Grant report accepted](grant-report-accepted.md) — A grant report assembled from programme records.
+- [Press enquiry held](press-enquiry-held.md) — A press enquiry handled with an approved holding line.
+- [Credit forecast saved the month](credit-forecast-saved-month.md) — Burn forecasting preventing a mid-month pool stop.
+- [Seat audit saved money](seat-audit-saved.md) — A seat audit removing departed and idle seats.
+
+[Back to Lindy overview](../README.md)

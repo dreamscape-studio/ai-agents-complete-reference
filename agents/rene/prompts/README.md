@@ -2,7 +2,7 @@
 
 [Rene overview](../README.md)
 
-40 original prompts written for Rene's documented surface: texting via Messages, WhatsApp, or Telegram; connected calendar; chosen Apple Health categories; email, notes, reminders, travel changes, and follow-ups; drafts held for approval before sensitive actions. Health-related items are general scheduling information only, not medical advice. Unconfirmed points are marked NOT VERIFIED.
+60 original prompts written for Rene's documented surface: texting via Messages, WhatsApp, or Telegram; connected calendar; chosen Apple Health categories; email, notes, reminders, travel changes, and follow-ups; drafts held for approval before sensitive actions. Health-related items are general scheduling information only, not medical advice. Unconfirmed points are marked NOT VERIFIED.
 
 - [Plan Tomorrow Around Sleep](plan-tomorrow-around-sleep.md) — Ask Rene to draft tomorrow backwards from a wake time, protecting a wind-down window and flagging conflicts.
 - [Fit a Workout This Week](fit-workout-this-week.md) — Request two or three realistic workout slots from real calendar gaps, with the trade-off of each.
@@ -44,6 +44,31 @@
 - [Options With Evidence](options-with-evidence.md) — Three options with timing, cost, cancellation terms, and sources; no booking yet.
 - [Voice Note Cleanup](voice-note-cleanup.md) — Turn a spoken dump into a structured list read back for correction.
 - [Stop and Report Boundary](stop-and-report-boundary.md) — A hard boundary prompt: stop and report instead of improvising past a limit.
+
+## Expansion items (added 2026-12-25)
+
+20 further original prompts items, each grounded in Rene's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Audit My Alerts Prompt Rene](audit-my-alerts-prompt-rene.md) — Ask Rene to audit proactive alerts by value and recommend cuts
+- [Build My Week Around Fixed Points](build-my-week-around-fixed-points.md) — Build the week around fixed commitments, sleep, and one exercise goal
+- [Cascade This Travel Change](cascade-this-travel-change.md) — Cascade a travel change into sleep, meetings, and reminders
+- [Draft Family Update Prompt](draft-family-update-prompt.md) — Draft a family update that shares facts without private detail
+- [Extract Decisions I Owe](extract-decisions-i-owe.md) — Extract decisions I owe from email and notes into one dated list
+- [Fit Exercise Around This Week](fit-exercise-around-this-week.md) — Fit exercise sessions around this week's real calendar gaps
+- [Plan Recovery after This Event](plan-recovery-after-this-event.md) — Plan recovery after a peak event before the event arrives
+- [Prep Me for This Appointment](prep-me-for-this-appointment.md) — Prepare an appointment brief: documents, questions, travel, departure
+- [Protect My Sleep This Week](protect-my-sleep-this-week.md) — Audit this week for sleep-window encroachments and propose fixes
+- [Replan My Day after Delay](replan-my-day-after-delay.md) — Rebuild today after a delay, protecting the essentials and dropping the rest explicitly
+- [Review My Consent Categories](review-my-consent-categories.md) — Review which Apple Health categories are shared and whether each earns its place
+- [Summarise My Week Honestly](summarise-my-week-honestly.md) — Summarise the week honestly: load, rest taken, open loops, no medical interpretation
+- [Triage My Captured Notes](triage-my-captured-notes.md) — Triage captured notes into reminders, plans, reference, and delete
+- [Turn This Voice Note into Plan](turn-this-voice-note-into-plan.md) — Turn a voice note dump into a structured plan with dates and owners
+- [What Changed Since Yesterday](what-changed-since-yesterday.md) — Report only material changes since yesterday across calendar, mail, and travel
+- [Who Is Waiting on Me](who-is-waiting-on-me.md) — List who is waiting on my reply or decision, and for how long
+- [Weekly Load Warning Prompt](weekly-load-warning-prompt.md) — Warn me where next week's calendar load threatens recovery
+- [Plan School Holiday Coverage](plan-school-holiday-coverage.md) — Plan school-holiday coverage gaps and coordination messages
+- [Prepare Renewal Decisions Prompt](prepare-renewal-decisions-prompt.md) — Prepare upcoming renewal decisions with usage and cancellation paths
+- [Design My Evening Wind Down](design-my-evening-wind-down.md) — Design an evening wind-down routine that protects the sleep window
 
 ---
 Original writing for this unofficial reference under the repository MIT licence. Not affiliated with Rene or its maker; official sources win on conflict. Checked 2026-12-25.

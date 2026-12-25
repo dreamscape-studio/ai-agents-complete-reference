@@ -51,3 +51,28 @@ Items in this category: 41.
 - [If you closed tomorrow](if-you-closed-tomorrow.md) — Exit readiness while everything still works.
 
 [Instinct overview](../README.md)
+
+## Expansion additions (2026-12-25) — 20 new items
+
+- [Table with constraints](table-with-constraints.md) — Booking a table with dietary, noise and timing constraints.
+- [Explain this bill first](bill-explain-first.md) — Requiring a plain-language bill explanation before approval.
+- [Delay options ranked](delay-options-ranked.md) — Ranking rebooking options by arrival time and total cost.
+- [Reschedule with consent](reschedule-with-consent.md) — Proposing reschedules that need the other party's consent.
+- [Document version check](document-version-check.md) — Retrieving a document with version and date stated.
+- [Fares like for like](fare-like-for-like.md) — Comparing fares with baggage, seats and refund terms included.
+- [Group deposit rules](group-deposit-rules.md) — Setting deposit and no-show rules for group bookings.
+- [Quiet-hours digest prompt](quiet-hours-digest-prompt.md) — Requesting one digest after quiet hours.
+- [Refund escalation prompt](refund-escalation.md) — Escalating a stale refund with references and deadlines.
+- [Channel switch summary](channel-switch-summary.md) — Summarising context before switching channels.
+- [Standing rules audit prompt](standing-rules-audit.md) — Auditing standing rules against recent errands.
+- [Ceiling check prompt](ceiling-check.md) — Checking month-to-date spend against the ceiling.
+- [Allergy booking repeat-back](allergy-booking-repeat.md) — Repeating allergy requirements back before booking.
+- [Hotel terms total](hotel-terms-total.md) — Requiring hotel total with taxes, fees and cancellation terms.
+- [Appointment buffer prompt](appointment-buffer.md) — Adding travel buffers to appointment proposals.
+- [Invoice match check](invoice-match-check.md) — Matching an invoice to the agreed quote before payment.
+- [Weekly open items](weekly-open-items.md) — Listing open errands with owners and next steps.
+- [Exit pack request](exit-pack-request.md) — Requesting exports and revocation list while healthy.
+- [Error pattern review](error-pattern-review.md) — Reviewing errand errors for patterns and rule changes.
+- [Future fee value log](future-fee-value.md) — Logging value received to judge future fees.
+
+[Back to Instinct overview](../README.md)

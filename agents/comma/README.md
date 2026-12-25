@@ -61,26 +61,53 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded library
 
-Measured on generation: 282 new content files plus 18 category indexes (300 new files), in addition to the 10 overview pages. Original MIT wording throughout; Comma itself is AGPL-3.0, so no Comma code or text is copied here. Unconfirmed items are marked NOT VERIFIED.
+Measured after the 2026-12-25 expansion: 497 content files plus 30 category indexes, in addition to the 10 overview pages (537 files in this section). Original MIT wording throughout; Comma itself is AGPL-3.0, so no Comma code or text is copied here. Unconfirmed items are marked NOT VERIFIED.
 
-- [Skills](skills/README.md) - 60 files
-- [Prompts](prompts/README.md) - 40 files
-- [Templates](templates/README.md) - 40 files
+- [Skills](skills/README.md) - 80 files
+- [Prompts](prompts/README.md) - 60 files
+- [Templates](templates/README.md) - 60 files
 - [Scripts](scripts/README.md) - 20 files
 - [Bundles](bundles/README.md) - 10 files
-- [Examples](examples/README.md) - 16 files
-- [Checklists](checklists/README.md) - 16 files
+- [Examples](examples/README.md) - 26 files
+- [Checklists](checklists/README.md) - 26 files
 - [Glossaries](glossaries/README.md) - 8 files
 - [Decision Trees](decision-trees/README.md) - 8 files
 - [Rubrics](rubrics/README.md) - 8 files
-- [Playbooks](playbooks/README.md) - 10 files
+- [Playbooks](playbooks/README.md) - 18 files
 - [Case Studies](case-studies/README.md) - 6 files
 - [Comparisons](comparisons/README.md) - 6 files
-- [Troubleshooting](troubleshooting/README.md) - 10 files
+- [Troubleshooting](troubleshooting/README.md) - 18 files
 - [Message Packs](message-packs/README.md) - 6 files
 - [Study Plans](study-plans/README.md) - 5 files
 - [Interview Kits](interview-kits/README.md) - 5 files
 - [Worksheets](worksheets/README.md) - 8 files
+
+## Expansion categories (added 2026-12-25)
+
+This section now holds 537 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
+
+- [Workflows](workflows/README.md) - 15 files plus index
+- [Integrations](integrations/README.md) - 12 files plus index
+- [Automations](automations/README.md) - 12 files plus index
+- [Evaluations](evaluations/README.md) - 10 files plus index
+- [Migration Guides](migration-guides/README.md) - 8 files plus index
+- [Accessibility](accessibility/README.md) - 8 files plus index
+- [Localization](localization/README.md) - 8 files plus index
+- [Security Audits](security-audits/README.md) - 10 files plus index
+- [Cost Models](cost-models/README.md) - 8 files plus index
+- [Failure Modes](failure-modes/README.md) - 10 files plus index
+- [User Journeys](user-journeys/README.md) - 10 files plus index
+- [Data Exports](data-exports/README.md) - 8 files plus index
+
+Expanded existing categories (new totals):
+- [Skills](skills/README.md) - 80 files plus index (+20)
+- [Prompts](prompts/README.md) - 60 files plus index (+20)
+- [Templates](templates/README.md) - 60 files plus index (+20)
+- [Examples](examples/README.md) - 26 files plus index (+10)
+- [Checklists](checklists/README.md) - 26 files plus index (+10)
+- [Playbooks](playbooks/README.md) - 18 files plus index (+8)
+- [Troubleshooting](troubleshooting/README.md) - 18 files plus index (+8)
+
 ## Official links
 
 - [Homepage](https://comma.surf/)

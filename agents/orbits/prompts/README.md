@@ -46,3 +46,28 @@
 - [Weather Change My Day](weather-change-my-day.md)
 - [Pickup Driver Check](pickup-driver-check.md)
 - [Membership Value Check](membership-value-check.md)
+
+## Expansion — 20 more (total 60)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Prompt: notes linked to household records](prompts-notes-linking-records.md) — Notes attached to the appliance, pet, or provider they explain.
+- [Prompt: private list boundary setting](prompts-private-list-boundaries.md) — Which lists stay in you and which move to home.
+- [Prompt: custom checklist sections design](prompts-custom-checklist-sections.md) — Sections that match how your household actually shops or packs.
+- [Prompt: pickup and dropoff coordination](prompts-pickup-dropoff-rota.md) — Who drives, backup driver, and change alerts.
+- [Prompt: caregiver household coordination](prompts-caregiver-coordination.md) — Sharing the right slice with a caregiver, nothing more.
+- [Prompt: couple shared Home setup](prompts-couple-shared-home.md) — Two adults, one home, private you spaces intact.
+- [Prompt: roommate Home boundaries](prompts-roommate-boundaries.md) — Shared chores and supplies without shared private life.
+- [Prompt: seasonal home maintenance review](prompts-seasonal-maintenance-review.md) — Twice-yearly sweep of systems, warranties, and providers.
+- [Prompt: subscription and membership value review](prompts-subscription-membership-review.md) — Membership price, period, and renewal checked against value.
+- [Prompt: account deletion and export readiness](prompts-account-deletion-export.md) — Keeping your own copies before requesting deletion.
+- [Prompt: Home versus You visibility decisions](prompts-home-you-visibility.md) — Deciding shared home or private you before an item is created.
+- [Prompt: Today screen morning review](prompts-today-screen-review.md) — Reading today with conflicts, chores, meals, and loose ends together.
+- [Prompt: daily briefing timing and content tuning](prompts-daily-briefing-tuning.md) — Setting the briefing before the first school or work departure.
+- [Prompt: shared calendar conflict resolution](prompts-shared-calendar-conflicts.md) — Apple, google, and outlook calendars synced into home with conflict detection.
+- [Prompt: school email to calendar proposals](prompts-school-email-calendar.md) — School changes and forms proposed as events or tasks for approval.
+- [Prompt: bill email to reminder proposals](prompts-bill-email-reminders.md) — Bills found in household email becoming dated reminders.
+- [Prompt: delivery email tracking and receiver plan](prompts-delivery-email-tracking.md) — Delivery notices becoming a who-is-home plan.
+- [Prompt: appointment email extraction review](prompts-appointment-email-extraction.md) — Appointments proposed from email with names and times checked.
+- [Prompt: family group chat to task capture](prompts-group-chat-capture.md) — Actions in group chat becoming owned, dated items.
+- [Prompt: direct text commands to Bit](prompts-direct-text-commands.md) — Texting bit from a registered number with complete instructions.

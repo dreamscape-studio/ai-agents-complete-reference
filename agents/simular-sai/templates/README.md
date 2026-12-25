@@ -2,7 +2,7 @@
 
 [Simular Sai overview](../README.md) | [Repository home](../../../README.md)
 
-> Unofficial community reference, checked 2026-12-25. 40 original items for Sai by Simular; vendor claims labelled vendor-reported, unconfirmed items NOT VERIFIED.
+> Unofficial community reference, checked 2026-12-25. 60 original items for Sai by Simular; vendor claims labelled vendor-reported, unconfirmed items NOT VERIFIED.
 
 - [Sai task brief template](task-brief.md) — The standard one-outcome brief for any Sai task.
 - [Routine charter template](routine-charter.md) — Govern a scheduled routine after its proven one-off.
@@ -44,3 +44,28 @@
 - [Compliance evidence spec template](compliance-evidence-spec.md) — Spec evidence capture routines (screenshots/logs).
 - [Routine decommission template](decommission-routine.md) — Retire a routine cleanly.
 - [Support escalation template](support-escalation.md) — Escalate an undocumented behaviour to Simular.
+
+## Expansion items (added 2026-12-25)
+
+20 further original templates items, each grounded in Simular Sai's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
+
+- [Approval Summary Card Sai](approval-summary-card-sai.md) — Card summarising one approval: action, amount, machine, destination, evidence
+- [Batch Checkpoint Plan Sai](batch-checkpoint-plan-sai.md) — Plan template for batches with checkpoints, credit estimates, and stop rules
+- [Data Classification Card Sai](data-classification-card-sai.md) — Card classifying data before it touches a cloud machine or Library
+- [Drift Monitoring Sheet](drift-monitoring-sheet.md) — Sheet tracking routine output quality and cost drift over time
+- [Evidence Capture Standard](evidence-capture-standard.md) — Standard template for evidence screenshots: context, naming, indexing, retention
+- [Fleet Assignment Board](fleet-assignment-board.md) — Board assigning workloads to named machines with trust zones and accounts
+- [Incident Response Card Sai](incident-response-card-sai.md) — Card for Sai incidents: contain, preserve evidence, assess, communicate, fix
+- [Machine Trust Zone Map Template](machine-trust-zone-map-template.md) — Map template for machine trust zones, accounts, and data classes
+- [Pilot Scorecard Sai](pilot-scorecard-sai.md) — Scorecard for a Sai pilot: tasks, success, rescue, cost, and scale decision
+- [Rescue Log Template](rescue-log-template.md) — Log template for human rescues with cause categories and fixes
+- [Routine Charter Review Sheet](routine-charter-review-sheet.md) — Review sheet for routine charters: purpose, owner, cadence, approvals, expiry
+- [Skill Owner Register](skill-owner-register.md) — Register of Skills with owners, versions, review dates, and retirement criteria
+- [Source Lock Brief Template](source-lock-brief-template.md) — Brief template locking recipient, destination, and amount rules against injected content
+- [Task Card Review Sheet](task-card-review-sheet.md) — Sheet for reviewing task cards before approval: outcome, scope, machine, gates
+- [Vendor Question Log Sai](vendor-question-log-sai.md) — Log of vendor questions on pricing, fair use, retention, and compliance with answer status
+- [Weekly Ops Review Sheet Sai](weekly-ops-review-sheet-sai.md) — Weekly operations review: routines, queue, credits, incidents, decisions
+- [Workspace Boundary Map](workspace-boundary-map.md) — Map of workspace boundaries: clients, teams, machines, Skills, Library areas
+- [Byod Readiness Card Sai](byod-readiness-card-sai.md) — Card for BYOD readiness: agent, sleep, notifications, sensitive apps, fallback
+- [Cloud Machine Setup Card Sai](cloud-machine-setup-card-sai.md) — Card for cloud machine setup: purpose, accounts, trust zone, naming, revocation
+- [Credit Budget Tracker Sai](credit-budget-tracker-sai.md) — Tracker for credits by routine, top-ups, ceilings, and alert thresholds

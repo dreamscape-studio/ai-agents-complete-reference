@@ -66,3 +66,28 @@
 - [Seasonal Home Maintenance Review](seasonal-home-maintenance-review/SKILL.md)
 - [Subscription And Membership Review](subscription-and-membership-review/SKILL.md)
 - [Account Deletion And Export Readiness](account-deletion-and-export-readiness/SKILL.md)
+
+## Expansion — 20 more (total 80)
+
+Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
+
+- [Skill: travel packing list per person](travel-packing-list-skill/SKILL.md) — Packing lists split by person and bag.
+- [Skill: baby supplies list and restock rhythm](baby-supplies-list-skill/SKILL.md) — Consumables tracked before they run out.
+- [Skill: party planning list with owners](party-planning-list-skill/SKILL.md) — Timeline, food, and owners for a household party.
+- [Skill: health appointment list preparation](health-appointment-prep-skill/SKILL.md) — Questions, medication list, and records to bring.
+- [Skill: school supplies list from school requirements](school-supplies-list-skill/SKILL.md) — Turning a school list into bought and packed status.
+- [Skill: email reply draft review](email-reply-drafts-skill/SKILL.md) — Household email drafts checked for names, dates, and commitments.
+- [Skill: proactive recommendation triage](proactive-recommendations-skill/SKILL.md) — Approving or dismissing bit suggestions with reasons.
+- [Skill: What Bit knows memory audit](what-bit-knows-audit-skill/SKILL.md) — Reviewing, editing, or removing saved details in settings.
+- [Skill: Ollie context import review](ollie-context-import-skill/SKILL.md) — Pasting prior context into a personal bit chat and reviewing it.
+- [Skill: connected account permission review](connected-account-review-skill/SKILL.md) — Email and calendar connections checked monthly.
+- [Skill: text opt-in and registered numbers](text-opt-in-numbers-skill/SKILL.md) — Registering numbers, stop opt-out, and carrier fees.
+- [Skill: iOS widget setup for glanceable truth](ios-widget-setup-skill/SKILL.md) — Schedule, tasks, weather, and a list on the home screen.
+- [Skill: weather-aware day planning](weather-aware-planning-skill/SKILL.md) — Adjusting outdoor plans from today weather.
+- [Skill: notes linked to household records](notes-linking-records-skill/SKILL.md) — Notes attached to the appliance, pet, or provider they explain.
+- [Skill: private list boundary setting](private-list-boundaries-skill/SKILL.md) — Which lists stay in you and which move to home.
+- [Skill: custom checklist sections design](custom-checklist-sections-skill/SKILL.md) — Sections that match how your household actually shops or packs.
+- [Skill: pickup and dropoff coordination](pickup-dropoff-rota-skill/SKILL.md) — Who drives, backup driver, and change alerts.
+- [Skill: caregiver household coordination](caregiver-coordination-skill/SKILL.md) — Sharing the right slice with a caregiver, nothing more.
+- [Skill: couple shared Home setup](couple-shared-home-skill/SKILL.md) — Two adults, one home, private you spaces intact.
+- [Skill: roommate Home boundaries](roommate-boundaries-skill/SKILL.md) — Shared chores and supplies without shared private life.

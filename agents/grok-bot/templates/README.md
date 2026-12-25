@@ -6,7 +6,7 @@
 
 Original fill-in templates for Bot scope, approvals, routines, registers, and reviews.
 
-Content items in this category: 40 (this index is not counted).
+Content items in this category: 60 (this index is not counted).
 
 - [Bot scope card](bot-scope-card.md) — Define a named Bot before first use.
 - [Bot roster table](bot-roster-table.md) — See all Bots and overlaps at a glance.
@@ -48,3 +48,26 @@ Content items in this category: 40 (this index is not counted).
 - [Human sign-in handoff plan](human-handoff-plan.md) — Steps only you can complete.
 - [Prompt-injection flag log](injection-flag-log.md) — Suspicious third-party instructions.
 - [Monthly value review](monthly-value-review.md) — Keep, downgrade, or cancel on numbers.
+
+## Added 2026-12-25
+
+- [Allow-always log template](allow-always-log-template.md) — Template for logging allow-always grants: scope, approver, age, review date.
+- [Approval matrix template](approval-matrix-template.md) — Template for approval matrices by action, risk, and approver.
+- [Background task evidence log template](background-task-evidence-log-template.md) — Template for logging background task evidence: checkpoints, artefacts, approvals, and corrections.
+- [Bot retirement record template](bot-retirement-record-template.md) — Template for Bot retirement: exports, revocations, reassignments, verification.
+- [Bot roster table template](bot-roster-table-template.md) — Template for Bot rosters: job, scope, owner, routines, pool budget.
+- [Bot scope card template](bot-scope-card-template.md) — Template for Bot scope cards: purpose, data, tools, gates, never-do list.
+- [Browser task brief template](browser-task-brief-template.md) — Template for browser tasks: site, goal, gate, evidence, budget.
+- [Coding review findings template](coding-review-findings-template.md) — Template for coding review findings: severity, file, evidence, fix owner, and re-test.
+- [Connector record template](connector-record-template.md) — Template for connector records: operator, scope, owner, revocation.
+- [Deadline register template](deadline-register-template.md) — Template for deadline registers: item, owner, date, inputs, status.
+- [Delegation brief template](delegation-brief-template.md) — Template for delegation briefs: outcome, scope, gate, evidence, deadline.
+- [Export inventory template](export-inventory-template.md) — Template for export inventories: item, format, completeness, storage, owner.
+- [Human handoff plan template](human-handoff-plan-template.md) — Template for human handoffs: sign-in steps, approvals, contacts, timing.
+- [Incident follow-up actions template](incident-follow-up-actions-template.md) — Template for incident follow-up actions: guardrails, owners, dates, and verification tests.
+- [Injection flag log template](injection-flag-log-template.md) — Template for injection flags: source, instruction found, Bot action, verdict.
+- [Invoice chase log template](invoice-chase-log-template.md) — Template for invoice chasing: invoice, age, draft, approval, send record.
+- [Lead list schema template](lead-list-schema-template.md) — Template for lead lists: fields, provenance, consent basis, owner.
+- [Login register template](login-register-template.md) — Template for login registers: site, account, Bots using it, sensitivity, review.
+- [MCP vetting sheet template](mcp-vetting-sheet-template.md) — Template for MCP vetting: operator, tools, data, write actions, revocation.
+- [Meeting prep sheet template](meeting-prep-sheet-template.md) — Template for meeting prep: attendees, history, open items, questions.
