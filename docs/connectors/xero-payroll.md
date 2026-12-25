@@ -1,0 +1,68 @@
+# Xero Payroll — connector guide
+
+> Unofficial community guide. Availability, exact features and permission
+> scopes vary by plan, region, account type and the service's own rules.
+> This page describes, in general terms, what connecting a service like
+> Xero Payroll typically enables; it is not a promise that every action below is
+> available in every account. Where this page and official documentation
+> conflict, the official source wins.
+
+**Category:** Payroll
+
+## What connecting enables
+
+Connecting Xero Payroll generally lets an agent work with pay runs, employee records, leave, and payslips, using your real
+account data instead of guesses. Reading and summarising are the safest
+starting point; actions that change data, notify people, publish content or
+move money should stay behind explicit approval until you trust the setup.
+
+## Typical tasks
+
+- Check pay-run readiness and missing timesheets.
+- Summarise leave balances and upcoming absences.
+- Draft employee payslip explainers.
+- Track filing and payment deadlines.
+- Reconcile payroll totals month to month.
+
+## Setup and approval notes (general)
+
+- Connect through the official sign-in or authorisation flow for Xero Payroll;
+  never paste passwords, secret keys or one-time codes into chat.
+- Payroll access should be restricted to authorised people only.
+- Grant the narrowest access that covers your use case (read-only first
+  where that is an option), and review connected access periodically.
+- Decide in advance which actions always need your approval — a good
+  default is: sending, publishing, deleting, sharing, booking and paying.
+- Verify which account is connected before relying on its data, especially
+  if you have personal, work and family accounts with similar names.
+
+## Limits and privacy
+
+- Statutory rules change; verify against official sources each cycle.
+- Pay data is highly sensitive; minimal sharing.
+- Filing submission needs explicit approval.
+- The service's own terms, rate limits and regional rules still apply;
+  a connector does not remove them.
+- Data read from Xero Payroll should be shared onward only where the task
+  requires it, and never published without your approval.
+- If results look wrong, check the connected account, date range and
+  filters before assuming data is missing.
+
+## Example requests
+
+- "Is this pay run ready, and what is missing?"
+- "Summarise leave booked next month by team."
+- "Explain this deduction in plain language."
+
+## Good habits
+
+1. Start with a read-only request and check the answer against Xero Payroll
+   itself.
+2. Name the account, date range and exact items you mean.
+3. Ask for a draft or preview before any send, publish, share or payment.
+4. Keep a short list of what the connection may do without asking, and
+   revisit it when your use changes.
+
+See also: [Connectors overview](../04-connectors.md) ·
+[Limits and safety](../06-limits-and-safety.md) ·
+[All connector guides](README.md)

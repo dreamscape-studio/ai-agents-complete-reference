@@ -1,0 +1,50 @@
+# Data Analyst Stakeholder Question Clarifier
+
+**Category:** Professions
+
+## Purpose
+
+Turn a vague data request into an answerable question.
+
+## Prompt
+
+Copy everything in the block below, then replace each `[PLACEHOLDER]`
+with your own details (see Variables).
+
+```text
+Turn this stakeholder request [REQUEST] into a precise analysis brief: decision it informs, metric definitions, population, time window, comparisons, data sources [SOURCES], and what result would change the decision. List ambiguities to confirm before analysing.
+
+How to work:
+1. Restate the professional task, the person it serves, and what must not be assumed.
+2. Work only from the facts provided, separating fact, judgement, and unknowns.
+3. End with next actions, owners where relevant, and anything needing a qualified professional.
+
+Output format:
+An analysis brief with definitions, scope, and confirmation questions.
+
+Quality checks before you finish:
+- Every name, date, and number matches what was provided.
+- Fact, judgement, and unknowns are clearly separated.
+- The output is usable by the next person without extra explanation.
+
+Constraints:
+- Do not invent facts, results, qualifications, or regulations; flag gaps instead.
+- Regulated advice (medical, legal, financial, safety) stays general until a qualified professional confirms it for the specific case.
+- If essential information is missing, ask for it or state your assumption explicitly instead of inventing facts.
+```
+
+## Variables
+
+| Placeholder | What to put in it |
+|---|---|
+| `[REQUEST]` | request, with exact names, dates, and numbers where relevant |
+| `[SOURCES]` | sources, with exact names, dates, and numbers where relevant |
+
+## Expected output
+
+An analysis brief with definitions, scope, and confirmation questions.
+
+## Tips and variants
+
+- Paste the real notes or documents; the prompt works far better on specifics than summaries.
+- Variant: ask for a one-page version for the client and a detailed version for the file.

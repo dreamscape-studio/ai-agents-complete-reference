@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+# fridge_energy_cost_year.py
+# Source: original (written for this reference collection; not collected from an external project)
+# Author: muse-complete-reference contributors
+# Licence: MIT
+# Source URL: none (original work)
+# Usage: python3 fridge_energy_cost_year.py --help
+# Safety: local only; no network, no deletion, no external commands, no secrets;
+#         writes only to an explicit --output path, otherwise prints to stdout.
+"""Estimate fridge annual energy cost from daily kWh.
+
+Safety: reads local input only, makes no network calls, runs no external
+commands, asks for no secrets, and writes only when --output is given.
+All arguments have demo defaults, so running with no arguments works.
+"""
+import argparse, math, sys
+from pathlib import Path
+
+
+def emit(args, out):
+    if not out.endswith("\n"):
+        out += "\n"
+    if getattr(args, "output", None):
+        Path(args.output).write_text(out, encoding="utf-8")
+    else:
+        sys.stdout.write(out)
+
+def run(a):
+    year=a.kwh_per_day*365
+    return f"annual use={year:.1f} kWh; cost approx {year*a.price_per_kwh:.2f}"
+
+def main():
+    p = argparse.ArgumentParser(description='Estimate fridge annual energy cost from daily kWh.')
+    p.add_argument("--kwh-per-day", type=float, default=1.2, help='kWh per day')
+    p.add_argument("--price-per-kwh", type=float, default=0.3, help='Price per kWh')
+    p.add_argument("-o", "--output", help="Write result to this path instead of stdout")
+    a = p.parse_args()
+    emit(a, run(a))
+
+if __name__ == "__main__":
+    main()

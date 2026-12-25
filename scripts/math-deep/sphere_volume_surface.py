@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+# sphere_volume_surface.py
+# Source: original (written for this reference collection; not collected from an external project)
+# Author: muse-complete-reference contributors
+# Licence: MIT
+# Source URL: none (original work)
+# Usage: python3 sphere_volume_surface.py --help
+# Safety: local only; no network, no deletion, no external commands, no secrets;
+#         print-only, writes nothing.
+"""Sphere volume and surface area.
+
+Usage: python3 sphere_volume_surface.py [--help] [options]
+Runs with sensible demo defaults when called with no arguments.
+Safety: offline, standard library only, print-only; no network, no
+deletion, no secrets, and no writing outside stdout.
+"""
+import argparse
+
+
+def run(a):
+    import math
+    return f"volume: {4/3*math.pi*a.radius**3:.2f}\nsurface_area: {4*math.pi*a.radius**2:.2f}\ndiameter: {2*a.radius}"
+
+
+def main():
+    p = argparse.ArgumentParser(description='Sphere volume and surface area')
+    p.add_argument("--radius", type=float, default=5, help='Radius')
+    a = p.parse_args()
+    print(run(a))
+
+
+if __name__ == "__main__":
+    main()

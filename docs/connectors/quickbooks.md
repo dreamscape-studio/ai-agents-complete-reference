@@ -1,0 +1,68 @@
+# QuickBooks — connector guide
+
+> Unofficial community guide. Availability, exact features and permission
+> scopes vary by plan, region, account type and the service's own rules.
+> This page describes, in general terms, what connecting a service like
+> QuickBooks typically enables; it is not a promise that every action below is
+> available in every account. Where this page and official documentation
+> conflict, the official source wins.
+
+**Category:** Accounting
+
+## What connecting enables
+
+Connecting QuickBooks generally lets an agent review invoices, expenses and reports and draft entries in a connected company file, with posting kept behind approval, using your real
+account data instead of guesses. Reading and summarising are the safest
+starting point; actions that change data, notify people, publish content or
+move money should stay behind explicit approval until you trust the setup.
+
+## Typical tasks
+
+- Summarise overdue invoices by customer.
+- Categorise recent expenses for review.
+- Prepare a profit-and-loss summary for the month.
+- Find duplicate transactions.
+- Draft invoices from a job list.
+
+## Setup and approval notes (general)
+
+- Connect through the official sign-in or authorisation flow for QuickBooks;
+  never paste passwords, secret keys or one-time codes into chat.
+- Confirm the company file; accounting changes affect tax and reporting, so drafts first.
+- Grant the narrowest access that covers your use case (read-only first
+  where that is an option), and review connected access periodically.
+- Decide in advance which actions always need your approval — a good
+  default is: sending, publishing, deleting, sharing, booking and paying.
+- Verify which account is connected before relying on its data, especially
+  if you have personal, work and family accounts with similar names.
+
+## Limits and privacy
+
+- Posting, deleting or reconciling transactions needs approval.
+- Tax treatment needs qualified advice for your jurisdiction.
+- Bank feeds can duplicate or misclassify transactions.
+- The service's own terms, rate limits and regional rules still apply;
+  a connector does not remove them.
+- Data read from QuickBooks should be shared onward only where the task
+  requires it, and never published without your approval.
+- If results look wrong, check the connected account, date range and
+  filters before assuming data is missing.
+
+## Example requests
+
+- "Which invoices are overdue and by how much?"
+- "Draft invoices for last week's jobs."
+- "Summarise expenses by category this month."
+
+## Good habits
+
+1. Start with a read-only request and check the answer against
+   QuickBooks itself.
+2. Name the account, date range and exact items you mean.
+3. Ask for a draft or preview before any send, publish, share or payment.
+4. Keep a short list of what the connection may do without asking, and
+   revisit it when your use changes.
+
+See also: [Connectors overview](../04-connectors.md) ·
+[Limits and safety](../06-limits-and-safety.md) ·
+[All connector guides](README.md)

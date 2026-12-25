@@ -1,0 +1,256 @@
+# Muse - Complete - Reference
+
+![Muse - Complete - Reference banner](assets/banner.svg)
+
+[![Release](https://img.shields.io/badge/release-v5.0.0-blue)](RELEASE-NOTES.md)
+[![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![skills](https://img.shields.io/badge/skills-4181-purple)](skills/README.md)
+[![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
+[![templates](https://img.shields.io/badge/templates-1132-purple)](templates/README.md)
+[![scripts](https://img.shields.io/badge/scripts-1002-purple)](scripts/README.md)
+[![bundles](https://img.shields.io/badge/bundles-143-purple)](bundles/README.md)
+[![connectors](https://img.shields.io/badge/connectors-204-purple)](docs/connectors/README.md)
+[![examples](https://img.shields.io/badge/examples-173-purple)](examples/README.md)
+[![checklists](https://img.shields.io/badge/checklists-140-purple)](checklists/README.md)
+[![glossaries](https://img.shields.io/badge/glossaries-100-purple)](glossaries/README.md)
+[![decision-trees](https://img.shields.io/badge/decision-trees-100-purple)](decision-trees/README.md)
+[![rubrics](https://img.shields.io/badge/rubrics-100-purple)](rubrics/README.md)
+[![playbooks](https://img.shields.io/badge/playbooks-60-purple)](playbooks/README.md)
+[![case-studies](https://img.shields.io/badge/case-studies-40-purple)](case-studies/README.md)
+[![interview-kits](https://img.shields.io/badge/interview-kits-40-purple)](interview-kits/README.md)
+[![study-plans](https://img.shields.io/badge/study-plans-40-purple)](study-plans/README.md)
+[![troubleshooting](https://img.shields.io/badge/troubleshooting-60-purple)](troubleshooting/README.md)
+[![comparisons](https://img.shields.io/badge/comparisons-40-purple)](comparisons/README.md)
+[![worksheets](https://img.shields.io/badge/worksheets-60-purple)](worksheets/README.md)
+[![message-packs](https://img.shields.io/badge/message-packs-40-purple)](message-packs/README.md)
+[![Unofficial](https://img.shields.io/badge/status-unofficial%20community-orange)](#important--unofficial)
+
+> **Important — unofficial.** This is a community reference written from
+> practical experience. It is not the Muse product, does not represent Meta,
+> and contains no internal code, internal system instructions, or private
+> data. Everything here is original explanation, examples, and templates, plus
+> collected items under permissive licences with full
+> [attribution](ATTRIBUTION.md). Where this repo and the official
+> documentation conflict, the official source wins.
+
+Muse is Meta's personal agent: each user gets an agent on its own dedicated
+computer that persists between conversations and can research, build,
+schedule, and act on connected accounts with the user's approval. This repo
+collects the full capability map and a searchable catalog of 8,677 items — 4,181 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
+
+| [Quick start](#quick-start) | [Skills](skills/README.md) | [Prompts](prompts/README.md) | [Templates](templates/README.md) | [Scripts](scripts/README.md) | [Bundles](bundles/README.md) | [Examples](examples/README.md) |
+|---|---|---|---|---|---|---|
+| [Catalog search](site/index.html) | [Playbooks](playbooks/README.md) | [Troubleshooting](troubleshooting/README.md) | [Worksheets](worksheets/README.md) | [Message packs](message-packs/README.md) | [Comparisons](comparisons/README.md) | [Limits and safety](docs/06-limits-and-safety.md) |
+| [Guides](#guides) | [Checklists](checklists/README.md) | [Glossaries](glossaries/README.md) | [Decision trees](decision-trees/README.md) | [Rubrics](rubrics/README.md) | [Connectors](docs/connectors/README.md) | [Limits and safety](docs/06-limits-and-safety.md) |
+
+## Quick start
+
+1. Read [What is Muse](docs/01-what-is-muse.md) — five minutes.
+2. Scan the [capabilities map](docs/02-capabilities-map.md) to learn
+   everything you can ask for, with status and limits.
+3. Pick a ready-made [bundle](#featured-bundles) for your profession or
+   situation, or try a complete example from [Workflows](docs/05-workflows.md).
+4. Search the whole catalog in your browser at [site/index.html](site/index.html), or from a terminal: `python3 scripts/find_items.py invoice` (add `--type skills` or `--type bundles` to narrow down).
+5. Download a [skill](skills/README.md), [prompt](prompts/README.md),
+   [template](templates/README.md), or [script](scripts/README.md) and adapt it.
+6. Before any sensitive step, read [Limits and safety](docs/06-limits-and-safety.md).
+
+## What is inside
+
+| Collection | Count | What it is |
+|---|---:|---|
+| [Guides](docs/01-what-is-muse.md) | 24 | The product explained area by area |
+| [Capability pages](docs/capabilities/README.md) | 78 | One page per capability, with examples and limits |
+| [Connector guides](docs/connectors/README.md) | 204 | One guide per service: what connecting enables, tasks, limits |
+| [Skills](skills/README.md) | 4181 | Original skills by category and specialty plus collected, attributed skills |
+| [Prompts](prompts/README.md) | 1022 | Ready-to-copy prompts with variables and expected outputs |
+| [Templates](templates/README.md) | 1132 | Templates for hundreds of document types by category |
+| [Scripts](scripts/README.md) | 1002 | Safe, offline, ready-to-use utilities, plus the catalog search tool |
+| [Bundles](bundles/README.md) | 143 | Profession and use-case packs with install guides and manifests |
+| [Examples](examples/README.md) | 173 | Worked examples and composite multi-capability workflows |
+| [Playbooks](playbooks/README.md) | 60 | Step-by-step playbooks with phases and checkpoints |
+| [Case studies](case-studies/README.md) | 40 | Fictional educational case studies with lessons |
+| [Interview kits](interview-kits/README.md) | 40 | Questions, scoring rubrics, and practical tasks |
+| [Study plans](study-plans/README.md) | 40 | Weekly study plans with self-tests |
+| [Troubleshooting](troubleshooting/README.md) | 60 | Symptom-first repair guides with safety limits |
+| [Comparisons](comparisons/README.md) | 40 | Criteria-based comparison tables, no stale prices |
+| [Worksheets](worksheets/README.md) | 60 | Paper calculators with worked examples |
+| [Message packs](message-packs/README.md) | 40 | Ready message sets in six tones |
+| [Checklists](checklists/README.md) | 140 | Actionable checklists by profession and situation |
+| [Glossaries](glossaries/README.md) | 100 | Specialised glossaries in plain English |
+| [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
+| [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
+| [Catalog](catalog.json) | 8677 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+
+![Skills by category](assets/skills-by-category.svg)
+
+<details>
+<summary><strong>Skills by category — full table</strong></summary>
+
+| Category | Skills |
+|---|---:|
+| automation | 75 |
+| business | 78 |
+| code-review | 1 |
+| collected | 18 |
+| content | 96 |
+| content-writing | 1 |
+| data | 142 |
+| data-analysis | 1 |
+| delivery-gate-review | 1 |
+| design | 73 |
+| development | 148 |
+| development-deep | 314 |
+| education | 101 |
+| email-management | 1 |
+| external-tool-licence-eval | 1 |
+| finance | 70 |
+| humanities | 100 |
+| knowledge-organization | 1 |
+| languages-frameworks | 200 |
+| lecture-study | 1 |
+| marketing | 68 |
+| media | 67 |
+| meeting-prep-followup | 1 |
+| parallel-lane-planning | 1 |
+| personal | 73 |
+| platforms-tools | 200 |
+| product-comparison | 1 |
+| productivity | 78 |
+| professions | 339 |
+| project-planning | 1 |
+| recurring-automation | 1 |
+| research | 98 |
+| sciences | 100 |
+| sourced-research | 1 |
+| specialties | 328 |
+| sports-arts | 100 |
+| trades-local | 100 |
+| ui-design-screenshots | 1 |
+
+Full searchable index: [skills/README.md](skills/README.md).
+
+</details>
+
+## Featured bundles
+
+Start from a pack built for your work; every bundle lists its exact files in
+its manifest. All 108 bundles: [bundles/README.md](bundles/README.md).
+
+| Bundle | Contents |
+|---|---|
+| [developer](bundles/developer/README.md) | [manifest](bundles/developer/MANIFEST.md) |
+| [researcher](bundles/researcher/README.md) | [manifest](bundles/researcher/MANIFEST.md) |
+| [content-creator](bundles/content-creator/README.md) | [manifest](bundles/content-creator/MANIFEST.md) |
+| [student](bundles/student/README.md) | [manifest](bundles/student/MANIFEST.md) |
+| [business-owner](bundles/business-owner/README.md) | [manifest](bundles/business-owner/MANIFEST.md) |
+| [personal-automation](bundles/personal-automation/README.md) | [manifest](bundles/personal-automation/MANIFEST.md) |
+| [agent-team](bundles/agent-team/README.md) | [manifest](bundles/agent-team/MANIFEST.md) |
+| [dentist-admin](bundles/dentist-admin/README.md) | [manifest](bundles/dentist-admin/MANIFEST.md) |
+| [cafe-owner](bundles/cafe-owner/README.md) | [manifest](bundles/cafe-owner/MANIFEST.md) |
+| [novelist](bundles/novelist/README.md) | [manifest](bundles/novelist/MANIFEST.md) |
+| [remote-worker](bundles/remote-worker/README.md) | [manifest](bundles/remote-worker/MANIFEST.md) |
+| [first-home-buyer](bundles/first-home-buyer/README.md) | [manifest](bundles/first-home-buyer/MANIFEST.md) |
+
+## Guides
+
+<details>
+<summary><strong>All 24 guides</strong></summary>
+
+| Guide | Covers |
+|---|---|
+| [01 — What is Muse](docs/01-what-is-muse.md) | Definition, surfaces, models, subscription |
+| [02 — Capabilities map](docs/02-capabilities-map.md) | Full inventory, status, and limits |
+| [03 — Skills](docs/03-skills.md) | What skills are, how to use and build them |
+| [04 — Connectors](docs/04-connectors.md) | Connectors and linked accounts |
+| [05 — Workflows](docs/05-workflows.md) | Complete examples, from request to result |
+| [06 — Limits and safety](docs/06-limits-and-safety.md) | Limits, approvals, privacy |
+| [07 — FAQ](docs/07-faq.md) | Frequently asked questions, short answers |
+| [08 — Models and plans](docs/08-models-and-plans.md) | Publicly documented facts only |
+| [09 — Surfaces](docs/09-surfaces.md) | Web / mobile / Mac / Windows / messaging / Chrome |
+| [10 — Paired devices](docs/10-paired-devices.md) | Paired devices and the home |
+| [11 — Feed and Ideas](docs/11-feed-and-ideas.md) | Feed and Ideas |
+| [12 — Goals and tracking](docs/12-goals-and-tracking.md) | Goals and tracking |
+| [13 — Spaces and library](docs/13-spaces-and-library.md) | Spaces, library, and documents |
+| [14 — Wallet and payments](docs/14-wallet-and-payments.md) | Wallet, payments, and purchases |
+| [15 — Voice and calls](docs/15-voice-and-calls.md) | Voice, calls, and messages |
+| [16 — Privacy, vault, approvals](docs/16-privacy-vault-approvals.md) | Privacy, vault, and approvals |
+| [17 — Scheduling and proactivity](docs/17-scheduling-and-proactivity.md) | Scheduling, watching, and proactivity |
+| [18 — Agent network](docs/18-agent-network.md) | Agent network and connections |
+| [19 — Skills by category](docs/19-skills-by-category.md) | Skills, category by category |
+| [20 — Connectors by category](docs/20-connectors-by-category.md) | Connectors, category by category |
+| [21 — Tools by domain](docs/21-tools-by-domain.md) | Tools, domain by domain |
+| [22 — Media limits](docs/22-media-limits.md) | Media limits |
+| [23 — Troubleshooting](docs/23-troubleshooting.md) | Troubleshooting |
+| [24 — Glossary](docs/24-glossary.md) | Glossary |
+
+Plus [78 per-capability pages](docs/capabilities/README.md),
+[164 per-service connector guides](docs/connectors/README.md) and the
+[collection report](docs/collection-report.md) documenting what was accepted
+and rejected, and why.
+
+</details>
+
+## Library indexes
+
+<details>
+<summary><strong>Every index</strong></summary>
+
+- [Skills index](skills/README.md) — every skill by category
+- [Prompts index](prompts/README.md) — 722 ready-to-copy prompts by category
+- [Templates index](templates/README.md) — every template by category
+- [Scripts index](scripts/README.md) — every script by category
+- [Bundles index](bundles/README.md) — 108 profession and use-case packs
+- [Examples](examples/README.md) — 123 worked and composite workflows
+- [Checklists](checklists/README.md) — 80 checklists by profession and situation
+- [Glossaries](glossaries/README.md) — 60 specialised glossaries
+- [Decision trees](decision-trees/README.md) — 60 structured choices
+- [Rubrics](rubrics/README.md) — 60 evaluation rubrics
+- [Connector guides](docs/connectors/README.md) — 164 services, one guide each
+- [Capability pages](docs/capabilities/README.md) — 78 pages
+- [Attribution](ATTRIBUTION.md) — source, author, and licence for every
+  collected item
+
+</details>
+
+## Repository structure
+
+![Repository structure](assets/repo-structure.svg)
+
+![Growth by release](assets/growth-by-release.svg)
+
+## Quality checks
+
+Every push and pull request runs the same check you can run locally:
+
+```bash
+python3 scripts/dev/verify_repo.py
+```
+
+It verifies internal links, English-only content, licence and attribution
+headers on collected skills, and that the counts in the badges above match
+the real files. Counts in this README are therefore measured, not claimed.
+
+## Contributing, support, and security
+
+- [CONTRIBUTING.md](CONTRIBUTING.md) — rules and how to add content
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — community standards
+- [SUPPORT.md](SUPPORT.md) — where to ask what
+- [SECURITY.md](SECURITY.md) — reporting security problems
+- [CHANGELOG.md](CHANGELOG.md) and [RELEASE-NOTES.md](RELEASE-NOTES.md) —
+  version history; current release **v4.0.0**
+- [GROWTH.md](GROWTH.md) — how the library keeps growing with licence and
+  quality checks
+- [GITHUB-SETUP.md](GITHUB-SETUP.md) — publishing settings, topics, and the
+  social preview image
+
+## Licence
+
+MIT is the licence for the original content in this repo; see
+[LICENSE](LICENSE). Collected items keep their original permissive licences —
+see [ATTRIBUTION.md](ATTRIBUTION.md).
+
+## Official sources
+
+- Official site: https://muse.ai
+- This repo does not replace the official documentation inside the product.

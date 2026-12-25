@@ -1,0 +1,51 @@
+# Self-Employed Invoice Tracker
+
+**Category:** Money Admin
+
+## Purpose
+
+Track invoices from sent to paid without spreadsheet chaos.
+
+## Prompt
+
+Copy everything in the block below, then replace each `[PLACEHOLDER]`
+with your own details (see Variables).
+
+```text
+Design an invoice tracker for a self-employed [TRADE] issuing [INVOICES_PER_MONTH] invoices. Include fields for client, work, amount, tax treatment placeholder, sent and due dates, status, and chase dates, plus a weekly review routine and month-end totals to hand an accountant.
+
+How to work:
+1. Restate the figures provided and the decision they support before calculating.
+2. Show arithmetic and assumptions so every total can be checked.
+3. End with next actions, dates, and anything to verify with a qualified professional.
+
+Output format:
+A tracker layout with fields and review routine.
+
+Quality checks before you finish:
+- Totals add up and match the figures provided.
+- Assumptions, fees, and exclusions are stated, not hidden.
+- The next action and its date are unambiguous.
+
+Constraints:
+- Do not invent rates, rules, prices, or entitlements; flag them to verify from official sources.
+- General information and organisation only; personal financial, tax, or legal advice needs a qualified professional.
+- Never ask for passwords, full card numbers, or account credentials.
+- If essential information is missing, ask for it or state your assumption explicitly instead of inventing facts.
+```
+
+## Variables
+
+| Placeholder | What to put in it |
+|---|---|
+| `[TRADE]` | trade, with exact names, dates, and numbers where relevant |
+| `[INVOICES_PER_MONTH]` | invoices per month, with exact names, dates, and numbers where relevant |
+
+## Expected output
+
+A tracker layout with fields and review routine.
+
+## Tips and variants
+
+- Use real figures from statements, rounded if you prefer, rather than guesses.
+- Variant: ask what changes if income drops or a bill rises by a stated amount.

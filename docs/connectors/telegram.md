@@ -1,0 +1,67 @@
+# Telegram — connector guide
+
+> Unofficial community guide. Availability, exact features and permission
+> scopes vary by plan, region, account type and the service's own rules.
+> This page describes, in general terms, what connecting a service like
+> Telegram typically enables; it is not a promise that every action below is
+> available in every account. Where this page and official documentation
+> conflict, the official source wins.
+
+**Category:** Messaging
+
+## What connecting enables
+
+Connecting Telegram generally lets an agent work with chats, channels and bots you control, and summarise shared content, using your real
+account data instead of guesses. Reading and summarising are the safest
+starting point; actions that change data, notify people, publish content or
+move money should stay behind explicit approval until you trust the setup.
+
+## Typical tasks
+
+- Draft channel posts.
+- Summarise a busy group.
+- Prepare a bot announcement.
+- Collect links shared this week.
+
+## Setup and approval notes (general)
+
+- Connect through the official sign-in or authorisation flow for Telegram;
+  never paste passwords, secret keys or one-time codes into chat.
+- Use bots and channels you own or administer.
+- Grant the narrowest access that covers your use case (read-only first
+  where that is an option), and review connected access periodically.
+- Decide in advance which actions always need your approval — a good
+  default is: sending, publishing, deleting, sharing, booking and paying.
+- Verify which account is connected before relying on its data, especially
+  if you have personal, work and family accounts with similar names.
+
+## Limits and privacy
+
+- Channel posts are public.
+- Bot permissions must be scoped.
+- Group rules apply.
+- The service's own terms, rate limits and regional rules still apply;
+  a connector does not remove them.
+- Data read from Telegram should be shared onward only where the task
+  requires it, and never published without your approval.
+- If results look wrong, check the connected account, date range and
+  filters before assuming data is missing.
+
+## Example requests
+
+- "Draft a post for my channel about the update."
+- "Summarise today's group discussion into five points."
+- "List links shared in the group this week."
+
+## Good habits
+
+1. Start with a read-only request and check the answer against Telegram
+   itself.
+2. Name the account, date range and exact items you mean.
+3. Ask for a draft or preview before any send, publish, share or payment.
+4. Keep a short list of what the connection may do without asking, and
+   revisit it when your use changes.
+
+See also: [Connectors overview](../04-connectors.md) ·
+[Limits and safety](../06-limits-and-safety.md) ·
+[All connector guides](README.md)

@@ -1,0 +1,36 @@
+---
+name: study-music-theory-exam
+description: "Use for theory grades: harmony, melody, and analysis."
+license: MIT
+---
+
+# Music Theory Exam Prep
+
+## When to use
+
+Use this skill for theory grades: harmony, melody, and analysis. It is a specialty workflow: apply the niche-specific steps below rather than generic advice, and adapt depth to the user's time, budget, and experience.
+
+## Inputs
+
+Ask for or infer, and state your assumptions about: syllabus or topic list, exam date and format, current level, past-paper results, and available study hours. If a key input is missing, ask one focused question or proceed with an explicitly labelled assumption.
+
+## Steps
+
+1. Clarify the goal, audience, constraints, and what success looks like for this specific case: theory grades: harmony, melody, and analysis. Confirm any facts you must not assume.
+2. Drill intervals, keys, and cadences daily in short bursts.
+3. Practise four-part harmony rules with checked examples.
+4. Analyse scores for structure, texture, and devices.
+5. Learn terms in the language of the exam board.
+6. Compose short melodies to given rhythms.
+7. Use past papers with mark schemes weekly.
+8. Review the result against the original goal, note what to measure or revisit, and agree the next concrete action with a date or trigger.
+
+## Outputs
+
+Deliver: topic plan, worked examples, practice set with answer key, and error log template. Keep the output structured with headings, make recommendations specific to the inputs given, and separate confirmed facts from assumptions.
+
+## Limits and pitfalls
+
+- Theory learned only by reading fails under time pressure.
+- Teach and practise; do not complete graded work the learner must submit as their own, and check the institution's rules on assistance.
+- Do not fabricate data, credentials, testimonials, or results. If current rules, prices, or platform policies matter, say they must be verified from an official source.

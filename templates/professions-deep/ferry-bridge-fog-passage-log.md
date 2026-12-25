@@ -1,0 +1,41 @@
+# Ferry Bridge Fog Passage Log
+
+Source: original
+Author: muse-complete-reference contributors
+Licence: MIT
+
+## Purpose
+
+Log fog passage decisions, visibility, and announcements.
+
+## How to Use
+
+1. Copy this file and replace every `[bracketed placeholder]`.
+2. Delete sections that do not apply; keep the structure that remains.
+3. Review names, dates, numbers, and links before sharing.
+
+## Passage
+
+- Passage: [route, date, vessel]
+- Visibility at departure: [ ]
+- Traffic and tide notes: [ ]
+- Master decision: [ ]
+
+## Measures
+
+- Speed adjusted to: [ ]
+- Lookouts posted: [ ]
+- Fog signals: [ ]
+- Passenger announcement times: [ ]
+
+## Review
+
+- Closest approach events: [ ]
+- Delays caused: [ ]
+- Lessons for next fog passage: [ ]
+
+## Checklist
+
+- [ ] Log signed by master
+- [ ] Announcements recorded
+- [ ] Company notified of delay

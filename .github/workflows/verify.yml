@@ -1,0 +1,24 @@
+name: Verify repository
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check links, English-only, attribution, and README counts
+        run: python3 scripts/dev/verify_repo.py
+      - name: Compile all Python scripts
+        run: python3 -m compileall -q scripts
+      - name: Syntax-check Bash scripts
+        run: |
+          for f in $(find scripts -name '*.sh'); do bash -n "$f"; done

@@ -1,0 +1,51 @@
+# Changelog
+
+## [5.0.0] - 2026-12-25
+
+- Competitive-scale expansion: 4181 skills, 1022 prompts, 1132 templates, 1002 scripts, 143 bundles, 204 connector guides, 173 examples, 140 checklists, 100 glossaries, 100 decision trees, 100 rubrics.
+- Eight new collections: 60 playbooks, 40 fictional educational case studies, 40 interview kits, 40 study plans, 60 troubleshooting guides, 40 comparisons, 60 worksheets, 40 message packs.
+- Searchable catalog: catalog.json indexes every item; site/index.html searches and filters it locally or on GitHub Pages; scripts/find_items.py searches it from a terminal and prints safe copy commands.
+- Professional design refreshed with measured counts; indexes regenerated; verify_repo extended to all collections and the catalog.
+
+## [4.0.0] - 2026-12-25
+
+- Deeper expansion in every direction: 2981 skills (sciences, humanities, trades and local services, sports and arts, platforms and tools, languages and frameworks), 722 prompts, 892 templates, 781 scripts, 108 bundles, 164 connector guides, 123 examples.
+- Four new collections: 80 checklists, 60 specialised glossaries, 60 decision trees, 60 evaluation rubrics, each with its own index.
+- Professional design pass: original banner (SVG + 1280x640 PNG social preview), updated diagrams, redesigned README with navigation, category tables and collapsible indexes, consistent index pages.
+- All new content original (MIT) with explicit professional limits; collected items remain attributed. verify_repo extended to the new collections; counts measured from files.
+
+## [3.0.0] - 2026-12-25
+
+- Deep expansion in every direction: 2181 skills (development-deep, professions, specialties), 422 prompts in a new prompts library, 124 per-service connector guides, 652 templates, 570 scripts, 73 bundles, 73 examples including composite multi-capability workflows.
+- All new content original (MIT) with professional-advice limits in sensitive areas; collected items remain attributed under their permissive licences.
+- Indexes regenerated and README counts measured from files; verify_repo extended to prompts and connectors badges.
+
+## [2.0.0] - 2026-12-25
+
+- Massive expansion: 1200 skills, 392 templates, 362 scripts, 38 bundles, 78 capability pages, 26 workflow examples.
+- Searchable indexes for skills, templates and scripts.
+- Licence finalized: MIT, Copyright (c) 2026 DreamScape.
+
+
+## v1.0.0 — Wide collection and professional pass
+- Wide collection: 77 skills, 42 templates, 30 capability pages, 7 bundles, original assets, full attribution.
+- Professional pass before publishing: README with measured-count badges and table of contents, CODE_OF_CONDUCT, SECURITY, SUPPORT, issue and pull-request templates, CI workflow, and `scripts/dev/verify_repo.py` (26 scripts total) checking links, English-only content, attribution, and README counts.
+
+## 0.3.0 — English-only edition and library expansion
+- All content converted to English only, per the repository owner's decision: README, all 24 docs sections, examples, CONTRIBUTING, and this changelog. Skills, templates, and LICENSE were already in English.
+- Skills library expanded from 3 to 15 original downloadable skills, with a category index at `skills/README.md`.
+- Templates library expanded from 4 to 12 templates, with a category index at `templates/README.md`.
+- Internal links verified after conversion; privacy re-checked (no private data, secrets, or invite links).
+
+## 0.2.0 — Full structure expansion
+- 17 new detailed sections (08–24): models and plans, surfaces, paired devices, Feed and Ideas, goals and tracking, Spaces and library, wallet and payments, voice and calls, privacy/vault/approvals, scheduling and proactivity, agent network, skills by category, connectors by category, tools by domain, media limits, troubleshooting, glossary.
+- README map updated to the full structure; privacy re-checked.
+
+## 0.1.0 — First release (pre-publishing)
+- Bilingual README with unofficial notice, contents map, and quick start.
+- 7 docs: definition, full capabilities map, skills, connectors, workflows, limits and safety, FAQ.
+- 3 original downloadable skills: delivery-gate review, external-tool licence evaluation, parallel-lane planning.
+- 4 templates: skill, connector, agent task, delivery report.
+- Two worked examples: animating a 3D mesh with code, running an agent team in lanes with review.
+- Full privacy check before publishing: no private data, secrets, or invite links.
+

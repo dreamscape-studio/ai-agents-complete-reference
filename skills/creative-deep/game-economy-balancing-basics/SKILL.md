@@ -1,0 +1,39 @@
+---
+name: game-economy-balancing-basics
+description: "Use when: currencies, sinks, and faucets in a game economy."
+license: MIT
+---
+
+# Game Economy Balancing Basics
+
+Category: games
+
+## When to use
+
+Reach for this skill when the work calls for currencies, sinks, and faucets in a game economy. It gives a concrete, checkable path rather than general advice, and it ends with evidence that the result works.
+
+## Inputs
+
+- Core fun in one sentence, target session length
+- Prototype materials or placeholder assets
+- Fresh playtesters who did not design it
+
+## Steps
+
+1. State the core fun in one sentence and the target session length.
+2. Prototype currencies, sinks, and faucets in a game economy with paper or placeholder assets before building polish.
+3. Playtest with fresh players; watch silently and note every confusion point.
+4. Verify no resource becomes useless or infinite across skill levels and player counts.
+5. Tune numbers one variable at a time and log each change.
+6. Write rules or tutorial from observed misunderstandings; version the prototype.
+
+## Outputs
+
+- Playable prototype with version log
+- Playtest notes with confusion points
+- Rules/tutorial draft tested on a newcomer
+
+## Limits
+
+- Do not copy protected art, text, or trade dress.
+- Verify tool versions and platform rules against current documentation before relying on version-specific details.

@@ -1,0 +1,41 @@
+# personal-automation bundle — contents
+
+37 files from this repository:
+
+- `skills/automation/ansible/SKILL.md`
+- `skills/automation/automation-ai-automation-architect/SKILL.md`
+- `skills/automation/checkpoint/SKILL.md`
+- `skills/automation/devops-cloud-sre-engineer/SKILL.md`
+- `skills/automation/github-ci/SKILL.md`
+- `skills/automation/investigate-ci/SKILL.md`
+- `skills/automation/qa-test-automation-engineer/SKILL.md`
+- `skills/automation/terraform/SKILL.md`
+- `skills/productivity/catch-up/SKILL.md`
+- `skills/productivity/check-communication/SKILL.md`
+- `skills/productivity/job-pipeline-os/SKILL.md`
+- `skills/productivity/meeting-processor/SKILL.md`
+- `skills/productivity/standup/SKILL.md`
+- `skills/productivity/task-brief/SKILL.md`
+- `templates/productivity/daily-planner.md`
+- `templates/productivity/goal-plan.md`
+- `templates/productivity/habit-tracker.md`
+- `templates/productivity/weekly-review.md`
+- `templates/personal/cover-letter.md`
+- `templates/personal/personal-budget.md`
+- `templates/personal/resume-outline.md`
+- `templates/personal/travel-itinerary.md`
+- `scripts/file/check_empty_files.py`
+- `scripts/file/file_extensions_report.py`
+- `scripts/file/find_duplicate_names.py`
+- `scripts/file/list_large_files.py`
+- `scripts/file/rename_preview.py`
+- `scripts/text/extract_urls.py`
+- `scripts/text/line_ending_check.py`
+- `scripts/text/markdown_local_links.py`
+- `scripts/text/slugify_text.py`
+- `scripts/text/word_frequency.py`
+- `scripts/data/csv_summary.py`
+- `scripts/data/csv_to_json.py`
+- `scripts/data/json_keys_report.py`
+- `scripts/data/json_pretty.py`
+- `scripts/data/tsv_to_csv.py`

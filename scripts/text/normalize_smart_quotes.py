@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+# normalize_smart_quotes.py
+# Source: original (written for this reference collection; not collected from an external project)
+# Author: muse-complete-reference contributors
+# Licence: MIT
+# Source URL: none (original work)
+# Usage: python3 normalize_smart_quotes.py --help
+# Safety: local only; no network, no deletion, no external commands, no secrets;
+#         writes only to an explicit --output path, otherwise prints to stdout.
+"""Replace curly quotes and dashes with plain ASCII equivalents.
+
+Safety: reads local input only, makes no network calls, runs no external
+commands, asks for no secrets, and writes only when --output is given.
+"""
+import argparse, sys
+from pathlib import Path
+
+
+def emit(args, out):
+    if not out.endswith("\n"):
+        out += "\n"
+    if getattr(args, "output", None):
+        Path(args.output).write_text(out, encoding="utf-8")
+    else:
+        sys.stdout.write(out)
+
+def read_input(args):
+    if getattr(args, "input", None) and args.input != "-":
+        return Path(args.input).read_text(encoding="utf-8-sig", errors="replace")
+    return sys.stdin.read()
+
+MAP = {"\u201c": '"', "\u201d": '"', "\u2018": "'", "\u2019": "'",
+       "\u2013": "-", "\u2014": "-", "\u2026": "...", "\u00a0": " "}
+def transform(text, a):
+    return "".join(MAP.get(ch, ch) for ch in text)
+
+def main():
+    p = argparse.ArgumentParser(description='Replace curly quotes and dashes with plain ASCII equivalents.')
+    p.add_argument("input", nargs="?", help="Input file, or omit / use - to read stdin")
+    p.add_argument("-o", "--output", help="Write result to this path instead of stdout")
+    a = p.parse_args()
+    emit(a, transform(read_input(a), a))
+
+if __name__ == "__main__":
+    main()

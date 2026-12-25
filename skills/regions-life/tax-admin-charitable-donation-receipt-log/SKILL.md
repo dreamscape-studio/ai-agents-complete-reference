@@ -1,0 +1,32 @@
+---
+name: tax-admin-charitable-donation-receipt-log
+description: Log charitable donations with receipts, dates, and organization details.
+license: MIT
+---
+
+# Tax Admin Charitable Donation Receipt Log
+
+Category: regions-life / tax-admin-general
+
+## When to use
+Use when the task is to log charitable donations with receipts, dates, and organization details and a structured, evidence-based donation receipt log is needed before deciding next steps.
+
+## Inputs
+- prior-year return or assessment (if any)
+- donation receipts
+- organization registration details
+- non-cash donation records
+
+## Steps
+1. Confirm the decision this work must support and the deadline, then gather donation receipts and organization registration details in one dated folder.
+2. Rank the gaps by impact on donations with qualifying receipts; work the largest gap first and park low-impact detail in an appendix.
+3. Draft the donation receipt log with explicit assumptions, ranges instead of false precision, and sources cited beside each figure.
+4. Check the draft for assuming every donation is deductible everywhere and for any step that needs a licensed professional, official source, or written approval.
+5. Pilot or tabletop-test the donation receipt log on one small case, record what broke, and revise before wider use.
+6. Publish the donation receipt log with owners, dates, and the exact evidence that would trigger a revision.
+
+## Outputs
+Donation receipt log with assumptions, data sources, calculations or checks shown, open items with owners and dates, and a summary of decisions and next actions. Key measure: donations with qualifying receipts.
+
+## Limits and pitfalls
+General record-keeping and administrative organization only, not tax advice, preparation, or filing. Rules, rates, and deadlines are jurisdiction- and year-specific: verify on the official tax authority source and use a licensed tax professional for advice or representation. Specific pitfall: assuming every donation is deductible everywhere.

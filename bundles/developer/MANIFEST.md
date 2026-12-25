@@ -1,0 +1,49 @@
+# developer bundle — contents
+
+45 files from this repository:
+
+- `skills/development/api-design-engineer/SKILL.md`
+- `skills/development/build-incremental/SKILL.md`
+- `skills/development/chunk-pr/SKILL.md`
+- `skills/code-review/SKILL.md`
+- `skills/development/docker/SKILL.md`
+- `skills/development/hardening/SKILL.md`
+- `skills/development/systematic-debugger/SKILL.md`
+- `skills/development/test-write/SKILL.md`
+- `skills/automation/ansible/SKILL.md`
+- `skills/automation/automation-ai-automation-architect/SKILL.md`
+- `skills/automation/checkpoint/SKILL.md`
+- `skills/automation/devops-cloud-sre-engineer/SKILL.md`
+- `skills/automation/github-ci/SKILL.md`
+- `skills/automation/investigate-ci/SKILL.md`
+- `skills/automation/qa-test-automation-engineer/SKILL.md`
+- `skills/automation/terraform/SKILL.md`
+- `skills/data/data-analyst-research-scientist/SKILL.md`
+- `skills/data/data-visualization-designer/SKILL.md`
+- `skills/data/data-wrangling-profiler/SKILL.md`
+- `skills/data/database-audit/SKILL.md`
+- `skills/data/database-data-engineer/SKILL.md`
+- `skills/data/supabase-developer/SKILL.md`
+- `skills/data/which-chart/SKILL.md`
+- `templates/development/api-documentation.md`
+- `templates/development/architecture-decision-record.md`
+- `templates/development/changelog.md`
+- `templates/development/contributing.md`
+- `templates/development/issue-report.md`
+- `templates/development/pull-request.md`
+- `templates/development/readme.md`
+- `scripts/dev/checksum_files.py`
+- `scripts/dev/git_recent_summary.sh`
+- `scripts/dev/line_count_by_ext.py`
+- `scripts/dev/python_imports_list.py`
+- `scripts/dev/todo_scanner.py`
+- `scripts/file/check_empty_files.py`
+- `scripts/file/file_extensions_report.py`
+- `scripts/file/find_duplicate_names.py`
+- `scripts/file/list_large_files.py`
+- `scripts/file/rename_preview.py`
+- `scripts/text/extract_urls.py`
+- `scripts/text/line_ending_check.py`
+- `scripts/text/markdown_local_links.py`
+- `scripts/text/slugify_text.py`
+- `scripts/text/word_frequency.py`

@@ -1,0 +1,32 @@
+---
+name: eldercare-hospital-discharge-planning-support
+description: Support hospital discharge: medicines, follow-ups, equipment, and first-week help.
+license: MIT
+---
+
+# Eldercare Hospital Discharge Planning Support
+
+Category: regions-life / elder-care
+
+## When to use
+Use when the task is to support hospital discharge: medicines, follow-ups, equipment, and first-week help and a structured, evidence-based discharge support checklist is needed before deciding next steps.
+
+## Inputs
+- current care arrangements and key contacts
+- discharge summary
+- follow-up appointments
+- equipment and home-help arrangements
+
+## Steps
+1. Inventory discharge summary, follow-up appointments, and equipment and home-help arrangements; mark each item verified, unverified, or missing with the date checked.
+2. Baseline follow-ups attended and medicines reconciled over a stated period with its denominator, so later improvement claims are measurable.
+3. Write the discharge support checklist as a checklist plus worked example, so a newcomer can execute it without tribal knowledge.
+4. Walk the failure path for discharge home before equipment or help is in place: who notices first, what they do in the first hour, and who they escalate to.
+5. Get a second pair of eyes on the discharge support checklist specifically for arithmetic, dates, names, and jurisdiction-specific rules.
+6. Close with a one-page summary of decisions, open items, owners, and the next review date; archive superseded versions.
+
+## Outputs
+Discharge support checklist with assumptions, data sources, calculations or checks shown, open items with owners and dates, and a summary of decisions and next actions. Key measure: follow-ups attended and medicines reconciled.
+
+## Limits and pitfalls
+Family organization and general information only, not medical, nursing, legal, or benefits advice. Diagnosis, medication, capacity, safeguarding, and care decisions belong to qualified clinicians and authorities; escalate urgent symptoms or safety risks immediately. Specific pitfall: discharge home before equipment or help is in place.

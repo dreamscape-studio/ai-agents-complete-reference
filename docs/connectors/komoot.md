@@ -1,0 +1,68 @@
+# Komoot — connector guide
+
+> Unofficial community guide. Availability, exact features and permission
+> scopes vary by plan, region, account type and the service's own rules.
+> This page describes, in general terms, what connecting a service like
+> Komoot typically enables; it is not a promise that every action below is
+> available in every account. Where this page and official documentation
+> conflict, the official source wins.
+
+**Category:** Route planning
+
+## What connecting enables
+
+Connecting Komoot generally lets an agent work with routes, tours, highlights, and recorded activities, using your real
+account data instead of guesses. Reading and summarising are the safest
+starting point; actions that change data, notify people, publish content or
+move money should stay behind explicit approval until you trust the setup.
+
+## Typical tasks
+
+- Plan cycling or hiking routes by surface and fitness.
+- Summarise recorded tours and distance trends.
+- Find highlights and viewpoints along a route.
+- Build multi-day tour stages with lodging towns.
+- Export routes to devices and check compatibility.
+
+## Setup and approval notes (general)
+
+- Connect through the official sign-in or authorisation flow for Komoot;
+  never paste passwords, secret keys or one-time codes into chat.
+- Confirm sport profile and region maps purchased.
+- Grant the narrowest access that covers your use case (read-only first
+  where that is an option), and review connected access periodically.
+- Decide in advance which actions always need your approval — a good
+  default is: sending, publishing, deleting, sharing, booking and paying.
+- Verify which account is connected before relying on its data, especially
+  if you have personal, work and family accounts with similar names.
+
+## Limits and privacy
+
+- Route suggestions can include unsuitable roads; verify locally.
+- Recorded activities reveal home and routines.
+- Offline regions must be downloaded in advance.
+- The service's own terms, rate limits and regional rules still apply;
+  a connector does not remove them.
+- Data read from Komoot should be shared onward only where the task
+  requires it, and never published without your approval.
+- If results look wrong, check the connected account, date range and
+  filters before assuming data is missing.
+
+## Example requests
+
+- "Plan a gravel loop from home avoiding busy roads."
+- "Summarise my cycling distance by month."
+- "Split this tour into daily stages."
+
+## Good habits
+
+1. Start with a read-only request and check the answer against Komoot
+   itself.
+2. Name the account, date range and exact items you mean.
+3. Ask for a draft or preview before any send, publish, share or payment.
+4. Keep a short list of what the connection may do without asking, and
+   revisit it when your use changes.
+
+See also: [Connectors overview](../04-connectors.md) ·
+[Limits and safety](../06-limits-and-safety.md) ·
+[All connector guides](README.md)
