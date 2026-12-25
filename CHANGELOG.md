@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Added 14 thinking-and-method skills under skills/thinking-methods/ (Red Team, Devil's Advocate, First Principles, Council, The Jury, Inversion, Second-Order Effects, Grill Me, Brainstorming, Test-Driven Development, Systematic Debugging, Git Guardrails, Handoff, Skill Creator), original wording of well-known methods; skills grow to 4,196, catalog to 8,883 items.
+
 - Added Google ADK for TypeScript (adk-js) framework reference under docs/frameworks/ with staging evaluation; catalog grows to 8,869 items.
 - Added Pre-Mortem skill (failure stories, early warning signs, biggest hidden assumption, revised plan); skills grow to 4,182.
 

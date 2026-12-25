@@ -4,7 +4,7 @@
 
 [![Release](https://img.shields.io/badge/release-v6.0.0-blue)](RELEASE-NOTES.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
-[![skills](https://img.shields.io/badge/skills-4182-purple)](skills/README.md)
+[![skills](https://img.shields.io/badge/skills-4196-purple)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
 [![templates](https://img.shields.io/badge/templates-1132-purple)](templates/README.md)
 [![scripts](https://img.shields.io/badge/scripts-1002-purple)](scripts/README.md)
@@ -38,7 +38,7 @@
 Muse is Meta's personal agent: each user gets an agent on its own dedicated
 computer that persists between conversations and can research, build,
 schedule, and act on connected accounts with the user's approval. This repo
-collects the full capability map and a searchable catalog of 8,869 items — complete references for 19 personal AI agents alongside Muse, 4,182 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
+collects the full capability map and a searchable catalog of 8,883 items — complete references for 19 personal AI agents alongside Muse, 4,196 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
 
 | [Quick start](#quick-start) | [Skills](skills/README.md) | [Prompts](prompts/README.md) | [Templates](templates/README.md) | [Scripts](scripts/README.md) | [Bundles](bundles/README.md) | [Examples](examples/README.md) |
 |---|---|---|---|---|---|---|
@@ -65,7 +65,7 @@ collects the full capability map and a searchable catalog of 8,869 items — com
 | [Guides](docs/01-what-is-muse.md) | 24 | Muse explained area by area |
 | [Capability pages](docs/capabilities/README.md) | 78 | One page per capability, with examples and limits |
 | [Connector guides](docs/connectors/README.md) | 204 | One guide per service: what connecting enables, tasks, limits |
-| [Skills](skills/README.md) | 4182 | Original skills by category and specialty plus collected, attributed skills |
+| [Skills](skills/README.md) | 4196 | Original skills by category and specialty plus collected, attributed skills |
 | [Prompts](prompts/README.md) | 1022 | Ready-to-copy prompts with variables and expected outputs |
 | [Templates](templates/README.md) | 1132 | Templates for hundreds of document types by category |
 | [Scripts](scripts/README.md) | 1002 | Safe, offline, ready-to-use utilities, plus the catalog search tool |
@@ -83,7 +83,7 @@ collects the full capability map and a searchable catalog of 8,869 items — com
 | [Glossaries](glossaries/README.md) | 100 | Specialised glossaries in plain English |
 | [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
 | [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
-| [Catalog](catalog.json) | 8869 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+| [Catalog](catalog.json) | 8883 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
 
 ![Skills by category](assets/skills-by-category.svg)
 

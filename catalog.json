@@ -3,7 +3,7 @@
  "version": "6.0.0",
  "unofficial": true,
  "counts": {
-  "skills": 4182,
+  "skills": 4196,
   "prompts": 1022,
   "templates": 1132,
   "scripts": 1002,
@@ -62109,6 +62109,104 @@
    "title": "Pre-Mortem",
    "path": "skills/pre-mortem/SKILL.md",
    "description": "Before a major decision or plan, imagine six months have passed and it clearly failed, then write the failure stories, early warning signs, the single biggest hidden assumption, and a revised plan that closes the gaps."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Red Team",
+   "path": "skills/thinking-methods/red-team/SKILL.md",
+   "description": "Attack your own plan, product, or system the way a motivated adversary would, rank the attack paths by damage and likelihood, and close the worst ones before launch."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Devil's Advocate",
+   "path": "skills/thinking-methods/devils-advocate/SKILL.md",
+   "description": "Before committing to a decision, argue the strongest possible case against it: dismantle its assumptions, steel-man the alternatives, and only proceed if the choice survives."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "First Principles",
+   "path": "skills/thinking-methods/first-principles/SKILL.md",
+   "description": "Strip a problem of analogy and inherited convention, reduce it to facts that cannot be argued with, then rebuild the solution from those facts alone."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Council",
+   "path": "skills/thinking-methods/council/SKILL.md",
+   "description": "Convene several distinct expert viewpoints on one question, let each argue independently, then synthesize where they agree, where they clash, and what would settle it."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "The Jury",
+   "path": "skills/thinking-methods/the-jury/SKILL.md",
+   "description": "For a claim or decision that needs a verdict, get several independent blind opinions first, then deliberate only on the disagreements, and deliver a reasoned verdict."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Inversion",
+   "path": "skills/thinking-methods/inversion/SKILL.md",
+   "description": "Instead of asking how to succeed, ask how to guarantee failure, list those causes, and then systematically avoid or remove each one."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Second-Order Effects",
+   "path": "skills/thinking-methods/second-order-effects/SKILL.md",
+   "description": "Trace what a decision causes next, and what that causes next: incentives changed, behavior adapted, costs moved, and who reacts — before committing."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Grill Me",
+   "path": "skills/thinking-methods/grill-me/SKILL.md",
+   "description": "Before building anything ambiguous, run a relentless interview: scope, edge cases, failure modes, and acceptance criteria, until no important question is left guessed."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Brainstorming — Design Before Building",
+   "path": "skills/thinking-methods/brainstorming/SKILL.md",
+   "description": "For any new feature or change, explore intent, generate real alternatives, and get an approved design before writing production code."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Test-Driven Development",
+   "path": "skills/thinking-methods/test-driven-development/SKILL.md",
+   "description": "Write the failing test first, make it pass with the smallest change, then refactor under green tests — one vertical slice at a time."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Systematic Debugging",
+   "path": "skills/thinking-methods/systematic-debugging/SKILL.md",
+   "description": "No random edits: reproduce the failure, shrink it to the smallest case, form one hypothesis at a time, fix the root cause, and prove it with a test."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Git Guardrails",
+   "path": "skills/thinking-methods/git-guardrails/SKILL.md",
+   "description": "Put explicit guards around version control so destructive commands are blocked or confirmed, history stays recoverable, and no secret ever enters the repository."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Handoff",
+   "path": "skills/thinking-methods/handoff/SKILL.md",
+   "description": "When work passes to another person, agent, or future session, hand over state, decisions, evidence, and next steps so nothing is re-derived or silently lost."
+  },
+  {
+   "type": "skills",
+   "category": "thinking-methods",
+   "title": "Skill Creator",
+   "path": "skills/thinking-methods/skill-creator/SKILL.md",
+   "description": "Turn a repeated way of working into a reusable skill: capture the trigger, the steps, the limits, and a test that proves the skill actually helps."
   }
  ]
 }

@@ -2,7 +2,7 @@
 
 [← Repository home](../README.md)
 
-**Total skills: 4182** across 45 categories. Search everything in the [catalog site](../site/index.html) or with `python3 scripts/find_items.py <words>`.
+**Total skills: 4196** across 46 categories. Search everything in the [catalog site](../site/index.html) or with `python3 scripts/find_items.py <words>`.
 
 | Category | Items |
 |---|---:|
@@ -48,6 +48,7 @@
 | [sourced-research](#sourced-research-1) | 1 |
 | [specialties](#specialties-328) | 328 |
 | [sports-arts](#sports-arts-100) | 100 |
+| [thinking-methods](#thinking-methods-14) | 14 |
 | [tools-deep](#tools-deep-200) | 200 |
 | [trades-local](#trades-local-100) | 100 |
 | [ui-design-screenshots](#ui-design-screenshots-1) | 1 |
@@ -4142,6 +4143,25 @@
 | [Sculpture Clay Modelling](sports-arts/visual-art-sculpture-clay-modelling/SKILL.md) | Model clay sculpture with armature, anatomy, surface, and mould planning. |
 | [Textile Art Weaving Plan](sports-arts/visual-art-textile-art-weaving-plan/SKILL.md) | Plan weaving projects: warp, weft, pattern, loom setup, finishing. |
 | [Watercolour Painting Plan](sports-arts/visual-art-watercolour-painting-plan/SKILL.md) | Plan watercolour paintings: washes, layering, colour mixing, paper choice. |
+
+## thinking-methods (14)
+
+| Item | Description |
+|---|---|
+| [Red Team](thinking-methods/red-team/SKILL.md) | Attack your own plan, product, or system the way a motivated adversary would, rank the attack paths by damage and likelihood, and close the worst ones before launch. |
+| [Devil's Advocate](thinking-methods/devils-advocate/SKILL.md) | Before committing to a decision, argue the strongest possible case against it: dismantle its assumptions, steel-man the alternatives, and only proceed if the choice survives. |
+| [First Principles](thinking-methods/first-principles/SKILL.md) | Strip a problem of analogy and inherited convention, reduce it to facts that cannot be argued with, then rebuild the solution from those facts alone. |
+| [Council](thinking-methods/council/SKILL.md) | Convene several distinct expert viewpoints on one question, let each argue independently, then synthesize where they agree, where they clash, and what would settle it. |
+| [The Jury](thinking-methods/the-jury/SKILL.md) | For a claim or decision that needs a verdict, get several independent blind opinions first, then deliberate only on the disagreements, and deliver a reasoned verdict. |
+| [Inversion](thinking-methods/inversion/SKILL.md) | Instead of asking how to succeed, ask how to guarantee failure, list those causes, and then systematically avoid or remove each one. |
+| [Second-Order Effects](thinking-methods/second-order-effects/SKILL.md) | Trace what a decision causes next, and what that causes next: incentives changed, behavior adapted, costs moved, and who reacts — before committing. |
+| [Grill Me](thinking-methods/grill-me/SKILL.md) | Before building anything ambiguous, run a relentless interview: scope, edge cases, failure modes, and acceptance criteria, until no important question is left guessed. |
+| [Brainstorming — Design Before Building](thinking-methods/brainstorming/SKILL.md) | For any new feature or change, explore intent, generate real alternatives, and get an approved design before writing production code. |
+| [Test-Driven Development](thinking-methods/test-driven-development/SKILL.md) | Write the failing test first, make it pass with the smallest change, then refactor under green tests — one vertical slice at a time. |
+| [Systematic Debugging](thinking-methods/systematic-debugging/SKILL.md) | No random edits: reproduce the failure, shrink it to the smallest case, form one hypothesis at a time, fix the root cause, and prove it with a test. |
+| [Git Guardrails](thinking-methods/git-guardrails/SKILL.md) | Put explicit guards around version control so destructive commands are blocked or confirmed, history stays recoverable, and no secret ever enters the repository. |
+| [Handoff](thinking-methods/handoff/SKILL.md) | When work passes to another person, agent, or future session, hand over state, decisions, evidence, and next steps so nothing is re-derived or silently lost. |
+| [Skill Creator](thinking-methods/skill-creator/SKILL.md) | Turn a repeated way of working into a reusable skill: capture the trigger, the steps, the limits, and a test that proves the skill actually helps. |
 
 ## tools-deep (200)
 
