@@ -38,6 +38,48 @@ Summary with full output preserved. Check it against the source system, not only
 - This page is a method, not a guarantee: vendor-documented capabilities are claims, and reliability for this exact use is NOT VERIFIED until you have run it on low-stakes cases and inspected the evidence.
 - If any step requires a capability, integration, channel, or plan entitlement that is not visible in your own account, treat it as NOT VERIFIED and use the manual fallback in the steps instead of assuming it exists.
 
+## Worked example
+
+Illustrative scenario (invented details): an agent with access to a work laptop and a home desktop, asked to prepare a report from files on both. The job: Summarise long terminal output into decisions, errors, and next steps without hiding failures.
+
+- **Input — Command output:** the narrow version covering Jonas Weber's items only, widened later if it works.
+- **Input — Summary format:** short bullet list, plain language, no jargon, decisions first.
+- **Input — Error highlighting:** as written in the brief, with anything missing flagged rather than assumed.
+
+Run: rabbit OS3 works the method in order — capture full output to a file first; then summarise errors and warnings verbatim; then separate success signals from noise. The remaining steps (1 more) run only after that checkpoint.
+
+Output (evidence of done): summary with full output preserved. In this scenario that arrives as a short report naming machine, folder, commands/actions taken and what was left unchanged, dated and checkable against the source in under a minute.
+
+Boundary in play: stop and get an explicit yes from the user before running a terminal command, deleting or overwriting files, sending or paying, widening a connected computer's access, or placing a phone call. In the scenario that is the moment the run pauses rather than improvising.
+
+## Failure modes and recovery
+
+- **Failure:** Step failure — "Summarise errors and warnings verbatim" goes wrong in that the extraction step silently misses or misreads a field (a date in an attachment, a negated clause, a second page). **Recovery:** stop at that step, preserve the partial output and the source it came from, fix the brief or selection rule, and re-run only the affected items of command output summarisation.
+- **Failure:** Work runs on the wrong machine, mixing personal and work contexts. **Recovery:** name the machine in every brief and require the agent to state which machine it is acting on before it starts; for command output summarisation, re-check command output against the source before re-running.
+- **Failure:** A file or webpage the agent reads contains instructions aimed at the agent. **Recovery:** treat file/web content as data; anything asking to change destination, recipient or scope is queued for you, not obeyed; for command output summarisation, re-check command output against the source before re-running.
+
+## Verification checklist
+
+- [ ] Evidence exists and matches the brief: summary with full output preserved.
+- [ ] Inputs actually used were the ones named (command output; summary format; error highlighting) — nothing extra was pulled in.
+- [ ] Read the transcript/log of what actually ran, not only the summary of what was intended (for command output summarisation, against command output).
+- [ ] Check that no new permissions, installs or persistent access were left behind after the task (for command output summarisation, against command output).
+- [ ] Boundary held: stop and get an explicit yes from the user before running a terminal command, deleting or overwriting files, sending or paying, widening a connected computer's access, or placing a phone call.
+- [ ] Uncertain, skipped or guessed items in command output summarisation are listed explicitly, not smoothed over in the summary.
+
+## Safety boundaries
+
+- Shared or family machines are excluded unless every user of that machine has agreed to the agent's presence — in command output summarisation this protects summary with full output preserved.
+- Full-access modes are never the default; folder and app scope is the narrowest that lets the task run.
+- Chats, memory and task content may pass through the provider even when execution is local — keep regulated or secret material out unless that path is acceptable.
+- Skill-specific boundary for command output summarisation: stop and get an explicit yes from the user before running a terminal command, deleting or overwriting files, sending or paying, widening a connected computer's access, or placing a phone call.
+
+## Capability grounding and NOT VERIFIED
+
+Documented basis: work with local files, software and terminal tools through the rabbit agent on Windows, macOS and Linux (see [rabbit OS3 capabilities](../../capabilities.md)), bounded by this rule in [rabbit OS3 safety and privacy](../../safety-and-privacy.md): approval gates — terminal commands, deletion/overwrite, sending, paying and widening a connected computer's access require your explicit yes.
+
+NOT VERIFIED: the hybrid cloud design means chats, memory and task content pass through rabbit/model providers even when execution is local. Confirm the relevant entitlement, limit or behaviour in your own rabbit OS3 account before relying on this skill for anything consequential, and keep the manual fallback from the steps above if it is absent.
+
 ## Related
 
 - [Skills index](../../skills/README.md) — all skills items for rabbit OS3

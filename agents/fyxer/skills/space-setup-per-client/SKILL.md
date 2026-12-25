@@ -25,3 +25,38 @@ Create one Space per client or deal with the right members, Viewers, and boundar
 
 ## Done when
 The output is reviewed by a named human, owners and dates are explicit, and anything shared is visible only to the right people.
+
+## Worked example
+
+Worked example (invented data, real shape of the job): create one Space per client or deal with the right members, Viewers, and boundaries.
+
+- **Input:** the named client's threads, meetings, and open promises, the list of people allowed to see this client's material, and the date of the most recent contact — concretely, one active matter for Atlas Logistics owned by David Chen, last touched Thursday 21 May, with one promise outstanding.
+- **Run:** the run follows the steps above, beginning: name the Space for the client and matter; the step that decides quality here is: use free Viewers for read-only stakeholders.
+- **Output:** the finished result of space setup per client for the case above, dated, with a source or source reference beside every figure and date, and the one ambiguous item flagged for David Chen instead of guessed.
+- **Human gate:** David Chen approves the exact output — not a summary of it — before it is used.
+
+## Failure modes and recovery
+
+- **Client contexts bleeding together.** Symptom: detail from one client's matter surfaces in another client's summary, draft, or shared space. Recovery: keep one client per space, channel, and thread; check names and attachments against the intended client before anything is shared.
+- **Stale status reported as current.** Symptom: the digest repeats last week's position because the newest thread or call was never pulled in. Recovery: date every status claim and pull the most recent source before reporting; flag anything older than the reporting window.
+- **Skipping the step that does the checking.** Symptom: under time pressure the run jumps past "use free Viewers for read-only stakeholders" and produces output that looks finished. Recovery: treat that step as the gate it is: redo the run from that step, compare before and after, and only then accept the output.
+- **Stale or wrong input: the named client's threads, meetings, and open promises.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Draft trusted because it sounds like you.** Symptom: tone-matching makes a wrong promise read confidently, so the draft is sent after a skim. Recovery: review drafts for factual commitments — names, numbers, dates, attachments — not for tone, and send only what you could defend from the source thread.
+
+## Verification checklist
+
+- [ ] The output is reviewed by a named human, owners and dates are explicit, and anything shared is visible only to the right people.
+- [ ] Every client named in the output is the intended client, and each status line carries a date and a source.
+- [ ] The output names what it could not find or verify in the inputs instead of filling the gap with a plausible guess.
+- [ ] The approval boundary set before the run was honoured: nothing was sent, spent, booked, deleted, shared, or submitted beyond it.
+
+## Safety boundaries
+
+- Client material is visible only to the people named for that client; sharing wider is a separate decision, never a side effect.
+- Fyxer boundary ([Safety and privacy](../../safety-and-privacy.md), "Team privacy boundary"): teammates and admins cannot see your inbox, drafts, categories, or recordings unless shared or invited, so the risk surface is exactly what you share — review membership and revoke promptly.
+- Least access for this job: the following are in scope — the named client's threads, meetings, and open promises, the list of people allowed to see this client's material, and the date of the most recent contact — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: verify dates, numbers, names, and commitments against the source thread or recording before acting.
+
+## Capability basis
+
+This skill rests on documented Fyxer capability, not on assumed features: [Capabilities](../../capabilities.md) ("Spaces and Flows") documents a Space gathering one client, deal, or project's mail and meetings, and Flows running recurring plain-language routines on a schedule or trigger. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Team privacy boundary"). Where this page goes beyond those documented surfaces, treat the extra step as your own process design, not a product promise. NOT VERIFIED: exact credit cost of this run and plan gating for every sub-feature used here are NOT VERIFIED on this page — check fyxer.com/pricing and your account before relying on them.

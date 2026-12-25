@@ -38,6 +38,40 @@ The following must not happen without your explicit approval: renewing by inerti
 
 A dated keep or cancel decision. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a subscription list renews or falls due on Wednesday 27 January 2027 and the decision is keep, shrink or cancel. The skill's job here: Use this when auto-renewal punishes inattention.
+
+- **Input you send Tomo:** "Decide Tomo renewal on evidence. I am giving you: Price; Renewal date; Usage evidence; Outcomes. Constraints: start/review date Wednesday 27 January 2027, and use only the dates and amounts I volunteer, label estimates as estimates, and never make payments for me. Report back with evidence I can check, not just a summary."
+- **What happens:** You text Tomo the goal in one message; Tomo repeats back what it understood and what it will remember, you correct anything wrong immediately, and you agree the check-in cadence and the proof you will send back. The hard gate here: renewing by inertia must not happen without your explicit approval.
+- **Output you should get back:** A dated keep or cancel decision. In this example that means a tally/trend note separating your reported numbers from estimates, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** a confident balance or payoff date computed from numbers you never provided.
+
+## Failure modes and recovery
+
+- **Invented figures:** the agent fills gaps in your numbers with plausible estimates presented as fact. Recovery: only amounts/dates you volunteer are used; estimates are labelled estimates.
+- **Reminder after the fact:** the check-in lands after the due date it was meant to protect. Recovery: reminders are set before due dates with enough lead time to act.
+- **Screenshot overshare:** a bank screenshot exposes account numbers or unrelated balances. Recovery: crop/redact before sending; never share credentials or full account numbers.
+- **Gate bypass:** renewing by inertia happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: a dated keep or cancel decision.
+- [ ] Reminders fire before due dates, tested once.
+- [ ] The trend states its coverage and labels estimates as estimates.
+- [ ] The read-back matches your inputs exactly: Price; Renewal date; Usage evidence.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Never share account numbers, bank credentials or one-time codes for budgeting or payoff tracking.
+- Money details stay out of group chats unless you explicitly choose to share them.
+- A group chat is not private: Tomo receives everything in it and replies are visible to all participants.
+
+## Capability grounding
+
+This skill relies on text-first chat with goal memory and proactive check-ins about habits and progress (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: public API/MCP/SDK, exact model identity, message caps, Android app and WhatsApp channel are NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Purchases are non-refundable unless expressly stated. Exact messaging limits, free-tier caps, Android/WhatsApp availability, any public API/MCP, and booking/shopping/phone-call abilities were NOT VERIFIED in official sources checked 2026-12-25; Tomo is not medical or therapeutic care. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

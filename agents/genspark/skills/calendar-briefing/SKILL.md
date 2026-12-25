@@ -39,3 +39,39 @@ A briefing is only as good as calendar hygiene; stale invites produce confident 
 ## Stop conditions
 
 Stop and take over manually if sources cannot be opened, if the output invents numbers or references, or if the next step would send, publish, book or spend without your approval.
+
+## Worked example
+
+Worked example (invented data, real shape of the job): use Genspark to produce a calendar briefing with conflicts, prep notes and travel or focus gaps, with credit budgeting and source checking built in.
+
+- **Input:** calendar range, meeting types that need prep, and your working hours, your credit ceiling for this job and which mode (Free Quota-eligible or credit-consuming) you expect to use, and the approval gate: what Genspark may finish alone, and what waits for your explicit yes — concretely, a week containing a fixed appointment on Thursday 21 May, one movable block, and a hard stop at 18:00.
+- **Run:** the run follows the steps above, beginning: write the brief in one paragraph: audience, deliverable, deadline, and the decision or action the output must support; the step that decides quality here is: ask for an outline or plan first and approve it before full generation; outlines are cheap, regenerations are not.
+- **Output:** calendar briefing with conflicts, prep notes and travel or focus gaps, covering the case above, with Jonas Weber named as owner of the next action and anything unresolved listed as an open question rather than smoothed over.
+- **Human gate:** nothing leaves this run until Jonas Weber has checked the output against the source material named under Input.
+
+## Failure modes and recovery
+
+- **Double-booking across calendars.** Symptom: an event is placed against one calendar while a conflicting commitment sits on another that was never checked. Recovery: check every calendar the person actually lives by before proposing or confirming a time, and name which ones were checked.
+- **Timezone or daylight-saving slip.** Symptom: an invite is correct in one timezone and an hour wrong for the other party after a clock change. Recovery: state the timezone in the invite text itself and re-verify recurring events after each clock change.
+- **Skipping the step that does the checking.** Symptom: under time pressure the run jumps past "run a source pass: every load-bearing claim gets a dated, openable source, or is rewritten as an opinion or removed" and produces output that looks finished. Recovery: treat that step as the gate it is: redo the run from that step, compare before and after, and only then accept the output.
+- **Stale or wrong input: calendar range, meeting types that need prep, and your working hours.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Credit burn on a long run.** Symptom: a Super Agent job keeps regenerating volume instead of the agreed artefact and consumes the credit ceiling quietly. Recovery: require a checkpoint outline before the full run, state the credit ceiling in the brief, and stop a run that is producing volume rather than the artefact.
+
+## Verification checklist
+
+- [ ] Conflicts are named with both events; prep notes link to source documents.
+- [ ] The file opens outside Genspark and survives being forwarded to its real audience.
+- [ ] Unknowns are marked as unknown; nothing plausible-sounding fills a gap silently.
+- [ ] Every created or moved event shows the right day, start, duration, timezone, and attendees when opened in the calendar itself.
+- [ ] The approval boundary set before the run was honoured: nothing was sent, spent, booked, deleted, shared, or submitted beyond it.
+
+## Safety boundaries
+
+- Cancelling, declining, or moving other people's events needs your explicit yes; proposing times is not the same as committing them.
+- Genspark boundary ([Safety and privacy](../../safety-and-privacy.md), "Rules that prevent most harm"): approval gates for spending, sending in your name, booking, and account changes, plus least-privilege connections and no secrets in chat.
+- Least access for this job: the following are in scope — calendar range, meeting types that need prep, and your working hours, your credit ceiling for this job and which mode (Free Quota-eligible or credit-consuming) you expect to use, and the approval gate: what Genspark may finish alone, and what waits for your explicit yes — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: stop and take over manually if sources cannot be opened, if the output invents numbers or references, or if the next step would send, publish, book or spend without your approval.
+
+## Capability basis
+
+This skill rests on documented Genspark capability, not on assumed features: [Capabilities](../../capabilities.md) ("Documented capabilities") documents Super Agent multi-step jobs of up to two hours that continue after the tab closes, with a per-project cloud computer in New mode. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Rules that prevent most harm"). Where this page goes beyond those documented surfaces, treat the extra step as your own process design, not a product promise. NOT VERIFIED: team pricing and credit allowances conflicted across official pages and are NOT VERIFIED here — in-product pricing wins over this page.

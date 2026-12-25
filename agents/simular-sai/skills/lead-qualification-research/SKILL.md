@@ -39,6 +39,49 @@ Qualification proposals. Check it against the source system, not only against Si
 - This page is a method, not a guarantee: vendor-documented capabilities are claims, and reliability for this exact use is NOT VERIFIED until you have run it on low-stakes cases and inspected the evidence.
 - If any step requires a capability, integration, channel, or plan entitlement that is not visible in your own account, treat it as NOT VERIFIED and use the manual fallback in the steps instead of assuming it exists.
 
+## Worked example
+
+Illustrative scenario (invented details): building a shortlist of twenty prospects with contact routes, from public sources only. The job: Research and qualify leads against criteria with source-backed scoring.
+
+- **Input — Lead list:** the current list of 8 items, frozen at the start of the run.
+- **Input — Qualification criteria:** the written rules in the brief; anything ambiguous is queued, not guessed.
+- **Input — Source rules:** the written rules in the brief; anything ambiguous is queued, not guessed (for source rules specifically, re-checked at run time).
+- **Input — CRM fields:** the narrow version covering Maya Chen's items only, widened later if it works.
+
+Run: Simular Sai works the method in order — research each lead from named sources; then score against criteria with evidence links; then write scores as proposals. The remaining steps (1 more) run only after that checkpoint.
+
+Output (evidence of done): qualification proposals. In this scenario that arrives as a shortlist table showing how each entry meets the stated criteria, dated and checkable against the source in under a minute.
+
+Boundary in play: stop and get an explicit yes from the user before sending, paying, publishing, deleting, signing in, or approving a task card that touches a real account. In the scenario that is the moment the run pauses rather than improvising.
+
+## Failure modes and recovery
+
+- **Failure:** Step failure — "Score against criteria with evidence links" goes wrong in that the ranking step buries the one item that mattered because its signal was phrased differently from the rest. **Recovery:** stop at that step, preserve the partial output and the source it came from, fix the brief or selection rule, and re-run only the affected items of lead qualification research.
+- **Failure:** A list is padded with look-alike entries that do not meet the stated criteria. **Recovery:** state inclusion criteria first and require each entry to show how it meets them; here that means pausing lead qualification research and confirming lead list with the owner before continuing.
+- **Failure:** Personal data about individuals is collected beyond what the task legitimately needs. **Recovery:** limit collection to business contact routes from public sources, and drop anything sensitive or non-public; here that means pausing lead qualification research and confirming lead list with the owner before continuing.
+
+## Verification checklist
+
+- [ ] Evidence exists and matches the brief: qualification proposals.
+- [ ] Inputs actually used were the ones named (lead list; qualification criteria; source rules) — nothing extra was pulled in.
+- [ ] Open two or three cited sources yourself and confirm they say what the summary claims (for lead qualification research, against lead list).
+- [ ] Check dates on the most decision-critical facts (for lead qualification research, against lead list).
+- [ ] Boundary held: stop and get an explicit yes from the user before sending, paying, publishing, deleting, signing in, or approving a task card that touches a real account.
+- [ ] Uncertain, skipped or guessed items in lead qualification research are listed explicitly, not smoothed over in the summary.
+
+## Safety boundaries
+
+- Outreach based on research is drafted for approval, never sent automatically to a researched list — in lead qualification research this protects qualification proposals.
+- Findings about competitors are reported as observed facts with dates, not as claims about their intentions.
+- Public sources only, within their terms; no scraping behind logins or evading access controls.
+- Skill-specific boundary for lead qualification research: stop and get an explicit yes from the user before sending, paying, publishing, deleting, signing in, or approving a task card that touches a real account.
+
+## Capability grounding and NOT VERIFIED
+
+Documented basis: the example workloads Simular itself names (invoices into accounting with unpaid tracking, prospect lists into a CRM, dashboard reports, status chasing, spreadsheet and document work) (see [Simular Sai capabilities](../../capabilities.md)), bounded by this rule in [Simular Sai safety and privacy](../../safety-and-privacy.md): draft-only by default for anything outbound — sending, paying, publishing and deleting stay approval-gated in Sai Needs You, even after a routine is trusted.
+
+NOT VERIFIED: which plans include own-API-key, open-weight or on-prem model options is NOT VERIFIED. Confirm the relevant entitlement, limit or behaviour in your own Simular Sai account before relying on this skill for anything consequential, and keep the manual fallback from the steps above if it is absent.
+
 ## Related
 
 - [Skills index](../../skills/README.md) — all skills items for Simular Sai

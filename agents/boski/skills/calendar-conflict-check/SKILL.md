@@ -46,3 +46,37 @@ Booking back-to-back events in different places with no travel gap. If this appe
 ## Savings verification
 
 Report three numbers separately: claimed saving, promised saving and realised saving. Annualise only charges that would genuinely have repeated, and net the agent plan and credit cost for the period before calling the errand profitable.
+
+## Worked example
+
+Concrete case: two adults and a 6-year-old travelling Saturday 20 December to 27 December, one checked bag, arrival deadline 22:00. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Check a proposed booking against connected calendar events, travel time and existing commitments. Details: The source document: invoice, receipt photo, statement line, order confirmation or listing link; Your ceiling: maximum spend, minimum acceptable saving, or walk-away point; Your deadline and what happens if it is missed. Concrete situation: two adults and a 6-year-old travelling Saturday 20 December to 27 December, one checked bag, arrival deadline 22:00. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Boski restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. It follows the skill's own sequence — in particular: state the errand in one sentence: check a proposed booking against connected calendar events, travel time and existing commitments. The finished artefact you should be holding is: Conflicts found or a clean check with the window examined. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **This skill's own watch-out — booking back-to-back events in different places with no travel gap.** Recovery: pause before acting, go back to the primary source named in this skill, and re-approve the corrected version rather than improvising.
+- **A time is promised before availability is actually checked, creating a double-booking that surfaces in front of the other party.** Recovery: check the calendar first, offer windows rather than a single time, and confirm the created event back in the thread.
+- **A reminder repeats on a fixed cadence long after the underlying task changed, training everyone to ignore it.** Recovery: attach a review date to every recurring item and cancel or re-scope it when the task moves.
+- **Timezone or daylight-saving shifts move a meeting by an hour without anyone noticing.** Recovery: state the timezone in every invite and re-confirm the first meeting after a clock change.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: Conflicts found or a clean check with the window examined.
+- [ ] Every constraint in the request (The source document: invoice, receipt photo, statement line, order confirmation or listing link; Your ceiling: maximum spend, minimum acceptable saving, or walk-away point; Your deadline and what happens if it is missed) is visibly respected in the result, not just acknowledged.
+- [ ] The created or moved event shows the approved time, timezone and attendees.
+- [ ] Every recurring item has a review date and an owner.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Invites are created or moved only after approval when other people are affected; a silent reschedule is a broken promise.
+- Calendar details (titles, attendees, locations) are not pasted into group threads or shared beyond attendees.
+- The connected calendar stays the record of truth; the chat thread is never the only copy of a commitment.
+- Full value requires trusting Boski with saved logins, email/calendar and payment methods; grant that access in stages, not at signup.
+
+## Documented capabilities used here
+
+This skill rests on documented Boski behaviour: booking appointments/tables around your calendar (per app-store listing). See [Boski capabilities](../../capabilities.md) for the full documented set and [Boski safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: reliability beyond vendor claims from a very new product (major pivot/relaunch October 2026); the weekly usage allowance; and whether a given retailer or cancellation route will cooperate; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.

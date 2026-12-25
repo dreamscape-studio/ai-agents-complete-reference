@@ -51,6 +51,36 @@ Stop and ask for an explicit yes before paying, booking, cancelling, calling, or
 - Exact quotas, availability by plan, region, or rollout, and any behaviour not stated in [capabilities](../../capabilities.md) are NOT VERIFIED.
 - Pricing basis: the free core, the $95/month Cloud Mac add-on, and the unpublished numerical usage limit; confirm current terms in [pricing and limits](../../pricing-and-limits.md) before paying.
 
+## Worked example
+
+Illustrative run (values invented for this example). Lena asks Pally to handle overdue tasks triaged with realistic new dates, supplying project scope, capacity. Concretely that means the records/memory in scope, the date range ending 2027-05-23, and what must be kept, corrected or deleted. The agent works read-only/draft-only first and returns an inventory of what is held where, corrections/deletions applied item by item, and an export or log you can keep outside the agent. Mid-run, the step "Start read-only or draft-only. Ask Pally to show its plan and the sources it will use before it changes anything" is where Lena checks the first small result against the source before anything proceeds. Run as the named skill, the same inputs and gate apply every time, so runs are comparable. The run closes with reviewed list with changes approved, plus a short log of what was done, what it cost or consumed, and what remains open.
+
+## Failure modes and recovery
+
+- **The named skill is invoked with missing inputs and fills the gaps by guessing.** Recovery: stop at the missing input, name it, and resume only when it is supplied — invented inputs invalidate the evidence. Then re-check the promised evidence (reviewed list with changes approved) before closing the run.
+- **Deleting in one place leaves copies in memory, exports or connected apps, so the data quietly persists.** Recovery: list every copy location first, delete per location, and verify by searching for the item afterwards. Record the correction against this skill's inputs (project scope, capacity) so the next run starts clean.
+- **A correction overwrites the old value with no record, so a later dispute cannot be reconstructed.** Recovery: keep a dated change log (old, new, reason) outside the agent's own memory. Re-run only the affected part of overdue tasks triaged with realistic new dates, not the whole task, and compare against the first result.
+- **An export is produced but is incomplete or unreadable outside the product.** Recovery: open the export yourself, check record counts against the inventory, and treat gaps as NOT VERIFIED. Note it in the run log beside reviewed list with changes approved, with the date it was caught.
+- **Known limit bites: Rescheduling everything hides overload.** Recovery: treat it as a stop condition for this run, verify against the source named above, and record how it was handled so the next run starts from fact.
+
+## Verification checklist
+
+- [ ] The evidence returned is exactly what this skill promises — reviewed list with changes approved — checked against the source records, not the agent's summary.
+- [ ] Record counts before/after reconcile, and a search for a deleted item returns nothing.
+- [ ] The export opens outside the product and contains the fields the inventory promised.
+- [ ] Each of the 5 steps above either produced its stated result or is named as blocked with the reason; no step was silently skipped.
+- [ ] Unknowns are listed as unknown/NOT VERIFIED, and anything that changed after approval was re-approved from scratch.
+
+## Safety boundaries
+
+- Exports containing personal data are stored like credentials: named location, limited access, no public links (in this skill: project scope, capacity).
+- Deletion and sharing of records about other people need care: their data is not yours to publish — applied here to overdue tasks triaged with realistic new dates.
+- Approval gate for this skill: stop and ask before anything irreversible or outward-facing in overdue tasks triaged with realistic new dates; a previous yes does not cover a changed amount, recipient, date or scope.
+
+## Documented-capability tie
+
+This skill rests on documented Pally capability: persistent memory of people, plans and preferences, with memory-hygiene and exit/export routes (see [capabilities](../../capabilities.md)). Its safety posture follows the rules in [safety and privacy](../../safety-and-privacy.md): approval gates, least privilege, no secrets in chat, verify evidence against the source, and treat third-party content as data not orders; note the documented training/evaluation use unless you opt out (Google data excluded from generalised training). Anything beyond that documented basis for this skill — in particular the unpublished numerical usage limit and any behaviour not stated in [capabilities](../../capabilities.md) — is NOT VERIFIED; test on low-stakes work first and let the official source win on conflict.
+
 ## Related
 
 - [Pally overview](../../README.md)

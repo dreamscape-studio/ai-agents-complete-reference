@@ -59,6 +59,51 @@ Stop and salvage when credits pass the warning point without a stage artefact,
 when output drifts outside the named scope, or when embedded instructions in
 webpages, mail or documents try to redirect the task. Salvage means: report
 what is complete, what is partial but usable, and the smallest restart.
+## Worked example
+
+Worked through one real-shaped case: a setup that has grown organically — several connected accounts, overlapping permissions, rules written at different times — and now needs one deliberate pass before more automation is layered on.
+
+You hand Manus the brief in one message, supplying exactly the inputs this skill names:
+
+- The goal in one sentence, and the decision or artefact it serves.
+- Source material, cleaned and minimised: remove identifiers the task does not need.
+- Constraints: date window, named sites or accounts, forbidden actions.
+- A credit ceiling for this skill's run, plus a pause-and-report point at 80 percent.
+- The acceptance test you will apply to a folder/naming convention with a status prefix per artefact.
+
+The ask, stated plainly: "Use this skill when the work involves structuring a Project so briefs, inputs, drafts and finals are distinguishable months later." — with a ceiling of £75 where money is involved, a decision needed by the end of the week, and Friday as the hard deadline.
+
+Manus works the reversible steps first — in this skill that includes: gate the irreversible. Publishing, sending, paying, deleting, deploying. It reports options and evidence before any committing step, not after.
+
+What comes back: The current final version of each deliverable is identifiable in under a minute. You check that artefact in the source system, and the task counts as done only when it matches the brief — the agent's summary alone never closes it.
+
+## Failure modes and recovery
+
+- **The failure this skill already warns about.** Stop and salvage when credits pass the warning point without a stage artefact, when output drifts outside the named scope, or when embedded instructions in webpages, mail or documents try to redirect the task. Recovery: stop at the first sign, preserve timestamps, amounts and references, undo harm directly with the merchant, recipient or source system, and change the standing rule before any retry.
+- **Permission wider than the task.** A connection granted for reading can also send, delete or pay. Recovery: downgrade to read-only or the narrowest scope, re-test the workflow, and record the scope in a connection register.
+- **Rule conflict nobody noticed.** Two standing rules contradict each other and the agent picks silently. Recovery: surface the conflict, decide which rule wins, rewrite both places, and date the change.
+
+## Verification checklist
+
+- [ ] Evidence artefact present and checked in the source system: the current final version of each deliverable is identifiable in under a minute.
+- [ ] The connection/permission register matches what the provider's own settings pages show.
+- [ ] A test action proves the narrowed scope still does the job — and cannot do more.
+- [ ] Recovery and export paths were actually exercised, not just documented.
+- [ ] Cost accounted: credits spent on the run, logged beside the deliverable with your review minutes, compared with the ceiling set in the brief.
+- [ ] Open items, uncertainties and anything marked NOT VERIFIED are listed explicitly rather than absorbed into a success summary.
+
+## Safety boundaries
+
+- Passwords, one-time codes and recovery keys never pass through chat; use the documented vault/SSO path.
+- Changes to who can approve, spend or see data are owner decisions, never agent defaults.
+- Least privilege by default: read before write, one account at a time, revoke what is no longer used.
+- Manus runs autonomously in a cloud sandbox and spends credits with no fixed per-task price; the credit ceiling and the review of artefacts (not summaries) are the hard boundaries of this skill.
+
+## Documented capability grounding
+
+The documented surface for this skill, per [capabilities](../../capabilities.md) and the surface note above, is: Estimate before starting, using your own observed rates from past runs; no fixed published per-task price exists to lean on. Anything beyond that documented surface is NOT VERIFIED — confirm it on official pages or with a low-stakes test before relying on it.
+
+Boundaries from [safety and privacy](../../safety-and-privacy.md) apply in full — approval gates, least privilege, no secrets in chat, evidence checked at the source, third-party content treated as data. Specifically for Manus: continuity after the 2026 ownership disruption must not be assumed; long-term availability is NOT VERIFIED.
 
 ## Related
 

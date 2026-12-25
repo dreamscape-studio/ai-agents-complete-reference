@@ -36,6 +36,41 @@ A confirmation, sent-text copy, tally, register entry or dated note that you can
 
 Repeated automated-feeling calls to a small business burn goodwill you may need later.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: you want your dentist's office contacted once, during business hours, about rescheduling to Friday 8 January 2027. The skill's job here: Schedule outbound calls when a human can actually help.
+
+- **Input you send szn:** "Schedule outbound calls when a human can actually help. Constraints: deadline Friday 8 January 2027, and stop for my approval of the exact wording and recipient before contacting anyone. Report back with evidence I can check, not just a summary."
+- **What happens:** Following the procedure above: Give the business timezone and opening hours if known. Forbid calls outside a stated window. Prefer a callback number that reaches szn or you as agreed.
+- **Output you should get back:** A call summary naming who answered, what was promised and by when, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a summary saying "they agreed" with no sent copy, no named person and no date.
+
+## Failure modes and recovery
+
+- **Tone escalation:** persistence reads as pressure and your dentist's office disengages or opts out. Recovery: cap attempts in advance, space them, and stop at the first refusal or STOP.
+- **Voicemail overshare:** detailed personal information is left on a shared voicemail. Recovery: pre-approve a minimal voicemail script: name, topic, callback number, nothing else.
+- **Promise without a name:** "they said yes" but nobody identifiable promised anything. Recovery: require the name of who agreed and written confirmation for anything that commits money or time.
+- **Ignoring the caution above:** Repeated automated-feeling calls to a small business burn goodwill you may need later. Recovery: turn that caution into a written standing rule before the next run, and check the next output specifically against it.
+
+## Verification checklist
+
+- [ ] You hold a call summary naming who answered, what was promised and by when, checked at the source rather than trusted from the summary.
+- [ ] Any commitment has a named person, a date and a written confirmation.
+- [ ] Attempt count stayed within the cap you set, and opt-outs were honoured immediately.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Friday 8 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Repeated automated-feeling calls to a small business burn goodwill you may need later.
+- Never send secrets, codes or full account details to a third party through the agent.
+- The agent must identify itself as acting for you; impersonating you to your dentist's office is out of bounds.
+- Early-preview status means behaviour can change without a published changelog; keep your own dated log of approvals and outcomes.
+
+## Capability grounding
+
+This skill relies on contacting businesses and third parties by phone, email and text on your behalf (documented in the official privacy policy); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: country eligibility, usage caps and pricing are NOT VERIFIED in sources checked 2026-12-25. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Record it
 
 Log the outcome, cost or credits, evidence checked and any rule you changed. During early preview, your own dated log is more reliable than memory, secondary reporting, or an undocumented behaviour change. Where a fact above could not be confirmed from official sources checked 2026-12-25, it is marked NOT VERIFIED and should limit how much authority you grant.

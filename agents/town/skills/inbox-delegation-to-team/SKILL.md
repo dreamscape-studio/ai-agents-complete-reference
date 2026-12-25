@@ -36,5 +36,38 @@ Delegate shared-inbox work across teammates' Townies without double replies. Tow
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a shared goal with your household starts on Monday 18 January 2027 and not everyone has agreed to the check-ins. The skill's job here: Delegate shared-inbox work across teammates' Townies without double replies.
+
+- **Input you send your Townie:** "Delegate shared-inbox work across teammates' Townies without double replies. Constraints: deadline Monday 18 January 2027, and do not enrol anyone or share anything private with the group without explicit agreement. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** One summary naming who agreed to what, with dissent recorded, visible to the group, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a summary that reports consensus where two members never replied.
+
+## Failure modes and recovery
+
+- **Silent-member miscount:** non-replies are counted as yes. Recovery: tallies name who responded; silence is recorded as silence.
+- **One voice dominates:** the loudest member's preference becomes "the group decision". Recovery: collect inputs separately before summarising.
+- **Assumed consent:** members are enrolled in check-ins or a plan they never agreed to. Recovery: explicit opt-in per person, and an easy opt-out that actually stops messages.
+
+## Verification checklist
+
+- [ ] You hold one summary naming who agreed to what, with dissent recorded, visible to the group, checked at the source rather than trusted from the summary.
+- [ ] Every named person actually agreed, in a message you can point to.
+- [ ] The summary/tally matches the thread, including who did not reply.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Monday 18 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Health, money and relationship details about a member never belong in the group summary.
+- Anyone can leave or opt out without having to justify it to the group.
+- Credits refill monthly and do not roll over; an unbounded routine is a budget decision, not just a workflow choice.
+
+## Capability grounding
+
+This skill relies on reading, searching, labelling, archiving, drafting and sending email (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

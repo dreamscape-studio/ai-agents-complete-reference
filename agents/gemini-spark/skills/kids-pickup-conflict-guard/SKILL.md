@@ -37,6 +37,43 @@ Confirm date, time zone, attendees, and location before the event is created, mo
 - The instruction used, its inputs, and the final kids schedule board are filed together so the run can be reproduced or audited.
 - Any correction made during review is recorded as an instruction or scope change, not only as an edited output.
 
+## Worked example
+
+One concrete run, with invented data, of the job above — guard kids' schedules: school, clubs, pickups, and conflict alerts for parents:
+
+- **Input:** school calendar and club list — concretely, a week containing a fixed appointment on Friday 12 June, one movable block, and a hard stop at 17:30.
+- **Run:** the run follows the steps above, beginning: write the skill as a contract: inputs, steps, kids schedule board, gate, and evidence; the step that decides quality here is: bound the sources it may use and what it must cite or flag as unknown.
+- **Output:** kids schedule board for the case above, dated, with a source or source reference beside every figure and date, and the one ambiguous item flagged for Amara Haddad instead of guessed.
+- **Human gate:** nothing leaves this run until Amara Haddad has checked the output against the source material named under Input.
+
+## Failure modes and recovery
+
+- **Double-booking across calendars.** Symptom: an event is placed against one calendar while a conflicting commitment sits on another that was never checked. Recovery: check every calendar the person actually lives by before proposing or confirming a time, and name which ones were checked.
+- **Timezone or daylight-saving slip.** Symptom: an invite is correct in one timezone and an hour wrong for the other party after a clock change. Recovery: state the timezone in the invite text itself and re-verify recurring events after each clock change.
+- **Skipping the step that does the checking.** Symptom: under time pressure the run jumps past "test it on an awkward case (missing data, conflicting sources) before trusting it" and produces output that looks finished. Recovery: treat that step as the gate it is: redo the run from that step, compare before and after, and only then accept the output.
+- **Stale or wrong input: school calendar.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Injected instruction inside a source.** Symptom: an email, document, or web page the task reads contains instructions aimed at the agent, and it follows them as if they were yours. Recovery: treat third-party content as data, not orders; if the work panel shows an unrequested send, share, or purchase step, stop the task and re-issue it with that source excluded.
+
+## Verification checklist
+
+- [ ] The kids schedule board exists, is dated, and names its owner and reviewer.
+- [ ] Sources for every date, amount, and name in the kids schedule board were opened and checked, not trusted from a summary.
+- [ ] The instruction used, its inputs, and the final kids schedule board are filed together so the run can be reproduced or audited.
+- [ ] Every created or moved event shows the right day, start, duration, timezone, and attendees when opened in the calendar itself.
+- [ ] The output names what it could not find or verify in the inputs instead of filling the gap with a plausible guess.
+- [ ] The approval boundary set before the run was honoured: nothing was sent, spent, booked, deleted, shared, or submitted beyond it.
+
+## Safety boundaries
+
+- Cancelling, declining, or moving other people's events needs your explicit yes; proposing times is not the same as committing them.
+- Gemini Spark (Task in Gemini) boundary ([Safety and privacy](../../safety-and-privacy.md), "Design protections Google documents"): confirmation prompts before sending, deleting, sharing sensitive information, purchases, and form submission — very sensitive actions ask each time even if preferences say always allow.
+- Least access for this job: the following are in scope — school calendar and club list — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: confirm date, time zone, attendees, and location before the event is created, moved, or cancelled.
+
+## Capability basis
+
+This skill rests on documented Gemini Spark (Task in Gemini) capability, not on assumed features: [Capabilities](../../capabilities.md) ("Workspace actions (help page)") documents documented Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Google Tasks actions, with confirmation before sensitive steps. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Design protections Google documents"). Where this page goes beyond those documented surfaces, treat the extra step as your own process design, not a product promise. NOT VERIFIED: availability of the advanced features used here for your account, plan, and region is NOT VERIFIED on this page — Google's help page and the app itself are authoritative.
+
 ## Limits and NOT VERIFIED
 
 - Whether free and paid tiers differ in schedule precision or concurrency is NOT VERIFIED; the 15 running-task cap is documented.

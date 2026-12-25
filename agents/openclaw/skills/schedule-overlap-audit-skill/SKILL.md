@@ -51,6 +51,36 @@ Stop and ask for an explicit yes before exposing the Gateway, granting tools, in
 - Exact quotas, availability by plan, region, or rollout, and any behaviour not stated in [capabilities](../../capabilities.md) are NOT VERIFIED.
 - Pricing basis: free MIT software plus your model, hosting, hardware, and electricity costs; confirm current terms in [pricing and limits](../../pricing-and-limits.md) before paying.
 
+## Worked example
+
+Illustrative run (values invented for this example). Lena asks OpenClaw to handle finding colliding jobs and night-time noise, supplying schedule list, quiet hours. Concretely that means the week of 2027-05-26, your working hours and time zone, fixed commitments that cannot move, and preparation time needed before each event. The agent works read-only/draft-only first and returns a day-by-day plan with conflicts flagged, prep blocks placed, travel/buffer time included, and proposed moves listed for your approval rather than applied silently. Mid-run, the step "Start read-only or draft-only. Ask your Gateway to show its plan and the sources it will use before it changes anything" is where Lena checks the first small result against the source before anything proceeds. Run as the named skill, the same inputs and gate apply every time, so runs are comparable. The run closes with overlap report with fixes, plus a short log of what was done, what it cost or consumed, and what remains open.
+
+## Failure modes and recovery
+
+- **The named skill is invoked with missing inputs and fills the gaps by guessing.** Recovery: stop at the missing input, name it, and resume only when it is supplied — invented inputs invalidate the evidence. Then re-check the promised evidence (overlap report with fixes) before closing the run.
+- **A recurring event's exception (holiday, one-off move) is treated as the rule, creating a phantom conflict.** Recovery: check the single occurrence against the series, label exceptions explicitly, and re-issue the plan. Record the correction against this skill's inputs (schedule list, quiet hours) so the next run starts clean.
+- **Time-zone conversion shifts a meeting by an hour after a DST change or a trip.** Recovery: show both zones for every cross-zone event and confirm the organiser's zone before moving anything. Re-run only the affected part of finding colliding jobs and night-time noise, not the whole task, and compare against the first result.
+- **Two events overlap only because travel time was ignored, so the day is impossible as drawn.** Recovery: add realistic buffers, mark the day infeasible, and propose which event moves instead of silently double-booking. Note it in the run log beside overlap report with fixes, with the date it was caught.
+- **Known limit bites: Time zones and daylight saving break naive schedules.** Recovery: treat it as a stop condition for this run, verify against the source named above, and record how it was handled so the next run starts from fact.
+
+## Verification checklist
+
+- [ ] The evidence returned is exactly what this skill promises — overlap report with fixes — checked against the source records, not the agent's summary.
+- [ ] Every conflict shown is real (same time, same person) and every proposed move names who is affected.
+- [ ] All times carry a time zone, and prep/travel buffers appear as their own blocks.
+- [ ] Each of the 5 steps above either produced its stated result or is named as blocked with the reason; no step was silently skipped.
+- [ ] Unknowns are listed as unknown/NOT VERIFIED, and anything that changed after approval was re-approved from scratch.
+
+## Safety boundaries
+
+- Inviting, declining or moving events that affect other people waits for your approval; your own private blocks may be drafted freely (in this skill: schedule list, quiet hours).
+- Private event titles/details are not copied into shared calendars or briefs beyond free/busy unless you say so — applied here to finding colliding jobs and night-time noise.
+- Approval gate for this skill: stop and ask before anything irreversible or outward-facing in finding colliding jobs and night-time noise; a previous yes does not cover a changed amount, recipient, date or scope.
+
+## Documented-capability tie
+
+This skill rests on documented OpenClaw capability: scheduled/background operation through the Gateway and connected channels (see [capabilities](../../capabilities.md)). Its safety posture follows the trust boundary in [safety and privacy](../../safety-and-privacy.md): you own hardening, third-party content is data not instructions, third-party skills are executable supply-chain risk, and one Gateway is not a strong boundary between mutually untrusted users. Anything beyond that documented basis for this skill — in particular exact commands, config keys and behaviour for your installed release, which change between versions — is NOT VERIFIED; test on low-stakes work first and let the official source win on conflict.
+
 ## Related
 
 - [OpenClaw overview](../../README.md)

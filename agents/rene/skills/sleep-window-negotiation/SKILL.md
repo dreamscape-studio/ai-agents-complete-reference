@@ -38,6 +38,48 @@ Negotiated window agreement. Check it against the source system, not only agains
 - This page is a method, not a guarantee: vendor-documented capabilities are claims, and reliability for this exact use is NOT VERIFIED until you have run it on low-stakes cases and inspected the evidence.
 - If any step requires a capability, integration, channel, or plan entitlement that is not visible in your own account, treat it as NOT VERIFIED and use the manual fallback in the steps instead of assuming it exists.
 
+## Worked example
+
+Illustrative scenario (invented details): a week where late meetings keep eating the evening, and tomorrow starts with an early commitment. The job: Negotiate sleep-window protection with household or work commitments realistically.
+
+- **Input — Sleep window:** the next 14 days only, then review.
+- **Input — Conflicting commitments:** as written in the brief, with anything missing flagged rather than assumed.
+- **Input — Negotiation options:** as written in the brief, with anything missing flagged rather than assumed (for negotiation options specifically, re-checked at run time).
+
+Run: Rene works the method in order — name the window and its reason briefly; then offer alternatives for conflicting events; then agree exceptions explicitly with limits. The remaining steps (1 more) run only after that checkpoint.
+
+Output (evidence of done): negotiated window agreement. In this scenario that arrives as a plan showing sessions, rest and exceptions, with no medical claims attached, dated and checkable against the source in under a minute.
+
+Boundary in play: stop and get an explicit yes from the user before sending a message in your name, adding or moving a calendar commitment, sharing a new Apple Health category, or changing a booking or account. In the scenario that is the moment the run pauses rather than improvising.
+
+## Failure modes and recovery
+
+- **Failure:** A plan treats the sleep or recovery window as elastic and quietly borrows from it every busy evening. **Recovery:** decide exceptions in advance and name them; a crossing that was not pre-agreed gets moved, shortened or explicitly accepted; in sleep window negotiation specifically, compare the result with the evidence expected (negotiated window agreement) and treat any mismatch as this failure.
+- **Failure:** A streak or target becomes pressure that overrides how the user actually feels. **Recovery:** build rest and missed days into the plan as normal outcomes, not failures to compensate for; in sleep window negotiation specifically, compare the result with the evidence expected (negotiated window agreement) and treat any mismatch as this failure.
+- **Failure:** Health data is read more broadly than the category the user chose to share. **Recovery:** share one category at a time, confirm what the agent can see, and revoke categories that stop being useful; here that means pausing sleep window negotiation and confirming sleep window with the owner before continuing.
+
+## Verification checklist
+
+- [ ] Evidence exists and matches the brief: negotiated window agreement.
+- [ ] Inputs actually used were the ones named (sleep window; conflicting commitments; negotiation options) — nothing extra was pulled in.
+- [ ] Check the final plan protects the agreed sleep/rest window on paper, evening by evening (for sleep window negotiation, against sleep window).
+- [ ] Confirm exactly which health categories are shared, in the source app's own settings (for sleep window negotiation, against sleep window).
+- [ ] Boundary held: stop and get an explicit yes from the user before sending a message in your name, adding or moving a calendar commitment, sharing a new Apple Health category, or changing a booking or account.
+- [ ] Uncertain, skipped or guessed items in sleep window negotiation are listed explicitly, not smoothed over in the summary.
+
+## Safety boundaries
+
+- Health details never appear in messages to employers, family or groups unless you wrote them there yourself — in sleep window negotiation this protects negotiated window agreement.
+- This is scheduling and planning support only — not medical advice, diagnosis or treatment; emergencies go to emergency services directly.
+- Health categories are shared one at a time with explicit consent, and minimised before anything is shared with other people.
+- Skill-specific boundary for sleep window negotiation: stop and get an explicit yes from the user before sending a message in your name, adding or moving a calendar commitment, sharing a new Apple Health category, or changing a booking or account.
+
+## Capability grounding and NOT VERIFIED
+
+Documented basis: Apple Health categories you choose to share (sleep, steps, workouts, heart rate) (see [Rene capabilities](../../capabilities.md)), bounded by this rule in [Rene safety and privacy](../../safety-and-privacy.md): least privilege applied to health data — one Apple Health category at a time, minimised before anything is shared.
+
+NOT VERIFIED: outputs can be incomplete or inaccurate and are not a substitute for medical, legal, financial, safety or emergency advice. Confirm the relevant entitlement, limit or behaviour in your own Rene account before relying on this skill for anything consequential, and keep the manual fallback from the steps above if it is absent.
+
 ## Related
 
 - [Skills index](../../skills/README.md) — all skills items for Rene

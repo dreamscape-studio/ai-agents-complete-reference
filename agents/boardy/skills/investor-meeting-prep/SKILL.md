@@ -41,3 +41,37 @@ Help you prepare traction, use of funds, risks, and questions for a first invest
 
 ## Done when
 The ask is specific enough that the right person can say yes, the wrong person can say no, and you could defend every sentence in the room.
+
+## Worked example
+
+Concrete case: a $750k pre-seed round, $50k-$150k cheques, two angels already committed, targeting a close by end of February. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Prepare traction, use of funds, risks, and questions for a first investor conversation. Details: Who you are in one honest sentence, matching your public LinkedIn profile; The specific person type you want to meet and why now; Fit criteria and explicit not-a-fit criteria. Concrete situation: a $750k pre-seed round, $50k-$150k cheques, two angels already committed, targeting a close by end of February. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Boardy restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. The finished artefact you should be holding is: The ask is specific enough that the right person can say yes, the wrong person can say no, and you could defend every sentence in the room. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **This skill's own watch-out — inflated title, traction, or intent that collapses in the first conversation.** Recovery: pause before acting, go back to the primary source named in this skill, and re-approve the corrected version rather than improvising.
+- **This skill's own watch-out — asking for many vague intros at once instead of one ranked need.** Recovery: pause before acting, go back to the primary source named in this skill, and re-approve the corrected version rather than improvising.
+- **Traction or runway numbers in the brief are rounded up and collapse under the first diligence question.** Recovery: correct the brief to defensible numbers immediately and tell anyone already introduced which figure changed.
+- **Cheque size, stage or sector fit is left vague, so meetings happen with investors who could never lead or follow.** Recovery: state stage, cheque range and sector exclusions up front and decline mismatched intros before they consume caps.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: The ask is specific enough that the right person can say yes, the wrong person can say no, and you could defend every sentence in the room.
+- [ ] Every constraint in the request (Who you are in one honest sentence, matching your public LinkedIn profile; The specific person type you want to meet and why now; Fit criteria and explicit not-a-fit criteria) is visibly respected in the result, not just acknowledged.
+- [ ] Every number in the brief can be defended with a document you could show in the room.
+- [ ] Stage, cheque size and timeline stated to the agent match the actual round.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Material facts (runway, churn, litigation, cap-table issues) are disclosed before a term sheet, not discovered during diligence.
+- No investor is sent money, bank details or signed documents through an unverified channel; impersonation of funds is a known fraud pattern.
+- Conflicts — an existing investor in a competitor, a current employer — are declared before the meeting, not during it.
+- Boardy conversations do not create binding agreements such as NDAs, and Boardy is not a searchable directory or a cold-outreach list.
+
+## Documented capabilities used here
+
+This skill rests on documented Boardy behaviour: conversational intake and double opt-in introductions, with contact details shared only after both sides agree. See [Boardy capabilities](../../capabilities.md) for the full documented set and [Boardy safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: any guaranteed investor, hire, customer or cofounder; partner/event pricing and terms; and matching quality for a specific niche until intros actually arrive; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.

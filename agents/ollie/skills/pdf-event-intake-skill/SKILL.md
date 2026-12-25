@@ -48,6 +48,44 @@ Stop and get an explicit human yes before reconnecting any account, paying any s
 - Export scope beyond the promised text export is NOT VERIFIED
 - Pricing context: No current price: Ollie shut down on 2026-11-06, billing was to be cancelled with refunds for partial/unused months; historical tiers were Free $0 (50 messages/month plus 6/day), Everyday $25/month (150/month plus 10/day, one subscription per family group, top-ups $0.30/message) and Always-On $100/month (1,000/month plus 15/day, top-ups $0.25/message), one message counting as one Ollie reply and daily allowances not accumulating. Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: a Tuesday 08:15 meeting with Marcus that collides with a recurring block, in a week where two calendars disagree. The job is events extracted from forwarded PDFs and schedules. Run it by hand or with a replacement you have chosen, using the historical Ollie workflow as the specification — Ollie itself shut down on 2026-11-06 and cannot execute any step.
+
+Inputs handed over:
+- Source: historical PDF intake, opened and checked before the request is sent
+- Plus, stated up front: the time zone every time is stated in, who must attend, and what may be moved without asking.
+
+Request: "Rebuild this without Ollie: events extracted from forwarded PDFs and schedules. Show me the plan first and flag anything you cannot confirm as NOT VERIFIED."
+
+Output that counts: Extracted entries counted against the PDF, produced for the Tuesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — term schedules sitting unread in an inbox.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The event is created in the wrong time zone or on the wrong calendar, so invitees see a different time.** Recovery: read back the stored event with its zone and calendar name, fix it, and re-send the invitation rather than assuming invitees saw the correction.
+- **Moving one occurrence silently moves the whole recurring series.** Recovery: state 'this occurrence only' or 'the series' explicitly and verify a later occurrence is unchanged afterwards.
+- **A conflict is resolved by deleting the event other people rely on.** Recovery: restore it, and resolve by moving your own block or asking the owner; deletions of shared events need the owner's yes.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: extracted entries counted against the PDF.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify extracted entries counted against the PDF".
+- [ ] The stored event shows the agreed date, time, zone and calendar.
+- [ ] The attendee list matches who was actually invited.
+- [ ] A neighbouring occurrence of any recurring series is untouched unless intended.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Deleting or moving an event with other attendees requires explicit approval naming those attendees.
+- Private event titles and notes are not exposed to a shared or work calendar to make scheduling easier.
+- Holds and tentative blocks are labelled as such so nobody treats them as commitments.
+- Ollie-specific boundary: Ollie is closed — it shut down effective 2026-11-06 — so this skill is historical/migration reference only and must never be run as a live Ollie procedure or depend on the old text thread answering. Post-shutdown data-deletion timing and export format beyond the promised text export are NOT VERIFIED; treat any surviving family data as sensitive and keep it under household control (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ollie capability: (historical) email monitoring, summaries, deadline/action alerts and draft replies for approval; and (historical) calendar event creation from texts, photos/flyers, PDFs and forwarded information (see [capabilities](../../capabilities.md)). The safety rules above follow [Ollie safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ollie sources.
 ## Related
 
 - [Ollie overview](../../README.md)

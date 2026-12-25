@@ -27,5 +27,47 @@ The first run is watched in VM View end to end; only a correct artifact earns un
 ## Evidence and review
 The artifact must carry source links/values beside every derived figure so review is checking, not re-doing. Spot-check the first three runs in Completed Tasks before trusting the cadence.
 
+## Worked example
+
+Illustrative scenario (invented details): a small shop reconciling stock after a weekend of marketplace sales. The job: Inventory licences/seats across admin consoles.
+
+- **Input — Source named in the skill instructions:** "Open each named admin console read-only" — that inbox/folder/system only, nothing adjacent.
+- **Input — Machine and trust zone:** the cloud machine named for this job, with only this Skill's accounts signed in.
+- **Input — Approval boundary:** record-changing or outbound steps pause in Sai Needs You with exact records shown.
+
+Run: Simular Sai works the method in order — open each named admin console read-only; then record product, seats bought/used and renewal date; then flag unused seats and upcoming renewals. The remaining steps (1 more) run only after that checkpoint.
+
+Output (evidence of done): the artifact must carry source links/values beside every derived figure so review is checking, not re-doing. In this scenario that arrives as a reconciliation between systems with every difference explained by name, dated and checkable against the source in under a minute.
+
+Boundary in play: the first run is watched in VM View end to end; only a correct artifact earns unattended or recurring status. In the scenario that is the moment the run pauses rather than improvising.
+
+## Failure modes and recovery
+
+- **Failure:** Step failure — "Open each named admin console read-only" goes wrong in that the extraction step silently misses or misreads a field (a date in an attachment, a negated clause, a second page). **Recovery:** stop at that step, preserve the partial output and the source it came from, fix the brief or selection rule, and re-run only the affected items of software licence inventory.
+- **Failure:** A supplier changes price, pack size or bank details and the order goes through on old assumptions. **Recovery:** re-confirm price and destination at order time; changed bank details are verified out of band; for software licence inventory, re-check source named in the skill instructions against the source before re-running.
+- **Failure:** A listing edit introduces a wrong price, variant or claim that customers then rely on. **Recovery:** preview listing changes as a diff and approve price/claim changes explicitly before publishing; in software licence inventory specifically, compare the result with the evidence expected (the artifact must carry source links/values beside every derived figure so review is checking, not re-doing) and treat any mismatch as this failure.
+
+## Verification checklist
+
+- [ ] Evidence exists and matches the brief: the artifact must carry source links/values beside every derived figure so review is checking, not re-doing.
+- [ ] Inputs actually used were the ones named (source named in the skill instructions; machine and trust zone; approval boundary) — nothing extra was pulled in.
+- [ ] Reconcile counts/totals between the systems involved and explain every difference (for software licence inventory, against source named in the skill instructions).
+- [ ] Open one changed listing/order as a customer would see it (for software licence inventory, against source named in the skill instructions).
+- [ ] Boundary held: the first run is watched in VM View end to end; only a correct artifact earns unattended or recurring status.
+- [ ] Uncertain, skipped or guessed items in software licence inventory are listed explicitly, not smoothed over in the summary.
+
+## Safety boundaries
+
+- Supplier bank-detail changes are treated as a fraud signal until verified through a known channel — in software licence inventory this protects the artifact must carry source links/values beside every derived figure so review is checking, not re-doing.
+- Orders, payments and published listing changes are approval-gated with totals and destinations shown.
+- Customer personal data from orders stays in the order system; it is not copied into chats or spreadsheets unnecessarily.
+- Skill-specific boundary for software licence inventory: the first run is watched in VM View end to end; only a correct artifact earns unattended or recurring status.
+
+## Capability grounding and NOT VERIFIED
+
+Documented basis: whole-desktop GUI work — browsers, desktop apps, file systems and terminals, with software that has no API as the headline case (see [Simular Sai capabilities](../../capabilities.md)), bounded by this rule in [Simular Sai safety and privacy](../../safety-and-privacy.md): draft-only by default for anything outbound — sending, paying, publishing and deleting stay approval-gated in Sai Needs You, even after a routine is trusted.
+
+NOT VERIFIED: neuro-symbolic replay savings (90% fewer tokens, ~1.5x fewer model calls) are vendor-reported and NOT independently verified here. Confirm the relevant entitlement, limit or behaviour in your own Simular Sai account before relying on this skill for anything consequential, and keep the manual fallback from the steps above if it is absent.
+
 ## Failure behaviour
 If a screen, login or field does not match this Skill, stop that item, screenshot the state in VM View, and queue the exact blocker in Sai Needs You. Never improvise a recipient, amount or destination.

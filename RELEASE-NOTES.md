@@ -1,5 +1,9 @@
 # Release notes
 
+## v10.0.0 — 2026-12-25
+
+The skill-depth release: every one of the 2,481 agent skills across all 31 references gained a worked example, failure modes with recovery, a verification checklist, safety boundaries, and documented-capability grounding (NOT VERIFIED marked). Average skill length grows from 42 to 80 lines. Catalog 25,398 items, 25,735 files, verify PASS.
+
 ## v9.0.0 — 2026-12-25
 
 The download-and-share release: 31 one-command skill packs, the agentref CLI (search/compare/install, local and remote), tested runnable examples, a dated 31-agent pricing-and-limits comparison, and structured JSON data. Catalog 25,398 items, 25,735 files, verify PASS.

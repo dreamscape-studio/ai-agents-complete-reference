@@ -51,6 +51,36 @@ Stop and ask for an explicit yes before sending, spending, deleting, sharing, or
 - Exact quotas, availability by plan, region, or rollout, and any behaviour not stated in [capabilities](../../capabilities.md) are NOT VERIFIED.
 - Pricing basis: Plus/Pro/Business plan terms and the unpublished deeper-work allowance; confirm current terms in [pricing and limits](../../pricing-and-limits.md) before paying.
 
+## Worked example
+
+Illustrative run (values invented for this example). Maya asks OpenAI dots to handle turning customer feedback into scoped fixes with videos, supplying feedback source, repo, acceptance tests. Concretely that means the last two statements/bills (e.g. $146 last cycle, $576 this cycle), a $26 alert threshold, and the account nickname (never the full number). The agent works read-only/draft-only first and returns a side-by-side table of old vs new amounts, the exact line items that changed, draft questions for the provider, and one recommended next step — with nothing paid, disputed or cancelled yet. Mid-run, the step "Start read-only or draft-only. Ask your dot to show its plan and the sources it will use before it changes anything" is where Maya checks the first small result against the source before anything proceeds. Run as the named skill, the same inputs and gate apply every time, so runs are comparable. The run closes with pull request with test and video evidence, plus a short log of what was done, what it cost or consumed, and what remains open.
+
+## Failure modes and recovery
+
+- **The named skill is invoked with missing inputs and fills the gaps by guessing.** Recovery: stop at the missing input, name it, and resume only when it is supplied — invented inputs invalidate the evidence. Then re-check the promised evidence (pull request with test and video evidence) before closing the run.
+- **A charge is flagged that turns out to be a legitimate annual renewal or a tax/fee change.** Recovery: mark it explained with the source line cited, add it to the known-recurring list, and re-run so the same item is not flagged again next cycle. Record the correction against this skill's inputs (feedback source, repo, acceptance tests) so the next run starts clean.
+- **Amounts are read from a summary email instead of the statement, so a pending or reversed item distorts the total.** Recovery: reconcile against the statement itself, label pending items separately, and restate the difference before any provider contact. Re-run only the affected part of turning customer feedback into scoped fixes with videos, not the whole task, and compare against the first result.
+- **The provider reply quotes a credit or new rate that never appears on the next bill.** Recovery: keep the promise in an open-items list with the promised date, and check the next statement line by line before closing the task. Note it in the run log beside pull request with test and video evidence, with the date it was caught.
+- **Known limit bites: Merging stays with a human reviewer.** Recovery: treat it as a stop condition for this run, verify against the source named above, and record how it was handled so the next run starts from fact.
+
+## Verification checklist
+
+- [ ] The evidence returned is exactly what this skill promises — pull request with test and video evidence — checked against the source records, not the agent's summary.
+- [ ] Every amount in the output traces to a statement/bill line you can point at, not to a summary.
+- [ ] The threshold arithmetic is shown (new minus old), and any unexplained remainder is named, not rounded away.
+- [ ] Each of the 5 steps above either produced its stated result or is named as blocked with the reason; no step was silently skipped.
+- [ ] Unknowns are listed as unknown/NOT VERIFIED, and anything that changed after approval was re-approved from scratch.
+
+## Safety boundaries
+
+- Never share full card numbers, bank credentials or one-time codes in chat; account nicknames and last-four digits are enough for this work (in this skill: feedback source, repo, acceptance tests).
+- Read-only review never becomes a payment, dispute or plan-change instruction without a separate explicit approval naming the exact amount and recipient — applied here to turning customer feedback into scoped fixes with videos.
+- Approval gate for this skill: stop and ask before anything irreversible or outward-facing in turning customer feedback into scoped fixes with videos; a previous yes does not cover a changed amount, recipient, date or scope.
+
+## Documented-capability tie
+
+This skill rests on documented OpenAI dots capability: connected apps through plugins and the dot's cloud browser, with approval before consequential action (the documented bill-increase and price-match workloads) (see [capabilities](../../capabilities.md)). Its safety posture follows the documented control stack in [safety and privacy](../../safety-and-privacy.md): review in Activity, Custom Rules, auto-review, and never pasting passwords or codes into the conversation (secure sign-in fills saved passwords without exposing them to the model). Anything beyond that documented basis for this skill — in particular exact quotas, the unpublished deeper-work allowance, plan/region rollout and any behaviour not stated in [capabilities](../../capabilities.md) — is NOT VERIFIED; test on low-stakes work first and let the official source win on conflict.
+
 ## Related
 
 - [OpenAI dots overview](../../README.md)

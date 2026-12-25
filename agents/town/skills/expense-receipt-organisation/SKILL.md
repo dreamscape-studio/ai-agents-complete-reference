@@ -36,5 +36,38 @@ Organise receipts and invoices found in mail/Drive into a monthly bundle for fin
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a $34 charge from your landlord lands on Wednesday 27 January 2027 and does not match the quote you approved. The skill's job here: Organise receipts and invoices found in mail/Drive into a monthly bundle for finance.
+
+- **Input you send your Townie:** "Organise receipts and invoices found in mail/Drive into a monthly bundle for finance. Constraints: deadline Wednesday 27 January 2027, and stop for my explicit approval before anything irreversible, external or over $34. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A written quote with fees itemised, not a headline price, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a cheerful "all sorted" with no total, no fee breakdown and no statement line to check against.
+
+## Failure modes and recovery
+
+- **Double charge:** the same $34 appears twice under slightly different descriptors. Recovery: match descriptor, date and amount against your log before disputing, so the dispute names the duplicate precisely.
+- **Headline price, hidden total:** the quoted figure excludes fees, taxes or renewal pricing, so the real charge is higher. Recovery: require the all-in total in writing before approval, and compare against the statement line afterwards.
+- **Approval drift:** a small approved amount quietly becomes a larger recurring charge. Recovery: approve a named total and a named end date; treat any increase as a new decision.
+
+## Verification checklist
+
+- [ ] You hold a written quote with fees itemised, not a headline price, checked at the source rather than trusted from the summary.
+- [ ] Any recurring element has a named renewal date and a cancellation route you have seen.
+- [ ] The all-in total (fees included) matches the amount you approved, to the cent.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Wednesday 27 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- A spending ceiling you set is a hard stop, not a target to negotiate upward mid-task.
+- Refund and cancellation rights depend on the written terms; do not rely on a verbal summary of them.
+- Your Townie works inside connected mail, calendar and tools under permissions you set; widen them deliberately, not by default.
+
+## Capability grounding
+
+This skill relies on a hosted work assistant (one Townie per user, with its own @town.com email) connected to mail, calendar and work tools under permissions you set (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: per-task credit cost is not published in sources checked, so the exact cost of this skill is NOT VERIFIED; credits refill monthly and do not roll over. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

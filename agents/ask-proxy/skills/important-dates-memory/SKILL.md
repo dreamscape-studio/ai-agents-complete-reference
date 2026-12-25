@@ -32,3 +32,37 @@ reminders surfaced early enough to act, per vendor claim. If the reply is a long
 
 ## Watch out
 keep your own calendar as the record of truth
+
+## Worked example
+
+Concrete case: a birthday next Saturday, $35 budget, the recipient loves drawing, gift in hand by Friday evening. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Telling Ask Proxy birthdays, anniversaries and renewals to think ahead about. Details: date, person, lead time wanted, gift or booking implications. Concrete situation: a birthday next Saturday, $35 budget, the recipient loves drawing, gift in hand by Friday evening. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Ask Proxy restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. The finished artefact you should be holding is: reminders surfaced early enough to act, per vendor claim. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **This skill's own watch-out — keep your own calendar as the record of truth.** Recovery: pause before acting, go back to the primary source named in this skill, and re-approve the corrected version rather than improvising.
+- **A time is promised before availability is actually checked, creating a double-booking that surfaces in front of the other party.** Recovery: check the calendar first, offer windows rather than a single time, and confirm the created event back in the thread.
+- **A reminder repeats on a fixed cadence long after the underlying task changed, training everyone to ignore it.** Recovery: attach a review date to every recurring item and cancel or re-scope it when the task moves.
+- **Timezone or daylight-saving shifts move a meeting by an hour without anyone noticing.** Recovery: state the timezone in every invite and re-confirm the first meeting after a clock change.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: reminders surfaced early enough to act, per vendor claim.
+- [ ] Every constraint in the request (date, person, lead time wanted, gift or booking implications) is visibly respected in the result, not just acknowledged.
+- [ ] The created or moved event shows the approved time, timezone and attendees.
+- [ ] Every recurring item has a review date and an owner.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Invites are created or moved only after approval when other people are affected; a silent reschedule is a broken promise.
+- Calendar details (titles, attendees, locations) are not pasted into group threads or shared beyond attendees.
+- The connected calendar stays the record of truth; the chat thread is never the only copy of a commitment.
+- Ask Proxy is documented as advice and nudges, not execution: you perform every booking, purchase and message to another person yourself.
+
+## Documented capabilities used here
+
+This skill rests on documented Ask Proxy behaviour: proactive nudges before birthdays, trips and busy seasons, with the lead time you set. See [Ask Proxy capabilities](../../capabilities.md) for the full documented set and [Ask Proxy safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: booking, purchasing, paying bills or messaging other people on your behalf; shared household accounts; languages beyond English; calendar write access; and data retention/deletion mechanics; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.

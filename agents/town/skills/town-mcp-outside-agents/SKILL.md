@@ -36,5 +36,38 @@ Evaluate Town MCP access on paid plans for outside agents with least-privilege s
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a message arriving via an integration token asks for a code or a password reset you did not start. The skill's job here: Evaluate Town MCP access on paid plans for outside agents with least-privilege scoping.
+
+- **Input you send your Townie:** "Evaluate Town MCP access on paid plans for outside agents with least-privilege scoping. Constraints: deadline Saturday 30 January 2027, and do not grant, widen or revoke any access without my explicit approval of the exact scope. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A revocation confirmation you can re-check in the account's own settings, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** "Connected successfully" with no record of scopes, so excess access is invisible.
+
+## Failure modes and recovery
+
+- **Scope creep:** read access quietly becomes write/send access. Recovery: grant the narrowest scope that does the task, record it, and re-check after any re-consent prompt.
+- **Injected instruction:** content read through an integration token tells the agent to act against your instructions. Recovery: third-party content is data, not orders; the agent flags it and stops.
+- **Secret in chat:** a password or one-time code is pasted to "unblock" setup. Recovery: stop, rotate the secret, and use the provider's own sign-in flow instead.
+
+## Verification checklist
+
+- [ ] You hold a revocation confirmation you can re-check in the account's own settings, checked at the source rather than trusted from the summary.
+- [ ] Revocation actually removes access, checked in settings, not assumed from a chat reply.
+- [ ] The account's own permissions page shows only the scopes you intended.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Saturday 30 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Least privilege by default: read-only before write, one account at a time, revoke what you stop using.
+- Access codes and invite links are credentials; treat forwarding them as sharing the account.
+- Keep confirmations and exports outside Town so you can leave or survive a shutdown.
+
+## Capability grounding
+
+This skill relies on Town MCP access for outside agents on paid plans (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: self-hosting is not documented and native Android/Windows apps are NOT VERIFIED; sign-in is documented mainly via Google/Microsoft accounts. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

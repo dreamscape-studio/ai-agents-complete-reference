@@ -32,3 +32,37 @@ a simple schedule and what to watch next. If the reply is a long generic list, t
 
 ## Watch out
 follow your clinician on feeding and safe sleep
+
+## Worked example
+
+Concrete case: a vet vaccination booster due the week of 12 January, pet passport and last vaccination record to take along. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Tracking infant sleep/feeding rhythms in conversation. Details: age, current pattern, caregiver handoffs, paediatric guidance received. Concrete situation: a vet vaccination booster due the week of 12 January, pet passport and last vaccination record to take along. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Ask Proxy restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. The finished artefact you should be holding is: a simple schedule and what to watch next. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **This skill's own watch-out — follow your clinician on feeding and safe sleep.** Recovery: pause before acting, go back to the primary source named in this skill, and re-approve the corrected version rather than improvising.
+- **Prep instructions (fasting, stopping a supplement, bringing a form) are invented or half-remembered instead of sourced.** Recovery: take prep rules only from the provider's own message or leaflet, and confirm anything ambiguous with the clinic or pharmacy directly.
+- **A reminder fires at the appointment time rather than early enough to act on, so the prep window is already missed.** Recovery: set the reminder at the last moment the prep can still start, with the prep itself in the reminder text.
+- **Symptoms or results are interpreted by the agent as if it were a clinician.** Recovery: treat output as logistics only; diagnosis, dosage changes and worrying symptoms go to a qualified professional or emergency service.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: a simple schedule and what to watch next.
+- [ ] Every constraint in the request (age, current pattern, caregiver handoffs, paediatric guidance received) is visibly respected in the result, not just acknowledged.
+- [ ] Prep instructions match the provider's own wording, including times.
+- [ ] The reminder fires early enough to complete the prep, tested once before it matters.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- This is scheduling and reminders, not medical advice: no diagnosis, no dosage decisions, no interpretation of results.
+- Health details are shared on a need-to-know basis only, and never in a group thread.
+- Medication names and doses are copied from the label or prescription, never reconstructed from memory.
+- Ask Proxy is documented as advice and nudges, not execution: you perform every booking, purchase and message to another person yourself.
+
+## Documented capabilities used here
+
+This skill rests on documented Ask Proxy behaviour: recurring texts on a cadence you set. See [Ask Proxy capabilities](../../capabilities.md) for the full documented set and [Ask Proxy safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: booking, purchasing, paying bills or messaging other people on your behalf; shared household accounts; languages beyond English; calendar write access; and data retention/deletion mechanics; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.

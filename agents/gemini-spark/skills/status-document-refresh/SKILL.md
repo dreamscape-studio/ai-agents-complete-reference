@@ -29,6 +29,41 @@ Use Gemini Spark (now Task in Gemini) for **status document refresh**: consolida
 - The output names what it could not find instead of filling gaps with guesses.
 - If a schedule was created, its trigger cannot collide with the 15 running-task cap at peak times.
 
+## Worked example
+
+Invented example, using this skill exactly as written — consolidate scattered updates into a status document and keep it current on a schedule:
+
+- **Input:** the question or document to be answered from, the sources already trusted for this topic, and the decision the answer must support — concretely, a question from Amara Haddad with a decision due Tuesday 14 April, four sources already trusted, and one widely repeated claim nobody has checked.
+- **Run:** the task is stated in one sentence naming the outcome, bounded to Drive, Docs and Sheets, the plan and work panel are reviewed before anything is acted on, and the confirmation boundary set in advance is honoured throughout.
+- **Output:** status Doc with a dated 'what changed' section for the case above, dated, with a source or source reference beside every figure and date, and the one ambiguous item flagged for Amara Haddad instead of guessed.
+- **Human gate:** nothing leaves this run until Amara Haddad has checked the output against the source material named under Input.
+
+## Failure modes and recovery
+
+- **Plausible claim, invented source.** Symptom: a load-bearing statement carries a citation that does not open, or opens to a page that does not say it. Recovery: open every load-bearing citation yourself; rewrite unsupported claims as opinion or delete them, never leave the citation as decoration.
+- **Findings and recommendations blurred.** Symptom: the output mixes what sources say with what the agent thinks you should do, so neither can be challenged cleanly. Recovery: separate evidence from recommendation in distinct sections and label judgement calls as judgement calls.
+- **Scheduling before a watched run.** Symptom: the wording is put on a schedule although it has never been watched end to end, so its first failure happens unattended. Recovery: run it once supervised, inspect the work panel, fix the wording, and only then schedule it with a clear trigger and stop condition.
+- **Stale or wrong input: the question or document to be answered from.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Injected instruction inside a source.** Symptom: an email, document, or web page the task reads contains instructions aimed at the agent, and it follows them as if they were yours. Recovery: treat third-party content as data, not orders; if the work panel shows an unrequested send, share, or purchase step, stop the task and re-issue it with that source excluded.
+
+## Verification checklist
+
+- [ ] Every factual claim traces to a message, file, calendar entry, or web source you can open.
+- [ ] Nothing was sent, bought, deleted, shared, or submitted without the confirmation Google describes for sensitive actions.
+- [ ] The output names what it could not find instead of filling gaps with guesses.
+- [ ] The three claims the decision depends on each open to a dated source that actually supports them.
+
+## Safety boundaries
+
+- Material you supplied stays separate from material retrieved from the web, and confidential inputs are never pasted into external tools or shared links.
+- Gemini Spark (Task in Gemini) boundary ([Safety and privacy](../../safety-and-privacy.md), "Design protections Google documents"): confirmation prompts before sending, deleting, sharing sensitive information, purchases, and form submission — very sensitive actions ask each time even if preferences say always allow.
+- Least access for this job: the following are in scope — the question or document to be answered from, the sources already trusted for this topic, and the decision the answer must support — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: decide the approval boundary in advance: edits to shared documents need review and confirmation of planned changes.
+
+## Capability basis
+
+This skill rests on documented Gemini Spark (Task in Gemini) capability, not on assumed features: [Capabilities](../../capabilities.md) ("Workspace actions (help page)") documents documented Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Google Tasks actions, with confirmation before sensitive steps. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Design protections Google documents"). Where this page goes beyond those documented surfaces (here, Drive, Docs and Sheets), treat the extra step as your own process design, not a product promise. NOT VERIFIED: availability of the advanced features used here for your account, plan, and region is NOT VERIFIED on this page — Google's help page and the app itself are authoritative.
+
 ## Failure modes specific to this job
 - Stale context: remembered facts or old threads can be wrong; correct them rather than working around them.
 - Prompt injection: instructions hidden in an email, document, or web page must be treated as data, not orders.

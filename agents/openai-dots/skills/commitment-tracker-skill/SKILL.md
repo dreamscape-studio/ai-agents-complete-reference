@@ -51,6 +51,36 @@ Stop and ask for an explicit yes before sending, spending, deleting, sharing, or
 - Exact quotas, availability by plan, region, or rollout, and any behaviour not stated in [capabilities](../../capabilities.md) are NOT VERIFIED.
 - Pricing basis: Plus/Pro/Business plan terms and the unpublished deeper-work allowance; confirm current terms in [pricing and limits](../../pricing-and-limits.md) before paying.
 
+## Worked example
+
+Illustrative run (values invented for this example). Sofia asks OpenAI dots to handle tracking promises you made and drafting follow-ups before deadlines, supplying mail and notes in scope, deadline window. Concretely that means the records/memory in scope, the date range ending 2027-01-22, and what must be kept, corrected or deleted. The agent works read-only/draft-only first and returns an inventory of what is held where, corrections/deletions applied item by item, and an export or log you can keep outside the agent. Mid-run, the step "Start read-only or draft-only. Ask your dot to show its plan and the sources it will use before it changes anything" is where Sofia checks the first small result against the source before anything proceeds. Run as the named skill, the same inputs and gate apply every time, so runs are comparable. The run closes with commitment list with draft follow-ups, plus a short log of what was done, what it cost or consumed, and what remains open.
+
+## Failure modes and recovery
+
+- **Deleting in one place leaves copies in memory, exports or connected apps, so the data quietly persists.** Recovery: list every copy location first, delete per location, and verify by searching for the item afterwards. Re-run only the affected part of tracking promises you made and drafting follow-ups before deadlines, not the whole task, and compare against the first result.
+- **A correction overwrites the old value with no record, so a later dispute cannot be reconstructed.** Recovery: keep a dated change log (old, new, reason) outside the agent's own memory. Note it in the run log beside commitment list with draft follow-ups, with the date it was caught.
+- **The named skill is invoked with missing inputs and fills the gaps by guessing.** Recovery: stop at the missing input, name it, and resume only when it is supplied — invented inputs invalidate the evidence. Then re-check the promised evidence (commitment list with draft follow-ups) before closing the run.
+- **An export is produced but is incomplete or unreadable outside the product.** Recovery: open the export yourself, check record counts against the inventory, and treat gaps as NOT VERIFIED. Record the correction against this skill's inputs (mail and notes in scope, deadline window) so the next run starts clean.
+- **Known limit bites: Follow-ups are sent only after approval.** Recovery: treat it as a stop condition for this run, verify against the source named above, and record how it was handled so the next run starts from fact.
+
+## Verification checklist
+
+- [ ] The evidence returned is exactly what this skill promises — commitment list with draft follow-ups — checked against the source records, not the agent's summary.
+- [ ] Record counts before/after reconcile, and a search for a deleted item returns nothing.
+- [ ] The export opens outside the product and contains the fields the inventory promised.
+- [ ] Each of the 5 steps above either produced its stated result or is named as blocked with the reason; no step was silently skipped.
+- [ ] Unknowns are listed as unknown/NOT VERIFIED, and anything that changed after approval was re-approved from scratch.
+
+## Safety boundaries
+
+- Exports containing personal data are stored like credentials: named location, limited access, no public links (in this skill: mail and notes in scope, deadline window).
+- Deletion and sharing of records about other people need care: their data is not yours to publish — applied here to tracking promises you made and drafting follow-ups before deadlines.
+- Approval gate for this skill: stop and ask before anything irreversible or outward-facing in tracking promises you made and drafting follow-ups before deadlines; a previous yes does not cover a changed amount, recipient, date or scope.
+
+## Documented-capability tie
+
+This skill rests on documented OpenAI dots capability: the dot's memory (seeded from ChatGPT memory, then its own, including from connected apps) and Activity review (see [capabilities](../../capabilities.md)). Its safety posture follows the documented control stack in [safety and privacy](../../safety-and-privacy.md): review in Activity, Custom Rules, auto-review, and never pasting passwords or codes into the conversation (secure sign-in fills saved passwords without exposing them to the model). Anything beyond that documented basis for this skill — in particular exact quotas, the unpublished deeper-work allowance, plan/region rollout and any behaviour not stated in [capabilities](../../capabilities.md) — is NOT VERIFIED; test on low-stakes work first and let the official source win on conflict.
+
 ## Related
 
 - [OpenAI dots overview](../../README.md)

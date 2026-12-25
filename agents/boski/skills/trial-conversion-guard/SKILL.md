@@ -46,3 +46,37 @@ Cancelling a trial that the user actually needs for a dated event next week. If 
 ## Savings verification
 
 Report three numbers separately: claimed saving, promised saving and realised saving. Annualise only charges that would genuinely have repeated, and net the agent plan and credit cost for the period before calling the errand profitable.
+
+## Worked example
+
+Concrete case: three recurring charges of $12.99, $19.99 and $6.49 in one statement month, only one still wanted, next renewal 17 December. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Track free-trial end dates and require an explicit keep-or-cancel decision before the first paid charge. Details: The source document: invoice, receipt photo, statement line, order confirmation or listing link; Your ceiling: maximum spend, minimum acceptable saving, or walk-away point; Your deadline and what happens if it is missed. Concrete situation: three recurring charges of $12.99, $19.99 and $6.49 in one statement month, only one still wanted, next renewal 17 December. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Boski restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. It follows the skill's own sequence — in particular: state the errand in one sentence: track free-trial end dates and require an explicit keep-or-cancel decision before the first paid charge. The finished artefact you should be holding is: Trial start, conversion date, conversion price and the user's recorded decision. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **This skill's own watch-out — cancelling a trial that the user actually needs for a dated event next week.** Recovery: pause before acting, go back to the primary source named in this skill, and re-approve the corrected version rather than improvising.
+- **The baseline is recorded from memory instead of the document, so the 'saving' is measured against a price nobody was actually paying.** Recovery: re-read the invoice or statement line, record amount and date exactly as shown, and restart the comparison from that figure.
+- **A promised credit or lower rate never lands on the next bill, yet the errand was already closed as a win.** Recovery: reopen it on the follow-up date, compare the new invoice line by line, and chase the promise with the confirmation reference.
+- **Gross savings are quoted while plan, credit or fee costs for the same period are left out.** Recovery: net every cost of the period against the saving and report claimed, promised and realised amounts separately.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: Trial start, conversion date, conversion price and the user's recorded decision.
+- [ ] Every constraint in the request (The source document: invoice, receipt photo, statement line, order confirmation or listing link; Your ceiling: maximum spend, minimum acceptable saving, or walk-away point; Your deadline and what happens if it is missed) is visibly respected in the result, not just acknowledged.
+- [ ] The baseline amount and date match the source document, not a recollection.
+- [ ] Claimed, promised and realised amounts are reported as three separate numbers.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- No payment, cancellation or plan change goes through on silence or an old approval; the exact action and total are shown first.
+- Full card numbers, one-time codes and account passwords never enter the thread, even if a merchant page asks for them.
+- A saving is only real when it appears as a bank credit, a lower invoice or an avoided charge — never on a summary's say-so.
+- Full value requires trusting Boski with saved logins, email/calendar and payment methods; grant that access in stages, not at signup.
+
+## Documented capabilities used here
+
+This skill rests on documented Boski behaviour: finding forgotten subscriptions from email/statements and cancelling selected ones. See [Boski capabilities](../../capabilities.md) for the full documented set and [Boski safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: reliability beyond vendor claims from a very new product (major pivot/relaunch October 2026); the weekly usage allowance; and whether a given retailer or cancellation route will cooperate; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.

@@ -1,3 +1,7 @@
+## [10.0.0] - 2026-12-25
+
+- Skill-depth wave: all 2,481 agent skills across the 31 references deepened with five new sections each — a worked input/output example, failure modes with recovery, a verification checklist, safety boundaries, and documented-capability grounding with NOT VERIFIED marked. Content is derived from each skill's own inputs, steps, guardrails and evidence, classified by domain; agent skill lines grow from 104,645 to 197,137 (average 42 to 80 lines per skill). Catalog unchanged at 25,398 items; 25,735 files.
+
 ## [9.0.0] - 2026-12-25
 
 - Download-and-share layer: 31 one-command installable skill packs (2,481 skills) under packs/, the dependency-free agentref CLI (search, agents, compare, install; local and remote modes, never overwrites without --force), tested runnable examples over the structured data, a dated pricing-and-limits comparison for all 31 agents with NOT VERIFIED marked, and structured JSON data (data/agents.json, data/packs.json). Catalog grows to 25,398 items; 25,735 files.

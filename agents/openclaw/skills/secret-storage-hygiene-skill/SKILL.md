@@ -51,6 +51,36 @@ Stop and ask for an explicit yes before exposing the Gateway, granting tools, in
 - Exact quotas, availability by plan, region, or rollout, and any behaviour not stated in [capabilities](../../capabilities.md) are NOT VERIFIED.
 - Pricing basis: free MIT software plus your model, hosting, hardware, and electricity costs; confirm current terms in [pricing and limits](../../pricing-and-limits.md) before paying.
 
+## Worked example
+
+Illustrative run (values invented for this example). Lena asks OpenClaw to handle keeping keys and tokens out of chat, files, and logs, supplying secret inventory, storage locations. Concretely that means the accounts/surfaces in scope named one by one, current access level for each, and what 'good' looks like (read-only, allowlist, expiry). The agent works read-only/draft-only first and returns a per-surface access table (who/what can do what), the gaps ranked by consequence, and proposed tightening steps awaiting your approval. Mid-run, the step "Start read-only or draft-only. Ask your Gateway to show its plan and the sources it will use before it changes anything" is where Lena checks the first small result against the source before anything proceeds. Run as the named skill, the same inputs and gate apply every time, so runs are comparable. The run closes with register with locations, no values, plus a short log of what was done, what it cost or consumed, and what remains open.
+
+## Failure modes and recovery
+
+- **The named skill is invoked with missing inputs and fills the gaps by guessing.** Recovery: stop at the missing input, name it, and resume only when it is supplied — invented inputs invalidate the evidence. Then re-check the promised evidence (register with locations, no values) before closing the run.
+- **Access is tightened on paper but an old token/session/plugin still grants the old level.** Recovery: enumerate live sessions/tokens, revoke the stale ones, and re-check the effective access, not the intended one. Record the correction against this skill's inputs (secret inventory, storage locations) so the next run starts clean.
+- **A third-party skill/plugin update silently expands its permissions or behaviour.** Recovery: diff the update before applying, pin the known-good version, and trial in a sandbox where possible. Re-run only the affected part of keeping keys and tokens out of chat, files, and logs, not the whole task, and compare against the first result.
+- **Prompt-injected content (email, webpage, group message) tries to redirect the agent during the review.** Recovery: quarantine the content as data, do not follow it, and report the attempt with the source named. Note it in the run log beside register with locations, no values, with the date it was caught.
+- **Known limit bites: A leaked key needs rotation, not just deletion.** Recovery: treat it as a stop condition for this run, verify against the source named above, and record how it was handled so the next run starts from fact.
+
+## Verification checklist
+
+- [ ] The evidence returned is exactly what this skill promises — register with locations, no values — checked against the source records, not the agent's summary.
+- [ ] Effective access was re-checked after changes (sessions/tokens listed), not just intended settings.
+- [ ] Every remaining broad permission has a named owner and reason, or is scheduled for removal.
+- [ ] Each of the 5 steps above either produced its stated result or is named as blocked with the reason; no step was silently skipped.
+- [ ] Unknowns are listed as unknown/NOT VERIFIED, and anything that changed after approval was re-approved from scratch.
+
+## Safety boundaries
+
+- Secrets are referenced by name/location, never pasted into chat, tickets or shared docs (in this skill: secret inventory, storage locations).
+- Removing access is safe to propose; granting or widening access always waits for your explicit yes — applied here to keeping keys and tokens out of chat, files, and logs.
+- Approval gate for this skill: stop and ask before anything irreversible or outward-facing in keeping keys and tokens out of chat, files, and logs; a previous yes does not cover a changed amount, recipient, date or scope.
+
+## Documented-capability tie
+
+This skill rests on documented OpenClaw capability: least-privilege tool/channel configuration on your own Gateway; you own installation, updates, configuration, backups and hardening (see [capabilities](../../capabilities.md)). Its safety posture follows the trust boundary in [safety and privacy](../../safety-and-privacy.md): you own hardening, third-party content is data not instructions, third-party skills are executable supply-chain risk, and one Gateway is not a strong boundary between mutually untrusted users. Anything beyond that documented basis for this skill — in particular exact commands, config keys and behaviour for your installed release, which change between versions — is NOT VERIFIED; test on low-stakes work first and let the official source win on conflict.
+
 ## Related
 
 - [OpenClaw overview](../../README.md)

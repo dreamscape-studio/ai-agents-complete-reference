@@ -46,3 +46,44 @@ A confidently wrong date extracted from a crumpled flyer.
 - The output above exists and a second household member has read it.
 - Open gaps are written as tasks with owners, not left as assumptions.
 - No step depends on Ollie being reachable; if a step names the old text thread, it is reading history, not sending to a live service.
+
+## Worked example
+
+Scenario: a 12-page PDF plus a spreadsheet whose totals must agree before either is shared with Elena. The job is preserve the photograph-a-flyer habit with a replacement or a manual routine. Run it by hand or with a replacement you have chosen, using the historical Ollie workflow as the specification — Ollie itself shut down on 2026-11-06 and cannot execute any step.
+
+Inputs handed over:
+- School flyers — complete, including the awkward exceptions
+- Sports schedules — the actual item for this run, not the category name
+- Replacement candidate or calendar app — named concretely, with dates or versions where they exist
+- Plus, stated up front: the exact file version, which pages or sheets matter, and who the output may be shown to.
+
+Request: "Rebuild this without Ollie: Preserve the photograph-a-flyer habit with a replacement or a manual routine. Show me the plan first and flag anything you cannot confirm as NOT VERIFIED."
+
+Output that counts: A capture checklist and one verified flyer-to-event example, produced for the Friday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — a confidently wrong date extracted from a crumpled flyer.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The summary is built from an older version of the file while a newer one sits in the same folder.** Recovery: pin the file by name, date and size in the request, and have the agent quote those back before summarising.
+- **Numbers are lifted from a table but a footnote or second sheet reverses their meaning.** Recovery: require every quoted figure to carry its page or cell reference so you can check it in seconds.
+- **Sharing settings are widened to 'anyone with the link' to make delivery easier.** Recovery: share to named people only, then verify the sharing list after the change.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: a capture checklist and one verified flyer-to-event example.
+- [ ] The middle step was really done, not skipped: "require a human glance at extracted dates before the event is trusted".
+- [ ] The file version summarised is the version you named.
+- [ ] Quoted figures carry page or cell references and check out.
+- [ ] The sharing list after the change contains only intended people.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Redact identifiers the recipient does not need before a file leaves your accounts.
+- Sharing changes name the exact people added or removed; link-wide access is never the shortcut.
+- The original file is never edited in place when a copy would do.
+- Ollie-specific boundary: Ollie is closed — it shut down effective 2026-11-06 — so this skill is historical/migration reference only and must never be run as a live Ollie procedure or depend on the old text thread answering. Post-shutdown data-deletion timing and export format beyond the promised text export are NOT VERIFIED; treat any surviving family data as sensitive and keep it under household control (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ollie capability: (historical) calendar event creation from texts, photos/flyers, PDFs and forwarded information; and (historical) family memory around schools, routines and household context (see [capabilities](../../capabilities.md)). The safety rules above follow [Ollie safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ollie sources.

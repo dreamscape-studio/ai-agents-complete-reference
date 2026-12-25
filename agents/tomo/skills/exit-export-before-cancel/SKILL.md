@@ -38,6 +38,40 @@ The following must not happen without your explicit approval: cancelling before 
 
 An export pack you opened. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a stored preference about exported records is wrong and keeps skewing new tasks. The skill's job here: Use this when records must survive the subscription.
+
+- **Input you send Tomo:** "Export before cancelling Tomo. I am giving you: Logs; Trackers; Memory read-back; Billing records. Constraints: deadline Wednesday 27 January 2027, and do not delete or export anything beyond the scope I named without asking first. Report back with evidence I can check, not just a summary."
+- **What happens:** You text Tomo the goal in one message; Tomo repeats back what it understood and what it will remember, you correct anything wrong immediately, and you agree the check-in cadence and the proof you will send back. The hard gate here: cancelling before exports verify must not happen without your explicit approval.
+- **Output you should get back:** An export pack you opened. In this example that means a deletion record naming what was deleted, when, and what was kept and why, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** "Deleted" with no record of scope, while copies remain in threads or backups (NOT VERIFIED either way).
+
+## Failure modes and recovery
+
+- **Memory drift:** a stale preference silently overrides your current instruction. Recovery: audit stored preferences on a cadence and correct them explicitly, in writing.
+- **Wrong-person data:** facts about someone else are stored as if they were yours. Recovery: separate whose data it is before storing, especially from group threads.
+- **Partial deletion:** the visible record is deleted but thread copies or exports remain. Recovery: define deletion scope (task, account, thread, export) before asking, and record what was confirmed.
+- **Gate bypass:** cancelling before exports verify happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: an export pack you opened.
+- [ ] The export opens and contains the records you sampled for.
+- [ ] The deletion record names scope and date, and a spot-check finds the items gone.
+- [ ] The read-back matches your inputs exactly: Logs; Trackers; Memory read-back.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Sensitive categories (health, finances, identity documents) get the shortest retention you can set.
+- Other people's messages and data are not yours to export, share or delete on their behalf.
+- STOP/START/HELP controls texting; disconnect Google/Health integrations you stop using.
+
+## Capability grounding
+
+This skill relies on text-first chat with goal memory and proactive check-ins about habits and progress (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: public API/MCP/SDK, exact model identity, message caps, Android app and WhatsApp channel are NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Export completeness is NOT VERIFIED. Exact messaging limits, free-tier caps, Android/WhatsApp availability, any public API/MCP, and booking/shopping/phone-call abilities were NOT VERIFIED in official sources checked 2026-12-25; Tomo is not medical or therapeutic care. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

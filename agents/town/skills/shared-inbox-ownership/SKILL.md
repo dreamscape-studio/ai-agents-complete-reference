@@ -37,6 +37,40 @@ The following must not happen without your explicit approval: unassigned coverag
 
 An ownership map with tests. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: neighbours on your street need one plan for Tuesday 12 January 2027 and replies are scattered across 6 threads. The skill's job here: Use this when double replies damage trust.
+
+- **Input you send your Townie:** "Assign shared inbox thread ownership. I am giving you: Shared inboxes; Townies; Thread types. Constraints: deadline Tuesday 12 January 2027, and do not enrol anyone or share anything private with the group without explicit agreement. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written. The hard gate here: unassigned coverage must not happen without your explicit approval.
+- **Output you should get back:** An ownership map with tests. In this example that means a tally/plan every member can see and correct, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** a summary that reports consensus where two members never replied.
+
+## Failure modes and recovery
+
+- **Private leak into group:** something you said privately surfaces in the group thread. Recovery: keep private matters in private threads; assume group replies are visible to all.
+- **Silent-member miscount:** non-replies are counted as yes. Recovery: tallies name who responded; silence is recorded as silence.
+- **One voice dominates:** the loudest member's preference becomes "the group decision". Recovery: collect inputs separately before summarising.
+- **Gate bypass:** unassigned coverage happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: an ownership map with tests.
+- [ ] Every named person actually agreed, in a message you can point to.
+- [ ] The summary/tally matches the thread, including who did not reply.
+- [ ] The read-back matches your inputs exactly: Shared inboxes; Townies; Thread types.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Anyone can leave or opt out without having to justify it to the group.
+- Group members did not consent to an agent by being in a thread with you; identify the agent and keep messages few.
+- Keep confirmations and exports outside Town so you can leave or survive a shutdown.
+
+## Capability grounding
+
+This skill relies on reading, searching, labelling, archiving, drafting and sending email (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Collaboration is Pro and above. Per-task credit cost is not published in sources checked 2026-12-25, so real monthly cost must be measured in your account; no self-hosted option is documented, and sign-in is documented mainly via Google/Microsoft accounts. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

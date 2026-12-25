@@ -38,6 +38,40 @@ The following must not happen without your explicit approval: sharing event titl
 
 A fixed slot with no details exposed. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a client proposes Friday 8 January 2027 but it collides with an existing commitment and your hard end-of-day stop. The skill's job here: Use this when availability without exposure.
+
+- **Input you send Tomo:** "Schedule groups on busy times only. I am giving you: Group; Calendar connected; Busy blocks; Session length. Constraints: deadline Friday 8 January 2027, and do not move or shorten any existing commitment without asking me first. Report back with evidence I can check, not just a summary."
+- **What happens:** You text Tomo the goal in one message; Tomo repeats back what it understood and what it will remember, you correct anything wrong immediately, and you agree the check-in cadence and the proof you will send back. The hard gate here: sharing event titles or locations must not happen without your explicit approval.
+- **Output you should get back:** A fixed slot with no details exposed. In this example that means a written read-back of the agreed window before invites are sent, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** an invite at the right clock time in the wrong time zone, discovered on the day.
+
+## Failure modes and recovery
+
+- **Buffer erosion:** back-to-back bookings leave no travel or preparation time. Recovery: state hard exclusions and buffers as constraints, not preferences.
+- **Deadline silence:** nothing is heard until the deadline itself. Recovery: schedule the bad-news checkpoint early enough to still act.
+- **Silent move:** an existing commitment involving other people is moved to make room. Recovery: conflicts are reported, never resolved by moving others without asking.
+- **Gate bypass:** sharing event titles or locations happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: a fixed slot with no details exposed.
+- [ ] No existing commitment was moved or shortened to fit it.
+- [ ] Every attendee received the same version; there is exactly one live invite.
+- [ ] The read-back matches your inputs exactly: Group; Calendar connected; Busy blocks.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Do not accept or decline invitations in someone else's name without their explicit instruction.
+- Quiet hours bind outbound scheduling messages too, not just reminders to you.
+- Texts and connected data are processed on Mapo Labs' service and by AI model providers acting for it; authorised team members may review conversations (documented).
+
+## Capability grounding
+
+This skill relies on group chats it can join or start at your request, with replies visible to all participants (documented in terms/privacy policy); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: public API/MCP/SDK, exact model identity, message caps, Android app and WhatsApp channel are NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Busy-only sharing is documented; verify it. Exact messaging limits, free-tier caps, Android/WhatsApp availability, any public API/MCP, and booking/shopping/phone-call abilities were NOT VERIFIED in official sources checked 2026-12-25; Tomo is not medical or therapeutic care. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

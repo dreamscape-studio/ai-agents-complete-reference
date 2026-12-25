@@ -37,5 +37,43 @@ paying or changing anything shared.
 - Task usage and connected apps remain within the limits you planned for.
 - Anything you could not verify is noted as NOT VERIFIED in your own log rather than assumed.
 
+## Worked example
+
+Scenario: a Wednesday that must fit a 14:00 deadline, two follow-ups owed to Tom, and one task that has slipped three times. The job is capturing notes into notion. Hand Maverick the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- The material behind "capturing notes into notion", gathered before the request is sent
+- Plus, stated up front: the fixed points that cannot move, the one outcome that makes the day count, and what may be dropped.
+
+Request: "Capturing notes into notion. Constraints: the fixed points that cannot move, the one outcome that makes the day count, and what may be dropped. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: The closing confirmation matches what you approved, field for field, produced for the Wednesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — approving from a lock-screen glance; the prompt deserves the same reading as the message it authorises.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The plan is a list of everything, sequenced by nothing, so the deadline item is reached last.** Recovery: require the plan to sequence by deadline and dependency, and to name what is deliberately dropped.
+- **Reminders multiply until they are ignored, including the one that mattered.** Recovery: cap reminder count per item and escalate by changing channel or owner, not by repeating louder.
+- **A slipped task is rescheduled unchanged for the fourth time.** Recovery: shrink it, delegate it, or kill it explicitly; a fourth identical reschedule is a decision to avoid.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: the closing confirmation matches what you approved, field for field.
+- [ ] The middle step was really done, not skipped: "when the approval prompt arrives, check recipient or counterparty, exact wording or item, date and time, and amount before replying yes".
+- [ ] Fixed points and deadlines appear in the plan at their real times.
+- [ ] Every follow-up names its owner and next date.
+- [ ] Dropped items are listed as dropped, not silently missing.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- A plan that contacts other people still passes the approval gate before any message is sent.
+- Proactive check-ins stay inside the hours and channels you set; quiet hours are a boundary, not a suggestion.
+- Personal notes captured for planning are not quoted back to other people as context.
+- Maverick-specific boundary: the permission prompt is the control, so approval fatigue is the risk — read recipient, amount, date and wording on every prompt, and keep payments and messages to employers, family and officials in a slow lane. In group chats, other participants' messages are processed, so tell the group Maverick is present; limited human review for product improvement can be opted out of by email (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Maverick capability: connected apps (a secondary directory lists 28 named integrations; the exact current catalogue is NOT VERIFIED) (see [capabilities](../../capabilities.md)). The safety rules above follow [Maverick safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Maverick sources.
 ---
 Unofficial community reference, checked 2026-12-25. Not affiliated with Maverick or its maker. Original writing under the repository MIT licence.

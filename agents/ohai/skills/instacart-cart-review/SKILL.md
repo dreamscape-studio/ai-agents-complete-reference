@@ -34,3 +34,44 @@ Letting substitutions replace an allergy-safe staple.
 - Did the morning summary surface this at the right moment, or too late to act?
 - Did anyone duplicate work because claiming the task was unclear?
 - What detail was missing that forced a follow-up question? Add it to the inputs next time.
+
+## Worked example
+
+Scenario: a weekly shop with a USD 210 ceiling, two items that must be the exact brand, and a list Elena edited twice. The job is instacart cart review. Hand Ohai the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Meal plan — named concretely, with dates or versions where they exist
+- Grocery list — as it stands today, checked before sending
+- Substitution preferences — complete, including the awkward exceptions
+- Plus, stated up front: the final list version, acceptable substitutions, and the hard spend ceiling including fees.
+
+Request: "Instacart cart review. Constraints: the final list version, acceptable substitutions, and the hard spend ceiling including fees. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: A reviewed cart with substitution rules noted, produced for the Thursday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — letting substitutions replace an allergy-safe staple.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **Substitutions quietly replace allergy-safe or exact-brand items with lookalikes.** Recovery: mark no-substitute items explicitly and review the substitution list before checkout.
+- **The basket total is under ceiling but delivery and service fees push it over.** Recovery: judge the order on the final charged total, fees included, before approving.
+- **An old list version is ordered, duplicating what is already at home.** Recovery: pin the list by its last-edited time and confirm the agent is reading that version.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: a reviewed cart with substitution rules noted.
+- [ ] The middle step was really done, not skipped: "check quantities against household size".
+- [ ] The ordered list is the final version you approved.
+- [ ] No-substitute items were not substituted.
+- [ ] The charged total, fees included, is within ceiling.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Checkout is a payment: the final total and recipient store are approved by you, every time.
+- Saved payment methods are used only within the ceiling you set for this order.
+- Household consumption details are not shared beyond what the order itself requires.
+- Ohai-specific boundary: anything placed in the shared Circle is visible to its members, so decide audience before content, especially for children's details. Shared calendars and family task coordination are Premium features, and booking appointments or paying bills are NOT VERIFIED as current capabilities — this skill treats them as reminders and preparation, with the transaction done by a human (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ohai capability: meal suggestions, grocery lists and the Instacart connection (see [capabilities](../../capabilities.md)). The safety rules above follow [Ohai safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ohai sources.

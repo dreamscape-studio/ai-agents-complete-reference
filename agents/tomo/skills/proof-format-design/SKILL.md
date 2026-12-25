@@ -38,6 +38,40 @@ The following must not happen without your explicit approval: proof that takes l
 
 A month of comparable proof entries. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a daily writing habit broke after 8 days and needs a restart rule, not a guilt trip. The skill's job here: Use this when proof must be quick to send and hard to fake.
+
+- **Input you send Tomo:** "Design proof formats Tomo check-ins can use. I am giving you: Goal; Proof types; Photo rules; Number formats. Constraints: start/review date Friday 8 January 2027, and check in at the agreed cadence only, and pause immediately if I say pause. Report back with evidence I can check, not just a summary."
+- **What happens:** You text Tomo the goal in one message; Tomo repeats back what it understood and what it will remember, you correct anything wrong immediately, and you agree the check-in cadence and the proof you will send back. The hard gate here: proof that takes longer than the task must not happen without your explicit approval.
+- **Output you should get back:** A month of comparable proof entries. In this example that means a weekly review note: kept, shrunk or dropped, with the evidence, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** a streak that stays "alive" because misses were quietly forgiven after the fact.
+
+## Failure modes and recovery
+
+- **Goal pile-up:** new goals are added without parking old ones. Recovery: one active push at a time; parked goals get a restart date or are dropped explicitly.
+- **Oversized start:** the daily minimum is set for your best day, so normal days fail. Recovery: shrink to a bad-day size; consistency beats intensity here.
+- **Check-in fatigue:** messages arrive at the wrong time and get ignored. Recovery: move timing, cut frequency, or change proof format before quitting the goal.
+- **Gate bypass:** proof that takes longer than the task happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: a month of comparable proof entries.
+- [ ] The remembered target/cadence read back exactly as agreed.
+- [ ] After one week there is a keep/shrink/drop decision based on evidence.
+- [ ] The read-back matches your inputs exactly: Goal; Proof types; Photo rules.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Accountability is opt-in and revocable; pausing check-ins must be one message, no argument.
+- Proof photos/screenshots are cropped/redacted so they do not leak balances, addresses or other people.
+- A group chat is not private: Tomo receives everything in it and replies are visible to all participants.
+
+## Capability grounding
+
+This skill relies on text-first chat with goal memory and proactive check-ins about habits and progress (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: public API/MCP/SDK, exact model identity, message caps, Android app and WhatsApp channel are NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Self-reported proof relies on honesty. Exact messaging limits, free-tier caps, Android/WhatsApp availability, any public API/MCP, and booking/shopping/phone-call abilities were NOT VERIFIED in official sources checked 2026-12-25; Tomo is not medical or therapeutic care. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

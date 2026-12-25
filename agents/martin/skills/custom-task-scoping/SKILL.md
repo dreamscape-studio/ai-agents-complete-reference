@@ -27,6 +27,44 @@ Custom does not mean unlimited trust; scope is the safety mechanism.
 ## Evidence of done
 Scoped task card with one-week score.
 
+## Worked example
+
+Scenario: a USD 210 charge from a vendor you half-recognise, due Thursday, with the receipt sitting in email. The job is custom task scoping. Hand Martin the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- The material behind "custom task scoping", gathered before the request is sent
+- Plus, stated up front: the exact amount, currency, due date and the account it would leave.
+
+Request: "Custom task scoping. Constraints: the exact amount, currency, due date and the account it would leave. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: Scoped task card with one-week score, produced for the Thursday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — custom does not mean unlimited trust; scope is the safety mechanism.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The amount in the summary is rounded or in the wrong currency, so approval is given for a different sum than the one charged.** Recovery: stop before approving, demand the unrounded figure with currency and fees itemised, and re-approve only the corrected total.
+- **A recurring charge is treated as one-off, so cancelling or approving once silently repeats next cycle.** Recovery: ask explicitly whether it renews, on what date, and record the renewal date in your own calendar before deciding.
+- **The agent reports success from its own summary while the provider still shows the charge pending or failed.** Recovery: check the provider or bank view directly; treat the task as open until the provider-side status matches.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: scoped task card with one-week score.
+- [ ] The middle step was really done, not skipped: "trial for one week and score with a rubric".
+- [ ] The amount, currency and recipient match the source document digit for digit.
+- [ ] Whether the charge recurs, and its next date, is stated explicitly.
+- [ ] The provider-side record (bank, store or billing page) shows the same status the agent reported.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Never approve a payment whose total, currency and recipient are not all shown in the same prompt.
+- Set a hard ceiling for this skill in advance; anything above it is decided by you outside the chat, not negotiated inside it.
+- Card numbers, bank logins and one-time codes never enter the conversation, even if the agent asks to 'just confirm' them.
+- Martin-specific boundary: contact texting/calling needs phone-number connection and iOS contact sync (no Android app was found), key background features are Pro-only, and continuity is NOT VERIFIED — secondary reporting says the founders pivoted in Jan 2026 while plans remained on sale, with no official status notice found. Keep your own copies of anything this skill produces so a pivot or shutdown cannot take it with it (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+No capability row in [Martin capabilities](../../capabilities.md) names this exact job, so treat the agent's ability to do it end-to-end as NOT VERIFIED and confirm it in official sources before relying on it. The safety rules above follow [Martin safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Martin sources.
 ## Failure handling
 - If Martin cannot show the evidence above, treat the task as not done and ask what it actually accessed or changed.
 - If a step would send, spend, book or move something beyond the approval you gave, stop and re-approve explicitly.

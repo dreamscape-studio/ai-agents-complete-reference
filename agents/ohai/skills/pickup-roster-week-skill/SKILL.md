@@ -48,6 +48,44 @@ Stop and get an explicit human yes before anything is shared with the Circle, as
 - Direct inbox scanning scope beyond forwarding/upload is NOT VERIFIED
 - Pricing context: Free $0 (reminders, meal planning and lists described as core; exact limits unpublished); Individual Premium $9.99/month; Premium Plus (Duo) $19.99/month; Premium Group $29.99/month; free trial length and annual pricing not stated on fetched pages; secondary reports note higher US App Store in-app prices (snapshot 2026-12-25). Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: a week where Elena has two late pickups, a permission slip due Wednesday, and the usual chore rota collides with both. The job is who collects which child each day, visible to the Circle. Hand Ohai the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Source: school schedule and adult availability, opened and checked before the request is sent
+- Plus, stated up front: who is actually available each day, the hard deadlines, and which tasks may slip without harm.
+
+Request: "Who collects which child each day, visible to the Circle. Constraints: who is actually available each day, the hard deadlines, and which tasks may slip without harm. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: Each day has one named collector and a backup, produced for the Wednesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — both adults assuming the other is collecting.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **A task is assigned to someone who never saw it, so it is discovered undone at the deadline.** Recovery: require the assignee to claim or confirm the task; unclaimed tasks escalate to a named adult, not to hope.
+- **Two adults each assume the other handled a pickup or form.** Recovery: name one owner per item in the shared view; 'we' is not an owner.
+- **The plan is fair on paper but loads the same person with every invisible coordination job.** Recovery: count coordination work in the rota review, not only visible chores.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: each day has one named collector and a backup.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify each day has one named collector and a backup".
+- [ ] Every item has one named owner who has seen it.
+- [ ] Deadlines shown match the school or provider source.
+- [ ] No child's detail is visible to anyone outside the intended circle.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Children's routines, school names and pickup details are shared only with people who need them for the task.
+- A child's or teenager's private information is not used as household coordination currency.
+- Anyone added to the shared space is told what they can see before they are added.
+- Ohai-specific boundary: anything placed in the shared Circle is visible to its members, so decide audience before content, especially for children's details. Shared calendars and family task coordination are Premium features, and booking appointments or paying bills are NOT VERIFIED as current capabilities — this skill treats them as reminders and preparation, with the transaction done by a human (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ohai capability: shared household calendars, assigned to-dos, shared reminders and prep/packing lists (Premium) (see [capabilities](../../capabilities.md)). The safety rules above follow [Ohai safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ohai sources.
 ## Related
 
 - [Ohai overview](../../README.md)

@@ -86,7 +86,7 @@ collects the full capability map and a searchable catalog of 25,398 items — co
 | [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
 | [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
 | [Catalog](catalog.json) | 25,398 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
-| [Skill packs](packs/README.md) | 31 | One-command installable pack per agent (2,481 skills) via the agentref CLI |
+| [Skill packs](packs/README.md) | 31 | One-command installable pack per agent (2,481 deepened skills: worked example, failure modes, verification, safety, capability grounding) via the agentref CLI |
 | [agentref CLI](tools/README.md) | 1 | Search, compare pricing/limits, install packs; local or remote mode |
 | [Structured data](data/README.md) | 2 | agents.json and packs.json for building on the reference |
 | [Runnable examples](examples-runnable/README.md) | 4 | Tested working code over the structured data |

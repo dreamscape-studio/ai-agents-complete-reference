@@ -39,3 +39,39 @@ Drafts are cheap, sends are reputation; keep the approval gate on the actual sen
 ## Stop conditions
 
 Stop and take over manually if sources cannot be opened, if the output invents numbers or references, or if the next step would send, publish, book or spend without your approval.
+
+## Worked example
+
+Invented example, using this skill exactly as written — use Genspark to produce a newsletter issue draft with subject lines, sections and one clear call to action, with credit budgeting and source checking built in:
+
+- **Input:** audience, this issue's theme, and links you want featured, your credit ceiling for this job and which mode (Free Quota-eligible or credit-consuming) you expect to use, and the approval gate: what Genspark may finish alone, and what waits for your explicit yes — concretely, a thread from Sara Lindqvist at Bluepeak Studio received Monday 7 September, containing one direct question, one implied deadline, and one attachment.
+- **Run:** the run follows the steps above, beginning: write the brief in one paragraph: audience, deliverable, deadline, and the decision or action the output must support; the step that decides quality here is: export both the final file and the editable source, and record credits spent beside the deliverable.
+- **Output:** newsletter issue draft with subject lines, sections and one clear call to action, dealing with the input material item by item and naming the single item that could not be verified explicitly at the end.
+- **Human gate:** nothing leaves this run until Sara Lindqvist has checked the output against the source material named under Input.
+
+## Failure modes and recovery
+
+- **Confident draft, wrong commitment.** Symptom: the drafted reply sounds fluent but promises a date, price, or scope that the source thread never agreed. Recovery: check every commitment in the draft against the source thread before sending; delete or soften anything you cannot point to.
+- **Right message, wrong audience.** Symptom: a reply is addressed to the whole thread, or a shared channel, when part of it was meant for one person. Recovery: confirm recipients and channel against the original thread, and split private content into a separate message.
+- **Skipping the step that does the checking.** Symptom: under time pressure the run jumps past "run a source pass: every load-bearing claim gets a dated, openable source, or is rewritten as an opinion or removed" and produces output that looks finished. Recovery: treat that step as the gate it is: redo the run from that step, compare before and after, and only then accept the output.
+- **Stale or wrong input: audience, this issue's theme, and links you want featured.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Credit burn on a long run.** Symptom: a Super Agent job keeps regenerating volume instead of the agreed artefact and consumes the credit ceiling quietly. Recovery: require a checkpoint outline before the full run, state the credit ceiling in the brief, and stop a run that is producing volume rather than the artefact.
+
+## Verification checklist
+
+- [ ] Every link is real and current; the call to action appears once, clearly.
+- [ ] The file opens outside Genspark and survives being forwarded to its real audience.
+- [ ] Unknowns are marked as unknown; nothing plausible-sounding fills a gap silently.
+- [ ] Recipient, subject or channel, and every date and number in the outgoing text match the source thread exactly.
+- [ ] The approval boundary set before the run was honoured: nothing was sent, spent, booked, deleted, shared, or submitted beyond it.
+
+## Safety boundaries
+
+- Nothing is sent in your name without a human reading the exact final text; drafts and labels are proposals, not actions.
+- Genspark boundary ([Safety and privacy](../../safety-and-privacy.md), "Rules that prevent most harm"): approval gates for spending, sending in your name, booking, and account changes, plus least-privilege connections and no secrets in chat.
+- Least access for this job: the following are in scope — audience, this issue's theme, and links you want featured, your credit ceiling for this job and which mode (Free Quota-eligible or credit-consuming) you expect to use, and the approval gate: what Genspark may finish alone, and what waits for your explicit yes — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: stop and take over manually if sources cannot be opened, if the output invents numbers or references, or if the next step would send, publish, book or spend without your approval.
+
+## Capability basis
+
+This skill rests on documented Genspark capability, not on assumed features: [Capabilities](../../capabilities.md) ("Documented capabilities") documents Super Agent multi-step jobs of up to two hours that continue after the tab closes, with a per-project cloud computer in New mode. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Rules that prevent most harm"). Where this page goes beyond those documented surfaces, treat the extra step as your own process design, not a product promise. NOT VERIFIED: team pricing and credit allowances conflicted across official pages and are NOT VERIFIED here — in-product pricing wins over this page.

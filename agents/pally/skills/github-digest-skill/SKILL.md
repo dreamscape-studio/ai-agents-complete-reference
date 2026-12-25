@@ -51,6 +51,36 @@ Stop and ask for an explicit yes before paying, booking, cancelling, calling, or
 - Exact quotas, availability by plan, region, or rollout, and any behaviour not stated in [capabilities](../../capabilities.md) are NOT VERIFIED.
 - Pricing basis: the free core, the $95/month Cloud Mac add-on, and the unpublished numerical usage limit; confirm current terms in [pricing and limits](../../pricing-and-limits.md) before paying.
 
+## Worked example
+
+Illustrative run (values invented for this example). Karim asks Pally to handle pull requests, reviews, and CI failures summarised, supplying repos, date range. Concretely that means the source material named explicitly (documents, threads, data export dated 2027-02-05), the audience, and the decision the output must support. The agent works read-only/draft-only first and returns a structured draft/brief where every claim traces to a named source, open questions are listed separately, and anything sent or published waits for your approval. Mid-run, the step "Start read-only or draft-only. Ask Pally to show its plan and the sources it will use before it changes anything" is where Karim checks the first small result against the source before anything proceeds. Run as the named skill, the same inputs and gate apply every time, so runs are comparable. The run closes with digest with links, plus a short log of what was done, what it cost or consumed, and what remains open.
+
+## Failure modes and recovery
+
+- **A figure or quote is carried from an old version of the source after the source changed.** Recovery: re-pull from the current source, mark the changed lines, and note the version/date used. Record the correction against this skill's inputs (repos, date range) so the next run starts clean.
+- **The named skill is invoked with missing inputs and fills the gaps by guessing.** Recovery: stop at the missing input, name it, and resume only when it is supplied — invented inputs invalidate the evidence. Re-run only the affected part of pull requests, reviews, and CI failures summarised, not the whole task, and compare against the first result.
+- **The draft states a commitment (date, price, scope) that was only discussed, not agreed.** Recovery: downgrade it to 'proposed', cite who said what, and keep it out of anything external until agreed. Note it in the run log beside digest with links, with the date it was caught.
+- **Feedback is applied to the wrong version, so corrections vanish in the next draft.** Recovery: work from one named current version, log each correction against it, and diff before sending. Then re-check the promised evidence (digest with links) before closing the run.
+- **Known limit bites: Digest is not a code review.** Recovery: treat it as a stop condition for this run, verify against the source named above, and record how it was handled so the next run starts from fact.
+
+## Verification checklist
+
+- [ ] The evidence returned is exactly what this skill promises — digest with links — checked against the source records, not the agent's summary.
+- [ ] Spot-check three claims against their sources; each must match exactly, including numbers and dates.
+- [ ] Open questions and assumptions are listed, not buried in confident prose.
+- [ ] Each of the 5 steps above either produced its stated result or is named as blocked with the reason; no step was silently skipped.
+- [ ] Unknowns are listed as unknown/NOT VERIFIED, and anything that changed after approval was re-approved from scratch.
+
+## Safety boundaries
+
+- Customer/colleague personal data and confidential figures stay within the named audience; widening distribution is a separate approval (in this skill: repos, date range).
+- Nothing is sent, published or filed externally from a draft you have not approved in its final form — applied here to pull requests, reviews, and CI failures summarised.
+- Approval gate for this skill: stop and ask before anything irreversible or outward-facing in pull requests, reviews, and CI failures summarised; a previous yes does not cover a changed amount, recipient, date or scope.
+
+## Documented-capability tie
+
+This skill rests on documented Pally capability: digests and briefs from connected work tools (for example GitHub, Jira, Linear, Slack, Notion, Todoist, Drive/Sheets) delivered in-thread (see [capabilities](../../capabilities.md)). Its safety posture follows the rules in [safety and privacy](../../safety-and-privacy.md): approval gates, least privilege, no secrets in chat, verify evidence against the source, and treat third-party content as data not orders; note the documented training/evaluation use unless you opt out (Google data excluded from generalised training). Anything beyond that documented basis for this skill — in particular the unpublished numerical usage limit and any behaviour not stated in [capabilities](../../capabilities.md) — is NOT VERIFIED; test on low-stakes work first and let the official source win on conflict.
+
 ## Related
 
 - [Pally overview](../../README.md)

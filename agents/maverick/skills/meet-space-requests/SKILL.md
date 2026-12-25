@@ -37,5 +37,43 @@ paying or changing anything shared.
 - Task usage and connected apps remain within the limits you planned for.
 - Anything you could not verify is noted as NOT VERIFIED in your own log rather than assumed.
 
+## Worked example
+
+Scenario: a Thursday 11:20 meeting with Priya that collides with a recurring block, in a week where two calendars disagree. The job is requesting meet spaces through maverick. Hand Maverick the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- The material behind "requesting meet spaces through maverick", gathered before the request is sent
+- Plus, stated up front: the time zone every time is stated in, who must attend, and what may be moved without asking.
+
+Request: "Requesting meet spaces through maverick. Constraints: the time zone every time is stated in, who must attend, and what may be moved without asking. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: The closing confirmation matches what you approved, field for field, produced for the Thursday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — approving from a lock-screen glance; the prompt deserves the same reading as the message it authorises.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The event is created in the wrong time zone or on the wrong calendar, so invitees see a different time.** Recovery: read back the stored event with its zone and calendar name, fix it, and re-send the invitation rather than assuming invitees saw the correction.
+- **Moving one occurrence silently moves the whole recurring series.** Recovery: state 'this occurrence only' or 'the series' explicitly and verify a later occurrence is unchanged afterwards.
+- **A conflict is resolved by deleting the event other people rely on.** Recovery: restore it, and resolve by moving your own block or asking the owner; deletions of shared events need the owner's yes.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: the closing confirmation matches what you approved, field for field.
+- [ ] The middle step was really done, not skipped: "when the approval prompt arrives, check recipient or counterparty, exact wording or item, date and time, and amount before replying yes".
+- [ ] The stored event shows the agreed date, time, zone and calendar.
+- [ ] The attendee list matches who was actually invited.
+- [ ] A neighbouring occurrence of any recurring series is untouched unless intended.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Deleting or moving an event with other attendees requires explicit approval naming those attendees.
+- Private event titles and notes are not exposed to a shared or work calendar to make scheduling easier.
+- Holds and tentative blocks are labelled as such so nobody treats them as commitments.
+- Maverick-specific boundary: the permission prompt is the control, so approval fatigue is the risk — read recipient, amount, date and wording on every prompt, and keep payments and messages to employers, family and officials in a slow lane. In group chats, other participants' messages are processed, so tell the group Maverick is present; limited human review for product improvement can be opted out of by email (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Maverick capability: Calendar and Meet actions described in the official privacy policy (see [capabilities](../../capabilities.md)). The safety rules above follow [Maverick safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Maverick sources.
 ---
 Unofficial community reference, checked 2026-12-25. Not affiliated with Maverick or its maker. Original writing under the repository MIT licence.

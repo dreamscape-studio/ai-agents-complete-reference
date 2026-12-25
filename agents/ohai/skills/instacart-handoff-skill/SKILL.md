@@ -48,6 +48,44 @@ Stop and get an explicit human yes before anything is shared with the Circle, as
 - Direct inbox scanning scope beyond forwarding/upload is NOT VERIFIED
 - Pricing context: Free $0 (reminders, meal planning and lists described as core; exact limits unpublished); Individual Premium $9.99/month; Premium Plus (Duo) $19.99/month; Premium Group $29.99/month; free trial length and annual pricing not stated on fetched pages; secondary reports note higher US App Store in-app prices (snapshot 2026-12-25). Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: a weekly shop with a EUR 42 ceiling, two items that must be the exact brand, and a list Sam edited twice. The job is a grocery list handed to Instacart with substitutions bounded. Hand Ohai the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Source: the Instacart connection, opened and checked before the request is sent
+- Plus, stated up front: the final list version, acceptable substitutions, and the hard spend ceiling including fees.
+
+Request: "A grocery list handed to Instacart with substitutions bounded. Constraints: the final list version, acceptable substitutions, and the hard spend ceiling including fees. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: Substitution rules and a spend ceiling set before ordering, produced for the Tuesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — expensive substitutions approved by default.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **Substitutions quietly replace allergy-safe or exact-brand items with lookalikes.** Recovery: mark no-substitute items explicitly and review the substitution list before checkout.
+- **The basket total is under ceiling but delivery and service fees push it over.** Recovery: judge the order on the final charged total, fees included, before approving.
+- **An old list version is ordered, duplicating what is already at home.** Recovery: pin the list by its last-edited time and confirm the agent is reading that version.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: substitution rules and a spend ceiling set before ordering.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify substitution rules and a spend ceiling set before ordering".
+- [ ] The ordered list is the final version you approved.
+- [ ] No-substitute items were not substituted.
+- [ ] The charged total, fees included, is within ceiling.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Checkout is a payment: the final total and recipient store are approved by you, every time.
+- Saved payment methods are used only within the ceiling you set for this order.
+- Household consumption details are not shared beyond what the order itself requires.
+- Ohai-specific boundary: anything placed in the shared Circle is visible to its members, so decide audience before content, especially for children's details. Shared calendars and family task coordination are Premium features, and booking appointments or paying bills are NOT VERIFIED as current capabilities — this skill treats them as reminders and preparation, with the transaction done by a human (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ohai capability: meal suggestions, grocery lists and the Instacart connection (see [capabilities](../../capabilities.md)). The safety rules above follow [Ohai safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ohai sources.
 ## Related
 
 - [Ohai overview](../../README.md)

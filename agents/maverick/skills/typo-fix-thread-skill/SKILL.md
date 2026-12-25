@@ -48,6 +48,44 @@ Stop and get an explicit human yes at Maverick's approval prompt, before anythin
 - Operator identity differs between current official terms (DCS DIGITAL SRL, Romania) and older secondary listings (Moldova); which entity you contract with is NOT VERIFIED
 - Pricing context: Free beta reported (iMessage access, group chats, approval prompts); Pro reported at EUR 27/month with 500 tasks/month, 20 connected apps, scheduled tasks and persistent memory; no official pricing page was located, so this is a reported snapshot checked 2026-12-25. Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: a message to Carlos about moving Tuesday's 09:30 plan, where the wording matters because Carlos has already rearranged once. The job is a corrected message with tone preserved and changes visible. Hand Maverick the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Source: a pasted draft by text, opened and checked before the request is sent
+- Plus, stated up front: the exact recipient, the one fact that must land, and anything that must not be promised.
+
+Request: "A corrected message with tone preserved and changes visible. Constraints: the exact recipient, the one fact that must land, and anything that must not be promised. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: Diff between original and corrected text reviewed, produced for the Tuesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — a 'fix' that changes meaning or softens a firm message.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The draft is polite but commits you to a date, price or favour you never approved.** Recovery: strike the commitment, resend only the approved wording, and note the over-commitment pattern for the next draft.
+- **The message goes to the wrong thread or a same-named contact.** Recovery: confirm recipient identity (number or handle, not just display name) in the approval step; if sent, correct it in the same thread immediately.
+- **A reply is summarised as agreement when the contact actually asked a question or hedged.** Recovery: ask for the contact's exact words before acting on the supposed agreement.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: diff between original and corrected text reviewed.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify diff between original and corrected text reviewed".
+- [ ] Recipient identity was confirmed beyond display name.
+- [ ] The sent text matches the approved text word for word.
+- [ ] Any reply relied on is quoted, not paraphrased.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Nothing is sent in your name without you seeing the exact final wording and recipient together.
+- Contacts are told when an assistant is writing or calling for you where the relationship makes that material.
+- Private details about third parties are not pasted into a thread to 'give context'.
+- Maverick-specific boundary: the permission prompt is the control, so approval fatigue is the risk — read recipient, amount, date and wording on every prompt, and keep payments and messages to employers, family and officials in a slow lane. In group chats, other participants' messages are processed, so tell the group Maverick is present; limited human review for product improvement can be opted out of by email (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+No capability row in [Maverick capabilities](../../capabilities.md) names this exact job, so treat the agent's ability to do it end-to-end as NOT VERIFIED and confirm it in official sources before relying on it. The safety rules above follow [Maverick safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Maverick sources.
 ## Related
 
 - [Maverick overview](../../README.md)

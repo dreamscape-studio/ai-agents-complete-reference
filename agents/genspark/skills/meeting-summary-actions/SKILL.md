@@ -39,3 +39,39 @@ Transcription quality drops with crosstalk; verify names, numbers and dates agai
 ## Stop conditions
 
 Stop and take over manually if sources cannot be opened, if the output invents numbers or references, or if the next step would send, publish, book or spend without your approval.
+
+## Worked example
+
+Worked example (invented data, real shape of the job): choose this when the same kind of deliverable recurs and you want a repeatable, credit-aware routine.
+
+- **Input:** transcript or recording notes, attendees, and the project vocabulary, your credit ceiling for this job and which mode (Free Quota-eligible or credit-consuming) you expect to use, and the approval gate: what Genspark may finish alone, and what waits for your explicit yes — concretely, a 60-minute call with Sara Lindqvist at Bluepeak Studio on Thursday 21 May, with two decisions expected and one sensitive topic on the agenda.
+- **Run:** the run follows the steps above, beginning: write the brief in one paragraph: audience, deliverable, deadline, and the decision or action the output must support; the step that decides quality here is: ask for an outline or plan first and approve it before full generation; outlines are cheap, regenerations are not.
+- **Output:** meeting summary with decisions, owners, deadlines and unresolved questions, dealing with the input material item by item and naming the single item that could not be verified explicitly at the end.
+- **Human gate:** nothing leaves this run until Sara Lindqvist has checked the output against the source material named under Input.
+
+## Failure modes and recovery
+
+- **Consent assumed, not obtained.** Symptom: a participant who never agreed to recording or note-taking discovers it from the summary afterwards. Recovery: notify before the call, honour a decline or removal request immediately and without debate, and record the preference for next time.
+- **Action items without owners.** Symptom: the summary lists tasks as 'the team will…' with no named owner or date, so nothing actually moves. Recovery: rewrite every action as owner + verb + date, and send the list back for correction where an owner is guessed.
+- **Skipping the step that does the checking.** Symptom: under time pressure the run jumps past "run a source pass: every load-bearing claim gets a dated, openable source, or is rewritten as an opinion or removed" and produces output that looks finished. Recovery: treat that step as the gate it is: redo the run from that step, compare before and after, and only then accept the output.
+- **Stale or wrong input: transcript or recording notes, attendees, and the project vocabulary.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Credit burn on a long run.** Symptom: a Super Agent job keeps regenerating volume instead of the agreed artefact and consumes the credit ceiling quietly. Recovery: require a checkpoint outline before the full run, state the credit ceiling in the brief, and stop a run that is producing volume rather than the artefact.
+
+## Verification checklist
+
+- [ ] Every action has one owner and a date; decisions quote the meeting, not the summary.
+- [ ] The file opens outside Genspark and survives being forwarded to its real audience.
+- [ ] Unknowns are marked as unknown; nothing plausible-sounding fills a gap silently.
+- [ ] Each decision and action in the output can be pointed to in the recording or transcript at a named moment.
+- [ ] The approval boundary set before the run was honoured: nothing was sent, spent, booked, deleted, shared, or submitted beyond it.
+
+## Safety boundaries
+
+- Recordings, transcripts, and summaries stay private to the named participants until a human deliberately shares them; sensitive agenda items are excluded from shared versions.
+- Genspark boundary ([Safety and privacy](../../safety-and-privacy.md), "Rules that prevent most harm"): approval gates for spending, sending in your name, booking, and account changes, plus least-privilege connections and no secrets in chat.
+- Least access for this job: the following are in scope — transcript or recording notes, attendees, and the project vocabulary, your credit ceiling for this job and which mode (Free Quota-eligible or credit-consuming) you expect to use, and the approval gate: what Genspark may finish alone, and what waits for your explicit yes — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: stop and take over manually if sources cannot be opened, if the output invents numbers or references, or if the next step would send, publish, book or spend without your approval.
+
+## Capability basis
+
+This skill rests on documented Genspark capability, not on assumed features: [Capabilities](../../capabilities.md) ("Documented capabilities") documents meeting transcription and summaries, plus Speakly voice dictation. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Rules that prevent most harm"). Where this page goes beyond those documented surfaces, treat the extra step as your own process design, not a product promise. NOT VERIFIED: team pricing and credit allowances conflicted across official pages and are NOT VERIFIED here — in-product pricing wins over this page.

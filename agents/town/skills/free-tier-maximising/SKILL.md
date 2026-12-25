@@ -36,5 +36,38 @@ Get real value from Free: 30 chat messages/month and a weekly morning briefing, 
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: usage under your Starter plan spikes for 3 days and the month still has two weeks to run. The skill's job here: Get real value from Free: 30 chat messages/month and a weekly morning briefing, no card.
+
+- **Input you send your Townie:** "Get real value from Free: 30 chat messages/month and a weekly morning briefing, no card. Constraints: deadline Wednesday 27 January 2027, and stay inside the credit allocation we set and warn me before any run likely to exceed it. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A written allocation (what gets credits first, what waits) dated Wednesday 27 January 2027, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** "Plenty of credits left" with no usage record behind it, discovered empty mid-month.
+
+## Failure modes and recovery
+
+- **Plan-gate surprise:** a routine or trigger type needs a higher plan than you are on. Recovery: check plan gates before designing the workflow around them.
+- **Pooled-credit contention:** one person's research habit starves the team pool. Recovery: per-person soft caps and a visible usage note; overage rules agreed before the spike.
+- **Unpublished unit cost:** you cannot budget precisely because per-task credit cost is not published. Recovery: budget by scope and frequency instead, measure after the first week, and keep a reserve for deadline work.
+
+## Verification checklist
+
+- [ ] You hold a written allocation (what gets credits first, what waits) dated Wednesday 27 January 2027, checked at the source rather than trusted from the summary.
+- [ ] Plan gates for the routines/triggers you rely on are confirmed on your current plan.
+- [ ] The usage note matches what actually ran in the sampled period.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Wednesday 27 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Plan/credit decisions that affect teammates are announced before they take effect, not after.
+- Credit spend is real spend: set a monthly ceiling that includes plan price, top-ups and overages.
+- Keep confirmations and exports outside Town so you can leave or survive a shutdown.
+
+## Capability grounding
+
+This skill relies on a hosted work assistant (one Townie per user, with its own @town.com email) connected to mail, calendar and work tools under permissions you set (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: per-task credit cost is not published in sources checked, so the exact cost of this skill is NOT VERIFIED; credits refill monthly and do not roll over. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

@@ -39,6 +39,49 @@ Data quality sample report. Check it against the source system, not only against
 - This page is a method, not a guarantee: vendor-documented capabilities are claims, and reliability for this exact use is NOT VERIFIED until you have run it on low-stakes cases and inspected the evidence.
 - If any step requires a capability, integration, channel, or plan entitlement that is not visible in your own account, treat it as NOT VERIFIED and use the manual fallback in the steps instead of assuming it exists.
 
+## Worked example
+
+Illustrative scenario (invented details): a weekly dashboard assembled from three systems that never quite agree with each other. The job: Sample data quality across systems and quantify error rates by field.
+
+- **Input — Systems:** the narrow version covering Omar Haddad's items only, widened later if it works.
+- **Input — Fields:** the narrow version covering Omar Haddad's items only, widened later if it works (for fields specifically, re-checked at run time).
+- **Input — Sample size:** as written in the brief, with anything missing flagged rather than assumed.
+- **Input — Error definitions:** the current, dated version from Alder & Co., not last month's copy.
+
+Run: Simular Sai works the method in order — sample records per system; then verify fields against sources; then compute error rate per field. The remaining steps (1 more) run only after that checkpoint.
+
+Output (evidence of done): data quality sample report. In this scenario that arrives as control totals plus a hand-checked sample, with ambiguous records queued, dated and checkable against the source in under a minute.
+
+Boundary in play: stop and get an explicit yes from the user before sending, paying, publishing, deleting, signing in, or approving a task card that touches a real account. In the scenario that is the moment the run pauses rather than improvising.
+
+## Failure modes and recovery
+
+- **Failure:** Step failure — "Verify fields against sources" goes wrong in that the checking step compares against the agent's own summary instead of the source, so an early error validates itself. **Recovery:** stop at that step, preserve the partial output and the source it came from, fix the brief or selection rule, and re-run only the affected items of data quality sampling.
+- **Failure:** A portal or legacy screen changes layout and entries land in the wrong fields. **Recovery:** stop on any screen that does not match the expected layout, screenshot it, and queue the blocker; for data quality sampling, re-check systems against the source before re-running.
+- **Failure:** A formula or mapping error propagates silently through every row of the output. **Recovery:** validate totals and a hand-checked sample before trusting the batch; a wrong rule is worse than a wrong row; here that means pausing data quality sampling and confirming systems with the owner before continuing.
+
+## Verification checklist
+
+- [ ] Evidence exists and matches the brief: data quality sample report.
+- [ ] Inputs actually used were the ones named (systems; fields; sample size) — nothing extra was pulled in.
+- [ ] Reconcile record counts and control totals between source and destination (for data quality sampling, against systems).
+- [ ] Confirm ambiguous or failed items are queued with reasons, not dropped (for data quality sampling, against systems).
+- [ ] Boundary held: stop and get an explicit yes from the user before sending, paying, publishing, deleting, signing in, or approving a task card that touches a real account.
+- [ ] Uncertain, skipped or guessed items in data quality sampling are listed explicitly, not smoothed over in the summary.
+
+## Safety boundaries
+
+- Exports of personal or financial data are minimised, stored in their proper home, and never left in downloads folders — in data quality sampling this protects data quality sample report.
+- A second check (sample or double-entry) is built in for anything that feeds money, payroll or compliance.
+- Record-changing steps pause for approval with the exact records and amounts shown; read-only pulls may proceed.
+- Skill-specific boundary for data quality sampling: stop and get an explicit yes from the user before sending, paying, publishing, deleting, signing in, or approving a task card that touches a real account.
+
+## Capability grounding and NOT VERIFIED
+
+This skill relies on whole-desktop GUI work — browsers, desktop apps, file systems and terminals, with software that has no API as the headline case, as documented in [Simular Sai capabilities](../../capabilities.md). The governing rule from [Simular Sai safety and privacy](../../safety-and-privacy.md) is: draft-only by default for anything outbound — sending, paying, publishing and deleting stay approval-gated in Sai Needs You, even after a routine is trusted.
+
+NOT VERIFIED: neuro-symbolic replay savings (90% fewer tokens, ~1.5x fewer model calls) are vendor-reported and NOT independently verified here. Confirm the relevant entitlement, limit or behaviour in your own Simular Sai account before relying on this skill for anything consequential, and keep the manual fallback from the steps above if it is absent.
+
 ## Related
 
 - [Skills index](../../skills/README.md) — all skills items for Simular Sai

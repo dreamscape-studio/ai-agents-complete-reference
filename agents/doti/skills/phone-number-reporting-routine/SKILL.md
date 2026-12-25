@@ -42,5 +42,41 @@ Carrier and lock-screen settings recorded. Check it against the source system, n
 - Main risk for this topic: Account recovery hijacked through the phone number.
 - NOT VERIFIED: models used, API/MCP access, group-chat support, quotas, higher-tier pricing and country availability.
 
+
+## Worked example
+
+**Input.** You message Doti: "Audit this with me: reporting routine work centred on phone number hygiene. Read-only first, one account at a time; list exactly what is connected, what scope it holds, and what you recommend revoking, by Saturday 02 October, before 18:00. Change nothing until I say so."
+
+**Run.** For reporting routine work centred on phone number hygiene, Doti works the skill in order: (1) Confirm message-rate exposure with your carrier; (2) Secure the carrier account with a PIN; (3) Review lock-screen message previews. Anything consequential pauses for your yes on the exact details, not a summary of them.
+
+**Output.** You get back a register entry per connection: account, scope granted, date granted, last used, and revoke/keep decision, tied to this job (reporting routine work centred on phone number hygiene), plus a plain statement of anything still open. That matches this skill's evidence bar: Carrier and lock-screen settings recorded. Check it against the source system, not against Doti's own summary of itself.
+
+## Failure modes and recovery
+
+- **Account recovery hijacked through the phone number — the named risk for phone number hygiene: reporting routine.** Recovery: Design against it up front in the brief for this skill, and if it happens, stop, show the exact state at the source, and only continue after a fresh explicit yes.
+- **Revoking access breaks a routine that depended on it, and the failure is silent until a deadline is missed.** Recovery: Before revoking, list dependent routines; after revoking, run one low-stakes test and watch for the expected report.
+- **The watcher silently stops (login expired, page changed, quota hit) and silence is read as 'nothing changed'.** Recovery: Require a heartbeat or expiry report; treat missing reports as unknown and re-test the watch with a known change.
+- **Background silence is read as success: the phone stays quiet, so you assume the job finished when it may still be waiting on a site, a login, or your reply — in phone number hygiene: reporting routine, that means 'reporting routine work centred on phone number hygiene' looks finished when it is not.** Recovery: Ask for a status text by a named time even if unfinished ('report by 18:00 either way'), and treat no report as unknown, never as done; check the actual artifact before relying on it.
+
+## Verification checklist
+
+- [ ] After any revoke/delete, confirm in writing what was removed, what is retained, and for how long.
+- [ ] Confirm a revoked connection really fails on a low-stakes test, not just in the settings list.
+- [ ] Evidence for phone number hygiene: reporting routine is present and checked at the source: Carrier and lock-screen settings recorded.
+- [ ] Inputs for phone number hygiene: reporting routine were confirmed before starting, in particular: Number stability and carrier plan.
+- [ ] The approval gate held: nothing in phone number hygiene: reporting routine was sent, booked, bought, or widened without your yes on exact details.
+
+## Safety boundaries
+
+- Least privilege is the default: read-only before write, one account at a time, narrow scopes, revoke what you stop using.
+- Exit readiness: keep your own register of connections and copies of confirmations so you can leave or survive a shutdown.
+- Passwords, one-time codes, and recovery keys never go into chat; use the official connect flow or vault only.
+- Doti-specific, applied to phone number hygiene: reporting routine: Doti runs in the cloud in a private workspace, never on your phone or computer, and not every action requires a separate confirmation, so approval gates on send/book/buy/submit must be stated explicitly.
+- Monitoring a person, inbox, or account you do not own needs a lawful, consented basis; otherwise do not set it up.
+
+## Capability grounding
+
+For phone number hygiene: reporting routine (reporting routine work centred on phone number hygiene), this skill rests on documented Doti capability: scheduled routines (for example a 7 AM weekday headline roundup) and persistent memory of preferences, people and projects until deleted or expired (see [Capabilities](../../capabilities.md) and [Safety and privacy](../../safety-and-privacy.md)). Documented capability is a vendor claim, not independently tested performance in this reference. NOT VERIFIED: models used, API/MCP/developer access, group-chat support, file types and size limits, maximum routine frequency, country availability, and whether Doti can place phone calls.
+
 ---
 Original material for this unofficial reference under the repository MIT licence; not affiliated with Doti. Doti is a hosted service; no vendor text is copied here. Checked 2026-12-25. Unconfirmed items: NOT VERIFIED - models used, API/MCP access, group-chat support, quotas, higher-tier pricing and country availability. Confirm against official sources before relying on them.

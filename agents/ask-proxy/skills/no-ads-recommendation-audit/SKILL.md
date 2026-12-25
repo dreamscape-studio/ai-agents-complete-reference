@@ -32,3 +32,37 @@ a note on whether suggestions matched your interest or a seller's. If the reply 
 
 ## Watch out
 absence of ads in your sample does not prove the whole system
+
+## Worked example
+
+Concrete case: a profile that still says 'marketing manager, Berlin' two years after a move into operations in Munich. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Testing the no ads / no paid placements claim in practice. Details: recommendations received, prices quoted, alternatives you found. Concrete situation: a profile that still says 'marketing manager, Berlin' two years after a move into operations in Munich. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Ask Proxy restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. The finished artefact you should be holding is: a note on whether suggestions matched your interest or a seller's. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **This skill's own watch-out — absence of ads in your sample does not prove the whole system.** Recovery: pause before acting, go back to the primary source named in this skill, and re-approve the corrected version rather than improvising.
+- **Access granted for one task quietly persists and widens, so the agent can read far more than the job needs.** Recovery: audit connected tools monthly, disconnect anything unused, and prefer read-only or narrow scopes.
+- **Stale profile or memory detail is repeated to other people or used to personalise decisions.** Recovery: correct the record explicitly in the thread and confirm the correction back; do not assume it was absorbed.
+- **Deletion or export is assumed to work because a settings page exists, without ever being tested.** Recovery: request the export or deletion once on low-stakes data and verify what actually comes back or disappears.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: a note on whether suggestions matched your interest or a seller's.
+- [ ] Every constraint in the request (recommendations received, prices quoted, alternatives you found) is visibly respected in the result, not just acknowledged.
+- [ ] The connected-tools list matches what you intended to connect, nothing extra.
+- [ ] A correction or deletion was confirmed back, not merely requested.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Passwords, one-time codes, full card numbers and identity documents never enter any thread, whatever asks for them.
+- Least privilege by default: one account at a time, narrow scopes, revoke on disuse.
+- Retention, training use and subprocessors that are not documented are treated as unknown, not as safe.
+- Ask Proxy is documented as advice and nudges, not execution: you perform every booking, purchase and message to another person yourself.
+
+## Documented capabilities used here
+
+This skill rests on documented Ask Proxy behaviour: one clear next step with a link when appropriate, personalised from your profile. See [Ask Proxy capabilities](../../capabilities.md) for the full documented set and [Ask Proxy safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: booking, purchasing, paying bills or messaging other people on your behalf; shared household accounts; languages beyond English; calendar write access; and data retention/deletion mechanics; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.

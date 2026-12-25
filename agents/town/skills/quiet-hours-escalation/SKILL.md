@@ -36,5 +36,38 @@ Set quiet hours and an escalation path so routines do not message you at 3 a.m. 
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: your dentist's office needs a clear message before Friday 8 January 2027 about a $120 invoice and a proposed new time. The skill's job here: Set quiet hours and an escalation path so routines do not message you at 3 a.m.
+
+- **Input you send your Townie:** "Set quiet hours and an escalation path so routines do not message you at 3 a.m. Constraints: deadline Friday 8 January 2027, and stop for my approval of the exact wording and recipient before contacting anyone. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A call summary naming who answered, what was promised and by when, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a summary saying "they agreed" with no sent copy, no named person and no date.
+
+## Failure modes and recovery
+
+- **Tone escalation:** persistence reads as pressure and your dentist's office disengages or opts out. Recovery: cap attempts in advance, space them, and stop at the first refusal or STOP.
+- **Voicemail overshare:** detailed personal information is left on a shared voicemail. Recovery: pre-approve a minimal voicemail script: name, topic, callback number, nothing else.
+- **Promise without a name:** "they said yes" but nobody identifiable promised anything. Recovery: require the name of who agreed and written confirmation for anything that commits money or time.
+
+## Verification checklist
+
+- [ ] You hold a call summary naming who answered, what was promised and by when, checked at the source rather than trusted from the summary.
+- [ ] The sent copy matches the approved wording and the exact recipient.
+- [ ] Any commitment has a named person, a date and a written confirmation.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Friday 8 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Consent is per channel: permission to email is not permission to call or text.
+- Never send secrets, codes or full account details to a third party through the agent.
+- Credits refill monthly and do not roll over; an unbounded routine is a budget decision, not just a workflow choice.
+
+## Capability grounding
+
+This skill relies on a hosted work assistant (one Townie per user, with its own @town.com email) connected to mail, calendar and work tools under permissions you set (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

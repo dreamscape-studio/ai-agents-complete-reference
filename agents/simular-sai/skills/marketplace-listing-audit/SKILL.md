@@ -28,5 +28,47 @@ The first run is watched in VM View end to end; only a correct artifact earns un
 ## Evidence and review
 The artifact must carry source links/values beside every derived figure so review is checking, not re-doing. Spot-check the first three runs in Completed Tasks before trusting the cadence.
 
+## Worked example
+
+Illustrative scenario (invented details): a small shop reconciling stock after a weekend of marketplace sales. The job: Audit marketplace listings for price, stock and content errors.
+
+- **Input — Source named in the skill instructions:** "Page through the named seller listings" — that inbox/folder/system only, nothing adjacent.
+- **Input — Machine and trust zone:** the cloud machine named for this job, with only this Skill's accounts signed in.
+- **Input — Approval boundary:** record-changing or outbound steps pause in Sai Needs You with exact records shown.
+
+Run: Simular Sai works the method in order — page through the named seller listings; then flag price/stock/title mismatches against the master sheet; then screenshot problem listings. The remaining steps (2 more) run only after that checkpoint.
+
+Output (evidence of done): the artifact must carry source links/values beside every derived figure so review is checking, not re-doing. In this scenario that arrives as an exception queue with evidence attached, separate from the clean items, dated and checkable against the source in under a minute.
+
+Boundary in play: the first run is watched in VM View end to end; only a correct artifact earns unattended or recurring status. In the scenario that is the moment the run pauses rather than improvising.
+
+## Failure modes and recovery
+
+- **Failure:** Step failure — "Flag price/stock/title mismatches against the master sheet" goes wrong in that the checking step compares against the agent's own summary instead of the source, so an early error validates itself. **Recovery:** stop at that step, preserve the partial output and the source it came from, fix the brief or selection rule, and re-run only the affected items of marketplace listing audit.
+- **Failure:** Stock or listing data is updated in one system but not the other, so the same item sells twice. **Recovery:** name the system of record, update it first, and reconcile counts across systems after the run; here that means pausing marketplace listing audit and confirming source named in the skill instructions with the owner before continuing.
+- **Failure:** A supplier changes price, pack size or bank details and the order goes through on old assumptions. **Recovery:** re-confirm price and destination at order time; changed bank details are verified out of band; for marketplace listing audit, re-check source named in the skill instructions against the source before re-running.
+
+## Verification checklist
+
+- [ ] Evidence exists and matches the brief: the artifact must carry source links/values beside every derived figure so review is checking, not re-doing.
+- [ ] Inputs actually used were the ones named (source named in the skill instructions; machine and trust zone; approval boundary) — nothing extra was pulled in.
+- [ ] Open one changed listing/order as a customer would see it (for marketplace listing audit, against source named in the skill instructions).
+- [ ] Confirm exception items are queued with evidence, not silently closed (for marketplace listing audit, against source named in the skill instructions).
+- [ ] Boundary held: the first run is watched in VM View end to end; only a correct artifact earns unattended or recurring status.
+- [ ] Uncertain, skipped or guessed items in marketplace listing audit are listed explicitly, not smoothed over in the summary.
+
+## Safety boundaries
+
+- Supplier bank-detail changes are treated as a fraud signal until verified through a known channel — in marketplace listing audit this protects the artifact must carry source links/values beside every derived figure so review is checking, not re-doing.
+- Orders, payments and published listing changes are approval-gated with totals and destinations shown.
+- Customer personal data from orders stays in the order system; it is not copied into chats or spreadsheets unnecessarily.
+- Skill-specific boundary for marketplace listing audit: the first run is watched in VM View end to end; only a correct artifact earns unattended or recurring status.
+
+## Capability grounding and NOT VERIFIED
+
+Grounding: [Simular Sai capabilities](../../capabilities.md) documents whole-desktop GUI work — browsers, desktop apps, file systems and terminals, with software that has no API as the headline case; [Simular Sai safety and privacy](../../safety-and-privacy.md) sets this boundary: draft-only by default for anything outbound — sending, paying, publishing and deleting stay approval-gated in Sai Needs You, even after a routine is trusted. Vendor documentation is a claim, not independent proof of reliability for this exact use.
+
+NOT VERIFIED: the full one-click Tools catalogue was NOT VERIFIED from the pages checked. Confirm the relevant entitlement, limit or behaviour in your own Simular Sai account before relying on this skill for anything consequential, and keep the manual fallback from the steps above if it is absent.
+
 ## Failure behaviour
 If a screen, login or field does not match this Skill, stop that item, screenshot the state in VM View, and queue the exact blocker in Sai Needs You. Never improvise a recipient, amount or destination.

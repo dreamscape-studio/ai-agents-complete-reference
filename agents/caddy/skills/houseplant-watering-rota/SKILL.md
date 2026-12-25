@@ -38,6 +38,39 @@ Photos of thriving plants on return. Keep it outside the conversation (your file
 - Pricing and availability are a dated snapshot (2026-12-25): the official summary page states free to use, terms say certain features may require payment with pricing provided in the service and access may be trial, beta or evaluation basis; no official price list was confirmed. Confirm current terms on the official site before paying or relying on a limit.
 - See [safety and privacy](../../safety-and-privacy.md) and [pricing and limits](../../pricing-and-limits.md) before sharing sensitive material or committing money.
 
+## Worked example
+
+Concrete case: a fridge with chicken thighs, spinach, half a lemon and rice, dinner for four in 35 minutes, one child refuses spicy food. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Handle the situation where holiday plant watering needs a rota neighbours actually follow. Details: plant list, watering frequency, neighbour availability, key handover. Concrete situation: a fridge with chicken thighs, spinach, half a lemon and rice, dinner for four in 35 minutes, one child refuses spicy food. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Caddy restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. It follows the skill's own sequence — in particular: prepare the inputs (plant list, watering frequency, neighbour availability, key handover) in one place so the request is a single complete message, not a drip…. The finished artefact you should be holding is: Photos of thriving plants on return. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **A time is promised before availability is actually checked, creating a double-booking that surfaces in front of the other party.** Recovery: check the calendar first, offer windows rather than a single time, and confirm the created event back in the thread.
+- **A reminder repeats on a fixed cadence long after the underlying task changed, training everyone to ignore it.** Recovery: attach a review date to every recurring item and cancel or re-scope it when the task moves.
+- **Timezone or daylight-saving shifts move a meeting by an hour without anyone noticing.** Recovery: state the timezone in every invite and re-confirm the first meeting after a clock change.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: Photos of thriving plants on return.
+- [ ] Every constraint in the request (plant list, watering frequency, neighbour availability, key handover) is visibly respected in the result, not just acknowledged.
+- [ ] The created or moved event shows the approved time, timezone and attendees.
+- [ ] Every recurring item has a review date and an owner.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Invites are created or moved only after approval when other people are affected; a silent reschedule is a broken promise.
+- Calendar details (titles, attendees, locations) are not pasted into group threads or shared beyond attendees.
+- The connected calendar stays the record of truth; the chat thread is never the only copy of a commitment.
+- Caddy sees threads that include Caddy, not unrelated conversations; connected-app data is not pulled into group chats.
+
+## Documented capabilities used here
+
+This skill rests on documented Caddy behaviour: reminders, proactive check-ins and approval before sensitive actions in iMessage, RCS or WhatsApp. See [Caddy capabilities](../../capabilities.md) for the full documented set and [Caddy safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: WhatsApp versus iMessage/RCS availability by region and carrier; whether every named integration is available to every account; and beta behaviour staying stable between runs; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.
+
 ## Related pages
 - [Caddy overview](../../README.md)
 - [Capabilities](../../capabilities.md)

@@ -48,6 +48,44 @@ Stop and get an explicit human yes before reconnecting any account, paying any s
 - Fitness/wearable and broader app integrations were roadmap items, not available; treating them as historical features is NOT VERIFIED
 - Pricing context: No current price: Ollie shut down on 2026-11-06, billing was to be cancelled with refunds for partial/unused months; historical tiers were Free $0 (50 messages/month plus 6/day), Everyday $25/month (150/month plus 10/day, one subscription per family group, top-ups $0.30/message) and Always-On $100/month (1,000/month plus 15/day, top-ups $0.25/message), one message counting as one Ollie reply and daily allowances not accumulating. Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: a week where Mei has two late pickups, a permission slip due Thursday, and the usual chore rota collides with both. The job is school names, routines and household context Ollie remembered. Run it by hand or with a replacement you have chosen, using the historical Ollie workflow as the specification — Ollie itself shut down on 2026-11-06 and cannot execute any step.
+
+Inputs handed over:
+- Source: historical family memory, opened and checked before the request is sent
+- Plus, stated up front: who is actually available each day, the hard deadlines, and which tasks may slip without harm.
+
+Request: "Rebuild this without Ollie: school names, routines and household context Ollie remembered. Show me the plan first and flag anything you cannot confirm as NOT VERIFIED."
+
+Output that counts: Household knowledge base written by the family itself, produced for the Thursday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — context trapped in a closed service's memory.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **A task is assigned to someone who never saw it, so it is discovered undone at the deadline.** Recovery: require the assignee to claim or confirm the task; unclaimed tasks escalate to a named adult, not to hope.
+- **Two adults each assume the other handled a pickup or form.** Recovery: name one owner per item in the shared view; 'we' is not an owner.
+- **The plan is fair on paper but loads the same person with every invisible coordination job.** Recovery: count coordination work in the rota review, not only visible chores.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: household knowledge base written by the family itself.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify household knowledge base written by the family itself".
+- [ ] Every item has one named owner who has seen it.
+- [ ] Deadlines shown match the school or provider source.
+- [ ] No child's detail is visible to anyone outside the intended circle.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Children's routines, school names and pickup details are shared only with people who need them for the task.
+- A child's or teenager's private information is not used as household coordination currency.
+- Anyone added to the shared space is told what they can see before they are added.
+- Ollie-specific boundary: Ollie is closed — it shut down effective 2026-11-06 — so this skill is historical/migration reference only and must never be run as a live Ollie procedure or depend on the old text thread answering. Post-shutdown data-deletion timing and export format beyond the promised text export are NOT VERIFIED; treat any surviving family data as sensitive and keep it under household control (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ollie capability: (historical) family memory around schools, routines and household context (see [capabilities](../../capabilities.md)). The safety rules above follow [Ollie safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ollie sources.
 ## Related
 
 - [Ollie overview](../../README.md)

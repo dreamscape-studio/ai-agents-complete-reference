@@ -38,6 +38,39 @@ Meetings held with books recorded. Keep it outside the conversation (your files,
 - Pricing and availability are a dated snapshot (2026-12-25): the official summary page states free to use, terms say certain features may require payment with pricing provided in the service and access may be trial, beta or evaluation basis; no official price list was confirmed. Confirm current terms on the official site before paying or relying on a limit.
 - See [safety and privacy](../../safety-and-privacy.md) and [pricing and limits](../../pricing-and-limits.md) before sharing sensitive material or committing money.
 
+## Worked example
+
+Concrete case: a group of nine people, three open tasks with no owner, and a fixed date of Saturday 24 January. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Handle the situation where book club dates drift because nobody owns the calendar. Details: members, meeting cadence, book list, host rotation. Concrete situation: a group of nine people, three open tasks with no owner, and a fixed date of Saturday 24 January. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Caddy restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. It follows the skill's own sequence — in particular: prepare the inputs (members, meeting cadence, book list, host rotation) in one place so the request is a single complete message, not a drip of corrections. The finished artefact you should be holding is: Meetings held with books recorded. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **A suggestion ignores a stated constraint (budget, allergy, age, travel time) because the constraint was mentioned once and never restated.** Recovery: restate the binding constraints in the request itself and reject any option that breaks one, saying which.
+- **A date is remembered but the lead time is not, so the nudge arrives when the good options are already gone.** Recovery: set the lead time explicitly (a week for gifts, two days for packing) and react to the first nudge so cadence can be tuned.
+- **The plan depends on another adult who was never actually asked, and collapses on the day.** Recovery: name the owner of each part, confirm with the humans involved, and keep a fallback that needs nobody else.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: Meetings held with books recorded.
+- [ ] Every constraint in the request (members, meeting cadence, book list, host rotation) is visibly respected in the result, not just acknowledged.
+- [ ] The chosen option respects every stated constraint: budget, date, age, travel time.
+- [ ] Each part of the plan has a named human owner who has agreed.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Children's photos, school names, routines and health detail are shared sparingly and never in group threads.
+- Advice on parenting, relationships or habits is general information, not professional guidance; safety issues go to qualified humans.
+- Other people's addresses and details are cropped out of screenshots before sending.
+- Caddy sees threads that include Caddy, not unrelated conversations; connected-app data is not pulled into group chats.
+
+## Documented capabilities used here
+
+This skill rests on documented Caddy behaviour: calendar and scheduling, plus reminders with context attached. See [Caddy capabilities](../../capabilities.md) for the full documented set and [Caddy safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: WhatsApp versus iMessage/RCS availability by region and carrier; whether every named integration is available to every account; and beta behaviour staying stable between runs; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.
+
 ## Related pages
 - [Caddy overview](../../README.md)
 - [Capabilities](../../capabilities.md)

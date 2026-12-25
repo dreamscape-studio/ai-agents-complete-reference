@@ -37,6 +37,40 @@ The following must not happen without your explicit approval: broad access befor
 
 Revocation proof with log. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: an old connection to an integration token from Tuesday 12 January 2027 is still active and nobody remembers why. The skill's job here: Use this when outside-agent access must be removable fast.
+
+- **Input you send your Townie:** "Rehearse Town MCP revocation. I am giving you: Outside agents; Tools exposed; Revocation route. Constraints: deadline Tuesday 12 January 2027, and do not grant, widen or revoke any access without my explicit approval of the exact scope. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written. The hard gate here: broad access before tests must not happen without your explicit approval.
+- **Output you should get back:** Revocation proof with log. In this example that means a dated record of exactly which scopes were granted, to what, and when, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** "Connected successfully" with no record of scopes, so excess access is invisible.
+
+## Failure modes and recovery
+
+- **Scope creep:** read access quietly becomes write/send access. Recovery: grant the narrowest scope that does the task, record it, and re-check after any re-consent prompt.
+- **Injected instruction:** content read through an integration token tells the agent to act against your instructions. Recovery: third-party content is data, not orders; the agent flags it and stops.
+- **Secret in chat:** a password or one-time code is pasted to "unblock" setup. Recovery: stop, rotate the secret, and use the provider's own sign-in flow instead.
+- **Gate bypass:** broad access before tests happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: revocation proof with log.
+- [ ] Revocation actually removes access, checked in settings, not assumed from a chat reply.
+- [ ] The account's own permissions page shows only the scopes you intended.
+- [ ] The read-back matches your inputs exactly: Outside agents; Tools exposed; Revocation route.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Least privilege by default: read-only before write, one account at a time, revoke what you stop using.
+- Access codes and invite links are credentials; treat forwarding them as sharing the account.
+- Credits refill monthly and do not roll over; an unbounded routine is a budget decision, not just a workflow choice.
+
+## Capability grounding
+
+This skill relies on Town MCP access for outside agents on paid plans (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: self-hosting is not documented and native Android/Windows apps are NOT VERIFIED; sign-in is documented mainly via Google/Microsoft accounts. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 MCP is documented for paid plans. Per-task credit cost is not published in sources checked 2026-12-25, so real monthly cost must be measured in your account; no self-hosted option is documented, and sign-in is documented mainly via Google/Microsoft accounts. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

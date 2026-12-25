@@ -40,6 +40,56 @@ Done means the training pack with review record exists and has been checked agai
 - There is no fixed published per-task credit price, the upper credit-tier ladder is NOT VERIFIED, and continuity after the 2026 ownership disruption must not be assumed.
 - Whether Manus supports every detail of this exact case is NOT VERIFIED; confirm on official pages or with a low-stakes test before relying on it for money, deadlines or other people's data.
 - The specific risk to design against here is teaching wrong procedures; if it happens, stop, preserve evidence, undo harm directly with the source, and change the standing rule before retrying.
+## Worked example
+
+Take a concrete case — a client-facing deliverable with a fixed deadline, an existing house style it must match, and two sections whose facts only the owner can confirm.
+
+You hand Manus the brief in one message, supplying exactly the inputs this skill names:
+
+- The goal for producing training materials from expert notes in one sentence, with deadline and timezone.
+- Source records or links Manus should work from, and what it must not use.
+- Budget, volume or time ceiling, and how it counts toward your monthly limit.
+- The must-not list: people, merchants, data or terms that are out of bounds.
+- Where the training pack with review record will be filed outside Manus.
+
+The instruction names the outcome ("Use this when producing training materials from expert notes."), the ceiling (£75 where money applies), the decision point (before the end of the month) and the deadline (Monday).
+
+Manus works the reversible steps first — in this skill that includes: check the draft or shortlist against the source before any committing step is attempted. It reports options and evidence before any committing step, not after.
+
+Approval moment: Stop and get an explicit yes before teaching wrong procedures. In the example, that is the point where you see the exact action, total and terms and say yes or no — silence is not approval.
+
+What comes back: the training pack with review record exists and has been checked against the source system (merchant, bank, calendar, CRM, source app or file), not against Manus's summary alone. You check that artefact in the source system, and the task counts as done only when it matches the brief — the agent's summary alone never closes it.
+
+## Failure modes and recovery
+
+- **Rights problem in generated media.** An image, voice or music element has unclear licence for the intended use. Recovery: replace it with a licensed or original asset and record provenance for everything that ships.
+- **Polished but factually wrong.** Fluent output carries invented numbers, names or claims. Recovery: fact-check every load-bearing statement against source material, mark unverifiable items, and never let design polish substitute for verification.
+- **Style and brand drift.** Fonts, tone or claims wander from the approved identity. Recovery: diff against the brand/style reference, correct the drift in one numbered revision pass, and pin the reference into the brief.
+
+## Verification checklist
+
+- [ ] Evidence artefact present and checked in the source system: the training pack with review record exists and has been checked against the source system (merchant, bank, calendar, CRM, source app or file), not against Manus's summary alone.
+- [ ] Approval gate respected: stop and get an explicit yes before teaching wrong procedures. Confirm the approval you gave matches what was actually executed.
+- [ ] The artefact matches the agreed format, length and style reference.
+- [ ] Licences/provenance for media elements are recorded with the deliverable.
+- [ ] Facts, numbers and names in the final artefact match their sources.
+- [ ] Cost accounted: credits spent on the run, logged beside the deliverable with your review minutes, compared with the ceiling set in the brief.
+- [ ] Open items, uncertainties and anything marked NOT VERIFIED are listed explicitly rather than absorbed into a success summary.
+
+## Safety boundaries
+
+- Nothing is published or sent to clients/audiences without approval of the final artefact itself.
+- Real people's likeness, voice or words are used only with their consent and within the agreed scope.
+- Confidential source material pasted into the task is minimised; client data never becomes training fodder by default — check the documented data terms.
+- Manus runs autonomously in a cloud sandbox and spends credits with no fixed per-task price; the credit ceiling and the review of artefacts (not summaries) are the hard boundaries of this skill.
+
+## Documented capability grounding
+
+No single documented capability in [capabilities](../../capabilities.md) maps cleanly onto this exact skill, so treat the fit as NOT VERIFIED: confirm the surface exists on official pages or with a low-stakes test before relying on it.
+
+Boundaries from [safety and privacy](../../safety-and-privacy.md) apply in full — approval gates, least privilege, no secrets in chat, evidence checked at the source, third-party content treated as data. Specifically for Manus: vendor capability claims for autonomous browsing/code actions are unproven for high-stakes work (NOT VERIFIED).
+
+Skill-specific limit already recorded above: There is no fixed published per-task credit price, the upper credit-tier ladder is NOT VERIFIED, and continuity after the 2026 ownership disruption must not be assumed.
 
 ## Related
 

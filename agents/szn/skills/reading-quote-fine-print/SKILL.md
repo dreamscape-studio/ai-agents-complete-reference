@@ -37,6 +37,40 @@ The following must not happen without your explicit approval: choosing a quote b
 
 An exclusions list per quote. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: you set a $42.50 ceiling for the month and a reading streak is about to bill you on Monday 18 January 2027. The skill's job here: Use this when exclusions hide in quote footnotes and call summaries.
+
+- **Input you send szn:** "Read quote fine print through szn. I am giving you: Quote documents; Inclusions checklist; Questions for the business. Constraints: deadline Monday 18 January 2027, and stop for my explicit approval before anything irreversible, external or over $42.50. Report back with evidence I can check, not just a summary."
+- **What happens:** You state the goal, constraints and approval point in the thread; szn reads back names, dates and amounts before any outward step, and pauses at the approval gate for your explicit yes. The hard gate here: choosing a quote before fine print is tabled must not happen without your explicit approval.
+- **Output you should get back:** An exclusions list per quote. In this example that means a balance/tally screenshot dated Monday 18 January 2027 that you can re-open, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** a cheerful "all sorted" with no total, no fee breakdown and no statement line to check against.
+
+## Failure modes and recovery
+
+- **Headline price, hidden total:** the quoted figure excludes fees, taxes or renewal pricing, so the real charge is higher. Recovery: require the all-in total in writing before approval, and compare against the statement line afterwards.
+- **Approval drift:** a small approved amount quietly becomes a larger recurring charge. Recovery: approve a named total and a named end date; treat any increase as a new decision.
+- **Credit instead of refund:** you are offered expiring credit when you asked for money back. Recovery: state your minimum acceptable outcome up front and get the offer terms, including expiry, in writing.
+- **Gate bypass:** choosing a quote before fine print is tabled happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: an exclusions list per quote.
+- [ ] The charge/refund appears on the statement with the expected descriptor and date.
+- [ ] Any recurring element has a named renewal date and a cancellation route you have seen.
+- [ ] The read-back matches your inputs exactly: Quote documents; Inclusions checklist; Questions for the business.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Refund and cancellation rights depend on the written terms; do not rely on a verbal summary of them.
+- Never share full card numbers, bank credentials or one-time codes to "speed up" a payment or refund.
+- Early-preview status means behaviour can change without a published changelog; keep your own dated log of approvals and outcomes.
+
+## Capability grounding
+
+This skill relies on web browsing, comparing options and purchases (documented in launch reporting); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: pricing, usage caps and spending/approval rules are NOT VERIFIED in sources checked 2026-12-25. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Fine print extraction can miss clauses; decisive quotes deserve your own read. Pricing, country eligibility, usage caps and spending/approval rules were NOT VERIFIED in sources checked 2026-12-25, and the iMessage connection method is not publicly documented; treat any capability not visible in your account as unavailable, not as a soft yes. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

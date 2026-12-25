@@ -32,3 +32,37 @@ a go/no-go before paying. If the reply is a long generic list, text back asking 
 
 ## Watch out
 availability elsewhere and roaming behaviour are NOT VERIFIED
+
+## Worked example
+
+Concrete case: a 45-minute slot to place between Tuesday 10:00 and Thursday 16:00 Berlin time, avoiding the 15:30 school run, deadline Friday 17:00. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Confirming reported US/Canada availability before relying on it. Details: country, carrier, number type, travel plans. Concrete situation: a 45-minute slot to place between Tuesday 10:00 and Thursday 16:00 Berlin time, avoiding the 15:30 school run, deadline Friday 17:00. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Ask Proxy restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. The finished artefact you should be holding is: a go/no-go before paying. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **This skill's own watch-out — availability elsewhere and roaming behaviour are NOT VERIFIED.** Recovery: verify it at the official source before relying on it, and keep a fallback that does not depend on it.
+- **Times are quoted in the wrong timezone or the connection is legal on paper but impossible with luggage and a child.** Recovery: restate every leg in local time with the transfer margin spelled out, and re-plan around the slowest traveller.
+- **A price or availability figure from search results is treated as bookable and has moved by the time of payment.** Recovery: re-check the live fare or room at the provider before paying, and treat any change as a new decision.
+- **Documents, medication or chargers end up in checked baggage or left at home because packing was planned from memory.** Recovery: pack against a written list two days out, with documents and medication in hand luggage, checked off physically.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: a go/no-go before paying.
+- [ ] Every constraint in the request (country, carrier, number type, travel plans) is visibly respected in the result, not just acknowledged.
+- [ ] Every time is stated with its timezone and the connection margin is realistic.
+- [ ] Booking references and cancellation terms are saved outside the thread.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Passport, visa and entry requirements are verified at the official source for the exact nationality and dates; an agent summary is not authority.
+- Nothing non-refundable is booked on an unapproved itinerary; cancellation terms are read before payment, not after.
+- Live location, hotel room numbers and full itineraries are not shared beyond the people travelling.
+- Ask Proxy is documented as advice and nudges, not execution: you perform every booking, purchase and message to another person yourself.
+
+## Documented capabilities used here
+
+This skill rests on documented Ask Proxy behaviour: real-time web search for current local options. See [Ask Proxy capabilities](../../capabilities.md) for the full documented set and [Ask Proxy safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: booking, purchasing, paying bills or messaging other people on your behalf; shared household accounts; languages beyond English; calendar write access; and data retention/deletion mechanics; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.

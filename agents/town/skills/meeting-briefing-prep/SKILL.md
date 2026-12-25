@@ -36,5 +36,38 @@ Build a pre-meeting brief from calendar invite, recent threads and Drive docs, w
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: your manager can only meet on Saturday 30 January 2027, and the invite must state the time zone explicitly. The skill's job here: Build a pre-meeting brief from calendar invite, recent threads and Drive docs, with open questions separated from facts.
+
+- **Input you send your Townie:** "Build a pre-meeting brief from calendar invite, recent threads and Drive docs, with open questions separated from facts. Constraints: deadline Saturday 30 January 2027, and do not move or shorten any existing commitment without asking me first. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A written read-back of the agreed window before invites are sent, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** an invite at the right clock time in the wrong time zone, discovered on the day.
+
+## Failure modes and recovery
+
+- **Duplicate events:** the same meeting exists twice with different attendees. Recovery: search before creating, and cancel the stale copy explicitly.
+- **Buffer erosion:** back-to-back bookings leave no travel or preparation time. Recovery: state hard exclusions and buffers as constraints, not preferences.
+- **Deadline silence:** nothing is heard until the deadline itself. Recovery: schedule the bad-news checkpoint early enough to still act.
+
+## Verification checklist
+
+- [ ] You hold a written read-back of the agreed window before invites are sent, checked at the source rather than trusted from the summary.
+- [ ] No existing commitment was moved or shortened to fit it.
+- [ ] Every attendee received the same version; there is exactly one live invite.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Saturday 30 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Do not accept or decline invitations in someone else's name without their explicit instruction.
+- Quiet hours bind outbound scheduling messages too, not just reminders to you.
+- Credits refill monthly and do not roll over; an unbounded routine is a budget decision, not just a workflow choice.
+
+## Capability grounding
+
+This skill relies on viewing calendars, checking availability, and scheduling/managing meetings (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

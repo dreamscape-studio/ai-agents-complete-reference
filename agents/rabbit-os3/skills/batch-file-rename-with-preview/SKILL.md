@@ -39,6 +39,49 @@ Approved mapping and verified counts. Check it against the source system, not on
 - This page is a method, not a guarantee: vendor-documented capabilities are claims, and reliability for this exact use is NOT VERIFIED until you have run it on low-stakes cases and inspected the evidence.
 - If any step requires a capability, integration, channel, or plan entitlement that is not visible in your own account, treat it as NOT VERIFIED and use the manual fallback in the steps instead of assuming it exists.
 
+## Worked example
+
+Illustrative scenario (invented details): a downloads folder with 300 files, three versions of the same report and no naming discipline. The job: Rename files in batch only after a preview table maps every old name to its new name.
+
+- **Input — Folder:** ~/Documents/Archive/2025.
+- **Input — Naming rules:** the written rules in the brief; anything ambiguous is queued, not guessed.
+- **Input — Preview table:** the current, dated version from Alder & Co., not last month's copy.
+- **Input — Collision handling:** as written in the brief, with anything missing flagged rather than assumed.
+
+Run: rabbit OS3 works the method in order — generate the old-to-new mapping first; then flag collisions and illegal characters; then approve the mapping in batch. The remaining steps (1 more) run only after that checkpoint.
+
+Output (evidence of done): approved mapping and verified counts. In this scenario that arrives as a manifest of files touched, checksums/counts, and anything skipped with its reason, dated and checkable against the source in under a minute.
+
+Boundary in play: stop and get an explicit yes from the user before running a terminal command, deleting or overwriting files, sending or paying, widening a connected computer's access, or placing a phone call. In the scenario that is the moment the run pauses rather than improvising.
+
+## Failure modes and recovery
+
+- **Failure:** Step failure — "Generate the old-to-new mapping first" goes wrong in that the drafting step produces fluent text with one wrong fact (name, date, amount) that reads as authoritative. **Recovery:** stop at that step, preserve the partial output and the source it came from, fix the brief or selection rule, and re-run only the affected items of batch file rename with preview.
+- **Failure:** A conversion or extraction quietly drops tables, footnotes, annotations or embedded images. **Recovery:** check the output against a fidelity list — page count, tables, images — on a sample before running the batch; for batch file rename with preview, re-check folder against the source before re-running.
+- **Failure:** Two files with the same name but different content are treated as duplicates and one is discarded. **Recovery:** compare content (checksum or size plus date), never name alone, before calling anything a duplicate; for batch file rename with preview, re-check folder against the source before re-running.
+
+## Verification checklist
+
+- [ ] Evidence exists and matches the brief: approved mapping and verified counts.
+- [ ] Inputs actually used were the ones named (folder; naming rules; preview table) — nothing extra was pulled in.
+- [ ] Open a sample of outputs and check content, not just filenames (for batch file rename with preview, against folder).
+- [ ] Compare counts before and after (files in, files out) and reconcile any difference by name (for batch file rename with preview, against folder).
+- [ ] Boundary held: stop and get an explicit yes from the user before running a terminal command, deleting or overwriting files, sending or paying, widening a connected computer's access, or placing a phone call.
+- [ ] Uncertain, skipped or guessed items in batch file rename with preview are listed explicitly, not smoothed over in the summary.
+
+## Safety boundaries
+
+- Secrets, credentials and personal documents are excluded from shared folders and from anything sent for summarisation — in batch file rename with preview this protects approved mapping and verified counts.
+- Originals are preserved until the transformed copy is verified; 'cleaned up' never means 'only copy destroyed'.
+- Deletion and overwrite are approval-gated with the exact list shown; a preview table comes before any batch change.
+- Skill-specific boundary for batch file rename with preview: stop and get an explicit yes from the user before running a terminal command, deleting or overwriting files, sending or paying, widening a connected computer's access, or placing a phone call.
+
+## Capability grounding and NOT VERIFIED
+
+Grounding: [rabbit OS3 capabilities](../../capabilities.md) documents work with local files, software and terminal tools through the rabbit agent on Windows, macOS and Linux; [rabbit OS3 safety and privacy](../../safety-and-privacy.md) sets this boundary: least privilege — read-only before write, one machine/folder scope at a time, revoke what you stop using. Vendor documentation is a claim, not independent proof of reliability for this exact use.
+
+NOT VERIFIED: the official r1 page warns AI output may be inaccurate; do not rely on it for legal, medical, financial or safety decisions. Confirm the relevant entitlement, limit or behaviour in your own rabbit OS3 account before relying on this skill for anything consequential, and keep the manual fallback from the steps above if it is absent.
+
 ## Related
 
 - [Skills index](../../skills/README.md) — all skills items for rabbit OS3

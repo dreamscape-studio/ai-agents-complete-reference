@@ -34,5 +34,41 @@ Buying something new before checking what the email actually requires. If this p
 ## Done when
 The item is owned, staged or submitted as needed, verified against its source, and visible to both parents in the shared plan.
 
+
+## Worked example
+
+**Input.** You message Fambot: "Keep on top of this: a theme or dress-up day is announced with specific clothing expectations. Surface it in the evening plan with a named owner and the due date; the signing/paying/sending itself stays with me. Flag it again the evening before it is due (Friday 08 January, before 21:00)."
+
+**Run.** For a theme or dress-up day is announced with specific clothing expectations, Fambot works the skill in order: (1) Extract exactly what to wear and what is not allowed, such as masks or props; (2) Check the wardrobe the evening before instead of discovering gaps at breakfast; (3) Lay out the outfit with the school bag so the morning needs no decisions; (4) Note any bring-item that pairs with the theme, like a book or donation. Anything consequential pauses for your yes on the exact details, not a summary of them.
+
+**Output.** You get back the item in the shared plan with child, due date, named owner, and where the physical copy or kit actually is, tied to this job (a theme or dress-up day is announced with specific clothing expectations), plus a plain statement of anything still open. That matches this skill's evidence bar: The item is owned, staged or submitted as needed, verified against its source, and visible to both parents in the shared plan.
+
+## Failure modes and recovery
+
+- **Buying something new before checking what the email actually requires — the guardrail this skill is built around, ignored under time pressure.** Recovery: Restate the guardrail as a hard constraint in the brief and check it explicitly before closing the job; if it was breached, undo or disclose before proceeding.
+- **An item is extracted from an old newsletter thread and reappears as if new.** Recovery: Date-stamp extracted items with the source email date and expire items whose date has passed.
+- **Parallel or queued tasks collide on the same file, account, or recipient and overwrite each other's state.** Recovery: Give each task exclusive scope (paths, accounts, recipients) and a single integration point that merges results in order.
+- **A surfaced item is mistaken for a handled item: the deadline appears in the evening plan, so everyone assumes someone else signed, paid, or packed it — in theme day preparation, that means 'a theme or dress-up day is announced with specific clothing expectations' looks finished when it is not.** Recovery: Assign a named owner (not 'us') and check the item off only after the physical step is done; log the miss with its source email as beta feedback if extraction, not ownership, was the cause.
+
+## Verification checklist
+
+- [ ] Confirm both parents see the same plan and ownership is a name, not 'us'.
+- [ ] Confirm the physical item (slip, kit, costume) is staged where the plan says it is.
+- [ ] Evidence for theme day preparation is present and checked at the source: The item is owned, staged or submitted as needed, verified against its source, and visible to both parents in the shared plan.
+- [ ] The opening step actually happened, not just the reminder: Extract exactly what to wear and what is not allowed, such as masks or props.
+- [ ] The approval gate held: nothing in theme day preparation was sent, booked, bought, or widened without your yes on exact details.
+
+## Safety boundaries
+
+- Custody or pickup-authorisation changes are confirmed by the parent directly with the school, not via the plan.
+- Children's school and routine data is sensitive: connect the minimum mailbox/calendar scope and review retention and subprocessors.
+- Photos and details of children are never posted or forwarded by the agent to any group or service.
+- Fambot-specific, applied to theme day preparation: Connecting family email/calendar exposes children's school and routine information; family details go to AI providers in the USA and are deleted within 30 days per Fambot, with independent audit NOT VERIFIED.
+- Delegation does not delegate accountability: the approval gate for send/book/buy/widen stays with you however the task is routed.
+
+## Capability grounding
+
+For theme day preparation (a theme or dress-up day is announced with specific clothing expectations), this skill rests on documented Fambot capability: an evening daily-plan text (what to do, what to bring, what is coming up) with reply-by-text questions, extracting actions from school email and newsletters (see [Capabilities](../../capabilities.md) and [Safety and privacy](../../safety-and-privacy.md)). Documented capability is a vendor claim, not independently tested performance in this reference. NOT VERIFIED: Apple Calendar, Outlook, iCloud and WhatsApp availability for a new user (Gmail and Google Calendar are the documented integrations today), beta pricing/limits, country availability, and any published accuracy benchmark.
+
 ---
 *Unofficial community reference for Fambot (beta), original writing under the repository MIT licence. Documented capabilities are vendor claims checked 2026-12-25; anything unconfirmed is marked NOT VERIFIED. Fambot states it does not send email or edit calendars without permission — the parent always sends, signs, pays, and confirms.*

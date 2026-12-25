@@ -36,6 +36,41 @@ A confirmation, sent-text copy, tally, register entry or dated note that you can
 
 Early-preview services pivot and close; readiness is what makes experimenting safe.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a stored preference about call transcripts is wrong and keeps skewing new tasks. The skill's job here: Be able to leave or survive a shutdown in an afternoon.
+
+- **Input you send szn:** "Be able to leave or survive a shutdown in an afternoon. Constraints: deadline Saturday 30 January 2027, and do not delete or export anything beyond the scope I named without asking first. Report back with evidence I can check, not just a summary."
+- **What happens:** Following the procedure above: Keep confirmations, registers and standing rules outside szn. Know revocation paths for every connection. Rehearse export and deletion wording.
+- **Output you should get back:** An export file you have opened and spot-checked, stored outside the service, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** "Deleted" with no record of scope, while copies remain in threads or backups (NOT VERIFIED either way).
+
+## Failure modes and recovery
+
+- **Partial deletion:** the visible record is deleted but thread copies or exports remain. Recovery: define deletion scope (task, account, thread, export) before asking, and record what was confirmed.
+- **Export that will not open:** the export is a proprietary dump you cannot read. Recovery: export early, open it, and check the fields you would actually need after leaving.
+- **Memory drift:** a stale preference silently overrides your current instruction. Recovery: audit stored preferences on a cadence and correct them explicitly, in writing.
+- **Ignoring the caution above:** Early-preview services pivot and close; readiness is what makes experimenting safe. Recovery: turn that caution into a written standing rule before the next run, and check the next output specifically against it.
+
+## Verification checklist
+
+- [ ] You hold an export file you have opened and spot-checked, stored outside the service, checked at the source rather than trusted from the summary.
+- [ ] The deletion record names scope and date, and a spot-check finds the items gone.
+- [ ] Corrected preferences read back exactly as you stated them.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Saturday 30 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Early-preview services pivot and close; readiness is what makes experimenting safe.
+- Sensitive categories (health, finances, identity documents) get the shortest retention you can set.
+- Other people's messages and data are not yours to export, share or delete on their behalf.
+- szn acts as your representative with its own name, email and phone number; recipients must never be misled about who is contacting them.
+
+## Capability grounding
+
+This skill relies on per-channel consent controls for outbound email/calls/texts, task/account deletion and STOP opt-out for texts (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: memory controls, retention scope and backup deletion are NOT VERIFIED in official sources checked. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Record it
 
 Log the outcome, cost or credits, evidence checked and any rule you changed. During early preview, your own dated log is more reliable than memory, secondary reporting, or an undocumented behaviour change. Where a fact above could not be confirmed from official sources checked 2026-12-25, it is marked NOT VERIFIED and should limit how much authority you grant.

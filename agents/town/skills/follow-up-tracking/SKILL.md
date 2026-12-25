@@ -36,5 +36,38 @@ Track promised replies and deliverables so Town chases politely once, then escal
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a thread with your team has gone quiet for 12 days and a follow-up draft is due. The skill's job here: Track promised replies and deliverables so Town chases politely once, then escalates instead of nagging.
+
+- **Input you send your Townie:** "Track promised replies and deliverables so Town chases politely once, then escalates instead of nagging. Constraints: deadline Saturday 30 January 2027, and draft first; do not send or write to any connected tool without my approval of the exact artefact. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** An updated record (ticket, CRM, doc) you can open in the source system, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a polished summary whose key figure appears in no source document.
+
+## Failure modes and recovery
+
+- **Stale record:** the summary is right but the ticket/CRM still shows the old state. Recovery: close the loop in the source system, not only in chat.
+- **Wrong audience:** internal detail is pasted into an external-facing draft. Recovery: state audience and exclusions in the brief; check recipients before approval.
+- **Confident wrong summary:** fluent text, wrong date/name/total. Recovery: demand source links and re-check one claim at random each week.
+
+## Verification checklist
+
+- [ ] You hold an updated record (ticket, CRM, doc) you can open in the source system, checked at the source rather than trusted from the summary.
+- [ ] Each load-bearing claim traces to a source you opened.
+- [ ] Recipients, dates and totals match the source, not the summary.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Saturday 30 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Secrets, codes and credentials never travel in drafts, tickets or summaries.
+- Client, employee and candidate data stays inside the systems and audiences it belongs to.
+- Keep confirmations and exports outside Town so you can leave or survive a shutdown.
+
+## Capability grounding
+
+This skill relies on inbox triage, morning briefings, meeting briefings and follow-up tracking (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

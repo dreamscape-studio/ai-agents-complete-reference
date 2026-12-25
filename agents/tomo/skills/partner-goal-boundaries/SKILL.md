@@ -38,6 +38,40 @@ The following must not happen without your explicit approval: moving private his
 
 A boundaries list both partners confirmed. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: your partner need one plan for Wednesday 27 January 2027 and replies are scattered across 8 threads. The skill's job here: Use this when shared goals need private space beside them.
+
+- **Input you send Tomo:** "Set partner goal boundaries in Tomo groups. I am giving you: Shared goals; Private goals; Group rules; Review cadence. Constraints: deadline Wednesday 27 January 2027, and do not enrol anyone or share anything private with the group without explicit agreement. Report back with evidence I can check, not just a summary."
+- **What happens:** You text Tomo the goal in one message; Tomo repeats back what it understood and what it will remember, you correct anything wrong immediately, and you agree the check-in cadence and the proof you will send back. The hard gate here: moving private history into the group must not happen without your explicit approval.
+- **Output you should get back:** A boundaries list both partners confirmed. In this example that means a tally/plan every member can see and correct, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** a summary that reports consensus where two members never replied.
+
+## Failure modes and recovery
+
+- **Assumed consent:** members are enrolled in check-ins or a plan they never agreed to. Recovery: explicit opt-in per person, and an easy opt-out that actually stops messages.
+- **Private leak into group:** something you said privately surfaces in the group thread. Recovery: keep private matters in private threads; assume group replies are visible to all.
+- **Silent-member miscount:** non-replies are counted as yes. Recovery: tallies name who responded; silence is recorded as silence.
+- **Gate bypass:** moving private history into the group happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: a boundaries list both partners confirmed.
+- [ ] Nothing private from a 1:1 thread appears in the group output.
+- [ ] Every named person actually agreed, in a message you can point to.
+- [ ] The read-back matches your inputs exactly: Shared goals; Private goals; Group rules.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Group members did not consent to an agent by being in a thread with you; identify the agent and keep messages few.
+- Health, money and relationship details about a member never belong in the group summary.
+- STOP/START/HELP controls texting; disconnect Google/Health integrations you stop using.
+
+## Capability grounding
+
+This skill relies on group chats it can join or start at your request, with replies visible to all participants (documented in terms/privacy policy); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: whether group memories can surface in private chats (and vice versa) is a documented risk, and exact controls are NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Context can cross between group and private chats. Exact messaging limits, free-tier caps, Android/WhatsApp availability, any public API/MCP, and booking/shopping/phone-call abilities were NOT VERIFIED in official sources checked 2026-12-25; Tomo is not medical or therapeutic care. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

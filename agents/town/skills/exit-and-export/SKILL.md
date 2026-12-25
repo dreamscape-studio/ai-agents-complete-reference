@@ -36,5 +36,38 @@ Export routines, open tasks and confirmations and revoke access cleanly if you l
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a group thread now holds 12 items from the last month and you want the sensitive ones gone by Saturday 30 January 2027. The skill's job here: Export routines, open tasks and confirmations and revoke access cleanly if you leave Town.
+
+- **Input you send your Townie:** "Export routines, open tasks and confirmations and revoke access cleanly if you leave Town. Constraints: deadline Saturday 30 January 2027, and do not delete or export anything beyond the scope I named without asking first. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** An export file you have opened and spot-checked, stored outside the service, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** "Deleted" with no record of scope, while copies remain in threads or backups (NOT VERIFIED either way).
+
+## Failure modes and recovery
+
+- **Partial deletion:** the visible record is deleted but thread copies or exports remain. Recovery: define deletion scope (task, account, thread, export) before asking, and record what was confirmed.
+- **Export that will not open:** the export is a proprietary dump you cannot read. Recovery: export early, open it, and check the fields you would actually need after leaving.
+- **Memory drift:** a stale preference silently overrides your current instruction. Recovery: audit stored preferences on a cadence and correct them explicitly, in writing.
+
+## Verification checklist
+
+- [ ] You hold an export file you have opened and spot-checked, stored outside the service, checked at the source rather than trusted from the summary.
+- [ ] The export opens and contains the records you sampled for.
+- [ ] The deletion record names scope and date, and a spot-check finds the items gone.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Saturday 30 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Sensitive categories (health, finances, identity documents) get the shortest retention you can set.
+- Other people's messages and data are not yours to export, share or delete on their behalf.
+- Credits refill monthly and do not roll over; an unbounded routine is a budget decision, not just a workflow choice.
+
+## Capability grounding
+
+This skill relies on a hosted work assistant (one Townie per user, with its own @town.com email) connected to mail, calendar and work tools under permissions you set (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

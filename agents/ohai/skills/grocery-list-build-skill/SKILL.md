@@ -48,6 +48,44 @@ Stop and get an explicit human yes before anything is shared with the Circle, as
 - Web as a full product surface is NOT VERIFIED
 - Pricing context: Free $0 (reminders, meal planning and lists described as core; exact limits unpublished); Individual Premium $9.99/month; Premium Plus (Duo) $19.99/month; Premium Group $29.99/month; free trial length and annual pricing not stated on fetched pages; secondary reports note higher US App Store in-app prices (snapshot 2026-12-25). Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: a Tuesday dinner for six where one child has a nut allergy and one adult avoids dairy, cooked from what is already in the pantry. The job is a grocery list derived from the meal plan minus pantry stock. Hand Ohai the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Source: meal plan plus household lists, opened and checked before the request is sent
+- Plus, stated up front: the allergy list exactly as the person states it, what is already at home, and the time cooking can start.
+
+Request: "A grocery list derived from the meal plan minus pantry stock. Constraints: the allergy list exactly as the person states it, what is already at home, and the time cooking can start. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: Pantry check recorded before the list is final, produced for the Tuesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — buying duplicates of staples already at home.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **A sauce, stock or marinade hides the allergen the headline ingredients avoided.** Recovery: check labels of every prepared ingredient, not just fresh ones, and swap the item rather than risking 'probably fine'.
+- **The plan is nutritionally fine but impossible in the time or equipment available.** Recovery: state the hard time limit up front and require the plan to show start-to-table timing.
+- **Leftovers are planned into a second meal past their safe storage window.** Recovery: date leftovers when cooked and drop any reuse that crosses the safe window.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: pantry check recorded before the list is final.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify pantry check recorded before the list is final".
+- [ ] Every dish and sauce was checked against the allergy list, labels included.
+- [ ] Cross-contact steps (boards, utensils, serving spoons) are named.
+- [ ] The plan fits the stated time, budget and equipment.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Allergy decisions are never guessed: when a label or ingredient is uncertain, ask the person or leave it out.
+- Health details shared for meal planning stay inside the household and are not pasted into external services.
+- This skill plans food; it does not diagnose, and symptoms or medication questions go to a clinician.
+- Ohai-specific boundary: anything placed in the shared Circle is visible to its members, so decide audience before content, especially for children's details. Shared calendars and family task coordination are Premium features, and booking appointments or paying bills are NOT VERIFIED as current capabilities — this skill treats them as reminders and preparation, with the transaction done by a human (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ohai capability: meal suggestions, grocery lists and the Instacart connection (see [capabilities](../../capabilities.md)). The safety rules above follow [Ohai safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ohai sources.
 ## Related
 
 - [Ohai overview](../../README.md)

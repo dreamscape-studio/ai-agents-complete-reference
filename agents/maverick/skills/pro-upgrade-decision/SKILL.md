@@ -37,5 +37,43 @@ paying or changing anything shared.
 - Task usage and connected apps remain within the limits you planned for.
 - Anything you could not verify is noted as NOT VERIFIED in your own log rather than assumed.
 
+## Worked example
+
+Scenario: choosing between three options before Tuesday, where the cheapest looks best until its limits are read closely. The job is deciding whether pro is worth EUR 27. Hand Maverick the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- The material behind "deciding whether pro is worth EUR 27", gathered before the request is sent
+- Plus, stated up front: the decision criteria in priority order, the budget ceiling, and what would disqualify an option outright.
+
+Request: "Deciding whether pro is worth EUR 27. Constraints: the decision criteria in priority order, the budget ceiling, and what would disqualify an option outright. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: The closing confirmation matches what you approved, field for field, produced for the Tuesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — approving from a lock-screen glance; the prompt deserves the same reading as the message it authorises.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The shortlist repeats marketing claims as facts, with no source or date behind them.** Recovery: require a source and check date per claim; anything unsourced is labelled NOT VERIFIED in the brief.
+- **Options are compared on different terms (one monthly, one yearly, one without fees).** Recovery: normalise every option to the same period and all-in cost before ranking.
+- **The brief recommends confidently while the decisive fact (availability, eligibility, licence) was never checked.** Recovery: name the decisive fact, check it in the primary source, and only then accept a recommendation.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: the closing confirmation matches what you approved, field for field.
+- [ ] The middle step was really done, not skipped: "when the approval prompt arrives, check recipient or counterparty, exact wording or item, date and time, and amount before replying yes".
+- [ ] Each load-bearing claim carries a source and date.
+- [ ] All options are costed on identical terms.
+- [ ] Unconfirmed points are marked NOT VERIFIED, not smoothed over.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Research reads public sources; it does not sign up, pay, or hand over personal details to 'check' an option.
+- Sponsored or affiliate material is treated as advertising, not evidence.
+- A recommendation that spends money still passes your approval gate like any other spend.
+- Maverick-specific boundary: the permission prompt is the control, so approval fatigue is the risk — read recipient, amount, date and wording on every prompt, and keep payments and messages to employers, family and officials in a slow lane. In group chats, other participants' messages are processed, so tell the group Maverick is present; limited human review for product improvement can be opted out of by email (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+No capability row in [Maverick capabilities](../../capabilities.md) names this exact job, so treat the agent's ability to do it end-to-end as NOT VERIFIED and confirm it in official sources before relying on it. The safety rules above follow [Maverick safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Maverick sources.
 ---
 Unofficial community reference, checked 2026-12-25. Not affiliated with Maverick or its maker. Original writing under the repository MIT licence.

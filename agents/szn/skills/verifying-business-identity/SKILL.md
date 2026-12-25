@@ -38,6 +38,40 @@ The following must not happen without your explicit approval: sharing account de
 
 A verified number source recorded in the allowlist. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a landlord has not replied in 4 days and one polite follow-up is due, not a campaign. The skill's job here: Use this when scam and lookalike businesses harvest details from callers.
+
+- **Input you send szn:** "Verify a business identity before szn calls. I am giving you: Business legal name; Address; Phone source; Expected services. Constraints: deadline Monday 18 January 2027, and stop for my approval of the exact wording and recipient before contacting anyone. Report back with evidence I can check, not just a summary."
+- **What happens:** You state the goal, constraints and approval point in the thread; szn reads back names, dates and amounts before any outward step, and pauses at the approval gate for your explicit yes. The hard gate here: sharing account details with an unverified business must not happen without your explicit approval.
+- **Output you should get back:** A verified number source recorded in the allowlist. In this example that means a call summary naming who answered, what was promised and by when, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** a summary saying "they agreed" with no sent copy, no named person and no date.
+
+## Failure modes and recovery
+
+- **Wrong recipient:** a similar name or old number gets the message. Recovery: confirm the exact address/number in the brief and check it on the sent copy.
+- **Tone escalation:** persistence reads as pressure and a landlord disengages or opts out. Recovery: cap attempts in advance, space them, and stop at the first refusal or STOP.
+- **Voicemail overshare:** detailed personal information is left on a shared voicemail. Recovery: pre-approve a minimal voicemail script: name, topic, callback number, nothing else.
+- **Gate bypass:** sharing account details with an unverified business happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: a verified number source recorded in the allowlist.
+- [ ] Any commitment has a named person, a date and a written confirmation.
+- [ ] Attempt count stayed within the cap you set, and opt-outs were honoured immediately.
+- [ ] The read-back matches your inputs exactly: Business legal name; Address; Phone source.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- The agent must identify itself as acting for you; impersonating you to a landlord is out of bounds.
+- Consent is per channel: permission to email is not permission to call or text.
+- Call recordings, transcripts, messages and task history are retained until task/account deletion (documented); share accordingly.
+
+## Capability grounding
+
+This skill relies on contacting businesses and third parties by phone, email and text on your behalf (documented in the official privacy policy); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: country eligibility, usage caps and pricing are NOT VERIFIED in sources checked 2026-12-25. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Caller ID and listings can be spoofed; independent sourcing is the control. Pricing, country eligibility, usage caps and spending/approval rules were NOT VERIFIED in sources checked 2026-12-25, and the iMessage connection method is not publicly documented; treat any capability not visible in your account as unavailable, not as a soft yes. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

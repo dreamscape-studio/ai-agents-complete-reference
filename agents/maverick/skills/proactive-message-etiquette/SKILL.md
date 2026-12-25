@@ -37,5 +37,43 @@ paying or changing anything shared.
 - Task usage and connected apps remain within the limits you planned for.
 - Anything you could not verify is noted as NOT VERIFIED in your own log rather than assumed.
 
+## Worked example
+
+Scenario: a message to Mei about moving Monday's 08:15 plan, where the wording matters because Mei has already rearranged once. The job is setting proactive-message expectations. Hand Maverick the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- The material behind "setting proactive-message expectations", gathered before the request is sent
+- Plus, stated up front: the exact recipient, the one fact that must land, and anything that must not be promised.
+
+Request: "Setting proactive-message expectations. Constraints: the exact recipient, the one fact that must land, and anything that must not be promised. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: The closing confirmation matches what you approved, field for field, produced for the Monday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — approving from a lock-screen glance; the prompt deserves the same reading as the message it authorises.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The draft is polite but commits you to a date, price or favour you never approved.** Recovery: strike the commitment, resend only the approved wording, and note the over-commitment pattern for the next draft.
+- **The message goes to the wrong thread or a same-named contact.** Recovery: confirm recipient identity (number or handle, not just display name) in the approval step; if sent, correct it in the same thread immediately.
+- **A reply is summarised as agreement when the contact actually asked a question or hedged.** Recovery: ask for the contact's exact words before acting on the supposed agreement.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: the closing confirmation matches what you approved, field for field.
+- [ ] The middle step was really done, not skipped: "when the approval prompt arrives, check recipient or counterparty, exact wording or item, date and time, and amount before replying yes".
+- [ ] Recipient identity was confirmed beyond display name.
+- [ ] The sent text matches the approved text word for word.
+- [ ] Any reply relied on is quoted, not paraphrased.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Nothing is sent in your name without you seeing the exact final wording and recipient together.
+- Contacts are told when an assistant is writing or calling for you where the relationship makes that material.
+- Private details about third parties are not pasted into a thread to 'give context'.
+- Maverick-specific boundary: the permission prompt is the control, so approval fatigue is the risk — read recipient, amount, date and wording on every prompt, and keep payments and messages to employers, family and officials in a slow lane. In group chats, other participants' messages are processed, so tell the group Maverick is present; limited human review for product improvement can be opted out of by email (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Maverick capability: Pro-reported persistent memory, scheduled tasks and follow-ups (see [capabilities](../../capabilities.md)). The safety rules above follow [Maverick safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Maverick sources.
 ---
 Unofficial community reference, checked 2026-12-25. Not affiliated with Maverick or its maker. Original writing under the repository MIT licence.

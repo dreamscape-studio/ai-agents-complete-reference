@@ -48,6 +48,44 @@ Stop and get an explicit human yes before anything is shared with the Circle, as
 - Direct inbox scanning scope beyond forwarding/upload is NOT VERIFIED
 - Pricing context: Free $0 (reminders, meal planning and lists described as core; exact limits unpublished); Individual Premium $9.99/month; Premium Plus (Duo) $19.99/month; Premium Group $29.99/month; free trial length and annual pricing not stated on fetched pages; secondary reports note higher US App Store in-app prices (snapshot 2026-12-25). Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: a Tuesday that must fit a 11:20 deadline, two follow-ups owed to Jonas, and one task that has slipped three times. The job is a night-before prep list tied to tomorrow's first departure. Hand Ohai the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Source: shared prep/packing lists, opened and checked before the request is sent
+- Plus, stated up front: the fixed points that cannot move, the one outcome that makes the day count, and what may be dropped.
+
+Request: "A night-before prep list tied to tomorrow's first departure. Constraints: the fixed points that cannot move, the one outcome that makes the day count, and what may be dropped. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: List generated from tomorrow's actual events, produced for the Tuesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — a generic list missing tomorrow's specific kit.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The plan is a list of everything, sequenced by nothing, so the deadline item is reached last.** Recovery: require the plan to sequence by deadline and dependency, and to name what is deliberately dropped.
+- **Reminders multiply until they are ignored, including the one that mattered.** Recovery: cap reminder count per item and escalate by changing channel or owner, not by repeating louder.
+- **A slipped task is rescheduled unchanged for the fourth time.** Recovery: shrink it, delegate it, or kill it explicitly; a fourth identical reschedule is a decision to avoid.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: list generated from tomorrow's actual events.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify list generated from tomorrow's actual events".
+- [ ] Fixed points and deadlines appear in the plan at their real times.
+- [ ] Every follow-up names its owner and next date.
+- [ ] Dropped items are listed as dropped, not silently missing.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- A plan that contacts other people still passes the approval gate before any message is sent.
+- Proactive check-ins stay inside the hours and channels you set; quiet hours are a boundary, not a suggestion.
+- Personal notes captured for planning are not quoted back to other people as context.
+- Ohai-specific boundary: anything placed in the shared Circle is visible to its members, so decide audience before content, especially for children's details. Shared calendars and family task coordination are Premium features, and booking appointments or paying bills are NOT VERIFIED as current capabilities — this skill treats them as reminders and preparation, with the transaction done by a human (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+No capability row in [Ohai capabilities](../../capabilities.md) names this exact job, so treat the agent's ability to do it end-to-end as NOT VERIFIED and confirm it in official sources before relying on it. The safety rules above follow [Ohai safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ohai sources.
 ## Related
 
 - [Ohai overview](../../README.md)

@@ -46,3 +46,37 @@ Recommending a too-cheap listing from a seller with no returns route. If this ap
 ## Savings verification
 
 Report three numbers separately: claimed saving, promised saving and realised saving. Annualise only charges that would genuinely have repeated, and net the agent plan and credit cost for the period before calling the errand profitable.
+
+## Worked example
+
+Concrete case: a $64.99 item that arrived with a cracked casing on 8 December, order reference in the confirmation email, 30-day return window. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Screen unfamiliar sellers for returns address, contact route, payment method and review patterns before recommending them. Details: The source document: invoice, receipt photo, statement line, order confirmation or listing link; Your ceiling: maximum spend, minimum acceptable saving, or walk-away point; Your deadline and what happens if it is missed. Concrete situation: a $64.99 item that arrived with a cracked casing on 8 December, order reference in the confirmation email, 30-day return window. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Boski restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. It follows the skill's own sequence — in particular: state the errand in one sentence: screen unfamiliar sellers for returns address, contact route, payment method and review patterns before recommending them. The finished artefact you should be holding is: Seller checks passed and failed with sources. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **This skill's own watch-out — recommending a too-cheap listing from a seller with no returns route.** Recovery: pause before acting, go back to the primary source named in this skill, and re-approve the corrected version rather than improvising.
+- **The cheapest headline price wins while delivery, duties or a restocking fee quietly make it the dearest option.** Recovery: compare delivered totals only, with every fee itemised, and reject any listing that hides a fee until checkout.
+- **A near-identical variant (size, colour, capacity, model year) is substituted because the exact one is out of stock.** Recovery: stop at the approval gate, show the substitution explicitly, and only proceed on a fresh yes.
+- **The item arrives wrong or damaged and the return window is discovered after it has closed.** Recovery: photograph the parcel and item on arrival, log the return deadline the same day, and file the claim inside the window.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: Seller checks passed and failed with sources.
+- [ ] Every constraint in the request (The source document: invoice, receipt photo, statement line, order confirmation or listing link; Your ceiling: maximum spend, minimum acceptable saving, or walk-away point; Your deadline and what happens if it is missed) is visibly respected in the result, not just acknowledged.
+- [ ] The delivered total, variant and arrival date on the confirmation match what was approved.
+- [ ] The return or claim deadline is written down with the order reference.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Checkout happens only after approval of the exact basket and delivered total; a changed total means a new approval.
+- Marketplace sellers are screened before payment: no off-platform payment, no gift-card payment, no pressure deadline.
+- Order confirmations, tracking links and return labels are kept outside the thread so a lost chat cannot strand a refund.
+- Full value requires trusting Boski with saved logins, email/calendar and payment methods; grant that access in stages, not at signup.
+
+## Documented capabilities used here
+
+This skill rests on documented Boski behaviour: filing refund claims from a photo/receipt and handling returns, repairs and paperwork. See [Boski capabilities](../../capabilities.md) for the full documented set and [Boski safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: reliability beyond vendor claims from a very new product (major pivot/relaunch October 2026); the weekly usage allowance; and whether a given retailer or cancellation route will cooperate; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.

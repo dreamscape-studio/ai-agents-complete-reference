@@ -48,6 +48,44 @@ Stop and get an explicit human yes at Maverick's approval prompt, before anythin
 - Operator identity differs between current official terms (DCS DIGITAL SRL, Romania) and older secondary listings (Moldova); which entity you contract with is NOT VERIFIED
 - Pricing context: Free beta reported (iMessage access, group chats, approval prompts); Pro reported at EUR 27/month with 500 tasks/month, 20 connected apps, scheduled tasks and persistent memory; no official pricing page was located, so this is a reported snapshot checked 2026-12-25. Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: a 12-page PDF plus a spreadsheet whose totals must agree before either is shared with Sam. The job is a file's sharing widened or narrowed to named people. Hand Maverick the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Source: Google Drive permission, opened and checked before the request is sent
+- Plus, stated up front: the exact file version, which pages or sheets matter, and who the output may be shown to.
+
+Request: "A file's sharing widened or narrowed to named people. Constraints: the exact file version, which pages or sheets matter, and who the output may be shown to. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: Sharing list after the change matches the approved list, produced for the Tuesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — a link becoming public when one person was intended.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The summary is built from an older version of the file while a newer one sits in the same folder.** Recovery: pin the file by name, date and size in the request, and have the agent quote those back before summarising.
+- **Numbers are lifted from a table but a footnote or second sheet reverses their meaning.** Recovery: require every quoted figure to carry its page or cell reference so you can check it in seconds.
+- **Sharing settings are widened to 'anyone with the link' to make delivery easier.** Recovery: share to named people only, then verify the sharing list after the change.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: sharing list after the change matches the approved list.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify sharing list after the change matches the approved list".
+- [ ] The file version summarised is the version you named.
+- [ ] Quoted figures carry page or cell references and check out.
+- [ ] The sharing list after the change contains only intended people.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Redact identifiers the recipient does not need before a file leaves your accounts.
+- Sharing changes name the exact people added or removed; link-wide access is never the shortcut.
+- The original file is never edited in place when a copy would do.
+- Maverick-specific boundary: the permission prompt is the control, so approval fatigue is the risk — read recipient, amount, date and wording on every prompt, and keep payments and messages to employers, family and officials in a slow lane. In group chats, other participants' messages are processed, so tell the group Maverick is present; limited human review for product improvement can be opted out of by email (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Maverick capability: Drive/Docs/Sheets/Slides and Forms actions described in the official privacy policy (see [capabilities](../../capabilities.md)). The safety rules above follow [Maverick safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Maverick sources.
 ## Related
 
 - [Maverick overview](../../README.md)

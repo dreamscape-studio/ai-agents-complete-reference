@@ -40,6 +40,56 @@ Done means the cover comparison table exists and has been checked against the so
 - Usage quotas are published only as tier multiples, so no exact task allowance is assumed; country availability and Hark Card general availability are NOT VERIFIED.
 - Whether Hark Pro supports every detail of this exact case is NOT VERIFIED; confirm on official pages or with a low-stakes test before relying on it for money, deadlines or other people's data.
 - The specific risk to design against here is renewing with wrong mileage or drivers; if it happens, stop, preserve evidence, undo harm directly with the source, and change the standing rule before retrying.
+## Worked example
+
+Take a concrete case — a household job with a fixed deadline, two quotes that are not directly comparable, and a decision that must weigh total cost, availability and who is actually trusted to do the work.
+
+You hand Hark Pro the brief in one message, supplying exactly the inputs this skill names:
+
+- The goal for comparing car insurance renewals on cover, excess and mileage in one sentence, with deadline and timezone.
+- Source records or links Hark Pro should work from, and what it must not use.
+- Budget, volume or time ceiling, and how it counts toward your monthly limit.
+- The must-not list: people, merchants, data or terms that are out of bounds.
+- Where the cover comparison table will be filed outside Hark Pro.
+
+The instruction names the outcome ("Use this when comparing car insurance renewals on cover, excess and mileage."), the ceiling (£120 where money applies), the decision point (before the end of the month) and the deadline (Friday).
+
+Hark Pro works the reversible steps first — in this skill that includes: check the draft or shortlist against the source before any committing step is attempted. It reports options and evidence before any committing step, not after.
+
+Approval moment: Stop and get an explicit yes before renewing with wrong mileage or drivers. In the example, that is the point where you see the exact action, total and terms and say yes or no — silence is not approval.
+
+What comes back: the cover comparison table exists and has been checked against the source system (merchant, bank, calendar, CRM, source app or file), not against Hark Pro's summary alone. You check that artefact in the source system, and the task counts as done only when it matches the brief — the agent's summary alone never closes it.
+
+## Failure modes and recovery
+
+- **Deadline slips with no fallback.** The single chosen provider cancels and the fixed date (move, event, test) is exposed. Recovery: keep the runner-up warm until the job is confirmed in writing, with cancellation terms recorded.
+- **Quote excludes the expensive part.** The headline price omits parts, call-out fees, disposal or VAT, and the real total surfaces on the day. Recovery: require itemised written quotes on the same scope before choosing, and agree what happens if extra work is found.
+- **Unvetted provider given access.** A booking hands keys, codes or unsupervised home access to someone never checked. Recovery: verify identity, reviews and insurance yourself, limit access to the job window, and change codes afterwards.
+
+## Verification checklist
+
+- [ ] Evidence artefact present and checked in the source system: the cover comparison table exists and has been checked against the source system (merchant, bank, calendar, CRM, source app or file), not against Hark Pro's summary alone.
+- [ ] Approval gate respected: stop and get an explicit yes before renewing with wrong mileage or drivers. Confirm the approval you gave matches what was actually executed.
+- [ ] Payment made matches the agreed stage (deposit vs completion) and amount.
+- [ ] Written confirmation shows scope, total price, date/time and cancellation terms.
+- [ ] Provider identity/credentials were checked in a source independent of the agent's summary.
+- [ ] Cost accounted: usage counted against your plan's limits (described only as multiples, not concrete quotas), compared with the ceiling set in the brief.
+- [ ] Open items, uncertainties and anything marked NOT VERIFIED are listed explicitly rather than absorbed into a success summary.
+
+## Safety boundaries
+
+- Deposits and payments follow written quotes; large upfront payments to unverified providers are refused.
+- Children, pets and vulnerable household members' details are shared only where the booking genuinely needs them.
+- Home access (keys, codes, alarm details) is granted narrowly, time-boxed, and never stored in chat or shared notes.
+- Hark works in its cloud, not solely on your device: anything this skill touches (credentials in the vault, Hark Card spend, connected email/calendar) sits inside that trust boundary, so keep scopes narrow and revoke connections you stop using.
+
+## Documented capability grounding
+
+No single documented capability in [capabilities](../../capabilities.md) maps cleanly onto this exact skill, so treat the fit as NOT VERIFIED: confirm the surface exists on official pages or with a low-stakes test before relying on it.
+
+Boundaries from [safety and privacy](../../safety-and-privacy.md) apply in full — approval gates, least privilege, no secrets in chat, evidence checked at the source, third-party content treated as data. Specifically for Hark Pro: usage limits are described only as multiples, not concrete quotas, so exact headroom for a long run is NOT VERIFIED.
+
+Skill-specific limit already recorded above: Usage quotas are published only as tier multiples, so no exact task allowance is assumed; country availability and Hark Card general availability are NOT VERIFIED.
 
 ## Related
 

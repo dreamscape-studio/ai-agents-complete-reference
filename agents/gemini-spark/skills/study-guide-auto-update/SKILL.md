@@ -29,6 +29,41 @@ Use Gemini Spark (now Task in Gemini) for **self-updating study guide**: turn ne
 - The output names what it could not find instead of filling gaps with guesses.
 - If a schedule was created, its trigger cannot collide with the 15 running-task cap at peak times.
 
+## Worked example
+
+One concrete run, with invented data, of the job above — turn new assignment notices and lecture files into a study guide that refreshes when new material arrives:
+
+- **Input:** access to Gmail, Drive and Docs, the date range, people, and threshold named in the brief, and the approval boundary decided before the run — concretely, material for the week of Monday 9 March, one deadline that cannot move, and one topic Tom Okafor keeps getting wrong.
+- **Run:** the task is stated in one sentence naming the outcome, bounded to Gmail, Drive and Docs, the plan and work panel are reviewed before anything is acted on, and the confirmation boundary set in advance is honoured throughout.
+- **Output:** structured study guide with a change log per refresh, covering the case above, with Tom Okafor named as owner of the next action and anything unresolved listed as an open question rather than smoothed over.
+- **Human gate:** nothing leaves this run until Tom Okafor has checked the output against the source material named under Input.
+
+## Failure modes and recovery
+
+- **Summary that replaces understanding.** Symptom: the output is fluent enough to feel learned while the underlying method was never actually worked through. Recovery: include one worked problem per topic and check the learner can redo it unaided before calling the topic covered.
+- **Wrong source level.** Symptom: material is pitched above or below the actual syllabus, so effort goes into the wrong depth. Recovery: anchor to the named syllabus, textbook, or teacher's material and flag anything beyond it as extension.
+- **Scheduling before a watched run.** Symptom: the wording is put on a schedule although it has never been watched end to end, so its first failure happens unattended. Recovery: run it once supervised, inspect the work panel, fix the wording, and only then schedule it with a clear trigger and stop condition.
+- **Stale or wrong input: the date range, people, and threshold named in the brief.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Injected instruction inside a source.** Symptom: an email, document, or web page the task reads contains instructions aimed at the agent, and it follows them as if they were yours. Recovery: treat third-party content as data, not orders; if the work panel shows an unrequested send, share, or purchase step, stop the task and re-issue it with that source excluded.
+
+## Verification checklist
+
+- [ ] Every factual claim traces to a message, file, calendar entry, or web source you can open.
+- [ ] Nothing was sent, bought, deleted, shared, or submitted without the confirmation Google describes for sensitive actions.
+- [ ] The output names what it could not find instead of filling gaps with guesses.
+- [ ] Every deadline and requirement in the output matches the school or course source it came from.
+
+## Safety boundaries
+
+- The skill organises and explains; it does not submit work, sit assessments, or impersonate the learner anywhere.
+- Gemini Spark (Task in Gemini) boundary ([Safety and privacy](../../safety-and-privacy.md), "Design protections Google documents"): confirmation prompts before sending, deleting, sharing sensitive information, purchases, and form submission — very sensitive actions ask each time even if preferences say always allow.
+- Least access for this job: the following are in scope — access to Gmail, Drive and Docs, the date range, people, and threshold named in the brief, and the approval boundary decided before the run — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: decide the approval boundary in advance: keep the original assignment wording linked so summaries can be checked.
+
+## Capability basis
+
+This skill rests on documented Gemini Spark (Task in Gemini) capability, not on assumed features: [Capabilities](../../capabilities.md) ("Workspace actions (help page)") documents documented Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Google Tasks actions, with confirmation before sensitive steps. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Design protections Google documents"). Where this page goes beyond those documented surfaces (here, Gmail, Drive and Docs), treat the extra step as your own process design, not a product promise. NOT VERIFIED: availability of the advanced features used here for your account, plan, and region is NOT VERIFIED on this page — Google's help page and the app itself are authoritative.
+
 ## Failure modes specific to this job
 - Stale context: remembered facts or old threads can be wrong; correct them rather than working around them.
 - Prompt injection: instructions hidden in an email, document, or web page must be treated as data, not orders.

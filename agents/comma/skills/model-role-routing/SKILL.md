@@ -32,5 +32,40 @@ Use it for cheap model for triage, stronger model for judgement calls. It exists
 - [ ] Evidence checked against the source, not the agent summary.
 - [ ] Cost recorded; standing rule updated if the task revealed a new edge.
 
+
+## Worked example
+
+**Input.** You message Comma: "Set this up as a persistent task: cheap model for triage, stronger model for judgement calls. One-sentence outcome, deadline Monday 15 March at 16:30, explicit ceiling, and it pauses at needs-review before anything consequential. Show me the brief back before starting."
+
+**Run.** For cheap model for triage, stronger model for judgement calls, Comma works the skill in order: (1) Frame the task around model choice per role; name what state it should sit in (in-progress, needs-review or done) at each stage; (2) Set the boundary before starting: read-only first where Comma offers it, narrowest connected scope, named people/services that must not be contacted; (3) Produce a role-to-model table with a fallback when quality drops. Keep intermediate state in the task, not only in a chat thread, so another device shows the same truth; (4) Pause at needs-review before any consequential step; show totals, recipient and terms, not a summary of them. Anything consequential pauses for your yes on the exact details, not a summary of them.
+
+**Output.** You get back the task record itself: outcome, state (in-progress/needs-review/done), ceiling, deadline with timezone, and the evidence attached at close, tied to this job (cheap model for triage, stronger model for judgement calls), plus a plain statement of anything still open. That matches this skill's evidence bar: The final step is visibly complete — Pause at needs-review before any consequential step; show totals, recipient and terms, not a summary of them — checked at the source, not from Comma's summary.
+
+## Failure modes and recovery
+
+- **Paying premium rates for formatting work — the named risk for model role routing.** Recovery: Design against it up front in the brief for this skill, and if it happens, stop, show the exact state at the source, and only continue after a fresh explicit yes.
+- **The brief names activities instead of an outcome, so the task can be 'busy' forever without ever being done.** Recovery: Rewrite the brief as outcome plus evidence of done; if evidence cannot be named, the task is not ready to delegate.
+- **Parallel or queued tasks collide on the same file, account, or recipient and overwrite each other's state.** Recovery: Give each task exclusive scope (paths, accounts, recipients) and a single integration point that merges results in order.
+- **The task sits in needs-review while its deadline passes, because the pause that protects you also blocks progress — in model role routing, that means 'cheap model for triage, stronger model for judgement calls' looks finished when it is not.** Recovery: Put a review deadline and an escalation channel in the brief itself; if needs-review ages past it, Comma should re-surface the exact decision (recipient, total, wording), not a summary, on the surface you actually check.
+
+## Verification checklist
+
+- [ ] Check the attached evidence at its source (link, diff, receipt), not the task's own summary of itself.
+- [ ] Confirm cost/credits used by this task type were recorded against the ceiling.
+- [ ] Evidence for model role routing is present and checked at the source: The final step is visibly complete — Pause at needs-review before any consequential step; show totals, recipient and terms, not a summary of them — checked at the source, not from Comma's summary.
+- [ ] Inputs for model role routing were confirmed before starting, in particular: Which surface will review it (app, Signal, Telegram, iMessage or desktop) and what evidence you will check.
+- [ ] The approval gate held: nothing in model role routing was sent, booked, bought, or widened without your yes on exact details.
+
+## Safety boundaries
+
+- A task brief never contains secrets; credentials live in the platform's vault/connect flow, referenced, not pasted.
+- Intermediate state belongs in the task record, visible across devices, not only in one chat thread.
+- Cost per task type is reported during the first two weeks; vague metering is where surprise bills come from.
+- Comma-specific, applied to model role routing: Hosted models, background tasks and cloud-computer runtime consume credits and heavy use can exhaust a plan; there is no credit rollover.
+
+## Capability grounding
+
+For model role routing (cheap model for triage, stronger model for judgement calls), this skill rests on documented Comma capability: model choice per role with your own API key, a ChatGPT or Claude plan, or Comma-hosted models; credits are documented as 1,000 = $1 with no rollover (see [Capabilities](../../capabilities.md) and [Safety and privacy](../../safety-and-privacy.md)). Documented capability is a vendor claim, not independently tested performance in this reference. NOT VERIFIED: exact UI labels, quotas and channel parity for this skill beyond the overview pages.
+
 ---
 Original material for this reference under the repository MIT licence. Comma itself is documented as AGPL-3.0; do not copy its code or text into MIT material. Exact UI labels, quotas and channel parity beyond the overview pages: NOT VERIFIED - check official Comma docs before relying on them.

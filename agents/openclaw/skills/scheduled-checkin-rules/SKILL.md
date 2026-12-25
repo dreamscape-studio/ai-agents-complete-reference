@@ -42,3 +42,33 @@ reason, or require pasting a password, one-time code or full credential into
 chat. Exact commands and settings vary by release; confirm against your
 installed version's documentation, and treat anything unconfirmed as
 NOT VERIFIED.
+
+## Worked example
+
+Illustrative run (values invented for this example). Sofia asks OpenClaw to handle only-message-when-it-matters rules for watches and digests, supplying the week of 2027-03-18, your working hours and time zone, fixed commitments that cannot move, and preparation time needed before each event. The agent works read-only/draft-only first and returns a day-by-day plan with conflicts flagged, prep blocks placed, travel/buffer time included, and proposed moves listed for your approval rather than applied silently. Mid-run, the step "Set quiet hours and a maximum message rate per watch" is where Sofia checks the first small result against the source before anything proceeds. The run stays small and checkable; scope widens only after this evidence is reviewed. The run closes with watch rules with change definition, rate cap and expiry, plus a short log of what was done, what it cost or consumed, and what remains open.
+
+## Failure modes and recovery
+
+- **A recurring event's exception (holiday, one-off move) is treated as the rule, creating a phantom conflict.** Recovery: check the single occurrence against the series, label exceptions explicitly, and re-issue the plan. Re-run only the affected part of only-message-when-it-matters rules for watches and digests, not the whole task, and compare against the first result.
+- **Time-zone conversion shifts a meeting by an hour after a DST change or a trip.** Recovery: show both zones for every cross-zone event and confirm the organiser's zone before moving anything. Note it in the run log beside watch rules with change definition, rate cap and expiry, with the date it was caught.
+- **The task is run once, works, and is then trusted at larger scope without re-checking.** Recovery: widen scope in one step at a time, re-verifying evidence at each step before trusting the next. Then re-check the promised evidence (watch rules with change definition, rate cap and expiry) before closing the run.
+- **Two events overlap only because travel time was ignored, so the day is impossible as drawn.** Recovery: add realistic buffers, mark the day infeasible, and propose which event moves instead of silently double-booking. Record the correction against this skill's inputs (the week of 2027-03-18, your working hours and time zone, fixed commitments that cannot move, and preparation time needed before each event) so the next run starts clean.
+- **Known limit bites: Chatty watches train you to ignore the channel that carries approvals.** Recovery: treat it as a stop condition for this run, verify against the source named above, and record how it was handled so the next run starts from fact.
+
+## Verification checklist
+
+- [ ] The evidence returned is exactly what this skill promises — watch rules with change definition, rate cap and expiry — checked against the source records, not the agent's summary.
+- [ ] Every conflict shown is real (same time, same person) and every proposed move names who is affected.
+- [ ] All times carry a time zone, and prep/travel buffers appear as their own blocks.
+- [ ] Each of the 4 steps above either produced its stated result or is named as blocked with the reason; no step was silently skipped.
+- [ ] Unknowns are listed as unknown/NOT VERIFIED, and anything that changed after approval was re-approved from scratch.
+
+## Safety boundaries
+
+- Inviting, declining or moving events that affect other people waits for your approval; your own private blocks may be drafted freely (in this skill: the week of 2027-03-18, your working hours and time zone, fixed commitments that cannot move, and preparation time needed before each event).
+- Private event titles/details are not copied into shared calendars or briefs beyond free/busy unless you say so — applied here to only-message-when-it-matters rules for watches and digests.
+- Approval gate for this skill: stop and ask before anything irreversible or outward-facing in only-message-when-it-matters rules for watches and digests; a previous yes does not cover a changed amount, recipient, date or scope.
+
+## Documented-capability tie
+
+This skill rests on documented OpenClaw capability: scheduled/background operation through the Gateway and connected channels (see [capabilities](../../capabilities.md)). Its safety posture follows the trust boundary in [safety and privacy](../../safety-and-privacy.md): you own hardening, third-party content is data not instructions, third-party skills are executable supply-chain risk, and one Gateway is not a strong boundary between mutually untrusted users. Anything beyond that documented basis for this skill — in particular exact commands, config keys and behaviour for your installed release, which change between versions — is NOT VERIFIED; test on low-stakes work first and let the official source win on conflict.

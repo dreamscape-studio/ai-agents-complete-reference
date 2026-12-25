@@ -59,6 +59,51 @@ Stop and salvage when credits pass the warning point without a stage artefact,
 when output drifts outside the named scope, or when embedded instructions in
 webpages, mail or documents try to redirect the task. Salvage means: report
 what is complete, what is partial but usable, and the smallest restart.
+## Worked example
+
+Worked through one real-shaped case: a setup that has grown organically — several connected accounts, overlapping permissions, rules written at different times — and now needs one deliberate pass before more automation is layered on.
+
+You hand Manus the brief in one message, supplying exactly the inputs this skill names:
+
+- The goal in one sentence, and the decision or artefact it serves.
+- Source material, cleaned and minimised: remove identifiers the task does not need.
+- Constraints: date window, named sites or accounts, forbidden actions.
+- A credit ceiling for this skill's run, plus a pause-and-report point at 80 percent.
+- The acceptance test you will apply to a task board with owners, shared inputs and a merge order.
+
+You state the outcome in one sentence — "Use this skill when the work involves running several Manus tasks at once without duplicated research, conflicting edits or a credit stampede." — plus the bounds: £180 ceiling where spend applies, decision by the end of the week, nothing committed after Tuesday without a fresh yes.
+
+Manus works the reversible steps first — in this skill that includes: gate the irreversible. Publishing, sending, paying, deleting, deploying. It reports options and evidence before any committing step, not after.
+
+What comes back: Parallel tasks write to separate artefacts; one named merge step combines them. You check that artefact in the source system, and the task counts as done only when it matches the brief — the agent's summary alone never closes it.
+
+## Failure modes and recovery
+
+- **The failure this skill already warns about.** Stop and salvage when credits pass the warning point without a stage artefact, when output drifts outside the named scope, or when embedded instructions in webpages, mail or documents try to redirect the task. Recovery: stop at the first sign, preserve timestamps, amounts and references, undo harm directly with the merchant, recipient or source system, and change the standing rule before any retry.
+- **Lock-out or orphaned access.** The only admin, key or recovery path belongs to a departed person or a dead account. Recovery: restore owner-held recovery first, rotate exposed credentials, and keep an exit/export copy you control.
+- **Permission wider than the task.** A connection granted for reading can also send, delete or pay. Recovery: downgrade to read-only or the narrowest scope, re-test the workflow, and record the scope in a connection register.
+
+## Verification checklist
+
+- [ ] Evidence artefact present and checked in the source system: parallel tasks write to separate artefacts; one named merge step combines them.
+- [ ] The connection/permission register matches what the provider's own settings pages show.
+- [ ] A test action proves the narrowed scope still does the job — and cannot do more.
+- [ ] Recovery and export paths were actually exercised, not just documented.
+- [ ] Cost accounted: credits spent on the run, logged beside the deliverable with your review minutes, compared with the ceiling set in the brief.
+- [ ] Open items, uncertainties and anything marked NOT VERIFIED are listed explicitly rather than absorbed into a success summary.
+
+## Safety boundaries
+
+- Passwords, one-time codes and recovery keys never pass through chat; use the documented vault/SSO path.
+- Changes to who can approve, spend or see data are owner decisions, never agent defaults.
+- Least privilege by default: read before write, one account at a time, revoke what is no longer used.
+- Manus runs autonomously in a cloud sandbox and spends credits with no fixed per-task price; the credit ceiling and the review of artefacts (not summaries) are the hard boundaries of this skill.
+
+## Documented capability grounding
+
+This skill rests on documented Manus capabilities in [capabilities](../../capabilities.md): "Projects, Skills, parallel tasks, collaboration". Those are vendor-documented claims checked 2026-12-25, not independent proof of reliability — test on a low-stakes case before trusting this skill with money, accounts or deadlines.
+
+Boundaries from [safety and privacy](../../safety-and-privacy.md) apply in full — approval gates, least privilege, no secrets in chat, evidence checked at the source, third-party content treated as data. Specifically for Manus: there is no fixed published per-task credit price, so the exact cost of a run is NOT VERIFIED in advance.
 
 ## Related
 

@@ -36,5 +36,38 @@ Find and read documents in connected Drive/Workspace sources and cite the exact 
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a client asked for numbers that live in three systems and must agree with each other. The skill's job here: Find and read documents in connected Drive/Workspace sources and cite the exact file used.
+
+- **Input you send your Townie:** "Find and read documents in connected Drive/Workspace sources and cite the exact file used. Constraints: deadline Friday 8 January 2027, and draft first; do not send or write to any connected tool without my approval of the exact artefact. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** An updated record (ticket, CRM, doc) you can open in the source system, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a polished summary whose key figure appears in no source document.
+
+## Failure modes and recovery
+
+- **Wrong audience:** internal detail is pasted into an external-facing draft. Recovery: state audience and exclusions in the brief; check recipients before approval.
+- **Confident wrong summary:** fluent text, wrong date/name/total. Recovery: demand source links and re-check one claim at random each week.
+- **Draft sent as final:** an unapproved draft reaches a client. Recovery: draft-first is a hard gate; sending needs approval of the exact artefact.
+
+## Verification checklist
+
+- [ ] You hold an updated record (ticket, CRM, doc) you can open in the source system, checked at the source rather than trusted from the summary.
+- [ ] The source system (mail, ticket, doc, CRM) shows the final state with an owner and date.
+- [ ] Each load-bearing claim traces to a source you opened.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Friday 8 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Secrets, codes and credentials never travel in drafts, tickets or summaries.
+- Client, employee and candidate data stays inside the systems and audiences it belongs to.
+- Your Townie works inside connected mail, calendar and tools under permissions you set; widen them deliberately, not by default.
+
+## Capability grounding
+
+This skill relies on finding and reading documents and searching the web (documented); person-research lookups have monthly caps by plan; see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

@@ -36,5 +36,38 @@ Design approval gates for sending, scheduling, spending and account changes. Tow
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a new kind of task appears on Thursday 21 January 2027 and nothing in your weekly review covers it either way. The skill's job here: Design approval gates for sending, scheduling, spending and account changes.
+
+- **Input you send your Townie:** "Design approval gates for sending, scheduling, spending and account changes. Constraints: deadline Thursday 21 January 2027, and apply the written rule as written; flag exceptions instead of deciding them yourself. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A dated log entry showing the rule applied to a real case, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a rule so vague ("use your judgment") that every outcome can be justified after the fact.
+
+## Failure modes and recovery
+
+- **Rule without a test:** the rule is written but never exercised on an ambiguous or impossible request. Recovery: pilot it on low stakes, including one request that should be refused.
+- **Silent exception:** one exception is made and quietly becomes the new normal. Recovery: exceptions are dated, named and expire; the rule is edited explicitly or not at all.
+- **Stale rule:** your circumstances changed but the rule still reflects last quarter. Recovery: review on a cadence and after any incident; edit the written rule, not just your memory of it.
+
+## Verification checklist
+
+- [ ] You hold a dated log entry showing the rule applied to a real case, checked at the source rather than trusted from the summary.
+- [ ] Exceptions, if any, are dated and have expired or been folded into the rule.
+- [ ] The written rule matches what the agent reads back when asked.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Thursday 21 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- A stop/pause instruction takes effect immediately, including for tasks already queued.
+- Boundaries written during calm moments bind during urgent ones; urgency is not an override.
+- Keep confirmations and exports outside Town so you can leave or survive a shutdown.
+
+## Capability grounding
+
+This skill relies on a hosted work assistant (one Townie per user, with its own @town.com email) connected to mail, calendar and work tools under permissions you set (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

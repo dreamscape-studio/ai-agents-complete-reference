@@ -38,6 +38,40 @@ The following must not happen without your explicit approval: exceptions for str
 
 A month with zero violations. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a language practice starts on Saturday 30 January 2027 with a 4-minute daily minimum and a weekly review. The skill's job here: Use this when proactive texts need hard boundaries.
+
+- **Input you send Tomo:** "Negotiate quiet hours Tomo must respect. I am giving you: Quiet hours; Time zone; Weekend rule; Exceptions of none. Constraints: start/review date Saturday 30 January 2027, and check in at the agreed cadence only, and pause immediately if I say pause. Report back with evidence I can check, not just a summary."
+- **What happens:** You text Tomo the goal in one message; Tomo repeats back what it understood and what it will remember, you correct anything wrong immediately, and you agree the check-in cadence and the proof you will send back. The hard gate here: exceptions for streaks or games must not happen without your explicit approval.
+- **Output you should get back:** A month with zero violations. In this example that means a streak/tally you can see, with misses recorded honestly, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** a streak that stays "alive" because misses were quietly forgiven after the fact.
+
+## Failure modes and recovery
+
+- **Check-in fatigue:** messages arrive at the wrong time and get ignored. Recovery: move timing, cut frequency, or change proof format before quitting the goal.
+- **Memory error compounding:** the agent remembers the wrong target/cadence and every check-in repeats it. Recovery: read-back at setup and correct immediately, in the same thread.
+- **Goal pile-up:** new goals are added without parking old ones. Recovery: one active push at a time; parked goals get a restart date or are dropped explicitly.
+- **Gate bypass:** exceptions for streaks or games happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: a month with zero violations.
+- [ ] After one week there is a keep/shrink/drop decision based on evidence.
+- [ ] The tally matches the proof you actually sent, misses included.
+- [ ] The read-back matches your inputs exactly: Quiet hours; Time zone; Weekend rule.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- A missed goal is data, not a character verdict; tone stays on the action.
+- Accountability is opt-in and revocable; pausing check-ins must be one message, no argument.
+- A group chat is not private: Tomo receives everything in it and replies are visible to all participants.
+
+## Capability grounding
+
+This skill relies on text-first chat with goal memory and proactive check-ins about habits and progress (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: public API/MCP/SDK, exact model identity, message caps, Android app and WhatsApp channel are NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Enforcement detail is NOT VERIFIED; measure it. Exact messaging limits, free-tier caps, Android/WhatsApp availability, any public API/MCP, and booking/shopping/phone-call abilities were NOT VERIFIED in official sources checked 2026-12-25; Tomo is not medical or therapeutic care. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

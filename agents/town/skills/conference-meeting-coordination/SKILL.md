@@ -37,6 +37,40 @@ The following must not happen without your explicit approval: committing fees wi
 
 A schedule with follow-up list. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: your study group can only meet on Monday 18 January 2027, and the invite must state the time zone explicitly. The skill's job here: Use this when meeting targets in a compressed week.
+
+- **Input you send your Townie:** "Coordinate conference meetings. I am giving you: Targets; Availability; Briefing needs. Constraints: deadline Monday 18 January 2027, and do not move or shorten any existing commitment without asking me first. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written. The hard gate here: committing fees without approval must not happen without your explicit approval.
+- **Output you should get back:** A schedule with follow-up list. In this example that means a written read-back of the agreed window before invites are sent, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** an invite at the right clock time in the wrong time zone, discovered on the day.
+
+## Failure modes and recovery
+
+- **Duplicate events:** the same meeting exists twice with different attendees. Recovery: search before creating, and cancel the stale copy explicitly.
+- **Buffer erosion:** back-to-back bookings leave no travel or preparation time. Recovery: state hard exclusions and buffers as constraints, not preferences.
+- **Deadline silence:** nothing is heard until the deadline itself. Recovery: schedule the bad-news checkpoint early enough to still act.
+- **Gate bypass:** committing fees without approval happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: a schedule with follow-up list.
+- [ ] Every attendee received the same version; there is exactly one live invite.
+- [ ] The event shows the correct date, time zone, attendees and location/link in the calendar itself.
+- [ ] The read-back matches your inputs exactly: Targets; Availability; Briefing needs.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Calendar details of other people (titles, locations) are not shared beyond what scheduling needs; busy/free is enough.
+- Do not accept or decline invitations in someone else's name without their explicit instruction.
+- Keep confirmations and exports outside Town so you can leave or survive a shutdown.
+
+## Capability grounding
+
+This skill relies on viewing calendars, checking availability, and scheduling/managing meetings (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Booking abilities are not documented. Per-task credit cost is not published in sources checked 2026-12-25, so real monthly cost must be measured in your account; no self-hosted option is documented, and sign-in is documented mainly via Google/Microsoft accounts. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

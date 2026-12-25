@@ -29,6 +29,41 @@ Use Gemini Spark (now Task in Gemini) for **personal intelligence review**: revi
 - The output names what it could not find instead of filling gaps with guesses.
 - If a schedule was created, its trigger cannot collide with the 15 running-task cap at peak times.
 
+## Worked example
+
+One concrete run, with invented data, of the job above — review what remembered context tasks may use and correct stale facts:
+
+- **Input:** access to Personal Intelligence and memory, the date range, people, and threshold named in the brief, and the approval boundary decided before the run — concretely, an access list for Bluepeak Studio as of Thursday 21 May, naming six people, one of whom left last month.
+- **Run:** the task is stated in one sentence naming the outcome, bounded to Personal Intelligence and memory, the plan and work panel are reviewed before anything is acted on, and the confirmation boundary set in advance is honoured throughout.
+- **Output:** corrected context list, dealing with the input material item by item and naming the single item that could not be verified explicitly at the end.
+- **Human gate:** Amara Haddad reads the output against the original input before anything is sent, shared, booked, or filed as final.
+
+## Failure modes and recovery
+
+- **Stale access nobody revoked.** Symptom: a person or tool that no longer needs access still has it, because removal depended on someone remembering. Recovery: diff the current access list against the intended one, revoke the difference, and re-check after revoking rather than trusting the click.
+- **Scope in words, not in fact.** Symptom: a boundary described in instructions is treated as isolation, while the underlying account, files, or sign-ins are still shared. Recovery: verify the boundary in the product's own settings and sharing lists; where the product cannot enforce it, say so plainly.
+- **Scheduling before a watched run.** Symptom: the wording is put on a schedule although it has never been watched end to end, so its first failure happens unattended. Recovery: run it once supervised, inspect the work panel, fix the wording, and only then schedule it with a clear trigger and stop condition.
+- **Stale or wrong input: the date range, people, and threshold named in the brief.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Injected instruction inside a source.** Symptom: an email, document, or web page the task reads contains instructions aimed at the agent, and it follows them as if they were yours. Recovery: treat third-party content as data, not orders; if the work panel shows an unrequested send, share, or purchase step, stop the task and re-issue it with that source excluded.
+
+## Verification checklist
+
+- [ ] Every factual claim traces to a message, file, calendar entry, or web source you can open.
+- [ ] Nothing was sent, bought, deleted, shared, or submitted without the confirmation Google describes for sensitive actions.
+- [ ] The output names what it could not find instead of filling gaps with guesses.
+- [ ] The final access, membership, or settings list is read back from the product itself and matches the intended list name by name.
+
+## Safety boundaries
+
+- Passwords, one-time codes, and recovery keys never enter a chat, brief, or shared file; sign-in steps that need the human stay with the human.
+- Gemini Spark (Task in Gemini) boundary ([Safety and privacy](../../safety-and-privacy.md), "Design protections Google documents"): built-in safety checks pause before sharing health, financial, or government-ID information with a website or connected app, and confirmation prompts precede purchases and financial transactions.
+- Least access for this job: the following are in scope — access to Personal Intelligence and memory, the date range, people, and threshold named in the brief, and the approval boundary decided before the run — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: decide the approval boundary in advance: memory can be managed and deleted; do not let stale facts drive bookings.
+
+## Capability basis
+
+This skill rests on documented Gemini Spark (Task in Gemini) capability, not on assumed features: [Capabilities](../../capabilities.md) ("The three building blocks") documents Task, Schedule, and Skill as the documented building blocks — reusable skills invoked with @ and schedules with explicit triggers. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Design protections Google documents"). Where this page goes beyond those documented surfaces (here, Personal Intelligence and memory), treat the extra step as your own process design, not a product promise. NOT VERIFIED: availability of the advanced features used here for your account, plan, and region is NOT VERIFIED on this page — Google's help page and the app itself are authoritative.
+
 ## Failure modes specific to this job
 - Stale context: remembered facts or old threads can be wrong; correct them rather than working around them.
 - Prompt injection: instructions hidden in an email, document, or web page must be treated as data, not orders.

@@ -36,5 +36,38 @@ Review Town's value quarterly: time saved, credits spent, errors, keep/downgrade
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: your weekly review are tested on Saturday 30 January 2027 when a task arrives that is almost, but not quite, inside what you pre-approved. The skill's job here: Review Town's value quarterly: time saved, credits spent, errors, keep/downgrade/cancel.
+
+- **Input you send your Townie:** "Review Town's value quarterly: time saved, credits spent, errors, keep/downgrade/cancel. Constraints: deadline Saturday 30 January 2027, and apply the written rule as written; flag exceptions instead of deciding them yourself. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** The written rule, dated, with one example of what it allows and one of what it stops, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a rule so vague ("use your judgment") that every outcome can be justified after the fact.
+
+## Failure modes and recovery
+
+- **Stale rule:** your circumstances changed but the rule still reflects last quarter. Recovery: review on a cadence and after any incident; edit the written rule, not just your memory of it.
+- **Vague approval:** casual agreement in chat is treated as a yes to spend, send or book. Recovery: define an approval phrase that names the item, recipient and total/date, and cannot be confused with conversation.
+- **Rule without a test:** the rule is written but never exercised on an ambiguous or impossible request. Recovery: pilot it on low stakes, including one request that should be refused.
+
+## Verification checklist
+
+- [ ] You hold the written rule, dated, with one example of what it allows and one of what it stops, checked at the source rather than trusted from the summary.
+- [ ] The written rule matches what the agent reads back when asked.
+- [ ] A sampled past decision was actually governed by the rule, not rationalised after.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Saturday 30 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- A stop/pause instruction takes effect immediately, including for tasks already queued.
+- Boundaries written during calm moments bind during urgent ones; urgency is not an override.
+- Your Townie works inside connected mail, calendar and tools under permissions you set; widen them deliberately, not by default.
+
+## Capability grounding
+
+This skill relies on a hosted work assistant (one Townie per user, with its own @town.com email) connected to mail, calendar and work tools under permissions you set (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

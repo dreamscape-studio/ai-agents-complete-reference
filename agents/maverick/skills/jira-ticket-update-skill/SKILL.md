@@ -48,6 +48,44 @@ Stop and get an explicit human yes at Maverick's approval prompt, before anythin
 - What counts as one of the 500 Pro tasks, free-tier allowances, rollover, languages beyond English and country availability are NOT VERIFIED
 - Pricing context: Free beta reported (iMessage access, group chats, approval prompts); Pro reported at EUR 27/month with 500 tasks/month, 20 connected apps, scheduled tasks and persistent memory; no official pricing page was located, so this is a reported snapshot checked 2026-12-25. Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: a board where Jonas's ticket has sat in review since Thursday and three related issues describe the same bug. The job is a ticket transition or comment proposed with its current state. Hand Maverick the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Source: a reported Jira integration, opened and checked before the request is sent
+- Plus, stated up front: the exact project or queue, which statuses you may change, and what must only be reported, never edited.
+
+Request: "A ticket transition or comment proposed with its current state. Constraints: the exact project or queue, which statuses you may change, and what must only be reported, never edited. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: From-state and to-state shown before approval, produced for the Thursday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — moving a ticket past a review step it has not passed.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **A bulk update closes or reassigns tickets that only looked like duplicates.** Recovery: preview the exact list before applying, and keep an undo path (export or activity log) for the batch.
+- **A status is changed to match the summary the agent wanted to give, not the work's real state.** Recovery: verify status against the linked artefact (commit, reply, delivery) before accepting the change.
+- **Customer or client details from a ticket are pasted into another tool to 'add context'.** Recovery: link to the record instead of copying its contents across systems.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: from-state and to-state shown before approval.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify from-state and to-state shown before approval".
+- [ ] Changed records match the previewed list exactly.
+- [ ] Each status change is backed by its linked artefact.
+- [ ] No personal data was copied into a second system.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Write access to work systems is scoped to the queues named in the task; everything else is read-only.
+- Customer data stays in its system of record; summaries carry IDs and links, not copied personal details.
+- Bulk changes always preview first and keep a reversible record.
+- Maverick-specific boundary: the permission prompt is the control, so approval fatigue is the risk — read recipient, amount, date and wording on every prompt, and keep payments and messages to employers, family and officials in a slow lane. In group chats, other participants' messages are processed, so tell the group Maverick is present; limited human review for product improvement can be opted out of by email (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Maverick capability: connected apps (a secondary directory lists 28 named integrations; the exact current catalogue is NOT VERIFIED) (see [capabilities](../../capabilities.md)). The safety rules above follow [Maverick safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Maverick sources.
 ## Related
 
 - [Maverick overview](../../README.md)

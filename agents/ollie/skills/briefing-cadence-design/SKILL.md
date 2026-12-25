@@ -45,3 +45,43 @@ A 6 a.m. briefing for a household that decides at 7:30.
 - The output above exists and a second household member has read it.
 - Open gaps are written as tasks with owners, not left as assumptions.
 - No step depends on Ollie being reachable; if a step names the old text thread, it is reading history, not sending to a live service.
+
+## Worked example
+
+Scenario: a Thursday that must fit a 09:30 deadline, two follow-ups owed to Mei, and one task that has slipped three times. The job is choose briefing times and frequency the family will actually read. Run it by hand or with a replacement you have chosen, using the historical Ollie workflow as the specification — Ollie itself shut down on 2026-11-06 and cannot execute any step.
+
+Inputs handed over:
+- Work and school start times — complete, including the awkward exceptions
+- Historical briefing habit — the actual item for this run, not the category name
+- Plus, stated up front: the fixed points that cannot move, the one outcome that makes the day count, and what may be dropped.
+
+Request: "Rebuild this without Ollie: Choose briefing times and frequency the family will actually read. Show me the plan first and flag anything you cannot confirm as NOT VERIFIED."
+
+Output that counts: A cadence decision with trial notes and section keep-or-cut list, produced for the Thursday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — a 6 a.m.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The plan is a list of everything, sequenced by nothing, so the deadline item is reached last.** Recovery: require the plan to sequence by deadline and dependency, and to name what is deliberately dropped.
+- **Reminders multiply until they are ignored, including the one that mattered.** Recovery: cap reminder count per item and escalate by changing channel or owner, not by repeating louder.
+- **A slipped task is rescheduled unchanged for the fourth time.** Recovery: shrink it, delegate it, or kill it explicitly; a fourth identical reschedule is a decision to avoid.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: a cadence decision with trial notes and section keep-or-cut list.
+- [ ] The middle step was really done, not skipped: "test weekday-only versus daily for two weeks".
+- [ ] Fixed points and deadlines appear in the plan at their real times.
+- [ ] Every follow-up names its owner and next date.
+- [ ] Dropped items are listed as dropped, not silently missing.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- A plan that contacts other people still passes the approval gate before any message is sent.
+- Proactive check-ins stay inside the hours and channels you set; quiet hours are a boundary, not a suggestion.
+- Personal notes captured for planning are not quoted back to other people as context.
+- Ollie-specific boundary: Ollie is closed — it shut down effective 2026-11-06 — so this skill is historical/migration reference only and must never be run as a live Ollie procedure or depend on the old text thread answering. Post-shutdown data-deletion timing and export format beyond the promised text export are NOT VERIFIED; treat any surviving family data as sensitive and keep it under household control (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ollie capability: (historical) shared family briefings for partners/household members in one thread (see [capabilities](../../capabilities.md)). The safety rules above follow [Ollie safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ollie sources.

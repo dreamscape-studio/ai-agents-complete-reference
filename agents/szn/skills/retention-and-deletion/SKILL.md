@@ -36,6 +36,41 @@ A confirmation, sent-text copy, tally, register entry or dated note that you can
 
 Deletion behaviour is documented as a control, but its completeness and timing are NOT VERIFIED; keep your own copies of what matters.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a stored preference about exported records is wrong and keeps skewing new tasks. The skill's job here: Act on the documented rule that task history is retained until deletion.
+
+- **Input you send szn:** "Act on the documented rule that task history is retained until deletion. Constraints: deadline Friday 8 January 2027, and do not delete or export anything beyond the scope I named without asking first. Report back with evidence I can check, not just a summary."
+- **What happens:** Following the procedure above: Decide what you will delete routinely and what you must keep yourself first. Delete finished sensitive tasks after saving confirmations. Test deletion on a harmless task and observe the result.
+- **Output you should get back:** A deletion record naming what was deleted, when, and what was kept and why, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** "Deleted" with no record of scope, while copies remain in threads or backups (NOT VERIFIED either way).
+
+## Failure modes and recovery
+
+- **Export that will not open:** the export is a proprietary dump you cannot read. Recovery: export early, open it, and check the fields you would actually need after leaving.
+- **Memory drift:** a stale preference silently overrides your current instruction. Recovery: audit stored preferences on a cadence and correct them explicitly, in writing.
+- **Wrong-person data:** facts about someone else are stored as if they were yours. Recovery: separate whose data it is before storing, especially from group threads.
+- **Ignoring the caution above:** Deletion behaviour is documented as a control, but its completeness and timing are NOT VERIFIED; keep your own copies of what matters. Recovery: turn that caution into a written standing rule before the next run, and check the next output specifically against it.
+
+## Verification checklist
+
+- [ ] You hold a deletion record naming what was deleted, when, and what was kept and why, checked at the source rather than trusted from the summary.
+- [ ] Corrected preferences read back exactly as you stated them.
+- [ ] The export opens and contains the records you sampled for.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Friday 8 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Deletion behaviour is documented as a control, but its completeness and timing are NOT VERIFIED; keep your own copies of what matters.
+- Keep your own copies of confirmations and records; do not let the service be the only copy.
+- Sensitive categories (health, finances, identity documents) get the shortest retention you can set.
+- Early-preview status means behaviour can change without a published changelog; keep your own dated log of approvals and outcomes.
+
+## Capability grounding
+
+This skill relies on per-channel consent controls for outbound email/calls/texts, task/account deletion and STOP opt-out for texts (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: memory controls, retention scope and backup deletion are NOT VERIFIED in official sources checked. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Record it
 
 Log the outcome, cost or credits, evidence checked and any rule you changed. During early preview, your own dated log is more reliable than memory, secondary reporting, or an undocumented behaviour change. Where a fact above could not be confirmed from official sources checked 2026-12-25, it is marked NOT VERIFIED and should limit how much authority you grant.

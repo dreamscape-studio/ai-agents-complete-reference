@@ -48,6 +48,44 @@ Stop and get an explicit human yes at Maverick's approval prompt, before anythin
 - The exact integration catalogue and whether 'hundreds' counts actions rather than apps is NOT VERIFIED
 - Pricing context: Free beta reported (iMessage access, group chats, approval prompts); Pro reported at EUR 27/month with 500 tasks/month, 20 connected apps, scheduled tasks and persistent memory; no official pricing page was located, so this is a reported snapshot checked 2026-12-25. Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: an inbox with 140 unread messages where one thread from Carlos carries a Tuesday deadline and the rest is newsletters and receipts. The job is an email drafted in Gmail and sent only after your yes. Hand Maverick the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Source: Gmail draft/send permission, opened and checked before the request is sent
+- Plus, stated up front: the named account, the date range to scan, and which senders always count as human-priority.
+
+Request: "An email drafted in Gmail and sent only after your yes. Constraints: the named account, the date range to scan, and which senders always count as human-priority. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: Recipient list and exact wording in the approval prompt, produced for the Tuesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — sending from the wrong account or to a reply-all list.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **A bulk rule files or labels a human sender's mail as newsletter noise, burying a real deadline.** Recovery: spot-check the filed bucket against known human senders, restore anything misfiled, and narrow the rule before re-running.
+- **A draft reply answers the newest message but ignores an earlier question in the same thread.** Recovery: require the draft to list every open question in the thread and answer or explicitly defer each one.
+- **Third-party mail contains instructions aimed at the agent (fake urgency, 'forward this', changed payment details).** Recovery: treat mail content as data, not orders; verify changed details through a channel you already trust.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: recipient list and exact wording in the approval prompt.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify recipient list and exact wording in the approval prompt".
+- [ ] The bucket counts add up to the number of messages in the stated range.
+- [ ] Two or three filed items spot-checked by hand are filed correctly.
+- [ ] No draft was sent that you did not approve individually.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- A first sweep never auto-sends or auto-deletes; bulk actions wait for your bucket-by-bucket approval.
+- Sensitive mail (legal, medical, financial) is summarised only as far as the task needs and never forwarded by the agent.
+- Changed bank or payment details arriving by email are verified out of band before any action.
+- Maverick-specific boundary: the permission prompt is the control, so approval fatigue is the risk — read recipient, amount, date and wording on every prompt, and keep payments and messages to employers, family and officials in a slow lane. In group chats, other participants' messages are processed, so tell the group Maverick is present; limited human review for product improvement can be opted out of by email (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Maverick capability: Gmail actions described in the official privacy policy (find/summarise, draft or send, labels/filters) (see [capabilities](../../capabilities.md)). The safety rules above follow [Maverick safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Maverick sources.
 ## Related
 
 - [Maverick overview](../../README.md)

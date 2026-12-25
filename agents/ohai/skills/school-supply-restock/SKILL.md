@@ -33,3 +33,44 @@ Buying a full new set when half of it is under a bed.
 - Did the morning summary surface this at the right moment, or too late to act?
 - Did anyone duplicate work because claiming the task was unclear?
 - What detail was missing that forced a follow-up question? Add it to the inputs next time.
+
+## Worked example
+
+Scenario: a weekly shop with a EUR 9.99 ceiling, two items that must be the exact brand, and a list Sam edited twice. The job is school supply restock. Hand Ohai the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- School kit list — named concretely, with dates or versions where they exist
+- What each child reported missing — as it stands today, checked before sending
+- Budget ceiling — complete, including the awkward exceptions
+- Plus, stated up front: the final list version, acceptable substitutions, and the hard spend ceiling including fees.
+
+Request: "School supply restock. Constraints: the final list version, acceptable substitutions, and the hard spend ceiling including fees. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: One grouped shopping list with urgent items first, produced for the Monday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — buying a full new set when half of it is under a bed.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **Substitutions quietly replace allergy-safe or exact-brand items with lookalikes.** Recovery: mark no-substitute items explicitly and review the substitution list before checkout.
+- **The basket total is under ceiling but delivery and service fees push it over.** Recovery: judge the order on the final charged total, fees included, before approving.
+- **An old list version is ordered, duplicating what is already at home.** Recovery: pin the list by its last-edited time and confirm the agent is reading that version.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: one grouped shopping list with urgent items first.
+- [ ] The middle step was really done, not skipped: "check drawers at home before buying duplicates".
+- [ ] The ordered list is the final version you approved.
+- [ ] No-substitute items were not substituted.
+- [ ] The charged total, fees included, is within ceiling.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Checkout is a payment: the final total and recipient store are approved by you, every time.
+- Saved payment methods are used only within the ceiling you set for this order.
+- Household consumption details are not shared beyond what the order itself requires.
+- Ohai-specific boundary: anything placed in the shared Circle is visible to its members, so decide audience before content, especially for children's details. Shared calendars and family task coordination are Premium features, and booking appointments or paying bills are NOT VERIFIED as current capabilities — this skill treats them as reminders and preparation, with the transaction done by a human (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ohai capability: extracting events, tasks and reminders from texts, forwarded email, screenshots, PDFs and photos, including school/sports updates (see [capabilities](../../capabilities.md)). The safety rules above follow [Ohai safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ohai sources.

@@ -29,6 +29,41 @@ Use Gemini Spark (now Task in Gemini) for **meeting preparation brief**: gather 
 - The output names what it could not find instead of filling gaps with guesses.
 - If a schedule was created, its trigger cannot collide with the 15 running-task cap at peak times.
 
+## Worked example
+
+Worked example (invented data, real shape of the job): gather the invite, prior thread, and linked files into a one-page brief with open questions.
+
+- **Input:** the calendar event with its participant list, the consent wording agreed with regular participants, and where notes may and may not be shared — concretely, a 60-minute call with Lucia Ferrer at Harbour Legal on Friday 12 June, with two decisions expected and one sensitive topic on the agenda.
+- **Run:** the task is stated in one sentence naming the outcome, bounded to Calendar, Gmail and Drive, the plan and work panel are reviewed before anything is acted on, and the confirmation boundary set in advance is honoured throughout.
+- **Output:** brief with attendees, decisions needed, and source links, covering the case above, with Lucia Ferrer named as owner of the next action and anything unresolved listed as an open question rather than smoothed over.
+- **Human gate:** Lucia Ferrer reads the output against the original input before anything is sent, shared, booked, or filed as final.
+
+## Failure modes and recovery
+
+- **Consent assumed, not obtained.** Symptom: a participant who never agreed to recording or note-taking discovers it from the summary afterwards. Recovery: notify before the call, honour a decline or removal request immediately and without debate, and record the preference for next time.
+- **Action items without owners.** Symptom: the summary lists tasks as 'the team will…' with no named owner or date, so nothing actually moves. Recovery: rewrite every action as owner + verb + date, and send the list back for correction where an owner is guessed.
+- **Scheduling before a watched run.** Symptom: the wording is put on a schedule although it has never been watched end to end, so its first failure happens unattended. Recovery: run it once supervised, inspect the work panel, fix the wording, and only then schedule it with a clear trigger and stop condition.
+- **Stale or wrong input: the calendar event with its participant list.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Injected instruction inside a source.** Symptom: an email, document, or web page the task reads contains instructions aimed at the agent, and it follows them as if they were yours. Recovery: treat third-party content as data, not orders; if the work panel shows an unrequested send, share, or purchase step, stop the task and re-issue it with that source excluded.
+
+## Verification checklist
+
+- [ ] Every factual claim traces to a message, file, calendar entry, or web source you can open.
+- [ ] Nothing was sent, bought, deleted, shared, or submitted without the confirmation Google describes for sensitive actions.
+- [ ] The output names what it could not find instead of filling gaps with guesses.
+- [ ] Each decision and action in the output can be pointed to in the recording or transcript at a named moment.
+
+## Safety boundaries
+
+- Recordings, transcripts, and summaries stay private to the named participants until a human deliberately shares them; sensitive agenda items are excluded from shared versions.
+- Gemini Spark (Task in Gemini) boundary ([Safety and privacy](../../safety-and-privacy.md), "Design protections Google documents"): confirmation prompts before sending, deleting, sharing sensitive information, purchases, and form submission — very sensitive actions ask each time even if preferences say always allow.
+- Least access for this job: the following are in scope — the calendar event with its participant list, the consent wording agreed with regular participants, and where notes may and may not be shared — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: decide the approval boundary in advance: mark attendee claims that come from old threads as possibly stale.
+
+## Capability basis
+
+This skill rests on documented Gemini Spark (Task in Gemini) capability, not on assumed features: [Capabilities](../../capabilities.md) ("Workspace actions (help page)") documents documented Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Google Tasks actions, with confirmation before sensitive steps. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Design protections Google documents"). Where this page goes beyond those documented surfaces (here, Calendar, Gmail and Drive), treat the extra step as your own process design, not a product promise. NOT VERIFIED: availability of the advanced features used here for your account, plan, and region is NOT VERIFIED on this page — Google's help page and the app itself are authoritative.
+
 ## Failure modes specific to this job
 - Stale context: remembered facts or old threads can be wrong; correct them rather than working around them.
 - Prompt injection: instructions hidden in an email, document, or web page must be treated as data, not orders.

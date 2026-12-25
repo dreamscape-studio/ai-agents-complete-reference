@@ -29,6 +29,41 @@ Use Gemini Spark (now Task in Gemini) for **image generation inside a task**: ge
 - The output names what it could not find instead of filling gaps with guesses.
 - If a schedule was created, its trigger cannot collide with the 15 running-task cap at peak times.
 
+## Worked example
+
+Invented example, using this skill exactly as written — generate or edit an image for a document or flyer and place it in context:
+
+- **Input:** access to Nano Banana image models, the date range, people, and threshold named in the brief, and the approval boundary decided before the run — concretely, a brief from Lucia Ferrer for Mossfield School, needed Wednesday 6 May, with one supplied logo file and no approved photography.
+- **Run:** the task is stated in one sentence naming the outcome, bounded to Nano Banana image models, the plan and work panel are reviewed before anything is acted on, and the confirmation boundary set in advance is honoured throughout.
+- **Output:** image file with the prompt recorded for the case above, dated, with a source or source reference beside every figure and date, and the one ambiguous item flagged for Lucia Ferrer instead of guessed.
+- **Human gate:** nothing leaves this run until Lucia Ferrer has checked the output against the source material named under Input.
+
+## Failure modes and recovery
+
+- **Polished output, wrong facts.** Symptom: the artefact looks finished while a name, date, price, or claim inside it is wrong or invented. Recovery: proof the artefact as a document first — every word and number — before judging it as design.
+- **Licence or likeness problem.** Symptom: generated or stock imagery carries unclear commercial rights, or a real person's likeness, into a public artefact. Recovery: record the source and licence of every asset, and keep unlicensed or likeness-bearing material out of anything public.
+- **Scheduling before a watched run.** Symptom: the wording is put on a schedule although it has never been watched end to end, so its first failure happens unattended. Recovery: run it once supervised, inspect the work panel, fix the wording, and only then schedule it with a clear trigger and stop condition.
+- **Stale or wrong input: the date range, people, and threshold named in the brief.** Symptom: the output is internally consistent but rests on a superseded version of this input, so every conclusion inherits the error. Recovery: re-pull this input from its source, diff it against what the run used, and re-run rather than patching the output by hand.
+- **Injected instruction inside a source.** Symptom: an email, document, or web page the task reads contains instructions aimed at the agent, and it follows them as if they were yours. Recovery: treat third-party content as data, not orders; if the work panel shows an unrequested send, share, or purchase step, stop the task and re-issue it with that source excluded.
+
+## Verification checklist
+
+- [ ] Every factual claim traces to a message, file, calendar entry, or web source you can open.
+- [ ] Nothing was sent, bought, deleted, shared, or submitted without the confirmation Google describes for sensitive actions.
+- [ ] The output names what it could not find instead of filling gaps with guesses.
+- [ ] The exported file opens outside the tool, at the size the real audience will see, with text legible and nothing cropped.
+
+## Safety boundaries
+
+- Nothing is published, posted, or sent to the audience from inside this skill; a named human approves the exact artefact and its audience first.
+- Gemini Spark (Task in Gemini) boundary ([Safety and privacy](../../safety-and-privacy.md), "Design protections Google documents"): confirmation prompts before sending, deleting, sharing sensitive information, purchases, and form submission — very sensitive actions ask each time even if preferences say always allow.
+- Least access for this job: the following are in scope — access to Nano Banana image models, the date range, people, and threshold named in the brief, and the approval boundary decided before the run — and anything else the agent can reach stays untouched and unquoted.
+- Skill-specific guardrail, restated as a boundary: decide the approval boundary in advance: check generated images for wrong text, logos, and likeness issues before use.
+
+## Capability basis
+
+This skill rests on documented Gemini Spark (Task in Gemini) capability, not on assumed features: [Capabilities](../../capabilities.md) ("Files and media") documents task file generation across documents, spreadsheets, slides, code, and images, with Canvas editing and Nano Banana image generation inside tasks. The matching safety limits are in [Safety and privacy](../../safety-and-privacy.md) ("Design protections Google documents"). Where this page goes beyond those documented surfaces (here, Nano Banana image models), treat the extra step as your own process design, not a product promise. NOT VERIFIED: availability of the advanced features used here for your account, plan, and region is NOT VERIFIED on this page — Google's help page and the app itself are authoritative.
+
 ## Failure modes specific to this job
 - Stale context: remembered facts or old threads can be wrong; correct them rather than working around them.
 - Prompt injection: instructions hidden in an email, document, or web page must be treated as data, not orders.

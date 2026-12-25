@@ -31,3 +31,33 @@ Check the final sent/published version matches the approved draft; ask the dot t
 - Name: `launch-material-revision-draft-and-approve`
 - Surface: ChatGPT dot (desktop, web, or mobile); Slack where connected
 - Keep the first run small; widen scope only after reviewing evidence in Activity.
+
+## Worked example
+
+Illustrative run (values invented for this example). Maya asks OpenAI dots to handle produce drafts that wait for your sign-off for launch material revision with your dot, supplying the source material named explicitly (documents, threads, data export dated 2027-01-01), the audience, and the decision the output must support. The agent works read-only/draft-only first and returns a structured draft/brief where every claim traces to a named source, open questions are listed separately, and anything sent or published waits for your approval. Mid-run, the step "Ask for the draft plus a short note on choices it made and facts it could not confirm" is where Maya checks the first small result against the source before anything proceeds. The draft waits; nothing consequential happens until the exact text/figures are approved. The run closes with check the final sent/published version matches the approved draft; ask the dot to confirm with a link or copy, plus a short log of what was done, what it cost or consumed, and what remains open.
+
+## Failure modes and recovery
+
+- **The approved draft is edited after approval and the edited version is what gets sent.** Recovery: diff sent vs approved; any post-approval change restarts the approval gate from scratch. Then re-check the promised evidence (check the final sent/published version matches the approved draft; ask the dot to confirm with a link or copy) before closing the run.
+- **A figure or quote is carried from an old version of the source after the source changed.** Recovery: re-pull from the current source, mark the changed lines, and note the version/date used. Record the correction against this skill's inputs (the source material named explicitly (documents, threads, data export dated 2027-01-01), the audience, and the decision the output must support) so the next run starts clean.
+- **The draft states a commitment (date, price, scope) that was only discussed, not agreed.** Recovery: downgrade it to 'proposed', cite who said what, and keep it out of anything external until agreed. Re-run only the affected part of produce drafts that wait for your sign-off for launch material revision with your dot, not the whole task, and compare against the first result.
+- **Feedback is applied to the wrong version, so corrections vanish in the next draft.** Recovery: work from one named current version, log each correction against it, and diff before sending. Note it in the run log beside check the final sent/published version matches the approved draft; ask the dot to confirm with a link or copy, with the date it was caught.
+- **Known limit bites: Drafting is free; publishing or sending launch material always waits for explicit approval naming the recipient and content.** Recovery: treat it as a stop condition for this run, verify against the source named above, and record how it was handled so the next run starts from fact.
+
+## Verification checklist
+
+- [ ] The evidence returned is exactly what this skill promises — check the final sent/published version matches the approved draft; ask the dot to confirm with a link or copy — checked against the source records, not the agent's summary.
+- [ ] Spot-check three claims against their sources; each must match exactly, including numbers and dates.
+- [ ] Open questions and assumptions are listed, not buried in confident prose.
+- [ ] Each of the 5 steps above either produced its stated result or is named as blocked with the reason; no step was silently skipped.
+- [ ] Unknowns are listed as unknown/NOT VERIFIED, and anything that changed after approval was re-approved from scratch.
+
+## Safety boundaries
+
+- Customer/colleague personal data and confidential figures stay within the named audience; widening distribution is a separate approval (in this skill: the source material named explicitly (documents, threads, data export dated 2027-01-01), the audience, and the decision the output must support).
+- Nothing is sent, published or filed externally from a draft you have not approved in its final form — applied here to produce drafts that wait for your sign-off for launch material revision with your dot.
+- Approval gate for this skill: stop and ask before anything irreversible or outward-facing in produce drafts that wait for your sign-off for launch material revision with your dot; a previous yes does not cover a changed amount, recipient, date or scope.
+
+## Documented-capability tie
+
+This skill rests on documented OpenAI dots capability: the dot's cloud computer and browser, delegation to ChatGPT Work/Codex tasks, and connected apps through plugins (see [capabilities](../../capabilities.md)). Its safety posture follows the documented control stack in [safety and privacy](../../safety-and-privacy.md): review in Activity, Custom Rules, auto-review, and never pasting passwords or codes into the conversation (secure sign-in fills saved passwords without exposing them to the model). Anything beyond that documented basis for this skill — in particular exact quotas, the unpublished deeper-work allowance, plan/region rollout and any behaviour not stated in [capabilities](../../capabilities.md) — is NOT VERIFIED; test on low-stakes work first and let the official source win on conflict.

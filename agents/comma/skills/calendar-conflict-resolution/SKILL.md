@@ -32,5 +32,40 @@ Use it for two meetings colliding with a travel block. It exists because Comma w
 - [ ] Evidence checked against the source, not the agent summary.
 - [ ] Cost recorded; standing rule updated if the task revealed a new edge.
 
+
+## Worked example
+
+**Input.** You message Comma: "Sort this out: two meetings colliding with a travel block. My hard constraints are Monday 28 June evening and no double-booking against existing commitments; propose options first, and only add or move anything after I confirm."
+
+**Run.** For two meetings colliding with a travel block, Comma works the skill in order: (1) Frame the task around Google Calendar integration; name what state it should sit in (in-progress, needs-review or done) at each stage; (2) Set the boundary before starting: read-only first where Comma offers it, narrowest connected scope, named people/services that must not be contacted; (3) Produce options with who moves, cost of moving, and draft messages. Keep intermediate state in the task, not only in a chat thread, so another device shows the same truth; (4) Pause at needs-review before any consequential step; show totals, recipient and terms, not a summary of them. Anything consequential pauses for your yes on the exact details, not a summary of them.
+
+**Output.** You get back the calendar entry itself, with title, start/end in the right timezone, attendees, and location or link, tied to this job (two meetings colliding with a travel block), plus a plain statement of anything still open. That matches this skill's evidence bar: The final step is visibly complete — Pause at needs-review before any consequential step; show totals, recipient and terms, not a summary of them — checked at the source, not from Comma's summary.
+
+## Failure modes and recovery
+
+- **Silently rescheduling other people's time — the named risk for calendar conflict resolution.** Recovery: Design against it up front in the brief for this skill, and if it happens, stop, show the exact state at the source, and only continue after a fresh explicit yes.
+- **An invite goes to the wrong person with a similar name, leaking details and missing the real attendee.** Recovery: Confirm full name and address/domain of every attendee before sending; draft invites for review in the first weeks.
+- **A timezone or daylight-saving shift moves the event by an hour and nobody notices until the day.** Recovery: State timezone explicitly on every entry and re-check entries created across a DST boundary.
+- **The task sits in needs-review while its deadline passes, because the pause that protects you also blocks progress — in calendar conflict resolution, that means 'two meetings colliding with a travel block' looks finished when it is not.** Recovery: Put a review deadline and an escalation channel in the brief itself; if needs-review ages past it, Comma should re-surface the exact decision (recipient, total, wording), not a summary, on the surface you actually check.
+
+## Verification checklist
+
+- [ ] Confirm both/all parties see the same entry, especially on a shared family or team calendar.
+- [ ] Confirm reminders fire at the lead time you actually need, in your timezone.
+- [ ] Evidence for calendar conflict resolution is present and checked at the source: The final step is visibly complete — Pause at needs-review before any consequential step; show totals, recipient and terms, not a summary of them — checked at the source, not from Comma's summary.
+- [ ] Inputs for calendar conflict resolution were confirmed before starting, in particular: Which surface will review it (app, Signal, Telegram, iMessage or desktop) and what evidence you will check.
+- [ ] The approval gate held: nothing in calendar conflict resolution was sent, booked, bought, or widened without your yes on exact details.
+
+## Safety boundaries
+
+- Calendar edits and invites are external actions: exact attendees, time, and wording get your yes first.
+- Event details about other people (health, school, location) are shared only with named attendees who need them.
+- Birthdays and personal dates in a work calendar follow the sharing rules of that calendar.
+- Comma-specific, applied to calendar conflict resolution: Hosted models, background tasks and cloud-computer runtime consume credits and heavy use can exhaust a plan; there is no credit rollover.
+
+## Capability grounding
+
+For calendar conflict resolution (two meetings colliding with a travel block), this skill rests on documented Comma capability: connected integrations (mail, calendar, Drive, chat channels) used inside persistent tasks with needs-review pauses (see [Capabilities](../../capabilities.md) and [Safety and privacy](../../safety-and-privacy.md)). Documented capability is a vendor claim, not independently tested performance in this reference. NOT VERIFIED: exact UI labels, quotas and channel parity for this skill beyond the overview pages.
+
 ---
 Original material for this reference under the repository MIT licence. Comma itself is documented as AGPL-3.0; do not copy its code or text into MIT material. Exact UI labels, quotas and channel parity beyond the overview pages: NOT VERIFIED - check official Comma docs before relying on them.

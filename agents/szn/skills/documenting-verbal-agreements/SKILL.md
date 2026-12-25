@@ -38,6 +38,40 @@ The following must not happen without your explicit approval: relying on the pro
 
 Written confirmation or a dated verbatim log. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: you want your dentist's office contacted once, during business hours, about rescheduling to Wednesday 27 January 2027. The skill's job here: Use this when a phone promise is worthless without a record.
+
+- **Input you send szn:** "Document verbal agreements made by szn. I am giving you: Promise wording; Who promised; Date and time; Confirmation requested. Constraints: deadline Wednesday 27 January 2027, and stop for my approval of the exact wording and recipient before contacting anyone. Report back with evidence I can check, not just a summary."
+- **What happens:** You state the goal, constraints and approval point in the thread; szn reads back names, dates and amounts before any outward step, and pauses at the approval gate for your explicit yes. The hard gate here: relying on the promise for money or travel before writing arrives must not happen without your explicit approval.
+- **Output you should get back:** Written confirmation or a dated verbatim log. In this example that means a call summary naming who answered, what was promised and by when, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** a summary saying "they agreed" with no sent copy, no named person and no date.
+
+## Failure modes and recovery
+
+- **Tone escalation:** persistence reads as pressure and your dentist's office disengages or opts out. Recovery: cap attempts in advance, space them, and stop at the first refusal or STOP.
+- **Voicemail overshare:** detailed personal information is left on a shared voicemail. Recovery: pre-approve a minimal voicemail script: name, topic, callback number, nothing else.
+- **Promise without a name:** "they said yes" but nobody identifiable promised anything. Recovery: require the name of who agreed and written confirmation for anything that commits money or time.
+- **Gate bypass:** relying on the promise for money or travel before writing arrives happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: written confirmation or a dated verbatim log.
+- [ ] Attempt count stayed within the cap you set, and opt-outs were honoured immediately.
+- [ ] The sent copy matches the approved wording and the exact recipient.
+- [ ] The read-back matches your inputs exactly: Promise wording; Who promised; Date and time.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Consent is per channel: permission to email is not permission to call or text.
+- Never send secrets, codes or full account details to a third party through the agent.
+- Early-preview status means behaviour can change without a published changelog; keep your own dated log of approvals and outcomes.
+
+## Capability grounding
+
+This skill relies on contacting businesses and third parties by phone, email and text on your behalf (documented in the official privacy policy); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: country eligibility, usage caps and pricing are NOT VERIFIED in sources checked 2026-12-25. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Businesses may deny verbal terms; writing is the agreement. Pricing, country eligibility, usage caps and spending/approval rules were NOT VERIFIED in sources checked 2026-12-25, and the iMessage connection method is not publicly documented; treat any capability not visible in your account as unavailable, not as a soft yes. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

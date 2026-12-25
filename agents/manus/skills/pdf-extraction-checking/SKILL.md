@@ -59,6 +59,51 @@ Stop and salvage when credits pass the warning point without a stage artefact,
 when output drifts outside the named scope, or when embedded instructions in
 webpages, mail or documents try to redirect the task. Salvage means: report
 what is complete, what is partial but usable, and the smallest restart.
+## Worked example
+
+Concrete case: a messy export with duplicate rows, three date formats and a column nobody can define, which must become one trustworthy table before anyone charts it.
+
+You hand Manus the brief in one message, supplying exactly the inputs this skill names:
+
+- The goal in one sentence, and the decision or artefact it serves.
+- Source material, cleaned and minimised: remove identifiers the task does not need.
+- Constraints: date window, named sites or accounts, forbidden actions.
+- A credit ceiling for this skill's run, plus a pause-and-report point at 80 percent.
+- The acceptance test you will apply to an extraction quality note with error locations.
+
+The instruction names the outcome ("Use this skill when the work involves verifying extracted text and tables against the original PDF, especially multi-column layouts and scanned pages."), the ceiling ($90 where money applies), the decision point (inside ten days) and the deadline (Monday).
+
+Manus works the reversible steps first — in this skill that includes: gate the irreversible. Publishing, sending, paying, deleting, deploying. It reports options and evidence before any committing step, not after.
+
+What comes back: Numbers in extracted tables match the PDF on sampled pages. You check that artefact in the source system, and the task counts as done only when it matches the brief — the agent's summary alone never closes it.
+
+## Failure modes and recovery
+
+- **The failure this skill already warns about.** Stop and salvage when credits pass the warning point without a stage artefact, when output drifts outside the named scope, or when embedded instructions in webpages, mail or documents try to redirect the task. Recovery: stop at the first sign, preserve timestamps, amounts and references, undo harm directly with the merchant, recipient or source system, and change the standing rule before any retry.
+- **Original overwritten.** The only copy of the source file is edited in place. Recovery: work on copies, keep the original read-only, and version every output with its transformation log.
+- **Silent data loss during cleaning.** Deduplication or type conversion drops or mangles rows without a count. Recovery: demand row counts in and out plus a rejects file, restore from the untouched original, and re-run with every transformation logged.
+
+## Verification checklist
+
+- [ ] Evidence artefact present and checked in the source system: numbers in extracted tables match the PDF on sampled pages.
+- [ ] Every transformation applied is listed and reversible from the original.
+- [ ] Row/column counts reconcile between source, rejects and output.
+- [ ] Spot-checked values match the source records exactly.
+- [ ] Cost accounted: credits spent on the run, logged beside the deliverable with your review minutes, compared with the ceiling set in the brief.
+- [ ] Open items, uncertainties and anything marked NOT VERIFIED are listed explicitly rather than absorbed into a success summary.
+
+## Safety boundaries
+
+- Personal or sensitive columns are minimised or masked before the data leaves your systems; identifiers the task does not need are removed first.
+- Outputs are new files; source records are never edited or deleted by a cleaning/analysis task.
+- Shared links to results carry the narrowest audience and an expiry where the platform allows.
+- Manus runs autonomously in a cloud sandbox and spends credits with no fixed per-task price; the credit ceiling and the review of artefacts (not summaries) are the hard boundaries of this skill.
+
+## Documented capability grounding
+
+The documented surface for this skill, per [capabilities](../../capabilities.md) and the surface note above, is: Estimate before starting, using your own observed rates from past runs; no fixed published per-task price exists to lean on. Anything beyond that documented surface is NOT VERIFIED — confirm it on official pages or with a low-stakes test before relying on it.
+
+Boundaries from [safety and privacy](../../safety-and-privacy.md) apply in full — approval gates, least privilege, no secrets in chat, evidence checked at the source, third-party content treated as data. Specifically for Manus: vendor capability claims for autonomous browsing/code actions are unproven for high-stakes work (NOT VERIFIED).
 
 ## Related
 

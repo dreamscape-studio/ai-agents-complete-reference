@@ -32,6 +32,53 @@ Connection register with scope, date and revoke steps. Verify evidence against t
 
 ## Failure mode to watch
 Connecting everything on day one and never learning which integration misbehaves. If it happens: stop the task, preserve timestamps/amounts, undo harm directly with the merchant or recipient, write an incident note, and change the standing rule before retrying.
+## Worked example
+
+Concrete case: a setup that has grown organically — several connected accounts, overlapping permissions, rules written at different times — and now needs one deliberate pass before more automation is layered on.
+
+You hand Hark Pro the brief in one message, supplying exactly the inputs this skill names:
+
+- The goal in one sentence, with dates/times including timezone where relevant.
+- Budget ceiling including fees, tax and delivery, and how it counts toward your monthly ceiling.
+- Must-not list: merchants, people, substitutions or terms you will not accept.
+- The stop point: where Hark pauses and waits for your explicit approval.
+
+The ask, stated plainly: "Connect Google Workspace, Microsoft 365 and other accounts in risk order, one at a time." — with a ceiling of $90 where money is involved, a decision needed by the end of the week, and Tuesday as the hard deadline.
+
+Hark Pro works the reversible steps first — in this skill that includes: run one harmless verified task per connection before adding the next. It reports options and evidence before any committing step, not after.
+
+Approval moment: Widening scope or connecting a work account against employer policy. In the example, that is the point where you see the exact action, total and terms and say yes or no — silence is not approval.
+
+What comes back: Connection register with scope, date and revoke steps. You check that artefact in the source system, and the task counts as done only when it matches the brief — the agent's summary alone never closes it.
+
+## Failure modes and recovery
+
+- **The failure this skill already warns about.** Connecting everything on day one and never learning which integration misbehaves. Recovery: stop at the first sign, preserve timestamps, amounts and references, undo harm directly with the merchant, recipient or source system, and change the standing rule before any retry.
+- **Rule conflict nobody noticed.** Two standing rules contradict each other and the agent picks silently. Recovery: surface the conflict, decide which rule wins, rewrite both places, and date the change.
+- **Lock-out or orphaned access.** The only admin, key or recovery path belongs to a departed person or a dead account. Recovery: restore owner-held recovery first, rotate exposed credentials, and keep an exit/export copy you control.
+
+## Verification checklist
+
+- [ ] Evidence artefact present and checked in the source system: connection register with scope, date and revoke steps.
+- [ ] Approval gate respected: widening scope or connecting a work account against employer policy. Confirm the approval you gave matches what was actually executed.
+- [ ] The connection/permission register matches what the provider's own settings pages show.
+- [ ] A test action proves the narrowed scope still does the job — and cannot do more.
+- [ ] Recovery and export paths were actually exercised, not just documented.
+- [ ] Cost accounted: usage counted against your plan's limits (described only as multiples, not concrete quotas), compared with the ceiling set in the brief.
+- [ ] Open items, uncertainties and anything marked NOT VERIFIED are listed explicitly rather than absorbed into a success summary.
+
+## Safety boundaries
+
+- Changes to who can approve, spend or see data are owner decisions, never agent defaults.
+- Least privilege by default: read before write, one account at a time, revoke what is no longer used.
+- Passwords, one-time codes and recovery keys never pass through chat; use the documented vault/SSO path.
+- Hark works in its cloud, not solely on your device: anything this skill touches (credentials in the vault, Hark Card spend, connected email/calendar) sits inside that trust boundary, so keep scopes narrow and revoke connections you stop using.
+
+## Documented capability grounding
+
+The documented surface for this skill, per [capabilities](../../capabilities.md) and the surface note above, is: Integrations. Anything beyond that documented surface is NOT VERIFIED — confirm it on official pages or with a low-stakes test before relying on it.
+
+Boundaries from [safety and privacy](../../safety-and-privacy.md) apply in full — approval gates, least privilege, no secrets in chat, evidence checked at the source, third-party content treated as data. Specifically for Hark Pro: usage limits are described only as multiples, not concrete quotas, so exact headroom for a long run is NOT VERIFIED.
 
 ## Related
 - [All Hark Pro skills](../README.md)

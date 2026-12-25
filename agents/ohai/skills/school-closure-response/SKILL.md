@@ -33,3 +33,44 @@ Assuming a rumour in a group chat is an official closure.
 - Did the morning summary surface this at the right moment, or too late to act?
 - Did anyone duplicate work because claiming the task was unclear?
 - What detail was missing that forced a follow-up question? Add it to the inputs next time.
+
+## Worked example
+
+Scenario: a week where Mei has two late pickups, a permission slip due Wednesday, and the usual chore rota collides with both. The job is school closure response. Hand Ohai the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Closure notice — complete, including the awkward exceptions
+- Adults' work commitments — the actual item for this run, not the category name
+- Backup carers — named concretely, with dates or versions where they exist
+- Plus, stated up front: who is actually available each day, the hard deadlines, and which tasks may slip without harm.
+
+Request: "School closure response. Constraints: who is actually available each day, the hard deadlines, and which tasks may slip without harm. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: A cover rota for the closure day and a list of cancelled items, produced for the Wednesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — assuming a rumour in a group chat is an official closure.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **A task is assigned to someone who never saw it, so it is discovered undone at the deadline.** Recovery: require the assignee to claim or confirm the task; unclaimed tasks escalate to a named adult, not to hope.
+- **Two adults each assume the other handled a pickup or form.** Recovery: name one owner per item in the shared view; 'we' is not an owner.
+- **The plan is fair on paper but loads the same person with every invisible coordination job.** Recovery: count coordination work in the rota review, not only visible chores.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: a cover rota for the closure day and a list of cancelled items.
+- [ ] The middle step was really done, not skipped: "cancel or move affected pickups, clubs and lunch orders".
+- [ ] Every item has one named owner who has seen it.
+- [ ] Deadlines shown match the school or provider source.
+- [ ] No child's detail is visible to anyone outside the intended circle.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Children's routines, school names and pickup details are shared only with people who need them for the task.
+- A child's or teenager's private information is not used as household coordination currency.
+- Anyone added to the shared space is told what they can see before they are added.
+- Ohai-specific boundary: anything placed in the shared Circle is visible to its members, so decide audience before content, especially for children's details. Shared calendars and family task coordination are Premium features, and booking appointments or paying bills are NOT VERIFIED as current capabilities — this skill treats them as reminders and preparation, with the transaction done by a human (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ohai capability: extracting events, tasks and reminders from texts, forwarded email, screenshots, PDFs and photos, including school/sports updates (see [capabilities](../../capabilities.md)). The safety rules above follow [Ohai safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ohai sources.

@@ -36,5 +36,38 @@ Handle legal, HR and finance mail with tighter approval and no routine summarisa
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: an old connection to a connected mailbox from Monday 18 January 2027 is still active and nobody remembers why. The skill's job here: Handle legal, HR and finance mail with tighter approval and no routine summarisation.
+
+- **Input you send your Townie:** "Handle legal, HR and finance mail with tighter approval and no routine summarisation. Constraints: deadline Monday 18 January 2027, and do not grant, widen or revoke any access without my explicit approval of the exact scope. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A revocation confirmation you can re-check in the account's own settings, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** "Connected successfully" with no record of scopes, so excess access is invisible.
+
+## Failure modes and recovery
+
+- **Secret in chat:** a password or one-time code is pasted to "unblock" setup. Recovery: stop, rotate the secret, and use the provider's own sign-in flow instead.
+- **Orphaned access:** a connection outlives the task it was for. Recovery: every grant gets a review/expiry date and a named owner.
+- **Scope creep:** read access quietly becomes write/send access. Recovery: grant the narrowest scope that does the task, record it, and re-check after any re-consent prompt.
+
+## Verification checklist
+
+- [ ] You hold a revocation confirmation you can re-check in the account's own settings, checked at the source rather than trusted from the summary.
+- [ ] The account's own permissions page shows only the scopes you intended.
+- [ ] A test task works with the narrow grant, proving broader access was unnecessary.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Monday 18 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Passwords, one-time codes, recovery keys and full card numbers never go into chat, email or a prompt.
+- Least privilege by default: read-only before write, one account at a time, revoke what you stop using.
+- Keep confirmations and exports outside Town so you can leave or survive a shutdown.
+
+## Capability grounding
+
+This skill relies on reading, searching, labelling, archiving, drafting and sending email (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: self-hosting is not documented and native Android/Windows apps are NOT VERIFIED; sign-in is documented mainly via Google/Microsoft accounts. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

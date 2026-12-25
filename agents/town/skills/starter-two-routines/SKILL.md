@@ -36,5 +36,38 @@ Pick the two highest-value daily routines for Starter's limit and measure them f
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a triage routine failed twice this week and nobody noticed until a colleague asked. The skill's job here: Pick the two highest-value daily routines for Starter's limit and measure them for a month.
+
+- **Input you send your Townie:** "Pick the two highest-value daily routines for Starter's limit and measure them for a month. Constraints: deadline Friday 8 January 2027, and stay inside the written scope and sources; ask before expanding either. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A run log: when it ran, what it produced, what it cost if reported, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a routine that runs faithfully on stale inputs and produces confident, wrong output.
+
+## Failure modes and recovery
+
+- **Credit drain:** an unbounded routine consumes the month's credits early. Recovery: scope and frequency caps, batch low-value work weekly, review after the first week.
+- **Scope drift:** the routine gradually touches sources or recipients beyond its brief. Recovery: written scope, read-back before changes, approval for expansion.
+- **Duplicate output:** overlapping routines double-message or double-file. Recovery: one owner per output; merge or retire the overlap.
+
+## Verification checklist
+
+- [ ] You hold a run log: when it ran, what it produced, what it cost if reported, checked at the source rather than trusted from the summary.
+- [ ] The run log shows the last 5 runs with outputs you sampled.
+- [ ] Scope in the definition matches what the routine actually touched.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Friday 8 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Plan gates (routine counts, trigger types) are checked before designing around them, not after failure.
+- A routine inherits your permissions; give it the narrowest source/recipient scope that works.
+- Credits refill monthly and do not roll over; an unbounded routine is a budget decision, not just a workflow choice.
+
+## Capability grounding
+
+This skill relies on recurring routines: daily schedules on Starter (2 custom daily routines), all trigger types and unlimited custom routines on Pro and above (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

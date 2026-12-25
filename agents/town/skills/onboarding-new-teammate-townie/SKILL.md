@@ -36,5 +36,38 @@ Onboard a teammate's own Townie: connections, standing rules and a harmless firs
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a shared goal with a study group starts on Wednesday 27 January 2027 and not everyone has agreed to the check-ins. The skill's job here: Onboard a teammate's own Townie: connections, standing rules and a harmless first week.
+
+- **Input you send your Townie:** "Onboard a teammate's own Townie: connections, standing rules and a harmless first week. Constraints: deadline Wednesday 27 January 2027, and do not enrol anyone or share anything private with the group without explicit agreement. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** One summary naming who agreed to what, with dissent recorded, visible to the group, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a summary that reports consensus where two members never replied.
+
+## Failure modes and recovery
+
+- **Private leak into group:** something you said privately surfaces in the group thread. Recovery: keep private matters in private threads; assume group replies are visible to all.
+- **Silent-member miscount:** non-replies are counted as yes. Recovery: tallies name who responded; silence is recorded as silence.
+- **One voice dominates:** the loudest member's preference becomes "the group decision". Recovery: collect inputs separately before summarising.
+
+## Verification checklist
+
+- [ ] You hold one summary naming who agreed to what, with dissent recorded, visible to the group, checked at the source rather than trusted from the summary.
+- [ ] Every named person actually agreed, in a message you can point to.
+- [ ] The summary/tally matches the thread, including who did not reply.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Wednesday 27 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Group members did not consent to an agent by being in a thread with you; identify the agent and keep messages few.
+- Health, money and relationship details about a member never belong in the group summary.
+- Keep confirmations and exports outside Town so you can leave or survive a shutdown.
+
+## Capability grounding
+
+This skill relies on a hosted work assistant (one Townie per user, with its own @town.com email) connected to mail, calendar and work tools under permissions you set (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

@@ -38,6 +38,40 @@ The following must not happen without your explicit approval: adding watches dur
 
 A watch list with material-to-noise ratios. If that evidence cannot be produced or checked independently, treat the task as not done, however fluent the summary sounds.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: 3 alerts about a price watch arrived this week and none changed a decision. The skill's job here: Use this when alerts outnumber actions and attention is draining.
+
+- **Input you send szn:** "Audit monitoring noise and retune watches. I am giving you: Active watches; Alert log; Action log; Material-change definitions. Constraints: deadline Monday 18 January 2027, and alert me about material changes only; never act on an alert without my approval. Report back with evidence I can check, not just a summary."
+- **What happens:** You state the goal, constraints and approval point in the thread; szn reads back names, dates and amounts before any outward step, and pauses at the approval gate for your explicit yes. The hard gate here: adding watches during the audit must not happen without your explicit approval.
+- **Output you should get back:** A watch list with material-to-noise ratios. In this example that means a watch list with material-change definitions and review dates, filed where you can re-check it without reopening the thread.
+- **What would make it wrong:** daily "no change" noise, or silence on the one change that mattered.
+
+## Failure modes and recovery
+
+- **Missed change:** the watch checks too rarely or the source changed shape. Recovery: state check frequency and its limits; reliability in preview is NOT VERIFIED, so critical deadlines keep a human backup.
+- **Secondary-source claim:** a blog or summary is treated as proof. Recovery: triangulate to the primary source (official page, document, statement) before acting.
+- **Stale watch:** the task ended but monitoring continues, collecting data and attention. Recovery: every watch gets an expiry/review date.
+- **Gate bypass:** adding watches during the audit happens before you approve, because the thread sounded agreeable. Recovery: restate the gate as a standing rule ("a vague sounds-good is not approval"), undo what can be undone immediately, and require approval naming the item, recipient and total/date next time.
+
+## Verification checklist
+
+- [ ] The evidence named above exists and you opened it yourself: a watch list with material-to-noise ratios.
+- [ ] A sampled alert traces to the source change it claims.
+- [ ] Material-change definitions are written down and match what actually alerted.
+- [ ] The read-back matches your inputs exactly: Active watches; Alert log; Action log.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Monitoring other people without their knowledge is out of bounds; watch tasks, prices and deadlines, not persons.
+- Alerts must not carry secrets or sensitive detail into lock-screen notifications.
+- szn acts as your representative with its own name, email and phone number; recipients must never be misled about who is contacting them.
+
+## Capability grounding
+
+This skill relies on scheduling, calendar handling, trip planning/booking, group-plan coordination, follow-ups and monitoring (documented in site reporting); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: monitoring frequency and reliability during early preview are NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Limits and NOT VERIFIED
 
 Watch reliability is NOT VERIFIED; noise tuning cannot fix missed changes. Pricing, country eligibility, usage caps and spending/approval rules were NOT VERIFIED in sources checked 2026-12-25, and the iMessage connection method is not publicly documented; treat any capability not visible in your account as unavailable, not as a soft yes. Where this page and official sources conflict, the official source wins; see [sources](../../sources.md) and [pricing and limits](../../pricing-and-limits.md).

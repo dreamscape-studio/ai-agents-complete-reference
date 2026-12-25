@@ -36,5 +36,38 @@ Delegate through Slack while keeping a written record of approvals that chat thr
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: neighbours on your street disagree about the plan for Thursday 21 January 2027 and someone must summarise options, not decide. The skill's job here: Delegate through Slack while keeping a written record of approvals that chat threads tend to bury.
+
+- **Input you send your Townie:** "Delegate through Slack while keeping a written record of approvals that chat threads tend to bury. Constraints: deadline Thursday 21 January 2027, and do not enrol anyone or share anything private with the group without explicit agreement. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** One summary naming who agreed to what, with dissent recorded, visible to the group, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a summary that reports consensus where two members never replied.
+
+## Failure modes and recovery
+
+- **Assumed consent:** members are enrolled in check-ins or a plan they never agreed to. Recovery: explicit opt-in per person, and an easy opt-out that actually stops messages.
+- **Private leak into group:** something you said privately surfaces in the group thread. Recovery: keep private matters in private threads; assume group replies are visible to all.
+- **Silent-member miscount:** non-replies are counted as yes. Recovery: tallies name who responded; silence is recorded as silence.
+
+## Verification checklist
+
+- [ ] You hold one summary naming who agreed to what, with dissent recorded, visible to the group, checked at the source rather than trusted from the summary.
+- [ ] Nothing private from a 1:1 thread appears in the group output.
+- [ ] Every named person actually agreed, in a message you can point to.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Thursday 21 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Group members did not consent to an agent by being in a thread with you; identify the agent and keep messages few.
+- Health, money and relationship details about a member never belong in the group summary.
+- Keep confirmations and exports outside Town so you can leave or survive a shutdown.
+
+## Capability grounding
+
+This skill relies on a hosted work assistant (one Townie per user, with its own @town.com email) connected to mail, calendar and work tools under permissions you set (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

@@ -40,6 +40,56 @@ Done means the test plan with tasks and metrics exists and has been checked agai
 - There is no fixed published per-task credit price, the upper credit-tier ladder is NOT VERIFIED, and continuity after the 2026 ownership disruption must not be assumed.
 - Whether Manus supports every detail of this exact case is NOT VERIFIED; confirm on official pages or with a low-stakes test before relying on it for money, deadlines or other people's data.
 - The specific risk to design against here is shipping without user testing; if it happens, stop, preserve evidence, undo harm directly with the source, and change the standing rule before retrying.
+## Worked example
+
+Take a concrete case — a first working version needed for real users to try, with three must-have flows, a hard list of non-goals, and a review point before anything is published or connected to live data.
+
+You hand Manus the brief in one message, supplying exactly the inputs this skill names:
+
+- The goal for planning usability tests for a Manus-built prototype in one sentence, with deadline and timezone.
+- Source records or links Manus should work from, and what it must not use.
+- Budget, volume or time ceiling, and how it counts toward your monthly limit.
+- The must-not list: people, merchants, data or terms that are out of bounds.
+- Where the test plan with tasks and metrics will be filed outside Manus.
+
+The instruction names the outcome ("Use this when planning usability tests for a Manus-built prototype."), the ceiling ($150 where money applies), the decision point (before the end of the month) and the deadline (Tuesday).
+
+Manus works the reversible steps first — in this skill that includes: check the draft or shortlist against the source before any committing step is attempted. It reports options and evidence before any committing step, not after.
+
+Approval moment: Stop and get an explicit yes before shipping without user testing. In the example, that is the point where you see the exact action, total and terms and say yes or no — silence is not approval.
+
+What comes back: the test plan with tasks and metrics exists and has been checked against the source system (merchant, bank, calendar, CRM, source app or file), not against Manus's summary alone. You check that artefact in the source system, and the task counts as done only when it matches the brief — the agent's summary alone never closes it.
+
+## Failure modes and recovery
+
+- **Unreviewed code or content published.** The artefact ships with the agent's summary as the only review. Recovery: pull it back behind the gate, review the artefact itself (diff, build, pages), and publish only after the checklist passes.
+- **It demos well and breaks on real data.** Happy-path testing hides empty states, permissions and error handling. Recovery: run the acceptance test with realistic and hostile inputs, fix the failing flows, and re-test before any launch step.
+- **Over-broad permissions wired in early.** A connector, API key or desktop permission grants far more than the task needs. Recovery: revoke and re-issue with least privilege, audit what was touched, and keep the narrow scope as the standing rule.
+
+## Verification checklist
+
+- [ ] Evidence artefact present and checked in the source system: the test plan with tasks and metrics exists and has been checked against the source system (merchant, bank, calendar, CRM, source app or file), not against Manus's summary alone.
+- [ ] Approval gate respected: stop and get an explicit yes before shipping without user testing. Confirm the approval you gave matches what was actually executed.
+- [ ] Permissions granted match the least-privilege list agreed in the brief.
+- [ ] Known defects and untested areas are listed explicitly beside the deliverable.
+- [ ] The built artefact itself was opened/run and the must-have flows exercised, not just described.
+- [ ] Cost accounted: credits spent on the run, logged beside the deliverable with your review minutes, compared with the ceiling set in the brief.
+- [ ] Open items, uncertainties and anything marked NOT VERIFIED are listed explicitly rather than absorbed into a success summary.
+
+## Safety boundaries
+
+- Nothing is deployed, published or connected to production accounts without explicit approval naming the target.
+- Secrets and API keys live in the documented vault/secret store, never in prompts, code or chat.
+- Generated code and assets are checked for licence and provenance before commercial use; unknown-origin material stays out.
+- Manus runs autonomously in a cloud sandbox and spends credits with no fixed per-task price; the credit ceiling and the review of artefacts (not summaries) are the hard boundaries of this skill.
+
+## Documented capability grounding
+
+This skill rests on documented Manus capabilities in [capabilities](../../capabilities.md): "Build web apps, mobile apps and games; Figma-to-code; app publishing/test builds". Those are vendor-documented claims checked 2026-12-25, not independent proof of reliability — test on a low-stakes case before trusting this skill with money, accounts or deadlines.
+
+Boundaries from [safety and privacy](../../safety-and-privacy.md) apply in full — approval gates, least privilege, no secrets in chat, evidence checked at the source, third-party content treated as data. Specifically for Manus: vendor capability claims for autonomous browsing/code actions are unproven for high-stakes work (NOT VERIFIED).
+
+Skill-specific limit already recorded above: There is no fixed published per-task credit price, the upper credit-tier ladder is NOT VERIFIED, and continuity after the 2026 ownership disruption must not be assumed.
 
 ## Related
 

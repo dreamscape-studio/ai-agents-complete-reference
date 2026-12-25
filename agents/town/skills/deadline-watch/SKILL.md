@@ -36,5 +36,38 @@ Watch deadlines in mail and calendar and escalate early enough to act, not after
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a price watch matters until Monday 18 January 2027 and you want to hear only about material changes. The skill's job here: Watch deadlines in mail and calendar and escalate early enough to act, not after expiry.
+
+- **Input you send your Townie:** "Watch deadlines in mail and calendar and escalate early enough to act, not after expiry. Constraints: deadline Monday 18 January 2027, and alert me about material changes only; never act on an alert without my approval. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A dated alert naming what changed, with a source link, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** daily "no change" noise, or silence on the one change that mattered.
+
+## Failure modes and recovery
+
+- **Secondary-source claim:** a blog or summary is treated as proof. Recovery: triangulate to the primary source (official page, document, statement) before acting.
+- **Stale watch:** the task ended but monitoring continues, collecting data and attention. Recovery: every watch gets an expiry/review date.
+- **Noise flood:** alerts outnumber actions and you start ignoring all of them. Recovery: define material change narrowly, batch the rest into a digest, retire watches that never change decisions.
+
+## Verification checklist
+
+- [ ] You hold a dated alert naming what changed, with a source link, checked at the source rather than trusted from the summary.
+- [ ] Expired watches are off, checked in the list, not assumed.
+- [ ] A sampled alert traces to the source change it claims.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Monday 18 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Alerts must not carry secrets or sensitive detail into lock-screen notifications.
+- A watch never escalates into action (buying, sending, booking) without the approval gate.
+- Your Townie works inside connected mail, calendar and tools under permissions you set; widen them deliberately, not by default.
+
+## Capability grounding
+
+This skill relies on inbox triage, morning briefings, meeting briefings and follow-up tracking (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

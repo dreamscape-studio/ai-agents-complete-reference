@@ -48,6 +48,44 @@ Stop and get an explicit human yes before anything is shared with the Circle, as
 - Direct inbox scanning scope beyond forwarding/upload is NOT VERIFIED
 - Pricing context: Free $0 (reminders, meal planning and lists described as core; exact limits unpublished); Individual Premium $9.99/month; Premium Plus (Duo) $19.99/month; Premium Group $29.99/month; free trial length and annual pricing not stated on fetched pages; secondary reports note higher US App Store in-app prices (snapshot 2026-12-25). Confirm current prices and entitlements in official sources; see [pricing and limits](../../pricing-and-limits.md).
 
+## Worked example
+
+Scenario: choosing between three options before Wednesday, where the cheapest looks best until its limits are read closely. The job is options for an outing with hours, directions and prices. Hand Ohai the inputs in one message, with the approval gate stated before any action.
+
+Inputs handed over:
+- Source: AI search/planning, opened and checked before the request is sent
+- Plus, stated up front: the decision criteria in priority order, the budget ceiling, and what would disqualify an option outright.
+
+Request: "Options for an outing with hours, directions and prices. Constraints: the decision criteria in priority order, the budget ceiling, and what would disqualify an option outright. Show me the exact proposal first and wait for my yes before sending, spending, booking or changing anything shared."
+
+Output that counts: Hours checked against the venue's own page, produced for the Wednesday case above rather than as a generic summary — every name, date and figure in it traceable to the inputs listed.
+
+## Failure modes and recovery
+
+- **The named pitfall — stale opening hours sending the family to a closed venue.** Recovery: stop the run at that point, undo or correct the affected item, and tighten the instruction so the next run names this case explicitly.
+- **The shortlist repeats marketing claims as facts, with no source or date behind them.** Recovery: require a source and check date per claim; anything unsourced is labelled NOT VERIFIED in the brief.
+- **Options are compared on different terms (one monthly, one yearly, one without fees).** Recovery: normalise every option to the same period and all-in cost before ranking.
+- **The brief recommends confidently while the decisive fact (availability, eligibility, licence) was never checked.** Recovery: name the decisive fact, check it in the primary source, and only then accept a recommendation.
+
+## Verification checklist
+
+- [ ] The evidence this skill promises actually exists: hours checked against the venue's own page.
+- [ ] The middle step was really done, not skipped: "require the proposal before the action, then verify hours checked against the venue's own page".
+- [ ] Each load-bearing claim carries a source and date.
+- [ ] All options are costed on identical terms.
+- [ ] Unconfirmed points are marked NOT VERIFIED, not smoothed over.
+- [ ] Anything that could not be confirmed is written down as NOT VERIFIED with an owner, not left as an assumption.
+
+## Safety boundaries
+
+- Research reads public sources; it does not sign up, pay, or hand over personal details to 'check' an option.
+- Sponsored or affiliate material is treated as advertising, not evidence.
+- A recommendation that spends money still passes your approval gate like any other spend.
+- Ohai-specific boundary: anything placed in the shared Circle is visible to its members, so decide audience before content, especially for children's details. Shared calendars and family task coordination are Premium features, and booking appointments or paying bills are NOT VERIFIED as current capabilities — this skill treats them as reminders and preparation, with the transaction done by a human (see [safety and privacy](../../safety-and-privacy.md)).
+
+## Capability grounding
+
+This skill sits on documented Ohai capability: AI search/planning for options, recommendations, hours, directions and trip checklists (see [capabilities](../../capabilities.md)). The safety rules above follow [Ohai safety and privacy](../../safety-and-privacy.md); documented capabilities are vendor or reported claims, not independently verified performance, and anything beyond them stays NOT VERIFIED until confirmed in official Ohai sources.
 ## Related
 
 - [Ohai overview](../../README.md)

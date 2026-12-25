@@ -36,5 +36,38 @@ Keep Linear tickets current from meeting outcomes, with human approval before st
 - **Credit surprise:** shrink scope, batch requests, move low-value work to a weekly routine, or review the plan tier.
 - **Stale learning:** correct contacts/priorities/style explicitly; learned preferences drift as your role changes.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a thread with a hiring panel has gone quiet for 8 days and a follow-up draft is due. The skill's job here: Keep Linear tickets current from meeting outcomes, with human approval before status changes.
+
+- **Input you send your Townie:** "Keep Linear tickets current from meeting outcomes, with human approval before status changes. Constraints: deadline Tuesday 12 January 2027, and draft first; do not send or write to any connected tool without my approval of the exact artefact. Report back with evidence I can check, not just a summary."
+- **What happens:** You send the brief by web chat or email to your Townie, naming allowed sources; the Townie drafts first, you check names/dates/totals against the source, approve the exact artefact, and only then does anything get sent or written.
+- **Output you should get back:** A draft/summary with source links for every load-bearing claim, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** a polished summary whose key figure appears in no source document.
+
+## Failure modes and recovery
+
+- **Draft sent as final:** an unapproved draft reaches a hiring panel. Recovery: draft-first is a hard gate; sending needs approval of the exact artefact.
+- **Stale record:** the summary is right but the ticket/CRM still shows the old state. Recovery: close the loop in the source system, not only in chat.
+- **Wrong audience:** internal detail is pasted into an external-facing draft. Recovery: state audience and exclusions in the brief; check recipients before approval.
+
+## Verification checklist
+
+- [ ] You hold a draft/summary with source links for every load-bearing claim, checked at the source rather than trusted from the summary.
+- [ ] Recipients, dates and totals match the source, not the summary.
+- [ ] The source system (mail, ticket, doc, CRM) shows the final state with an owner and date.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Tuesday 12 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- Client, employee and candidate data stays inside the systems and audiences it belongs to.
+- Person-research and background notes are limited to what the task legitimately needs.
+- Credits refill monthly and do not roll over; an unbounded routine is a budget decision, not just a workflow choice.
+
+## Capability grounding
+
+This skill relies on a hosted work assistant (one Townie per user, with its own @town.com email) connected to mail, calendar and work tools under permissions you set (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: training-off and SOC 2 Type II are vendor claims, not independently verified here; per-task credit cost is NOT VERIFIED. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Done when
 The outcome exists in the source system (sent mail, calendar event, filed document, updated ticket), you have seen evidence you can verify in under a minute, and any follow-up has an owner and a date.

@@ -51,6 +51,36 @@ Stop and ask for an explicit yes before spending, booking, messaging outsiders, 
 - Exact quotas, availability by plan, region, or rollout, and any behaviour not stated in [capabilities](../../capabilities.md) are NOT VERIFIED.
 - Pricing basis: the conflicting free-versus-membership signals; confirm price and period at checkout; confirm current terms in [pricing and limits](../../pricing-and-limits.md) before paying.
 
+## Worked example
+
+Illustrative run (values invented for this example). Lena asks Orbits (Bit) to handle email and calendar connections checked monthly, supplying connected accounts, scopes. Concretely that means the records/memory in scope, the date range ending 2027-03-18, and what must be kept, corrected or deleted. The agent works read-only/draft-only first and returns an inventory of what is held where, corrections/deletions applied item by item, and an export or log you can keep outside the agent. Mid-run, the step "Start read-only or draft-only. Ask Bit to show its plan and the sources it will use before it changes anything" is where Lena checks the first small result against the source before anything proceeds. Run as the named skill, the same inputs and gate apply every time, so runs are comparable. The run closes with register with revocations noted, plus a short log of what was done, what it cost or consumed, and what remains open.
+
+## Failure modes and recovery
+
+- **The named skill is invoked with missing inputs and fills the gaps by guessing.** Recovery: stop at the missing input, name it, and resume only when it is supplied — invented inputs invalidate the evidence. Then re-check the promised evidence (register with revocations noted) before closing the run.
+- **Deleting in one place leaves copies in memory, exports or connected apps, so the data quietly persists.** Recovery: list every copy location first, delete per location, and verify by searching for the item afterwards. Record the correction against this skill's inputs (connected accounts, scopes) so the next run starts clean.
+- **A correction overwrites the old value with no record, so a later dispute cannot be reconstructed.** Recovery: keep a dated change log (old, new, reason) outside the agent's own memory. Re-run only the affected part of email and calendar connections checked monthly, not the whole task, and compare against the first result.
+- **An export is produced but is incomplete or unreadable outside the product.** Recovery: open the export yourself, check record counts against the inventory, and treat gaps as NOT VERIFIED. Note it in the run log beside register with revocations noted, with the date it was caught.
+- **Known limit bites: Connecting a work inbox expands exposure.** Recovery: treat it as a stop condition for this run, verify against the source named above, and record how it was handled so the next run starts from fact.
+
+## Verification checklist
+
+- [ ] The evidence returned is exactly what this skill promises — register with revocations noted — checked against the source records, not the agent's summary.
+- [ ] Record counts before/after reconcile, and a search for a deleted item returns nothing.
+- [ ] The export opens outside the product and contains the fields the inventory promised.
+- [ ] Each of the 5 steps above either produced its stated result or is named as blocked with the reason; no step was silently skipped.
+- [ ] Unknowns are listed as unknown/NOT VERIFIED, and anything that changed after approval was re-approved from scratch.
+
+## Safety boundaries
+
+- Exports containing personal data are stored like credentials: named location, limited access, no public links (in this skill: connected accounts, scopes).
+- Deletion and sharing of records about other people need care: their data is not yours to publish — applied here to email and calendar connections checked monthly.
+- Approval gate for this skill: stop and ask before anything irreversible or outward-facing in email and calendar connections checked monthly; a previous yes does not cover a changed amount, recipient, date or scope.
+
+## Documented-capability tie
+
+This skill rests on documented Orbits (Bit) capability: What Bit knows / memory review, connected-account controls and account deletion/export routes (see [capabilities](../../capabilities.md)). Its safety posture follows the household rules in [safety and privacy](../../safety-and-privacy.md): start private in You for health/money/surprises, approve proposals manually until Bit's error pattern in your household is known, and never put passwords, full card numbers, government IDs or alarm codes in chat or shared records. Anything beyond that documented basis for this skill — in particular the claimed end-to-end credential mechanism, independent security audit, breach history, data residency and exact retention periods — is NOT VERIFIED; test on low-stakes work first and let the official source win on conflict.
+
 ## Related
 
 - [Orbits overview](../../README.md)

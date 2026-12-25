@@ -36,6 +36,41 @@ A confirmation, sent-text copy, tally, register entry or dated note that you can
 
 A single thread hides geography; szn, you and the recipient may each be in a different zone.
 
+## Worked example
+
+Illustrative, not a transcript. Situation: a clinic can only meet on Saturday 30 January 2027, and the invite must state the time zone explicitly. The skill's job here: Prevent the classic agent error of a correct time in the wrong zone.
+
+- **Input you send szn:** "Prevent the classic agent error of a correct time in the wrong zone. Constraints: deadline Saturday 30 January 2027, and do not move or shorten any existing commitment without asking me first. Report back with evidence I can check, not just a summary."
+- **What happens:** Following the procedure above: State your timezone in standing rules. Require every proposed time to carry its zone. Repeat back flight, booking and deadline times with zone.
+- **Output you should get back:** A calendar event with attendees, time zone and location/link that all parties can see, plus a one-line note of what remains open. Anything less is a claim, not evidence.
+- **What would make it wrong:** an invite at the right clock time in the wrong time zone, discovered on the day.
+
+## Failure modes and recovery
+
+- **Duplicate events:** the same meeting exists twice with different attendees. Recovery: search before creating, and cancel the stale copy explicitly.
+- **Buffer erosion:** back-to-back bookings leave no travel or preparation time. Recovery: state hard exclusions and buffers as constraints, not preferences.
+- **Deadline silence:** nothing is heard until the deadline itself. Recovery: schedule the bad-news checkpoint early enough to still act.
+- **Ignoring the caution above:** A single thread hides geography; szn, you and the recipient may each be in a different zone. Recovery: turn that caution into a written standing rule before the next run, and check the next output specifically against it.
+
+## Verification checklist
+
+- [ ] You hold a calendar event with attendees, time zone and location/link that all parties can see, checked at the source rather than trusted from the summary.
+- [ ] The event shows the correct date, time zone, attendees and location/link in the calendar itself.
+- [ ] No existing commitment was moved or shortened to fit it.
+- [ ] Names, dates, amounts and recipients in the output match your brief for Saturday 30 January 2027 exactly.
+- [ ] The outcome, cost/credits if reported, and any rule you changed are logged outside the thread.
+
+## Safety boundaries
+
+- A single thread hides geography; szn, you and the recipient may each be in a different zone.
+- Quiet hours bind outbound scheduling messages too, not just reminders to you.
+- Calendar details of other people (titles, locations) are not shared beyond what scheduling needs; busy/free is enough.
+- szn acts as your representative with its own name, email and phone number; recipients must never be misled about who is contacting them.
+
+## Capability grounding
+
+This skill relies on a messaging-first representative (initially iMessage) with its own name, email address and phone number (documented); see [capabilities](../../capabilities.md) and [safety and privacy](../../safety-and-privacy.md). Limit: country eligibility, usage caps and pricing are NOT VERIFIED in sources checked 2026-12-25. Treat any capability not visible in your account as unavailable, not as a soft yes, and test on a low-stakes run before trusting it with money, accounts or deadlines.
+
 ## Record it
 
 Log the outcome, cost or credits, evidence checked and any rule you changed. During early preview, your own dated log is more reliable than memory, secondary reporting, or an undocumented behaviour change. Where a fact above could not be confirmed from official sources checked 2026-12-25, it is marked NOT VERIFIED and should limit how much authority you grant.

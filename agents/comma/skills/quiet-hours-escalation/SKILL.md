@@ -32,5 +32,40 @@ Use it for Loops that must not wake you except for real urgency. It exists becau
 - [ ] Evidence checked against the source, not the agent summary.
 - [ ] Cost recorded; standing rule updated if the task revealed a new edge.
 
+
+## Worked example
+
+**Input.** You message Comma: "Watch this for me: loops that must not wake you except for real urgency. Check at the agreed cadence, alert only when the threshold is crossed, stay silent otherwise, and stop on the evening before 31 January or when I say stop. Quiet hours always apply."
+
+**Run.** For loops that must not wake you except for real urgency, Comma works the skill in order: (1) Frame the task around proactive briefings and Loops; name what state it should sit in (in-progress, needs-review or done) at each stage; (2) Set the boundary before starting: read-only first where Comma offers it, narrowest connected scope, named people/services that must not be contacted; (3) Produce quiet hours with a named escalation exception list. Keep intermediate state in the task, not only in a chat thread, so another device shows the same truth; (4) Pause at needs-review before any consequential step; show totals, recipient and terms, not a summary of them. Anything consequential pauses for your yes on the exact details, not a summary of them.
+
+**Output.** You get back an alert that states what changed, the old and new values, the source, and when it was observed, tied to this job (loops that must not wake you except for real urgency), plus a plain statement of anything still open. That matches this skill's evidence bar: The final step is visibly complete — Pause at needs-review before any consequential step; show totals, recipient and terms, not a summary of them — checked at the source, not from Comma's summary.
+
+## Failure modes and recovery
+
+- **An urgent label applied to everything — the named risk for quiet hours and escalation.** Recovery: Design against it up front in the brief for this skill, and if it happens, stop, show the exact state at the source, and only continue after a fresh explicit yes.
+- **The threshold is set on the wrong unit or baseline, so real changes never cross it and noise does.** Recovery: Restate threshold with unit, baseline, and one example that should and should not alert; test both.
+- **Duplicate alerts for one change arrive on two channels and contradictory actions follow.** Recovery: One alerting channel per watch; other channels get the digest, and every alert carries the observed timestamp.
+- **The task sits in needs-review while its deadline passes, because the pause that protects you also blocks progress — in quiet hours and escalation, that means 'loops that must not wake you except for real urgency' looks finished when it is not.** Recovery: Put a review deadline and an escalation channel in the brief itself; if needs-review ages past it, Comma should re-surface the exact decision (recipient, total, wording), not a summary, on the surface you actually check.
+
+## Verification checklist
+
+- [ ] Trigger or simulate one known change and confirm the alert matches the source value and time.
+- [ ] Confirm silence really means no change by checking the source once manually during the first week.
+- [ ] Evidence for quiet hours and escalation is present and checked at the source: The final step is visibly complete — Pause at needs-review before any consequential step; show totals, recipient and terms, not a summary of them — checked at the source, not from Comma's summary.
+- [ ] Inputs for quiet hours and escalation were confirmed before starting, in particular: Which surface will review it (app, Signal, Telegram, iMessage or desktop) and what evidence you will check.
+- [ ] The approval gate held: nothing in quiet hours and escalation was sent, booked, bought, or widened without your yes on exact details.
+
+## Safety boundaries
+
+- Every proactive behaviour carries an expiry and a stop rule from day one, not after it becomes noise.
+- Alert channels respect the same quiet hours as every other proactive message.
+- Monitoring a person, inbox, or account you do not own needs a lawful, consented basis; otherwise do not set it up.
+- Comma-specific, applied to quiet hours and escalation: Hosted models, background tasks and cloud-computer runtime consume credits and heavy use can exhaust a plan; there is no credit rollover.
+
+## Capability grounding
+
+No documented Comma capability in [Capabilities](../../capabilities.md) matches 'loops that must not wake you except for real urgency' directly, so treat agent support for this exact workflow as NOT VERIFIED; the safety rules in [Safety and privacy](../../safety-and-privacy.md) still apply. NOT VERIFIED: exact UI labels, quotas and channel parity for this skill beyond the overview pages.
+
 ---
 Original material for this reference under the repository MIT licence. Comma itself is documented as AGPL-3.0; do not copy its code or text into MIT material. Exact UI labels, quotas and channel parity beyond the overview pages: NOT VERIFIED - check official Comma docs before relying on them.

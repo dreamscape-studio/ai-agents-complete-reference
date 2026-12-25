@@ -38,6 +38,39 @@ Interview scorecards and outcomes. Keep it outside the conversation (your files,
 - Pricing and availability are a dated snapshot (2026-12-25): talking to Boardy and introductions are free per the official FAQ; paid extras exist (for example a partner model for events) with prices NOT VERIFIED, and the only official $100/month figure found is the narrow Kill the Cal CC-scheduling condition in the terms. Confirm current terms on the official site before paying or relying on a limit.
 - See [safety and privacy](../../safety-and-privacy.md) and [pricing and limits](../../pricing-and-limits.md) before sharing sensitive material or committing money.
 
+## Worked example
+
+Concrete case: a role to fill by March, salary band stated up front, hybrid two days a week, must-have evidence defined before any intro. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Handle the situation where pipelines break weekly and the first data engineer hire is overdue. Details: stack, data volume, team size, location and timezone, budget band. Concrete situation: a role to fill by March, salary band stated up front, hybrid two days a week, must-have evidence defined before any intro. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Boardy restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. It follows the skill's own sequence — in particular: write the goal in one sentence before you open a message thread with Boardy (text, WhatsApp or email): ask for introductions to data engineers with your stack…. The finished artefact you should be holding is: Interview scorecards and outcomes. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **The brief lists adjectives instead of evidence, so candidates arrive who interview well and cannot do the work.** Recovery: rewrite around shipped work, scope owned and measurable outcomes, and screen for those before any intro.
+- **Salary band, location or work-authorisation constraints surface late, after both sides have invested hours.** Recovery: put band, location, timezone overlap and authorisation in the first brief and confirm them before scheduling.
+- **A candidate is kept warm with vague encouragement while a decision stalls for weeks.** Recovery: give a dated next step or a clean no within one business day of each stage; silence damages the next search.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: Interview scorecards and outcomes.
+- [ ] Every constraint in the request (stack, data volume, team size, location and timezone, budget band) is visibly respected in the result, not just acknowledged.
+- [ ] Band, location, timezone and must-have evidence in the brief match the real role.
+- [ ] Every candidate introduced has a dated next step or a recorded decline.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Candidate personal data is shared only with consent and only for the role discussed; no forwarding to other companies or lists.
+- Protected characteristics play no part in fit criteria, screening questions or decline reasons.
+- References are contacted only with the candidate's permission, and current employers are never approached cold.
+- Boardy conversations do not create binding agreements such as NDAs, and Boardy is not a searchable directory or a cold-outreach list.
+
+## Documented capabilities used here
+
+This skill rests on documented Boardy behaviour: conversational intake and double opt-in introductions, with contact details shared only after both sides agree. See [Boardy capabilities](../../capabilities.md) for the full documented set and [Boardy safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: any guaranteed investor, hire, customer or cofounder; partner/event pricing and terms; and matching quality for a specific niche until intros actually arrive; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.
+
 ## Related pages
 - [Boardy overview](../../README.md)
 - [Capabilities](../../capabilities.md)

@@ -46,3 +46,37 @@ Storing evidence only inside a chat thread that scrolls away. If this appears, p
 ## Savings verification
 
 Report three numbers separately: claimed saving, promised saving and realised saving. Annualise only charges that would genuinely have repeated, and net the agent plan and credit cost for the period before calling the errand profitable.
+
+## Worked example
+
+Concrete case: short replies preferred, voice memos easier than typing, one clear next step at a time, quiet hours after 21:00. The request that works here is one complete message, not a drip of corrections:
+
+> "Task: Assemble confirmations, screenshots, references and dates into one pack per errand that the user can re-check. Details: The source document: invoice, receipt photo, statement line, order confirmation or listing link; Your ceiling: maximum spend, minimum acceptable saving, or walk-away point; Your deadline and what happens if it is missed. Concrete situation: short replies preferred, voice memos easier than typing, one clear next step at a time, quiet hours after 21:00. Show me the proposed next step before anything is sent, booked, paid or shared, and tell me what evidence will prove it is done."
+
+A good reply from Boski restates the binding constraints from that message, proposes one next step rather than a menu, and names the evidence up front. It follows the skill's own sequence — in particular: state the errand in one sentence: assemble confirmations, screenshots, references and dates into one pack per errand that the user can re-check. The finished artefact you should be holding is: Pack index linking each claim to its proof. If the reply is a generic list that could have been written without your details, it has failed this skill's test — reply with the single constraint it ignored and ask for the one best next step for this case.
+
+## Failure modes and recovery
+
+- **This skill's own watch-out — storing evidence only inside a chat thread that scrolls away.** Recovery: pause before acting, go back to the primary source named in this skill, and re-approve the corrected version rather than improvising.
+- **A document is 'found' by keyword but is the wrong version, year or person, and the error surfaces at filing time.** Recovery: identify documents by distinguishing detail (date, amount, reference), and open the file before relying on it.
+- **Amounts or dates are misread from a photo and entered into a sheet as fact.** Recovery: check amount, merchant and date against the image before approving the entry; mark unreadable fields instead of guessing.
+- **The only copy of a critical document lives in a chat thread or one person's phone.** Recovery: file originals in a known location with a backup, and record locations where the household can find them.
+
+## Verification checklist
+
+- [ ] Done-evidence exists and is stored outside the thread: Pack index linking each claim to its proof.
+- [ ] Every constraint in the request (The source document: invoice, receipt photo, statement line, order confirmation or listing link; Your ceiling: maximum spend, minimum acceptable saving, or walk-away point; Your deadline and what happens if it is missed) is visibly respected in the result, not just acknowledged.
+- [ ] The document opened is the right version, year and person.
+- [ ] Extracted amounts and dates match the image or original exactly.
+- [ ] Nothing was sent, booked, paid, cancelled or shared beyond what was explicitly approved.
+
+## Safety boundaries
+
+- Identity documents, full account numbers and signed contracts are not sent through chat threads.
+- Document locations are shared with household members who need them, not broadcast.
+- Retention and deletion mechanics that are undocumented are NOT VERIFIED; keep your own copies of anything critical.
+- Full value requires trusting Boski with saved logins, email/calendar and payment methods; grant that access in stages, not at signup.
+
+## Documented capabilities used here
+
+This skill rests on documented Boski behaviour: remembered user-shared context and asking before decisions or spending, with evidence of done you can check. See [Boski capabilities](../../capabilities.md) for the full documented set and [Boski safety and privacy](../../safety-and-privacy.md) for the boundaries summarised above. Vendor claims were reported, not independently tested, when checked on 2026-12-25. NOT VERIFIED for this skill: reliability beyond vendor claims from a very new product (major pivot/relaunch October 2026); the weekly usage allowance; and whether a given retailer or cancellation route will cooperate; and the reliability of this exact workflow end-to-end, which only a low-stakes first run on your own case can establish.
