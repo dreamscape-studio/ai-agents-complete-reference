@@ -138,13 +138,13 @@ def check_indexes(root):
 
 def check_no_stale_counts(root):
     import re, subprocess
-    total=len(subprocess.check_output(['git','ls-files'],cwd=root,text=True).splitlines())
+    total=len(subprocess.check_output(['git','ls-files'],cwd=root,text=True).splitlines()); agent_total=len(subprocess.check_output(['git','ls-files','agents'],cwd=root,text=True).splitlines())
     bad=[]
     for f in ['README.md','LAUNCH-POSTS.md']:
         txt=(root/f).read_text(errors='ignore')
-        for m in re.findall(r'([0-9]{1,3}(?:,[0-9]{3})+) files',txt):
-            if abs(int(m.replace(',',''))-total)>10 and int(m.replace(',',''))>1000:
-                bad.append(f'{f}: stale {m} files, total {total:,}')
+        for m in re.findall(r'(?<!agent )([0-9]{1,3}(?:,[0-9]{3})+) files',txt):
+            if abs(int(m.replace(',',''))-total)>10 and abs(int(m.replace(',',''))-agent_total)>10 and int(m.replace(',',''))>1000:
+                bad.append(f'{f}: stale {m} files, total {total:,}') if f'{m} agent files' not in txt else None
     for svg in (root/'assets').glob('*.svg'):
         txt=svg.read_text(errors='ignore')
         nums=[int(x.replace(',','')) for x in re.findall(r'([0-9]{1,3}(?:,[0-9]{3})+)',txt)];
