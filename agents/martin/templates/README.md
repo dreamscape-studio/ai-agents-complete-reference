@@ -1,0 +1,50 @@
+# Martin — templates
+
+[Martin overview](../README.md)
+
+> Unofficial community reference, checked 2026-12-25. Original material under the repository MIT licence. Martin capabilities below are documented claims, not independently verified performance; anything unconfirmed is marked NOT VERIFIED. Confirm current features, plan entitlements and prices in official Martin sources before relying on them.
+
+Fill-in templates for delegation, triage, follow-up ledgers, registers and reviews. Keep your copies outside Martin.
+
+**Count: 40** (measured at generation; recount before quoting).
+
+- [Delegation Brief](delegation-brief.md)
+- [Standing Rules Card](standing-rules-card.md)
+- [Inbox Triage Sheet](inbox-triage-sheet.md)
+- [Gmail Label Rule Sheet](label-rule-sheet.md)
+- [Outlook Folder Rule Sheet](folder-rule-sheet.md)
+- [Digest Specification Sheet](digest-spec-sheet.md)
+- [Wake-Up Brief Specification](wake-up-brief-spec.md)
+- [Morning Brief Sheet](morning-brief-sheet.md)
+- [Evening Close-Out Sheet](evening-closeout-sheet.md)
+- [Waiting-On Ledger](waiting-on-ledger.md)
+- [Follow-Up Ladder Plan](follow-up-ladder-plan.md)
+- [Contact Call Brief](call-brief-sheet.md)
+- [Text Approval Sheet](text-approval-sheet.md)
+- [Calendar Change Log](calendar-change-log.md)
+- [Conflict Resolution Sheet](conflict-resolution-sheet.md)
+- [Recurring Series Inventory](recurring-series-inventory.md)
+- [Meeting Prep Sheet](meeting-prep-sheet.md)
+- [Day Plan Sheet](day-plan-sheet.md)
+- [Approval Queue Sheet](approval-queue-sheet.md)
+- [Connected Accounts Register](connection-register.md)
+- [Incident Note](incident-note.md)
+- [Weekly Review Sheet](weekly-review-sheet.md)
+- [Monthly Value Review](monthly-value-review.md)
+- [Trial Scorecard](trial-scorecard.md)
+- [Plan Comparison Sheet](plan-comparison-sheet.md)
+- [Research Brief Sheet](research-brief-sheet.md)
+- [Document Extraction Sheet](document-extraction-sheet.md)
+- [Tone Rules Card](tone-rules-card.md)
+- [Sensitive Senders List](sensitive-senders-list.md)
+- [Channel Routing Card](channel-routing-card.md)
+- [Quiet Hours Card](quiet-hours-card.md)
+- [Reminder Design Sheet](reminder-design-sheet.md)
+- [To-Do Review Sheet](todo-review-sheet.md)
+- [Notes Index](notes-index.md)
+- [Slack Boundaries Sheet](slack-boundaries-sheet.md)
+- [Contact Sync Sheet](contact-sync-sheet.md)
+- [Exit Drill Sheet](exit-drill-sheet.md)
+- [Cost Log](cost-log.md)
+- [Injection Flag Log](injection-flag-log.md)
+- [Delegation Retrospective](delegation-retrospective.md)

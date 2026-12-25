@@ -66,3 +66,26 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [iMessage/RCS announcement](https://hark.com/articles/hark-arrives-on-imessage-and-rcs)
 - [Slack](https://hark.com/slack-install)
 - [Hark Card](https://hark.com/articles/hark-card)
+
+## Expanded reference library
+
+Original MIT-licensed expansion grounded in the documented capabilities above (checked 2026-12-25): 282 new item files plus an index README in each category. Unconfirmed details are marked NOT VERIFIED.
+
+- [Skills](skills/README.md) — 60 items: delegation skills per Hark surface with gates and evidence
+- [Prompts](prompts/README.md) — 40 items: copy-ready prompts keeping approval gates
+- [Templates](templates/README.md) — 40 items: fill-in briefs, cards, registers and evidence packs
+- [Scripts](scripts/README.md) — 20 items: stdlib-only local helpers, --help on each
+- [Bundles](bundles/README.md) — 10 items: curated kits combining the above
+- [Examples](examples/README.md) — 16 items: worked delegations with checks
+- [Checklists](checklists/README.md) — 16 items: before/during/after checklists
+- [Glossaries](glossaries/README.md) — 8 items: plain-English term sets
+- [Decision trees](decision-trees/README.md) — 8 items: branching choices for tiers, channels, connections
+- [Rubrics](rubrics/README.md) — 8 items: 0-2 scoring criteria
+- [Playbooks](playbooks/README.md) — 10 items: ordered recurring-job playbooks
+- [Case studies (illustrative)](case-studies/README.md) — 6 items: labelled illustrative composites
+- [Comparisons (dated)](comparisons/README.md) — 6 items: fair dated comparisons
+- [Troubleshooting](troubleshooting/README.md) — 10 items: failure fixes with evidence discipline
+- [Message packs](message-packs/README.md) — 6 items: draft-first message sets
+- [Study plans](study-plans/README.md) — 5 items: short safe practice plans
+- [Interview kits](interview-kits/README.md) — 5 items: evaluation question kits
+- [Worksheets](worksheets/README.md) — 8 items: fill-in control worksheets

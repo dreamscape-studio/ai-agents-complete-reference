@@ -1,0 +1,22 @@
+# Monthly operator review
+
+[All OpenClaw checklists](README.md) | [OpenClaw overview](../README.md)
+
+> Unofficial community reference, checked 2026-12-25. OpenClaw is open-source (MIT) and self-hosted: you run the Gateway, choose the model, and own configuration, backups and hardening. Where this page and official sources conflict, the official source wins. Anything not confirmed from official/public sources is marked NOT VERIFIED.
+
+## When to use it
+
+Costs, access and value. Self-hosting means these checks are yours; nobody else's platform
+team is running them for you.
+
+- [ ] Bill reconciled against schedules
+- [ ] Permission creep reviewed
+- [ ] Allowlist and paired devices checked
+- [ ] Backup verification confirmed
+- [ ] Value review: keep, simplify, retire
+
+## Done means
+
+Every box checked with evidence you could show another operator, not a
+feeling that it is probably fine. Anything you could not confirm is
+NOT VERIFIED until checked against your installed release.

@@ -59,6 +59,33 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+## Expanded library (measured counts)
+
+Original Genspark-specific material on deliverable production, credit budgeting and source checking. Counts below were measured from the files in this section; each category index lists every item.
+
+| Category | Items | Index |
+|---|---:|---|
+| Skills | 60 | [skills/README.md](skills/README.md) |
+| Prompts | 40 | [prompts/README.md](prompts/README.md) |
+| Templates | 40 | [templates/README.md](templates/README.md) |
+| Scripts (safe, standard-library Python, each with `--help`) | 20 | [scripts/README.md](scripts/README.md) |
+| Bundles | 10 | [bundles/README.md](bundles/README.md) |
+| Examples (illustrative) | 16 | [examples/README.md](examples/README.md) |
+| Checklists | 16 | [checklists/README.md](checklists/README.md) |
+| Glossaries | 8 | [glossaries/README.md](glossaries/README.md) |
+| Decision trees | 8 | [decision-trees/README.md](decision-trees/README.md) |
+| Rubrics | 8 | [rubrics/README.md](rubrics/README.md) |
+| Playbooks | 10 | [playbooks/README.md](playbooks/README.md) |
+| Case studies (illustrative) | 6 | [case-studies/README.md](case-studies/README.md) |
+| Comparisons | 6 | [comparisons/README.md](comparisons/README.md) |
+| Troubleshooting | 10 | [troubleshooting/README.md](troubleshooting/README.md) |
+| Message packs | 6 | [message-packs/README.md](message-packs/README.md) |
+| Study plans | 5 | [study-plans/README.md](study-plans/README.md) |
+| Interview kits | 5 | [interview-kits/README.md](interview-kits/README.md) |
+| Worksheets | 8 | [worksheets/README.md](worksheets/README.md) |
+
+Total expanded items: 282, plus 18 category index files, alongside the 10 overview pages above. Pricing is never invented in the library: plan figures cite the dated snapshot in [pricing-and-limits.md](pricing-and-limits.md), Team pricing remains NOT VERIFIED because official pages conflicted, and in-product pricing wins.
+
 ## Official links
 
 - [Homepage](https://www.genspark.ai/)

@@ -1,0 +1,22 @@
+# rabbit OS3 prompt — Run an exit drill
+
+[rabbit OS3 reference](../README.md) | [Category index](README.md)
+
+> Unofficial community reference for rabbit OS3, checked 2026-12-25. Original writing under the repository MIT licence. Documented capabilities are vendor claims, not independent proof; anything unconfirmed is marked NOT VERIFIED. Official sources win on conflict: see [sources](../sources.md).
+
+## When to use
+
+Before deepening dependence.
+
+## Prompt
+
+```text
+Pretend this service closes tomorrow. List open tasks, routines, taught skills, memory notes, confirmations and every connection with its revocation path. Tell me what I would lose and what I should export now.
+```
+
+## Check the reply
+
+Losses named; export list concrete. If the reply lacks machine, scope, gate or evidence where relevant, send it back rather than approving.
+
+---
+Original writing for this reference under the repository MIT licence. Product names belong to their owners; no affiliation implied.

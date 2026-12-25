@@ -58,6 +58,29 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+
+## Expanded library
+
+Measured on generation: 282 new content files plus 18 category indexes (300 new files), in addition to the 10 overview pages. Original MIT wording throughout; Comma itself is AGPL-3.0, so no Comma code or text is copied here. Unconfirmed items are marked NOT VERIFIED.
+
+- [Skills](skills/README.md) - 60 files
+- [Prompts](prompts/README.md) - 40 files
+- [Templates](templates/README.md) - 40 files
+- [Scripts](scripts/README.md) - 20 files
+- [Bundles](bundles/README.md) - 10 files
+- [Examples](examples/README.md) - 16 files
+- [Checklists](checklists/README.md) - 16 files
+- [Glossaries](glossaries/README.md) - 8 files
+- [Decision Trees](decision-trees/README.md) - 8 files
+- [Rubrics](rubrics/README.md) - 8 files
+- [Playbooks](playbooks/README.md) - 10 files
+- [Case Studies](case-studies/README.md) - 6 files
+- [Comparisons](comparisons/README.md) - 6 files
+- [Troubleshooting](troubleshooting/README.md) - 10 files
+- [Message Packs](message-packs/README.md) - 6 files
+- [Study Plans](study-plans/README.md) - 5 files
+- [Interview Kits](interview-kits/README.md) - 5 files
+- [Worksheets](worksheets/README.md) - 8 files
 ## Official links
 
 - [Homepage](https://comma.surf/)

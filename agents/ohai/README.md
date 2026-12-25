@@ -58,6 +58,33 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+## Expanded library (measured counts)
+
+Original English material under the repository MIT licence, specific to family logistics, school emails, meals, bill reminders (paying bills is NOT VERIFIED, so payment stays human) and shared-Circle etiquette. Counts below exclude each category index `README.md` unless stated.
+
+| Category | Count | Index |
+|---|---:|---|
+| Skills (`skills/<name>/SKILL.md`) | 60 | [skills/README.md](skills/README.md) |
+| Prompts | 40 | [prompts/README.md](prompts/README.md) |
+| Templates | 40 | [templates/README.md](templates/README.md) |
+| Scripts (safe stdlib Python, `--help`) | 20 | [scripts/README.md](scripts/README.md) |
+| Bundles (`bundles/<name>/README.md`) | 10 | [bundles/README.md](bundles/README.md) |
+| Examples | 16 | [examples/README.md](examples/README.md) |
+| Checklists | 16 | [checklists/README.md](checklists/README.md) |
+| Glossaries | 8 | [glossaries/README.md](glossaries/README.md) |
+| Decision trees | 8 | [decision-trees/README.md](decision-trees/README.md) |
+| Rubrics | 8 | [rubrics/README.md](rubrics/README.md) |
+| Playbooks | 10 | [playbooks/README.md](playbooks/README.md) |
+| Case studies (illustrative) | 6 | [case-studies/README.md](case-studies/README.md) |
+| Comparisons | 6 | [comparisons/README.md](comparisons/README.md) |
+| Troubleshooting | 10 | [troubleshooting/README.md](troubleshooting/README.md) |
+| Message packs | 6 | [message-packs/README.md](message-packs/README.md) |
+| Study plans | 5 | [study-plans/README.md](study-plans/README.md) |
+| Interview kits | 5 | [interview-kits/README.md](interview-kits/README.md) |
+| Worksheets | 8 | [worksheets/README.md](worksheets/README.md) |
+
+Total expanded files: 282 content files plus 18 category indexes = 300 new files, alongside the 10 overview pages above.
+
 ## Official links
 
 - [How it works / pricing FAQ](https://www.ohai.ai/how-it-works/)

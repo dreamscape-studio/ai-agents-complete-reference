@@ -1,0 +1,28 @@
+---
+name: caddy-study-session-scheduling-around-classes
+description: Study session scheduling around classes with Caddy in iMessage, RCS or WhatsApp, with approval before sensitive actions.
+---
+
+# Study session scheduling around classes
+
+> Unofficial original material for using Caddy, checked 2026-12-25. Documented capabilities only; anything beyond official pages is marked NOT VERIFIED. See [../../sources.md](../../sources.md).
+
+## Goal
+
+Turn revision competing with a timetable into sessions placed in real gaps, reminders set, without opening another app or inbox.
+
+## Inputs that matter
+
+Class calendar and exam dates. Missing inputs are the usual cause of a confident wrong answer, so name the source explicitly.
+
+## Approval points
+
+Sending email, creating invites, changing data and placing orders are documented approval points. Keep them that way even after early successes.
+
+## Risk note
+
+Overloading days that already end late is the risk to design around: ask for the evidence (time, link, total, draft) in the same reply.
+
+## Refinement loop
+
+After the first run, tell Caddy what was noise and what was missing. Proactive help only stays welcome if its thresholds match your life.

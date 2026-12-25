@@ -1,0 +1,28 @@
+---
+name: caddy-subscription-renewal-heads-up
+description: Subscription renewal heads-up with Caddy in iMessage, RCS or WhatsApp, with approval before sensitive actions.
+---
+
+# Subscription renewal heads-up
+
+> Unofficial original material for using Caddy, checked 2026-12-25. Documented capabilities only; anything beyond official pages is marked NOT VERIFIED. See [../../sources.md](../../sources.md).
+
+## Goal
+
+Turn renewals you meant to cancel into advance warning with cancel path, without opening another app or inbox.
+
+## Inputs that matter
+
+Renewal emails or receipts. Missing inputs are the usual cause of a confident wrong answer, so name the source explicitly.
+
+## Approval points
+
+Sending email, creating invites, changing data and placing orders are documented approval points. Keep them that way even after early successes.
+
+## Risk note
+
+Cancelling something the household still uses is the risk to design around: ask for the evidence (time, link, total, draft) in the same reply.
+
+## Refinement loop
+
+After the first run, tell Caddy what was noise and what was missing. Proactive help only stays welcome if its thresholds match your life.

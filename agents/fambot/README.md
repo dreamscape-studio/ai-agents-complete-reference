@@ -58,6 +58,33 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+## Expanded reference library
+
+Original MIT material written for Fambot's documented job — school-email triage into an evening text plan, digest tuning, two-parent coordination, and beta caution. Counts below were measured from the tree (content items, excluding each category index). Unconfirmed capabilities stay marked NOT VERIFIED in every category.
+
+| Category | Count | What is inside |
+|---|---:|---|
+| [Skills](skills/README.md) | 60 | Newsletter triage, permission slips, RSVPs, digest tuning, two-parent assignment, privacy, beta exit |
+| [Prompts](prompts/README.md) | 40 | Ready-to-copy text replies: bring-lists, deadline checks, missed-item reports, noise tuning |
+| [Templates](templates/README.md) | 40 | Connection register, accuracy tally, trackers, handoff notes, privacy and exit sheets |
+| [Scripts](scripts/README.md) | 20 | Safe offline Python utilities for digests, deadlines, assignments, conflicts, and registers |
+| [Bundles](bundles/README.md) | 10 | Curated packs: new family, two-parent, multi-school, digest tuning, privacy, camp and holidays |
+| [Examples](examples/README.md) | 16 | Illustrative scenarios: buried slips, early dismissal, duplicate recitals, noise diet |
+| [Checklists](checklists/README.md) | 16 | Connecting accounts, evening review, Sunday scan, privacy, beta caution, exit |
+| [Glossaries](glossaries/README.md) | 8 | School email, digest, logistics, privacy, calendar, activity, beta, coordination terms |
+| [Decision trees](decision-trees/README.md) | 8 | Connect email, trust the digest, add key dates, assign tasks, stay or leave |
+| [Rubrics](rubrics/README.md) | 8 | Digest quality, trust, coordination, privacy posture, beta readiness, value |
+| [Playbooks](playbooks/README.md) | 10 | Onboarding, school-year start, busy weeks, travel handoff, incidents, exit |
+| [Case studies](case-studies/README.md) | 6 | Illustrative fictional families with lessons, not measured performance |
+| [Comparisons](comparisons/README.md) | 6 | Manual inbox, shared calendar, school app, general assistant, paper, forwarding |
+| [Troubleshooting](troubleshooting/README.md) | 10 | Missing digest, wrong child, duplicates, sync, shared-plan divergence, pricing confusion |
+| [Message packs](message-packs/README.md) | 6 | Texts to Fambot, parent coordination, school drafts, carpool, beta feedback, family notes |
+| [Study plans](study-plans/README.md) | 5 | Digest literacy, privacy, coordination, beta evaluation, school systems |
+| [Interview kits](interview-kits/README.md) | 5 | Evaluating Fambot, parent needs, school office, beta reflection, caregiver handoff |
+| [Worksheets](worksheets/README.md) | 8 | Missed-deadline cost, evening time, digest score, balance, coverage, privacy inventory |
+
+Total expanded content: 282 items plus 18 category indexes, alongside the 10 overview pages above (310 files in this section).
+
 ## Official links
 
 - [Homepage](https://fambot.com/)

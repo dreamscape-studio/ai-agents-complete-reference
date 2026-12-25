@@ -1,0 +1,37 @@
+# Digest Quality Rubric
+
+[Fambot overview](../README.md) | [Rubrics index](README.md)
+
+> Evaluation rubric for parents judging Fambot (beta) on evidence, not impressions. Score monthly alongside the value review.
+
+## Use
+Score a week of evening plans.
+
+## Criteria in detail
+- **Deadline capture:** every dated action surfaced before its due date
+- **Child labelling:** each item names the right child
+- **Bring-list completeness:** physical items all present
+- **Noise level:** repeats of handled items rare
+- **Change detection:** schedule moves pushed promptly
+- **Actionability:** each line implies an owner and a next step
+
+## Scoring
+| Criterion | 1 — Weak | 2 — Mixed | 3 — Strong |
+|---|---|---|---|
+| Deadline capture | Rarely or never; evidence missing | Sometimes; evidence partial | Consistently; dated evidence kept |
+| Child labelling | Rarely or never; evidence missing | Sometimes; evidence partial | Consistently; dated evidence kept |
+| Bring-list completeness | Rarely or never; evidence missing | Sometimes; evidence partial | Consistently; dated evidence kept |
+| Noise level | Rarely or never; evidence missing | Sometimes; evidence partial | Consistently; dated evidence kept |
+| Change detection | Rarely or never; evidence missing | Sometimes; evidence partial | Consistently; dated evidence kept |
+| Actionability | Rarely or never; evidence missing | Sometimes; evidence partial | Consistently; dated evidence kept |
+
+## Interpreting the score
+- Mostly 3s: keep current verification level and review again next month.
+- Mixed 2s: tighten the weakest criterion first; it usually explains the others.
+- Any 1 on deadline capture or privacy: increase manual verification immediately and reconsider reliance during beta.
+
+## Evidence rule
+Scores need dated examples from digest logs, tallies, or registers. A feeling that the plan is "usually fine" is NOT VERIFIED performance.
+
+---
+*Unofficial community reference for Fambot (beta), original writing under the repository MIT licence. Documented capabilities are vendor claims checked 2026-12-25; anything unconfirmed is marked NOT VERIFIED. Fambot states it does not send email or edit calendars without permission — the parent always sends, signs, pays, and confirms.*

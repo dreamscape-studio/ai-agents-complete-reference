@@ -1,0 +1,33 @@
+# Memory curation log
+
+[All OpenClaw templates](README.md) | [OpenClaw overview](../README.md)
+
+> Unofficial community reference, checked 2026-12-25. OpenClaw is open-source (MIT) and self-hosted: you run the Gateway, choose the model, and own configuration, backups and hardening. Where this page and official sources conflict, the official source wins. Anything not confirmed from official/public sources is marked NOT VERIFIED.
+
+## Purpose
+
+Corrections, expiries and deletions. Keep the completed copy in plain text you own, outside agent
+memory, so it survives host failure and platform exit.
+
+## Template
+
+```text
+Date:
+Fact corrected, expired or removed:
+Source file:
+Reason:
+Verified by asking the agent:
+```
+
+## Field notes
+
+- Date
+- Fact corrected, expired or removed
+- Source file
+- Reason
+- Verified by asking the agent
+
+## Operator note
+
+Correct at the source file. Never record passwords, one-time codes or full credential values in
+any template; record where a credential lives and how it is revoked instead.

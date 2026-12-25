@@ -58,6 +58,37 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+<!-- ollie-expansion:start -->
+## Historical / migration expansion
+
+> **Shutdown notice:** Ollie shut down effective 2026-11-06. This expansion is a historical and migration reference only: what the text-message family assistant did, what its shutdown teaches, how to export or reconstruct family workflows, and how to evaluate replacements. Nothing here presents Ollie as currently available, and unconfirmed details (including export scope and post-shutdown deletion timing) are marked NOT VERIFIED.
+
+Measured counts in this section: 282 new content files across 18 categories, plus one index README per category, in addition to the original 10 reference pages above.
+
+| Category | Files | What is inside |
+|---|---:|---|
+| [Skills](skills/README.md) | 60 | Preserve, export, secure, rebuild, and evaluate - one skill per migration job. |
+| [Prompts](prompts/README.md) | 40 | Copy-ready prompts for a replacement or general model; never for the closed service. |
+| [Templates](templates/README.md) | 40 | Fill-in records, registers, and governance forms. |
+| [Scripts](scripts/README.md) | 20 | Safe standard-library Python; run with `--help`, local files only. |
+| [Bundles](bundles/README.md) | 10 | Curated kits combining skills, prompts, and scripts. |
+| [Examples](examples/README.md) | 16 | Illustrative worked examples of rebuilt workflows. |
+| [Checklists](checklists/README.md) | 16 | Shutdown week through post-migration review. |
+| [Glossaries](glossaries/README.md) | 8 | Shutdown, workflow, privacy, pricing, and evaluation terms. |
+| [Decision trees](decision-trees/README.md) | 8 | Branching decisions with recorded paths. |
+| [Rubrics](rubrics/README.md) | 8 | Evidence-based scoring, 0-5 with anchors. |
+| [Playbooks](playbooks/README.md) | 10 | Phased playbooks with roles and exit criteria. |
+| [Case studies (illustrative)](case-studies/README.md) | 6 | Fictional households; method over exact arrangement. |
+| [Comparisons](comparisons/README.md) | 6 | Historical Ollie versus household-owned alternatives. |
+| [Troubleshooting](troubleshooting/README.md) | 10 | Missing exports, refunds, fatigue, stale access, and more. |
+| [Message packs](message-packs/README.md) | 6 | Messages for family, caregivers, schools, vendors, trials. |
+| [Study plans](study-plans/README.md) | 5 | Migration, privacy, evaluation, and household systems. |
+| [Interview kits](interview-kits/README.md) | 5 | Vendors, family, caregivers, schools, retrospectives. |
+| [Worksheets](worksheets/README.md) | 8 | Inventories, maps, registers, logs, and lessons. |
+
+Start with [Bundles](bundles/README.md) for a guided path (first week after shutdown, export and archive, rebuild the briefing), or go straight to [Skills](skills/README.md), [Checklists](checklists/README.md), and [Scripts](scripts/README.md) for hands-on migration work.
+<!-- ollie-expansion:end -->
+
 ## Official links
 
 - [Homepage](https://ollie.ai/)

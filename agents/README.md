@@ -2,48 +2,62 @@
 
 [Repository home](../README.md)
 
-Nineteen complete references, one per personal AI agent, each with the same
-structure as the Muse section of this repository: overview, capabilities,
-channels and integrations, pricing and limits, getting started, original
-prompts, templates and checklists, safety and privacy, and sources.
-Muse itself is covered by the main guides, capability pages and library
-collections of this repository (start at [What is Muse](../docs/01-what-is-muse.md)).
+Complete references, one per personal AI agent, each with the same categories
+as the Muse section of this repository: skills, prompts, templates, scripts,
+bundles, examples, checklists, glossaries, decision trees, rubrics, playbooks,
+case studies, comparisons, troubleshooting, message packs, study plans,
+interview kits and worksheets, plus overview, capabilities, channels, pricing,
+limits, getting started, safety and sources. Muse itself is covered by the
+main guides, capability pages and library collections of this repository
+(start at [What is Muse](../docs/01-what-is-muse.md)).
 
 Checked 2026-12-25 against official/public sources. Prices are a dated
 snapshot; vendor capability claims are documented claims, not independent
 tests; anything unconfirmed is marked NOT VERIFIED. GitHub stars are given
 only where an official public product repository exists.
 
-**Total agent references: 19** (190 pages)
+**Total agent references: 31** (9612 files)
 
-| Agent | Type | GitHub (2026-12-25) | Pages |
-|---|---|---|---:|
-| [Instinct](instinct/README.md) | Closed cloud personal assistant, text and phone first | No official public product repo | 10 |
-| [Hark Pro](hark-pro/README.md) | Closed cloud personal-agent app with a cloud computer-use agent (Handoff) | No official public product repo | 10 |
-| [Pally](pally/README.md) | Closed cloud assistant inside existing messaging apps; optional cloud Mac | No official public product repo | 10 |
-| [Grok Bot](grok-bot/README.md) | Closed cloud agent product: named Bots on a persistent shared cloud computer | No official public product repo | 10 |
-| [OpenClaw](openclaw/README.md) | Open-source, self-hosted personal-agent platform (MIT) | 396,789 stars (openclaw/openclaw) | 10 |
-| [Comma](comma/README.md) | Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks | 855 stars (AFK-surf/Comma) | 10 |
-| [Poke](poke/README.md) | Hosted messaging-native personal assistant; no separate app required for the core experience | No official public product repo | 10 |
-| [Rene](rene/README.md) | Hosted messaging personal agent, currently positioned as a personal health/life-planning agent | No official public product repo | 10 |
-| [Ollie](ollie/README.md) | Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06 | No official public product repo | 10 |
-| [Lindy](lindy/README.md) | Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools | No official public product repo | 10 |
-| [Town](town/README.md) | Hosted work-focused personal assistant/agent, one per user, with team plans | No official public product repo | 10 |
-| [Manus](manus/README.md) | Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API | No official public product repo | 10 |
-| [Boski](boski/README.md) | Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping | No official public product repo | 10 |
-| [szn](szn/README.md) | Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked | No official public product repo | 10 |
-| [rabbit OS3](rabbit-os3/README.md) | Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware | No official public product repo | 10 |
-| [Ohai](ohai/README.md) | Household/family AI assistant; shared-calendar and task-coordination app | No official public product repo | 10 |
-| [Genspark](genspark/README.md) | General-purpose AI workspace / multi-agent productivity platform | No official public product repo | 10 |
-| [Martin](martin/README.md) | Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels | No official public product repo | 10 |
-| [Fambot](fambot/README.md) | Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product | No official public product repo | 10 |
+| Agent | Reference | Files |
+|---|---|---:|
+| [Ask Proxy — complete reference](ask-proxy/README.md) | Complete reference | 310 |
+| [Boardy — complete reference](boardy/README.md) | Complete reference | 310 |
+| [Boski — complete reference](boski/README.md) | Complete reference | 310 |
+| [Caddy — complete reference](caddy/README.md) | Complete reference | 310 |
+| [Comma — complete reference](comma/README.md) | Complete reference | 310 |
+| [Doti — complete reference](doti/README.md) | Complete reference | 310 |
+| [Fambot — complete reference](fambot/README.md) | Complete reference | 310 |
+| [Folk — Overview](folk/README.md) | Complete reference | 310 |
+| [Fyxer — complete reference](fyxer/README.md) | Complete reference | 310 |
+| [Gemini Spark — complete reference](gemini-spark/README.md) | Complete reference | 310 |
+| [Genspark — complete reference](genspark/README.md) | Complete reference | 310 |
+| [Grok Bot — complete reference](grok-bot/README.md) | Complete reference | 310 |
+| [Hark Pro — complete reference](hark-pro/README.md) | Complete reference | 310 |
+| [Instinct — complete reference](instinct/README.md) | Complete reference | 311 |
+| [Lindy — complete reference](lindy/README.md) | Complete reference | 310 |
+| [Manus — complete reference](manus/README.md) | Complete reference | 310 |
+| [Martin — complete reference](martin/README.md) | Complete reference | 310 |
+| [Maverick — complete reference](maverick/README.md) | Complete reference | 310 |
+| [Ohai — complete reference](ohai/README.md) | Complete reference | 310 |
+| [Ollie — complete reference](ollie/README.md) | Complete reference | 310 |
+| [OpenAI dots — complete reference](openai-dots/README.md) | Complete reference | 310 |
+| [OpenClaw — complete reference](openclaw/README.md) | Complete reference | 310 |
+| [Orbits — complete reference](orbits/README.md) | Complete reference | 310 |
+| [Pally — complete reference](pally/README.md) | Complete reference | 311 |
+| [Poke — complete reference](poke/README.md) | Complete reference | 310 |
+| [rabbit OS3 — complete reference](rabbit-os3/README.md) | Complete reference | 310 |
+| [Rene — complete reference](rene/README.md) | Complete reference | 310 |
+| [Simular Sai — complete reference](simular-sai/README.md) | Complete reference | 310 |
+| [szn — complete reference](szn/README.md) | Complete reference | 310 |
+| [Tomo — complete reference](tomo/README.md) | Complete reference | 310 |
+| [Town — complete reference](town/README.md) | Complete reference | 310 |
 
 ## How to use these references
 
 1. Start with the agent's overview and honest limits before signing up.
 2. Check pricing and the trust boundary before connecting accounts.
-3. Use the getting-started plan for a safe first week, then the prompts,
-   templates and checklists for daily delegation and review.
+3. Use the getting-started plan for a safe first week, then the skills,
+   prompts, templates and checklists for daily delegation and review.
 
 All material in this section is original and published under the repository
 MIT licence. Product names belong to their owners; no affiliation or

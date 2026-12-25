@@ -63,3 +63,31 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Homepage/r1](https://m.rabbit.tech/)
 - [OS3 pricing support](https://m.rabbit.tech/support/article/os3-pricing)
 - [Updates](https://m.rabbit.tech/updates)
+
+<!-- expanded-library:start -->
+## Expanded library
+
+Beyond the ten overview pages above, this section holds 282 original items specific to rabbit OS3: connected-computer safety, teachable tasks and skills, hardware-plus-cloud boundaries, model and cost control, phone-call delegation and r1 creation. Counts below were measured from the files in this directory.
+
+| Category | Items |
+|---|---:|
+| [Skills](skills/README.md) | 60 |
+| [Prompts](prompts/README.md) | 40 |
+| [Templates](templates/README.md) | 40 |
+| [Scripts](scripts/README.md) | 20 |
+| [Bundles](bundles/README.md) | 10 |
+| [Examples](examples/README.md) | 16 |
+| [Checklists](checklists/README.md) | 16 |
+| [Glossaries](glossaries/README.md) | 8 |
+| [Decision trees](decision-trees/README.md) | 8 |
+| [Rubrics](rubrics/README.md) | 8 |
+| [Playbooks](playbooks/README.md) | 10 |
+| [Case studies](case-studies/README.md) | 6 |
+| [Comparisons](comparisons/README.md) | 6 |
+| [Troubleshooting](troubleshooting/README.md) | 10 |
+| [Message packs](message-packs/README.md) | 6 |
+| [Study plans](study-plans/README.md) | 5 |
+| [Interview kits](interview-kits/README.md) | 5 |
+| [Worksheets](worksheets/README.md) | 8 |
+| **Total** | **282** |
+<!-- expanded-library:end -->

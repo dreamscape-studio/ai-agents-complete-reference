@@ -1,0 +1,26 @@
+# Plan a restore drill
+
+[All OpenClaw prompts](README.md) | [OpenClaw overview](../README.md)
+
+> Unofficial community reference, checked 2026-12-25. OpenClaw is open-source (MIT) and self-hosted: you run the Gateway, choose the model, and own configuration, backups and hardening. Where this page and official sources conflict, the official source wins. Anything not confirmed from official/public sources is marked NOT VERIFIED.
+
+## Situation
+
+Before you need a real restore. Written for a self-hosted OpenClaw Gateway with chat channels,
+local workspace memory, schedules and your choice of hosted or local model.
+
+## Prompt
+
+```text
+Write a restore-drill plan that rebuilds this agent into a throwaway location from the current backup: steps, order, channel tests, memory checks, and how we will time it. Do not restore over the live install.
+```
+
+## Watch out
+
+The drill location must be disposable by design.
+
+## Approval gate
+
+Keep the gate explicit: sending in your name, spending, changing accounts or
+widening access waits for your yes, and evidence you can check independently
+closes the task.

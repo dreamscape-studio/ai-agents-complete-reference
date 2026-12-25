@@ -129,9 +129,9 @@ def check_indexes(root):
         if f"**Total agent references: {len(agent_dirs)}**" not in aindex:
             failures.append("agents index stated total does not match real count")
         for d in agent_dirs:
-            pages = len(list(d.glob("*.md")))
-            if pages != 10:
-                failures.append(f"agent {d.name} has {pages} pages, expected 10")
+            pages = len([f for f in d.rglob("*") if f.is_file()])
+            if pages < 300:
+                failures.append(f"agent {d.name} has {pages} files, expected at least 300")
     return failures
 
 

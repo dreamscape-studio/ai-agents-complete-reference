@@ -1,3 +1,22 @@
+# Release notes — v7.0.0
+
+AI Agents - Complete - Reference, unofficial community reference, MIT
+licence for original material; collected items keep their licences
+(ATTRIBUTION.md).
+
+## What is new
+
+- Every agent reference expanded from 10 pages to 310-311 files with the
+  full Muse category set: skills, prompts, templates, scripts, bundles,
+  examples, checklists, glossaries, decision trees, rubrics, playbooks,
+  case studies, comparisons, troubleshooting, message packs, study plans,
+  interview kits and worksheets.
+- 12 new personal agents added: Tomo, Simular Sai, Doti, Fyxer, Boardy,
+  Caddy, Folk, Ask Proxy, Maverick, Orbits, OpenAI dots and Gemini Spark.
+- 31 agent references, 9,612 agent files, 18,622 files in total, and a
+  searchable catalog of 18,325 items. Checked 2026-12-25; NOT VERIFIED
+  marked where unconfirmed.
+
 # Release notes — v6.0.0
 
 AI Agents - Complete - Reference, unofficial community reference, MIT

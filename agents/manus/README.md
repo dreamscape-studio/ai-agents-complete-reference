@@ -59,6 +59,37 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+## Expanded library
+
+282 new original files (plus one index README per category), written
+specifically for Manus: long multi-step research and build tasks in its cloud
+sandbox, credit budgeting where no fixed per-task price is published, the
+desktop app and API surfaces, and deliverable review. Unconfirmed items are
+marked NOT VERIFIED; no pricing is invented. Counts below are measured from
+the files in this section.
+
+| Category | Files |
+|---|---|
+| [Skills](skills/README.md) | 60 |
+| [Prompts](prompts/README.md) | 40 |
+| [Templates](templates/README.md) | 40 |
+| [Scripts](scripts/README.md) | 20 |
+| [Bundles](bundles/README.md) | 10 |
+| [Examples](examples/README.md) | 16 |
+| [Checklists](checklists/README.md) | 16 |
+| [Glossaries](glossaries/README.md) | 8 |
+| [Decision trees](decision-trees/README.md) | 8 |
+| [Rubrics](rubrics/README.md) | 8 |
+| [Playbooks](playbooks/README.md) | 10 |
+| [Case studies](case-studies/README.md) | 6 |
+| [Comparisons](comparisons/README.md) | 6 |
+| [Troubleshooting](troubleshooting/README.md) | 10 |
+| [Message packs](message-packs/README.md) | 6 |
+| [Study plans](study-plans/README.md) | 5 |
+| [Interview kits](interview-kits/README.md) | 5 |
+| [Worksheets](worksheets/README.md) | 8 |
+| **Total new files** | **282** |
+
 ## Official links
 
 - [Features](https://manus.im/features)

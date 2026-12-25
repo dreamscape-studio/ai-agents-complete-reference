@@ -59,6 +59,33 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+## Expanded collections
+
+Original operator material specific to self-hosting OpenClaw: hardening, backups, model routing, chat-channel setup and skill vetting. Counts below are measured from the files in this section.
+
+| Collection | Count | What it is |
+|---|---:|---|
+| [Skills](skills/README.md) | 60 | operator skills for self-hosting, hardening, backups, model routing, chat-channel setup and skill vetting |
+| [Prompts](prompts/README.md) | 40 | ready-to-copy operator prompts |
+| [Templates](templates/README.md) | 40 | operator records and registers |
+| [Scripts](scripts/README.md) | 20 | safe standard-library Python utilities, each with --help |
+| [Bundles](bundles/README.md) | 10 | curated packs by operator situation |
+| [Examples](examples/README.md) | 16 | worked operator scenarios |
+| [Checklists](checklists/README.md) | 16 | install, channel, skill, update and incident checklists |
+| [Glossaries](glossaries/README.md) | 8 | plain-English operator vocabulary |
+| [Decision trees](decision-trees/README.md) | 8 | structured operator decisions |
+| [Rubrics](rubrics/README.md) | 8 | maturity rubrics with evidence |
+| [Playbooks](playbooks/README.md) | 10 | phased playbooks with checkpoints |
+| [Case studies](case-studies/README.md) | 6 | illustrative composite stories |
+| [Comparisons](comparisons/README.md) | 6 | criteria-based comparisons |
+| [Troubleshooting](troubleshooting/README.md) | 10 | symptom-first repair guides |
+| [Message packs](message-packs/README.md) | 6 | disclosure, approval and incident messages |
+| [Study plans](study-plans/README.md) | 5 | weekly operator study plans |
+| [Interview kits](interview-kits/README.md) | 5 | role questions and practical tasks |
+| [Worksheets](worksheets/README.md) | 8 | paper calculators with worked examples |
+
+Total expanded items: 282, plus one index README per collection.
+
 ## Official links
 
 - [Homepage](https://openclaw.ai/)

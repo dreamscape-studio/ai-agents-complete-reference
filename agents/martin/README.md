@@ -64,3 +64,31 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Calendar docs](https://docs.trymartin.com/integrations/calendar)
 - [Inbox docs](https://docs.trymartin.com/integrations/inbox)
 - [Texting and calling docs](https://docs.trymartin.com/integrations/contacts)
+
+## Expansion library
+
+Original expansion material for Martin's documented executive-assistant work — inbox and calendar triage, follow-ups and briefing discipline — under the repository MIT licence. Counts measured at generation on 2026-12-25; recount before quoting. Category index pages link every item.
+
+| Category | Items |
+|---|---:|
+| [skills](skills/README.md) | 60 |
+| [prompts](prompts/README.md) | 40 |
+| [templates](templates/README.md) | 40 |
+| [scripts](scripts/README.md) | 20 |
+| [bundles](bundles/README.md) | 10 |
+| [examples](examples/README.md) | 16 |
+| [checklists](checklists/README.md) | 16 |
+| [glossaries](glossaries/README.md) | 8 |
+| [decision-trees](decision-trees/README.md) | 8 |
+| [rubrics](rubrics/README.md) | 8 |
+| [playbooks](playbooks/README.md) | 10 |
+| [case-studies](case-studies/README.md) | 6 |
+| [comparisons](comparisons/README.md) | 6 |
+| [troubleshooting](troubleshooting/README.md) | 10 |
+| [message-packs](message-packs/README.md) | 6 |
+| [study-plans](study-plans/README.md) | 5 |
+| [interview-kits](interview-kits/README.md) | 5 |
+| [worksheets](worksheets/README.md) | 8 |
+| **Total expansion items** | **282** |
+
+Plus one README index per category (18 index pages). Skills and bundles are user-side playbooks and reading paths in this reference, not Martin product features. Case studies and examples are illustrative. Anything not confirmed from official sources remains NOT VERIFIED, including Telegram scope, announced Drive/ClickUp/Notion integrations, Business tier details and continuity reporting.

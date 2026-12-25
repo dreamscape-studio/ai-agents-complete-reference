@@ -67,3 +67,29 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Use cases](https://www.boski.com/use-cases)
 - [Download](https://www.boski.com/download)
 - [Protection](https://www.boski.com/protection)
+
+## Expanded reference library
+
+Original workflows specific to Boski's documented focus - consumer messaging-first money-saving errands and shopping: subscription cancellation, bill and fee negotiation, refund and return chasing, delivered-price and unit-price comparison discipline, approval-gated checkout, and savings verification (claimed vs promised vs realised). Vendor capability claims are not independently tested performance; anything unconfirmed is marked NOT VERIFIED. Companion scripts are local offline calculators and do not connect to Boski. Each category has its own index README.
+
+| Category | Files | Count |
+|---|---|---:|
+| [Skills](skills/README.md) | `skills/<name>/SKILL.md` | 60 |
+| [Prompts](prompts/README.md) | `prompts/*.md` | 40 |
+| [Templates](templates/README.md) | `templates/*.md` | 40 |
+| [Scripts](scripts/README.md) | `scripts/*.py` | 20 |
+| [Bundles](bundles/README.md) | `bundles/<name>/README.md` | 10 |
+| [Examples](examples/README.md) | `examples/*.md` | 16 |
+| [Checklists](checklists/README.md) | `checklists/*.md` | 16 |
+| [Glossaries](glossaries/README.md) | `glossaries/*.md` | 8 |
+| [Decision trees](decision-trees/README.md) | `decision-trees/*.md` | 8 |
+| [Rubrics](rubrics/README.md) | `rubrics/*.md` | 8 |
+| [Playbooks](playbooks/README.md) | `playbooks/*.md` | 10 |
+| [Case studies](case-studies/README.md) | `case-studies/*.md` | 6 |
+| [Comparisons](comparisons/README.md) | `comparisons/*.md` | 6 |
+| [Troubleshooting](troubleshooting/README.md) | `troubleshooting/*.md` | 10 |
+| [Message packs](message-packs/README.md) | `message-packs/*.md` | 6 |
+| [Study plans](study-plans/README.md) | `study-plans/*.md` | 5 |
+| [Interview kits](interview-kits/README.md) | `interview-kits/*.md` | 5 |
+| [Worksheets](worksheets/README.md) | `worksheets/*.md` | 8 |
+| **Total new content files** | plus one index README per category | **282** |

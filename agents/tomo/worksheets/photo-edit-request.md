@@ -1,0 +1,37 @@
+# Photo edit request — Tomo worksheets
+
+[Back to worksheets index](README.md) | [Tomo overview](../README.md) | [Sources](../sources.md)
+
+> Unofficial, original guidance checked 2026-12-25. Grounded in documented Tomo capabilities; anything unconfirmed is marked NOT VERIFIED.
+
+## Use case
+Asking tomo to edit a photo.
+
+## What you provide
+- The photo and the exact change wanted.
+- Any deadline, time zone, or cadence that changes the answer.
+- What must stay private, especially if a group chat is involved.
+
+## Workflow
+1. Text Tomo the goal or request in one message, including the photo and the exact change wanted.
+2. Ask Tomo to repeat back what it understood and what it will remember.
+3. Correct anything wrong immediately; memory errors compound in check-ins.
+4. Agree the check-in cadence and the proof you will send back (a number, a photo, or a done/not-done reply).
+5. Review after one week: keep, shrink, or drop the arrangement based on evidence.
+
+## Expected output
+An edited image to review.
+
+## Guardrail
+Never request sexual, degrading, or deceptive images of a real person.
+
+## Worksheet
+| Field | Your entry |
+|---|---|
+| Current state | |
+| Target state | |
+| Smallest daily proof | |
+| Check-in time | |
+| Obstacle most likely | |
+| If-then response | |
+| Review date | |

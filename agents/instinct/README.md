@@ -58,6 +58,32 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+<!-- library:start -->
+## Reference library
+
+Original, Instinct-specific material grounded in the documented capabilities, channels, pricing, and limits above (checked 2026-12-25). 283 items across 18 categories, each category with its own index. Unconfirmed behaviour is marked NOT VERIFIED; no feature or price is invented.
+
+- [Skills](skills/README.md) — 60 items
+- [Prompts](prompts/README.md) — 41 items
+- [Templates](templates/README.md) — 40 items
+- [Scripts](scripts/README.md) — 20 items
+- [Bundles](bundles/README.md) — 10 items
+- [Examples](examples/README.md) — 16 items
+- [Checklists](checklists/README.md) — 16 items
+- [Glossaries](glossaries/README.md) — 8 items
+- [Decision trees](decision-trees/README.md) — 8 items
+- [Rubrics](rubrics/README.md) — 8 items
+- [Playbooks](playbooks/README.md) — 10 items
+- [Case studies](case-studies/README.md) — 6 items
+- [Comparisons](comparisons/README.md) — 6 items
+- [Troubleshooting](troubleshooting/README.md) — 10 items
+- [Message packs](message-packs/README.md) — 6 items
+- [Study plans](study-plans/README.md) — 5 items
+- [Interview kits](interview-kits/README.md) — 5 items
+- [Worksheets](worksheets/README.md) — 8 items
+
+<!-- library:end -->
+
 ## Official links
 
 - [Homepage](https://instinct.com/)

@@ -1,0 +1,43 @@
+# Template: Budget Forecast Sheet brief and review
+
+> Unofficial community reference, checked 2026-12-25. Original writing under the repository MIT licence. Genspark capabilities below are documented claims, not independent proof; unconfirmed items are marked NOT VERIFIED. In-product pricing and limits win over this page.
+
+Use this template before asking Genspark for a budget forecast sheet with scenarios, drivers and a variance view, and again when reviewing what came back.
+
+## Brief (fill before generating)
+
+```text
+Deliverable: a budget forecast sheet with scenarios, drivers and a variance view
+Audience / decision it supports:
+Deadline:
+Material I am supplying: historical actuals, driver assumptions and planning horizon
+Must include:
+Must never claim or do:
+Mode expectation: [Free Quota-eligible draft / credit-consuming final]
+Credit ceiling for this job:
+Approval gate (send/publish/book/call/spend waits for me):
+Evidence of done I will check:
+Fallback if Genspark cannot verify a key fact:
+```
+
+## Review record (fill after delivery)
+
+| Check | Result | Evidence |
+|---|---|---|
+| Scenarios differ by named drivers, not by optimism; formulas are auditable | pass / fail | |
+| Sources open and support the claims | pass / fail | |
+| Editable source exported and stored outside Genspark | pass / fail | |
+| Credits actually spent vs ceiling | | |
+| Open questions carried forward | | |
+
+## Sign-off line
+
+```text
+Approved for use by:            Date:
+Approved scope (internal / client / public):
+Known limits the receiver must be told:
+```
+
+## Template note
+
+Forecasts are assumptions with arithmetic; label which is which in the sheet itself. A filled template is also your audit trail when a deliverable is challenged weeks later.

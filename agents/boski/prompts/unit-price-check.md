@@ -1,0 +1,32 @@
+# Unit price check (Boski prompt)
+
+[Boski overview](../README.md) | [Prompts index](README.md)
+
+> Unofficial community reference, checked 2026-12-25. Not affiliated with Boski. Documented capabilities are vendor claims, not independently tested performance; anything unconfirmed is marked NOT VERIFIED. Official sources win on conflict.
+
+## Purpose
+
+Unit price check: a ready-to-copy prompt for Boski's documented money-saving and shopping errands. Replace bracketed parts, keep the approval gate, and treat any capability beyond the documented set as NOT VERIFIED until the agent demonstrates it on a low-stakes task.
+
+## Prompt
+
+```text
+Compare these pack sizes [list] by price per [unit] and tell me which is genuinely cheapest per unit. Ask me before paying, cancelling or sending anything in my name. Show totals and evidence, mark unknowns as unknown, and separate claimed, promised and realised savings.
+```
+
+## Variables
+
+| Variable | Note |
+|---|---|
+| pack sizes and prices | fill before sending |
+
+## Expected output
+
+Unit-price table. The reply should name amounts, dates and sources so you can check it against the invoice, statement or listing yourself.
+
+## Reject the result if
+
+- It contains: bulk assumed cheaper without maths.
+- Totals omit shipping, taxes or fees where they apply.
+- A promised credit or refund is reported as money already saved.
+- It asks you to paste a password, one-time code or full card number into chat; never do that.

@@ -1,5 +1,9 @@
 # Changelog
 
+## [7.0.0] - 2026-12-25
+
+- Every agent reference expanded to 310-311 files with the full Muse category set; 12 new personal agents added (Tomo, Simular Sai, Doti, Fyxer, Boardy, Caddy, Folk, Ask Proxy, Maverick, Orbits, OpenAI dots, Gemini Spark), for 31 agent references and 9612 agent files; catalog grows to 18,325 items.
+
 ## [Unreleased]
 
 - Added 20 studio-method skills adopted with original wording from anthropics/skills (Apache-2.0), obra/superpowers (MIT), mattpocock/skills (MIT), danielmiessler/LifeOS (MIT), and tech-leads-club/agent-skills (CC-BY-4.0); skills 4,216, catalog 8,903 items.

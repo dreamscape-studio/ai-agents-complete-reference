@@ -1,0 +1,23 @@
+# Draft Replies Batch — Martin prompt
+
+[Martin overview](../README.md) | [All Martin prompts](README.md)
+
+> Unofficial community reference, checked 2026-12-25. Original material under the repository MIT licence. Martin capabilities below are documented claims, not independently verified performance; anything unconfirmed is marked NOT VERIFIED. Confirm current features, plan entitlements and prices in official Martin sources before relying on them.
+
+## Purpose
+Get approvable drafts in one sitting. Written for Martin's documented surfaces (inbox, calendar, to-dos, reminders, notes, research, contact texting or calling after setup, and Pro proactive features where noted). If a feature is plan-gated, the prompt still works as a manual request; confirm entitlement in official sources.
+
+## Prompt
+```text
+Draft replies to the decide-today items in my tone rules. Show each draft with the original ask in one line. I will approve, edit or discard each; send only approved ones, from the account that received the thread.
+```
+
+## Tuning notes
+- Track discard rate to judge proactive drafting value.
+- Replace every bracket before sending; a prompt with brackets left in is an instruction to guess.
+- Keep the approval gate in the prompt even when you trust Martin; gates are cheapest before the send, booking or calendar change.
+
+## Check the result
+- Evidence matches the request: named account, dates with timezone, recipients and totals where relevant.
+- Anything Martin could not verify is marked NOT VERIFIED rather than smoothed over.
+- Nothing was sent, spent or moved beyond the approval in the prompt.

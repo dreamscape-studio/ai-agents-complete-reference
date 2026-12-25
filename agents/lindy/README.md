@@ -58,6 +58,36 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+## Expanded reference library
+
+Original, Lindy-specific material expanding the ten overview pages above: Slack/Teams teammate workflows, connected inbox/calendar/CRM/documents, meeting notes and follow-ups, phone, routines, approval guardrails, per-active-user seats, and the shared expiring credit pool. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED; pricing conflicts are noted rather than resolved by invention — verify in workspace Billing/checkout.
+
+| Category | Count |
+|---|---:|
+| [Skills](skills/README.md) | 60 |
+| [Prompts](prompts/README.md) | 40 |
+| [Templates](templates/README.md) | 40 |
+| [Scripts](scripts/README.md) | 20 |
+| [Bundles](bundles/README.md) | 10 |
+| [Examples](examples/README.md) | 16 |
+| [Checklists](checklists/README.md) | 16 |
+| [Glossaries](glossaries/README.md) | 8 |
+| [Decision trees](decision-trees/README.md) | 8 |
+| [Rubrics](rubrics/README.md) | 8 |
+| [Playbooks](playbooks/README.md) | 10 |
+| [Case studies](case-studies/README.md) | 6 |
+| [Comparisons](comparisons/README.md) | 6 |
+| [Troubleshooting](troubleshooting/README.md) | 10 |
+| [Message packs](message-packs/README.md) | 6 |
+| [Study plans](study-plans/README.md) | 5 |
+| [Interview kits](interview-kits/README.md) | 5 |
+| [Worksheets](worksheets/README.md) | 8 |
+| **New library items** | **282** |
+| Category indexes | 18 |
+| Overview pages (pre-existing) | 10 |
+
+Measured counts: each category index lists its items; recount with `find agents/lindy/<category> -type f | wc -l` from the repository root (skills and bundles contain one directory per item; scripts are `.py` files plus their index).
+
 ## Official links
 
 - [Homepage](https://www.lindy.ai/)

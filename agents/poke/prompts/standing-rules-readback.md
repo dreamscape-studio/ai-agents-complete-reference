@@ -1,0 +1,27 @@
+# Poke — Standing Rules Readback
+
+> Unofficial community reference, checked 2026-12-25. Not affiliated with Poke. Grounded in the documented boundary in [../README.md](../README.md): messaging-native, inbox/calendar watching, proactive messages and Recipes, human errands on Ultra. Poke does not browse the web or check out purchases in this boundary; prepare the decision with Poke and complete payment yourself. Anything unconfirmed is marked NOT VERIFIED.
+
+Have Poke repeat your standing rules for correction.
+
+## The prompt
+
+```text
+Have Poke repeat your standing rules for correction. Inputs: Current rules as you believe them.
+Ask for full list, numbered. Correct errors one by one. Confirm deletions explicitly. Date the agreed version in your notes.
+Guardrail: Rules Poke cannot repeat, it cannot follow.
+Ask me before spending, sending, or booking. Mark anything unconfirmed NOT VERIFIED.
+```
+
+## Expected output
+
+Rules both sides agree on.
+
+## Before sending
+
+Replace every bracketed or generic input with your real dates, names, and ceilings. Delete any line that does not apply rather than leaving it vague.
+
+[Category index](README.md) | [Poke overview](../README.md) | [Capabilities](../capabilities.md) | [Safety and privacy](../safety-and-privacy.md)
+
+---
+Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.

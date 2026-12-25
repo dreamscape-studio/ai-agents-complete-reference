@@ -59,6 +59,32 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+## Expanded reference library
+
+Original, MIT-licensed material written for Pally's messaging-native shape: bookings, outbound calls and refund chasing behind approval gates, direct-price and merchant-fee checks (the funding model is NOT VERIFIED in the sources checked), and the optional Cloud Mac for website and terminal tasks. Counts below were measured from the generated files.
+
+| Category | Items | What it contains |
+|---|---:|---|
+| [Skills](skills/README.md) | 61 | Reusable Pally workflows, one per documented capability area. |
+| [Prompts](prompts/README.md) | 40 | Copy-ready messages to send Pally, each with its approval gate. |
+| [Templates](templates/README.md) | 40 | Fill-in cards and logs for delegating and reviewing. |
+| [Scripts](scripts/README.md) | 20 | Safe standard-library Python helpers for costs, logs and checks. |
+| [Bundles](bundles/README.md) | 10 | Workflow bundles for a kind of user or a recurring job. |
+| [Examples](examples/README.md) | 16 | Worked, illustrative examples of delegating to Pally. |
+| [Checklists](checklists/README.md) | 16 | Before, during and after checks for safe delegation. |
+| [Glossaries](glossaries/README.md) | 8 | Plain-language terms for channels, bookings, privacy and pricing. |
+| [Decision Trees](decision-trees/README.md) | 8 | Branching questions for connect, book, approve and cancel choices. |
+| [Rubrics](rubrics/README.md) | 8 | Scoring guides for briefs, bookings, call reports and value. |
+| [Playbooks](playbooks/README.md) | 10 | End-to-end sequences for recurring jobs. |
+| [Case Studies](case-studies/README.md) | 6 | Illustrative fictional cases; not customer stories or measured results. |
+| [Comparisons](comparisons/README.md) | 6 | Pally against manual work, apps, humans and direct booking. |
+| [Troubleshooting](troubleshooting/README.md) | 10 | Fixes for noisy briefs, stalled refunds, broken connections and more. |
+| [Message Packs](message-packs/README.md) | 6 | Sets of messages for one job, from opening to close. |
+| [Study Plans](study-plans/README.md) | 5 | Short plans to learn Pally safely in steps. |
+| [Interview Kits](interview-kits/README.md) | 5 | Question sets for vendors, households, teams and yourself. |
+| [Worksheets](worksheets/README.md) | 8 | Fill-in sheets for ceilings, usage, price tests and audits. |
+| **Total** | **283** | Plus one index README per category. |
+
 ## Official links
 
 - [Product overview](https://pally.com/ai)

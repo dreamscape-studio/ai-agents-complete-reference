@@ -58,6 +58,32 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+## Expanded library
+
+282 original items written specifically for Rene's documented messaging, calendar, health-planning, and delegated-access surface, plus one index per category. Health-related items are general scheduling information only, not medical advice. Unconfirmed points (exact paid pricing, some integrations, cross-channel continuity, direct agent-to-agent transfer) are marked NOT VERIFIED.
+
+| Category | Count |
+|---|---|
+| [Skills](skills/README.md) | 60 |
+| [Prompts](prompts/README.md) | 40 |
+| [Templates](templates/README.md) | 40 |
+| [Scripts](scripts/README.md) | 20 |
+| [Bundles](bundles/README.md) | 10 |
+| [Examples](examples/README.md) | 16 |
+| [Checklists](checklists/README.md) | 16 |
+| [Glossaries](glossaries/README.md) | 8 |
+| [Decision Trees](decision-trees/README.md) | 8 |
+| [Rubrics](rubrics/README.md) | 8 |
+| [Playbooks](playbooks/README.md) | 10 |
+| [Case Studies](case-studies/README.md) | 6 |
+| [Comparisons](comparisons/README.md) | 6 |
+| [Troubleshooting](troubleshooting/README.md) | 10 |
+| [Message Packs](message-packs/README.md) | 6 |
+| [Study Plans](study-plans/README.md) | 5 |
+| [Interview Kits](interview-kits/README.md) | 5 |
+| [Worksheets](worksheets/README.md) | 8 |
+| **Total** | **282** |
+
 ## Official links
 
 - [Homepage](https://rene.co/)

@@ -58,6 +58,33 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
 - [Sources](sources.md) — official links and sources checked
 
+<!-- expanded-library:start -->
+## Expanded library
+
+Measured counts of new items added to this section (plus one index README per category; 282 new items in total). All material is original, English-only and written for evaluating or using an early-preview, messaging-first agent safely; unconfirmed capabilities are marked NOT VERIFIED.
+
+| Category | New items |
+|---|---|
+| [Skills](skills/README.md) | 60 |
+| [Prompts](prompts/README.md) | 40 |
+| [Templates](templates/README.md) | 40 |
+| [Scripts](scripts/README.md) | 20 |
+| [Bundles](bundles/README.md) | 10 |
+| [Examples](examples/README.md) | 16 |
+| [Checklists](checklists/README.md) | 16 |
+| [Glossaries](glossaries/README.md) | 8 |
+| [Decision trees](decision-trees/README.md) | 8 |
+| [Rubrics](rubrics/README.md) | 8 |
+| [Playbooks](playbooks/README.md) | 10 |
+| [Case studies](case-studies/README.md) | 6 |
+| [Comparisons](comparisons/README.md) | 6 |
+| [Troubleshooting](troubleshooting/README.md) | 10 |
+| [Message packs](message-packs/README.md) | 6 |
+| [Study plans](study-plans/README.md) | 5 |
+| [Interview kits](interview-kits/README.md) | 5 |
+| [Worksheets](worksheets/README.md) | 8 |
+<!-- expanded-library:end -->
+
 ## Official links
 
 - [Product](https://theszn.ai/)

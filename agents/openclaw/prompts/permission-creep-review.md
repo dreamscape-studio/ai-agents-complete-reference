@@ -1,0 +1,26 @@
+# Review permission creep
+
+[All OpenClaw prompts](README.md) | [OpenClaw overview](../README.md)
+
+> Unofficial community reference, checked 2026-12-25. OpenClaw is open-source (MIT) and self-hosted: you run the Gateway, choose the model, and own configuration, backups and hardening. Where this page and official sources conflict, the official source wins. Anything not confirmed from official/public sources is marked NOT VERIFIED.
+
+## Situation
+
+Quarterly access review. Written for a self-hosted OpenClaw Gateway with chat channels,
+local workspace memory, schedules and your choice of hosted or local model.
+
+## Prompt
+
+```text
+List tool grants, folder grants, channel scopes and skill permissions, each with the reason originally given. Flag grants whose reason has expired or that no recent task used. Recommend revocations; I will apply them.
+```
+
+## Watch out
+
+Temporary project grants are the usual creep.
+
+## Approval gate
+
+Keep the gate explicit: sending in your name, spending, changing accounts or
+widening access waits for your yes, and evidence you can check independently
+closes the task.

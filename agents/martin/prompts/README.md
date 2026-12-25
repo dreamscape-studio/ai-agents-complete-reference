@@ -1,0 +1,50 @@
+# Martin — prompts
+
+[Martin overview](../README.md)
+
+> Unofficial community reference, checked 2026-12-25. Original material under the repository MIT licence. Martin capabilities below are documented claims, not independently verified performance; anything unconfirmed is marked NOT VERIFIED. Confirm current features, plan entitlements and prices in official Martin sources before relying on them.
+
+Ready-to-copy prompts written for Martin's documented surfaces, each keeping its approval gate.
+
+**Count: 40** (measured at generation; recount before quoting).
+
+- [Morning Brief](morning-brief.md)
+- [Wake-Up Call Script](wake-up-call-script.md)
+- [Email Digest Specification](email-digest-spec.md)
+- [Inbox Triage Now](inbox-triage-now.md)
+- [Draft Replies Batch](draft-replies-batch.md)
+- [Label Backlog Proposal](label-backlog-proposal.md)
+- [Folder Backlog Proposal](folder-backlog-proposal.md)
+- [Thread Decision Brief](thread-decision-brief.md)
+- [Cc-to-Schedule Constraints](cc-schedule-constraints.md)
+- [Find-a-Time Email](find-a-time-email.md)
+- [Reschedule a Meeting](reschedule-meeting.md)
+- [Conflict Audit](conflict-audit.md)
+- [Recurring Series Review](recurring-series-review.md)
+- [Meet Link Sweep](meet-link-sweep.md)
+- [Timezone Confirmation](timezone-confirmation.md)
+- [Hold Expiry Review](hold-expiry-review.md)
+- [Meeting Prep](meeting-prep.md)
+- [Day Plan](day-plan.md)
+- [Follow-Up Chase](follow-up-chase.md)
+- [Waiting-On Report](waiting-on-report.md)
+- [Call a Contact to Confirm](call-contact-confirm.md)
+- [Text a Contact, Approved Wording](text-contact-approved.md)
+- [Slack Mentions Triage](slack-mentions.md)
+- [Capture To-Dos From Chat](capture-todos.md)
+- [Reminder Audit](reminder-audit.md)
+- [Research Options](research-options.md)
+- [Parse a Document](parse-document.md)
+- [Image Extract](image-extract.md)
+- [Weekly Accountability](weekly-review.md)
+- [Standing Rules Setup](standing-rules.md)
+- [Approval Queue](approval-queue.md)
+- [Cost Estimate First](cost-estimate-first.md)
+- [Failure Report](failure-report.md)
+- [Memory Audit](memory-audit.md)
+- [Connection Inventory](connection-inventory.md)
+- [Exit Drill](exit-drill.md)
+- [Quiet Hours](quiet-hours-set.md)
+- [Proactive Tuning](proactive-tuning.md)
+- [Plan Usage Log](plan-usage-log.md)
+- [Injection Flag Rule](injection-flag-test.md)

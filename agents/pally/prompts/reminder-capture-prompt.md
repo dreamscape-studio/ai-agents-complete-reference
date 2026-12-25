@@ -1,0 +1,53 @@
+# Pally — Reminder Capture Prompt
+
+[Pally overview](../README.md) | [Prompts](README.md)
+
+> Unofficial community reference, checked 2026-12-25. Not affiliated with Pally. Documented capabilities are vendor claims, not independently verified performance. Anything unconfirmed is marked NOT VERIFIED; official sources win on conflict. See [sources](../sources.md).
+
+Capture a reminder with a next action.
+
+## Copy-ready prompt
+
+Replace bracketed parts. Keep the approval gate; it is the point of the prompt.
+
+```text
+Reminder Capture: Capture a reminder with a next action.
+- Remind me at the time and trigger I state
+- Include the next physical action, not just the topic
+- Nudge once more at most, then ask or drop it
+- Confirm the reminder back in one line
+Constraints: [dates/times, budget ceiling, people who may be contacted].
+Ask me before paying, booking, cancelling or sending anything in my name.
+When done, send: a confirmed reminder with next action.
+If something is unknown, say so instead of guessing.
+```
+
+## Stricter variant
+
+Add this line when money or other people are involved:
+
+```text
+Show me the exact total, recipient and terms first, and wait for my explicit yes quoting them. If anything changes after my yes, ask again from scratch.
+```
+
+## Follow-ups worth sending
+
+- "What did you rely on for that answer? Link the source or quote the message."
+- "What is still open, and what do you need from me?"
+- "Repeat back the standing rule you applied here."
+
+## What a good reply contains
+
+A confirmed reminder with next action. Anything less is a progress note, not completion.
+
+## Pally-specific note
+
+Connecting WhatsApp, iMessage, email, a read-only bank account and saved website logins is extensive exposure. Connect one account at a time, narrowest scope first, and keep a register with a revocation path for each.
+
+## Watch out
+
+Topic-only reminders you cannot act on.
+
+---
+
+Original writing for this reference under the repository MIT licence. Product names belong to their owners; no affiliation or endorsement is implied.

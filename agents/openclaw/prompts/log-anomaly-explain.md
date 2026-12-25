@@ -1,0 +1,26 @@
+# Explain these log anomalies
+
+[All OpenClaw prompts](README.md) | [OpenClaw overview](../README.md)
+
+> Unofficial community reference, checked 2026-12-25. OpenClaw is open-source (MIT) and self-hosted: you run the Gateway, choose the model, and own configuration, backups and hardening. Where this page and official sources conflict, the official source wins. Anything not confirmed from official/public sources is marked NOT VERIFIED.
+
+## Situation
+
+After a log review flags entries. Written for a self-hosted OpenClaw Gateway with chat channels,
+local workspace memory, schedules and your choice of hosted or local model.
+
+## Prompt
+
+```text
+Explain these log entries: what produced them, whether they match my activity and schedules, and whether any suggest unknown senders, failed authentication or loops. Separate explained, benign-but-noisy, and unexplained.
+```
+
+## Watch out
+
+Correlate timestamps with channel and billing records.
+
+## Approval gate
+
+Keep the gate explicit: sending in your name, spending, changing accounts or
+widening access waits for your yes, and evidence you can check independently
+closes the task.
