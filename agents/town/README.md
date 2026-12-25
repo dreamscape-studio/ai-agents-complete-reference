@@ -61,7 +61,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded library (measured counts)
 
-Original MIT-licensed material written for Town's documented model — one Townie per user with its own @town.com address, work mail/calendar/tools, routines, credits and plan gates. Counts below are content files per category, measured 2026-12-25 with `scripts/count_reference.py`; each category also has its own `README.md` index. Total: 282 new content files + 18 category indexes + the 10 overview pages above = 310 files in `agents/town/`.
+Original MIT-licensed material written for Town's documented model — one Townie per user with its own @town.com address, work mail/calendar/tools, routines, credits and plan gates. Counts below are content files per category, measured 2026-12-25 with `scripts/count_reference.py`; each category also has its own `README.md` index. Total: 537 files in `agents/town/` (measured 2026-12-25).
 
 | Category | Count | Index |
 |---|---:|---|
