@@ -1,7 +1,7 @@
 # Load Shedding Home Routine Planner South Africa
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 ## Purpose

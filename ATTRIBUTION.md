@@ -98,7 +98,7 @@ reference collection. **Collected from external projects: 0. Original: 25**
 No external code was copied, so no third-party licence text is required for
 these files. Each file header states: Source, Author, Licence, Source URL,
 and usage. The originals are offered under the MIT licence by
-muse-complete-reference contributors.
+ai-agents-complete-reference contributors.
 
 Why originals instead of copied snippets: a copied script is only as clean as
 its source licence verification. Small self-contained utilities could be
@@ -127,31 +127,31 @@ every entry rather than risking an unclear or misattributed licence.
 
 | File | Collected or original | Author | Licence | Source URL |
 |---|---|---|---|---|
-| `data/csv_summary.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `data/csv_to_json.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `data/json_keys_report.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `data/json_pretty.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `data/tsv_to_csv.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `dev/checksum_files.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `dev/git_recent_summary.sh` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `dev/line_count_by_ext.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `dev/python_imports_list.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `dev/todo_scanner.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `file/check_empty_files.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `file/file_extensions_report.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `file/find_duplicate_names.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `file/list_large_files.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `file/rename_preview.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `media/aspect_ratio.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `media/image_dimensions.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `media/srt_shift.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `media/svg_info.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `media/wav_info.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `text/extract_urls.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `text/line_ending_check.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `text/markdown_local_links.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `text/slugify_text.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
-| `text/word_frequency.py` | Original | muse-complete-reference contributors | MIT | none (original work) |
+| `data/csv_summary.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `data/csv_to_json.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `data/json_keys_report.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `data/json_pretty.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `data/tsv_to_csv.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `dev/checksum_files.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `dev/git_recent_summary.sh` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `dev/line_count_by_ext.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `dev/python_imports_list.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `dev/todo_scanner.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `file/check_empty_files.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `file/file_extensions_report.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `file/find_duplicate_names.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `file/list_large_files.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `file/rename_preview.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `media/aspect_ratio.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `media/image_dimensions.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `media/srt_shift.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `media/svg_info.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `media/wav_info.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `text/extract_urls.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `text/line_ending_check.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `text/markdown_local_links.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `text/slugify_text.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
+| `text/word_frequency.py` | Original | ai-agents-complete-reference contributors | MIT | none (original work) |
 
 ## Verification performed
 
@@ -169,7 +169,7 @@ every entry rather than risking an unclear or misattributed licence.
 # Attribution — Templates
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 ## Counts
@@ -178,7 +178,7 @@ Licence: MIT
 - Original templates: 30
 - Total templates: 30
 
-All templates in this staging set were written originally for muse-complete-reference and are released under the MIT licence. No third-party template text was copied, so no external attribution is required.
+All templates in this staging set were written originally for ai-agents-complete-reference and are released under the MIT licence. No third-party template text was copied, so no external attribution is required.
 
 ## Original Templates by Category
 

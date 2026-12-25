@@ -1,7 +1,7 @@
 # Cycle Commute First Month Planner City
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 ## Purpose

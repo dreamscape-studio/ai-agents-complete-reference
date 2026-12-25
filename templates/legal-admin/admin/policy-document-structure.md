@@ -1,7 +1,7 @@
 # Policy Document Structure Template
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 Category: legal-admin / admin

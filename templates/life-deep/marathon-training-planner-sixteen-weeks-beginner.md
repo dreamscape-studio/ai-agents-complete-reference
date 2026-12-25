@@ -1,7 +1,7 @@
 # Marathon Training Planner Sixteen Weeks Beginner
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 ## Purpose

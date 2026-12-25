@@ -1,7 +1,7 @@
 # Fasting Student Exam Planner
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 ## Purpose

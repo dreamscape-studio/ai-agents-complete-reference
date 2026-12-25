@@ -1,0 +1,66 @@
+# OpenClaw — complete reference
+
+[All agents](../README.md) | [Repository home](../../README.md)
+
+**Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
+
+> Unofficial community reference, checked 2026-12-25. Not affiliated with OpenClaw or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+
+## What it is
+
+OpenClaw is software you install and run yourself, centred on a long-running Gateway that connects an AI agent to chat channels, devices, tools, skills and a workspace. It can use a hosted-model account/API key or a local model. Unlike closed services, operation, configuration, data location and security hardening are principally the operator's responsibility.
+
+| Field | Detail |
+|---|---|
+| Official name | OpenClaw |
+| Maker | OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources) |
+| Type | Open-source, self-hosted personal-agent platform (MIT) |
+| GitHub repository | [openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,789 stars as of 2026-12-25 |
+| Checked | 2026-12-25 |
+
+## Documented capabilities at a glance
+
+- Self-hosted Gateway service
+- Web Control UI/dashboard and terminal interface
+- Multiple agents or an agent team
+- Browser, command execution, web search, skills and plugins
+- Workspace files and memory
+- Scheduled/background operation through the Gateway
+
+Full list with workflow patterns: [capabilities.md](capabilities.md).
+
+## Strengths
+
+- Open source and self-hostable
+- Model choice, including local models
+- Broad channel, skill, plugin and automation ecosystem
+- You control the host, workspace, configuration and data location
+- Very large public community (see GitHub stars below)
+
+## Honest limits
+
+- You own installation, updates, configuration, backups and security hardening
+- Broad host/account access means mistakes or compromise can affect files, credentials, messages and connected services
+- Prompt injection through email, webpages and messages is a documented risk
+- Third-party skills are executable supply-chain risk and have included malicious submissions per security reporting
+- Exposing the Gateway beyond a trusted network without strong authentication is dangerous
+
+Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
+
+## In this section
+
+- [Capabilities](capabilities.md) — documented capabilities and how to delegate well
+- [Channels and integrations](channels-and-integrations.md) — where it lives and what it connects to
+- [Pricing and limits](pricing-and-limits.md) — published prices on 2026-12-25 and documented limits
+- [Getting started](getting-started.md) — a safe first-week plan
+- [Prompts](prompts.md) — original ready-to-copy prompts for OpenClaw
+- [Templates](templates.md) — original delegation and review templates
+- [Checklists](checklists.md) — original checklists before, during and after delegation
+- [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
+- [Sources](sources.md) — official links and sources checked
+
+## Official links
+
+- [Homepage](https://openclaw.ai/)
+- [Documentation](https://docs.openclaw.ai/start/getting-started)
+- [GitHub repository](https://github.com/openclaw/openclaw)

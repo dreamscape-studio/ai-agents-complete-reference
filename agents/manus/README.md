@@ -1,0 +1,67 @@
+# Manus — complete reference
+
+[All agents](../README.md) | [Repository home](../../README.md)
+
+**Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
+
+> Unofficial community reference, checked 2026-12-25. Not affiliated with Manus or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+
+## What it is
+
+Manus takes a goal and works through multi-step tasks in its own environment: researching, browsing, writing code, analysing data and producing finished artefacts such as reports, slides, websites, apps and videos. Newer material adds automations, a desktop workspace (Manus Studio), a cloud computer option and connectors to work tools.
+
+| Field | Detail |
+|---|---|
+| Official name | Manus |
+| Maker | Butterfly Effect (Singapore-headquartered; founded by Xiao Hong, Ji Yichao and Zhang Tao). Meta agreed to acquire it in Dec 2025; China's regulator blocked the deal in Apr 2026 and Manus reported resuming independent operation on 2026-09-01 |
+| Type | Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API |
+| GitHub repository | No official public product repository found as of 2026-12-25 |
+| Checked | 2026-12-25 |
+
+## Documented capabilities at a glance
+
+- Wide Research: parallel multi-agent research
+- Build web apps, mobile apps and games; Figma-to-code; app publishing/test builds
+- Slides, design, image/video creation and video editing
+- Data analysis and visualisation, documents/spreadsheets/PDFs
+- Cloud browser and Browser Operator extension
+- Automations: scheduled and event-triggered workflows
+
+Full list with workflow patterns: [capabilities.md](capabilities.md).
+
+## Strengths
+
+- Broadest task/artefact range in this set
+- Parallel research and tasks
+- Connectors plus MCP/Zapier
+- Desktop and cloud-computer options
+- Free tier with daily credits
+
+## Honest limits
+
+- Credit system with no fixed published per-task price; cost predictability is weak
+- Free tier uses a lighter model with low concurrency/automation caps
+- 2026 ownership disruption, including a reported data backup/deletion window during the Meta unwind — continuity risk
+- Autonomous browsing/code/app actions need review; treat vendor capability claims as unproven for high-stakes work
+- Cloud processing of connected-account data; review trust centre/data region before sensitive use
+
+Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
+
+## In this section
+
+- [Capabilities](capabilities.md) — documented capabilities and how to delegate well
+- [Channels and integrations](channels-and-integrations.md) — where it lives and what it connects to
+- [Pricing and limits](pricing-and-limits.md) — published prices on 2026-12-25 and documented limits
+- [Getting started](getting-started.md) — a safe first-week plan
+- [Prompts](prompts.md) — original ready-to-copy prompts for Manus
+- [Templates](templates.md) — original delegation and review templates
+- [Checklists](checklists.md) — original checklists before, during and after delegation
+- [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
+- [Sources](sources.md) — official links and sources checked
+
+## Official links
+
+- [Features](https://manus.im/features)
+- [Pricing](https://manus.im/pricing)
+- [Docs index](https://manus.im/docs/llms.txt)
+- [Help pricing](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus)

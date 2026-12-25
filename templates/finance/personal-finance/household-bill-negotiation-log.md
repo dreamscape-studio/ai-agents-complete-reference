@@ -1,7 +1,7 @@
 # Household Bill Negotiation Log Template
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 Category: finance / personal-finance

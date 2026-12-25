@@ -111,7 +111,7 @@ Accepted: 25 scripts (24 Python, 1 Bash), all original, all MIT.
 # Rejected Templates
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 ## Counts

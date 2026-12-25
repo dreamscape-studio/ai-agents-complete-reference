@@ -87,6 +87,7 @@ def real_counts(root):
         "comparisons": len([p for p in (root / "comparisons").glob("*.md") if p.name != "README.md"]),
         "worksheets": len([p for p in (root / "worksheets").glob("*.md") if p.name != "README.md"]),
         "message-packs": len([p for p in (root / "message-packs").glob("*.md") if p.name != "README.md"]),
+        "agents": len([p for p in (root / "agents").iterdir() if p.is_dir()]) if (root / "agents").exists() else 0,
     }
 
 
@@ -117,6 +118,20 @@ def check_indexes(root):
         failures.append(f"connectors index rows={rows}, real guides={len(guides)}")
     if f"**Total connector guides: {len(guides)}**" not in index:
         failures.append("connectors index stated total does not match real count")
+    # Agents index must list every agent reference with a matching total.
+    agents_dir = root / "agents"
+    if agents_dir.exists():
+        agent_dirs = [p for p in agents_dir.iterdir() if p.is_dir()]
+        aindex = (agents_dir / "README.md").read_text(errors="ignore")
+        arows = aindex.count("| [")
+        if arows != len(agent_dirs):
+            failures.append(f"agents index rows={arows}, real agents={len(agent_dirs)}")
+        if f"**Total agent references: {len(agent_dirs)}**" not in aindex:
+            failures.append("agents index stated total does not match real count")
+        for d in agent_dirs:
+            pages = len(list(d.glob("*.md")))
+            if pages != 10:
+                failures.append(f"agent {d.name} has {pages} pages, expected 10")
     return failures
 
 

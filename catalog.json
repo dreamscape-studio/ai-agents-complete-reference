@@ -1,6 +1,6 @@
 {
- "name": "Muse - Complete - Reference",
- "version": "5.0.0",
+ "name": "AI Agents - Complete - Reference",
+ "version": "6.0.0",
  "unofficial": true,
  "counts": {
   "skills": 4181,
@@ -23,7 +23,8 @@
   "connectors": 204,
   "bundles": 143,
   "guides": 25,
-  "capabilities": 78
+  "capabilities": 78,
+  "agents": 19
  },
  "items": [
   {
@@ -46686,7 +46687,7 @@
    "category": "scripts",
    "title": "Find_Items",
    "path": "scripts/find_items.py",
-   "description": "\"\"\"Search the Muse - Complete - Reference catalog from the terminal."
+   "description": "\"\"\"Search the AI Agents - Complete - Reference catalog from the terminal."
   },
   {
    "type": "scripts",
@@ -60764,6 +60765,1336 @@
    "title": "Writer bundle",
    "path": "bundles/writer/README.md",
    "description": "For authors, bloggers, and newsletter writers who draft and revise long-form text. A ready-made set of skills, templates, and scripts from this repository, plus"
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — overview",
+   "path": "agents/instinct/README.md",
+   "description": "Complete reference: Instinct overview. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — capabilities",
+   "path": "agents/instinct/capabilities.md",
+   "description": "Complete reference: Instinct capabilities. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — channels and integrations",
+   "path": "agents/instinct/channels-and-integrations.md",
+   "description": "Complete reference: Instinct channels and integrations. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — pricing and limits",
+   "path": "agents/instinct/pricing-and-limits.md",
+   "description": "Complete reference: Instinct pricing and limits. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — getting started",
+   "path": "agents/instinct/getting-started.md",
+   "description": "Complete reference: Instinct getting started. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — prompts",
+   "path": "agents/instinct/prompts.md",
+   "description": "Complete reference: Instinct prompts. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — templates",
+   "path": "agents/instinct/templates.md",
+   "description": "Complete reference: Instinct templates. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — checklists",
+   "path": "agents/instinct/checklists.md",
+   "description": "Complete reference: Instinct checklists. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — safety and privacy",
+   "path": "agents/instinct/safety-and-privacy.md",
+   "description": "Complete reference: Instinct safety and privacy. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "instinct",
+   "title": "Instinct — sources",
+   "path": "agents/instinct/sources.md",
+   "description": "Complete reference: Instinct sources. Closed cloud personal assistant, text and phone first. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — overview",
+   "path": "agents/hark-pro/README.md",
+   "description": "Complete reference: Hark Pro overview. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — capabilities",
+   "path": "agents/hark-pro/capabilities.md",
+   "description": "Complete reference: Hark Pro capabilities. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — channels and integrations",
+   "path": "agents/hark-pro/channels-and-integrations.md",
+   "description": "Complete reference: Hark Pro channels and integrations. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — pricing and limits",
+   "path": "agents/hark-pro/pricing-and-limits.md",
+   "description": "Complete reference: Hark Pro pricing and limits. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — getting started",
+   "path": "agents/hark-pro/getting-started.md",
+   "description": "Complete reference: Hark Pro getting started. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — prompts",
+   "path": "agents/hark-pro/prompts.md",
+   "description": "Complete reference: Hark Pro prompts. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — templates",
+   "path": "agents/hark-pro/templates.md",
+   "description": "Complete reference: Hark Pro templates. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — checklists",
+   "path": "agents/hark-pro/checklists.md",
+   "description": "Complete reference: Hark Pro checklists. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — safety and privacy",
+   "path": "agents/hark-pro/safety-and-privacy.md",
+   "description": "Complete reference: Hark Pro safety and privacy. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "hark-pro",
+   "title": "Hark Pro — sources",
+   "path": "agents/hark-pro/sources.md",
+   "description": "Complete reference: Hark Pro sources. Closed cloud personal-agent app with a cloud computer-use agent (Handoff). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — overview",
+   "path": "agents/pally/README.md",
+   "description": "Complete reference: Pally overview. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — capabilities",
+   "path": "agents/pally/capabilities.md",
+   "description": "Complete reference: Pally capabilities. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — channels and integrations",
+   "path": "agents/pally/channels-and-integrations.md",
+   "description": "Complete reference: Pally channels and integrations. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — pricing and limits",
+   "path": "agents/pally/pricing-and-limits.md",
+   "description": "Complete reference: Pally pricing and limits. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — getting started",
+   "path": "agents/pally/getting-started.md",
+   "description": "Complete reference: Pally getting started. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — prompts",
+   "path": "agents/pally/prompts.md",
+   "description": "Complete reference: Pally prompts. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — templates",
+   "path": "agents/pally/templates.md",
+   "description": "Complete reference: Pally templates. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — checklists",
+   "path": "agents/pally/checklists.md",
+   "description": "Complete reference: Pally checklists. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — safety and privacy",
+   "path": "agents/pally/safety-and-privacy.md",
+   "description": "Complete reference: Pally safety and privacy. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "pally",
+   "title": "Pally — sources",
+   "path": "agents/pally/sources.md",
+   "description": "Complete reference: Pally sources. Closed cloud assistant inside existing messaging apps; optional cloud Mac. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — overview",
+   "path": "agents/grok-bot/README.md",
+   "description": "Complete reference: Grok Bot overview. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — capabilities",
+   "path": "agents/grok-bot/capabilities.md",
+   "description": "Complete reference: Grok Bot capabilities. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — channels and integrations",
+   "path": "agents/grok-bot/channels-and-integrations.md",
+   "description": "Complete reference: Grok Bot channels and integrations. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — pricing and limits",
+   "path": "agents/grok-bot/pricing-and-limits.md",
+   "description": "Complete reference: Grok Bot pricing and limits. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — getting started",
+   "path": "agents/grok-bot/getting-started.md",
+   "description": "Complete reference: Grok Bot getting started. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — prompts",
+   "path": "agents/grok-bot/prompts.md",
+   "description": "Complete reference: Grok Bot prompts. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — templates",
+   "path": "agents/grok-bot/templates.md",
+   "description": "Complete reference: Grok Bot templates. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — checklists",
+   "path": "agents/grok-bot/checklists.md",
+   "description": "Complete reference: Grok Bot checklists. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — safety and privacy",
+   "path": "agents/grok-bot/safety-and-privacy.md",
+   "description": "Complete reference: Grok Bot safety and privacy. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "grok-bot",
+   "title": "Grok Bot — sources",
+   "path": "agents/grok-bot/sources.md",
+   "description": "Complete reference: Grok Bot sources. Closed cloud agent product: named Bots on a persistent shared cloud computer. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — overview",
+   "path": "agents/openclaw/README.md",
+   "description": "Complete reference: OpenClaw overview. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — capabilities",
+   "path": "agents/openclaw/capabilities.md",
+   "description": "Complete reference: OpenClaw capabilities. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — channels and integrations",
+   "path": "agents/openclaw/channels-and-integrations.md",
+   "description": "Complete reference: OpenClaw channels and integrations. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — pricing and limits",
+   "path": "agents/openclaw/pricing-and-limits.md",
+   "description": "Complete reference: OpenClaw pricing and limits. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — getting started",
+   "path": "agents/openclaw/getting-started.md",
+   "description": "Complete reference: OpenClaw getting started. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — prompts",
+   "path": "agents/openclaw/prompts.md",
+   "description": "Complete reference: OpenClaw prompts. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — templates",
+   "path": "agents/openclaw/templates.md",
+   "description": "Complete reference: OpenClaw templates. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — checklists",
+   "path": "agents/openclaw/checklists.md",
+   "description": "Complete reference: OpenClaw checklists. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — safety and privacy",
+   "path": "agents/openclaw/safety-and-privacy.md",
+   "description": "Complete reference: OpenClaw safety and privacy. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "openclaw",
+   "title": "OpenClaw — sources",
+   "path": "agents/openclaw/sources.md",
+   "description": "Complete reference: OpenClaw sources. Open-source, self-hosted personal-agent platform (MIT). Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — overview",
+   "path": "agents/comma/README.md",
+   "description": "Complete reference: Comma overview. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — capabilities",
+   "path": "agents/comma/capabilities.md",
+   "description": "Complete reference: Comma capabilities. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — channels and integrations",
+   "path": "agents/comma/channels-and-integrations.md",
+   "description": "Complete reference: Comma channels and integrations. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — pricing and limits",
+   "path": "agents/comma/pricing-and-limits.md",
+   "description": "Complete reference: Comma pricing and limits. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — getting started",
+   "path": "agents/comma/getting-started.md",
+   "description": "Complete reference: Comma getting started. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — prompts",
+   "path": "agents/comma/prompts.md",
+   "description": "Complete reference: Comma prompts. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — templates",
+   "path": "agents/comma/templates.md",
+   "description": "Complete reference: Comma templates. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — checklists",
+   "path": "agents/comma/checklists.md",
+   "description": "Complete reference: Comma checklists. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — safety and privacy",
+   "path": "agents/comma/safety-and-privacy.md",
+   "description": "Complete reference: Comma safety and privacy. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "comma",
+   "title": "Comma — sources",
+   "path": "agents/comma/sources.md",
+   "description": "Complete reference: Comma sources. Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — overview",
+   "path": "agents/poke/README.md",
+   "description": "Complete reference: Poke overview. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — capabilities",
+   "path": "agents/poke/capabilities.md",
+   "description": "Complete reference: Poke capabilities. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — channels and integrations",
+   "path": "agents/poke/channels-and-integrations.md",
+   "description": "Complete reference: Poke channels and integrations. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — pricing and limits",
+   "path": "agents/poke/pricing-and-limits.md",
+   "description": "Complete reference: Poke pricing and limits. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — getting started",
+   "path": "agents/poke/getting-started.md",
+   "description": "Complete reference: Poke getting started. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — prompts",
+   "path": "agents/poke/prompts.md",
+   "description": "Complete reference: Poke prompts. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — templates",
+   "path": "agents/poke/templates.md",
+   "description": "Complete reference: Poke templates. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — checklists",
+   "path": "agents/poke/checklists.md",
+   "description": "Complete reference: Poke checklists. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — safety and privacy",
+   "path": "agents/poke/safety-and-privacy.md",
+   "description": "Complete reference: Poke safety and privacy. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "poke",
+   "title": "Poke — sources",
+   "path": "agents/poke/sources.md",
+   "description": "Complete reference: Poke sources. Hosted messaging-native personal assistant; no separate app required for the core experience. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — overview",
+   "path": "agents/rene/README.md",
+   "description": "Complete reference: Rene overview. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — capabilities",
+   "path": "agents/rene/capabilities.md",
+   "description": "Complete reference: Rene capabilities. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — channels and integrations",
+   "path": "agents/rene/channels-and-integrations.md",
+   "description": "Complete reference: Rene channels and integrations. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — pricing and limits",
+   "path": "agents/rene/pricing-and-limits.md",
+   "description": "Complete reference: Rene pricing and limits. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — getting started",
+   "path": "agents/rene/getting-started.md",
+   "description": "Complete reference: Rene getting started. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — prompts",
+   "path": "agents/rene/prompts.md",
+   "description": "Complete reference: Rene prompts. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — templates",
+   "path": "agents/rene/templates.md",
+   "description": "Complete reference: Rene templates. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — checklists",
+   "path": "agents/rene/checklists.md",
+   "description": "Complete reference: Rene checklists. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — safety and privacy",
+   "path": "agents/rene/safety-and-privacy.md",
+   "description": "Complete reference: Rene safety and privacy. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rene",
+   "title": "Rene — sources",
+   "path": "agents/rene/sources.md",
+   "description": "Complete reference: Rene sources. Hosted messaging personal agent, currently positioned as a personal health/life-planning agent. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — overview",
+   "path": "agents/ollie/README.md",
+   "description": "Complete reference: Ollie overview. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — capabilities",
+   "path": "agents/ollie/capabilities.md",
+   "description": "Complete reference: Ollie capabilities. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — channels and integrations",
+   "path": "agents/ollie/channels-and-integrations.md",
+   "description": "Complete reference: Ollie channels and integrations. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — pricing and limits",
+   "path": "agents/ollie/pricing-and-limits.md",
+   "description": "Complete reference: Ollie pricing and limits. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — getting started",
+   "path": "agents/ollie/getting-started.md",
+   "description": "Complete reference: Ollie getting started. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — prompts",
+   "path": "agents/ollie/prompts.md",
+   "description": "Complete reference: Ollie prompts. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — templates",
+   "path": "agents/ollie/templates.md",
+   "description": "Complete reference: Ollie templates. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — checklists",
+   "path": "agents/ollie/checklists.md",
+   "description": "Complete reference: Ollie checklists. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — safety and privacy",
+   "path": "agents/ollie/safety-and-privacy.md",
+   "description": "Complete reference: Ollie safety and privacy. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ollie",
+   "title": "Ollie — sources",
+   "path": "agents/ollie/sources.md",
+   "description": "Complete reference: Ollie sources. Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — overview",
+   "path": "agents/lindy/README.md",
+   "description": "Complete reference: Lindy overview. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — capabilities",
+   "path": "agents/lindy/capabilities.md",
+   "description": "Complete reference: Lindy capabilities. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — channels and integrations",
+   "path": "agents/lindy/channels-and-integrations.md",
+   "description": "Complete reference: Lindy channels and integrations. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — pricing and limits",
+   "path": "agents/lindy/pricing-and-limits.md",
+   "description": "Complete reference: Lindy pricing and limits. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — getting started",
+   "path": "agents/lindy/getting-started.md",
+   "description": "Complete reference: Lindy getting started. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — prompts",
+   "path": "agents/lindy/prompts.md",
+   "description": "Complete reference: Lindy prompts. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — templates",
+   "path": "agents/lindy/templates.md",
+   "description": "Complete reference: Lindy templates. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — checklists",
+   "path": "agents/lindy/checklists.md",
+   "description": "Complete reference: Lindy checklists. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — safety and privacy",
+   "path": "agents/lindy/safety-and-privacy.md",
+   "description": "Complete reference: Lindy safety and privacy. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "lindy",
+   "title": "Lindy — sources",
+   "path": "agents/lindy/sources.md",
+   "description": "Complete reference: Lindy sources. Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — overview",
+   "path": "agents/town/README.md",
+   "description": "Complete reference: Town overview. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — capabilities",
+   "path": "agents/town/capabilities.md",
+   "description": "Complete reference: Town capabilities. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — channels and integrations",
+   "path": "agents/town/channels-and-integrations.md",
+   "description": "Complete reference: Town channels and integrations. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — pricing and limits",
+   "path": "agents/town/pricing-and-limits.md",
+   "description": "Complete reference: Town pricing and limits. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — getting started",
+   "path": "agents/town/getting-started.md",
+   "description": "Complete reference: Town getting started. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — prompts",
+   "path": "agents/town/prompts.md",
+   "description": "Complete reference: Town prompts. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — templates",
+   "path": "agents/town/templates.md",
+   "description": "Complete reference: Town templates. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — checklists",
+   "path": "agents/town/checklists.md",
+   "description": "Complete reference: Town checklists. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — safety and privacy",
+   "path": "agents/town/safety-and-privacy.md",
+   "description": "Complete reference: Town safety and privacy. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "town",
+   "title": "Town — sources",
+   "path": "agents/town/sources.md",
+   "description": "Complete reference: Town sources. Hosted work-focused personal assistant/agent, one per user, with team plans. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — overview",
+   "path": "agents/manus/README.md",
+   "description": "Complete reference: Manus overview. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — capabilities",
+   "path": "agents/manus/capabilities.md",
+   "description": "Complete reference: Manus capabilities. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — channels and integrations",
+   "path": "agents/manus/channels-and-integrations.md",
+   "description": "Complete reference: Manus channels and integrations. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — pricing and limits",
+   "path": "agents/manus/pricing-and-limits.md",
+   "description": "Complete reference: Manus pricing and limits. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — getting started",
+   "path": "agents/manus/getting-started.md",
+   "description": "Complete reference: Manus getting started. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — prompts",
+   "path": "agents/manus/prompts.md",
+   "description": "Complete reference: Manus prompts. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — templates",
+   "path": "agents/manus/templates.md",
+   "description": "Complete reference: Manus templates. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — checklists",
+   "path": "agents/manus/checklists.md",
+   "description": "Complete reference: Manus checklists. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — safety and privacy",
+   "path": "agents/manus/safety-and-privacy.md",
+   "description": "Complete reference: Manus safety and privacy. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "manus",
+   "title": "Manus — sources",
+   "path": "agents/manus/sources.md",
+   "description": "Complete reference: Manus sources. Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — overview",
+   "path": "agents/boski/README.md",
+   "description": "Complete reference: Boski overview. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — capabilities",
+   "path": "agents/boski/capabilities.md",
+   "description": "Complete reference: Boski capabilities. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — channels and integrations",
+   "path": "agents/boski/channels-and-integrations.md",
+   "description": "Complete reference: Boski channels and integrations. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — pricing and limits",
+   "path": "agents/boski/pricing-and-limits.md",
+   "description": "Complete reference: Boski pricing and limits. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — getting started",
+   "path": "agents/boski/getting-started.md",
+   "description": "Complete reference: Boski getting started. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — prompts",
+   "path": "agents/boski/prompts.md",
+   "description": "Complete reference: Boski prompts. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — templates",
+   "path": "agents/boski/templates.md",
+   "description": "Complete reference: Boski templates. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — checklists",
+   "path": "agents/boski/checklists.md",
+   "description": "Complete reference: Boski checklists. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — safety and privacy",
+   "path": "agents/boski/safety-and-privacy.md",
+   "description": "Complete reference: Boski safety and privacy. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "boski",
+   "title": "Boski — sources",
+   "path": "agents/boski/sources.md",
+   "description": "Complete reference: Boski sources. Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — overview",
+   "path": "agents/szn/README.md",
+   "description": "Complete reference: szn overview. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — capabilities",
+   "path": "agents/szn/capabilities.md",
+   "description": "Complete reference: szn capabilities. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — channels and integrations",
+   "path": "agents/szn/channels-and-integrations.md",
+   "description": "Complete reference: szn channels and integrations. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — pricing and limits",
+   "path": "agents/szn/pricing-and-limits.md",
+   "description": "Complete reference: szn pricing and limits. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — getting started",
+   "path": "agents/szn/getting-started.md",
+   "description": "Complete reference: szn getting started. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — prompts",
+   "path": "agents/szn/prompts.md",
+   "description": "Complete reference: szn prompts. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — templates",
+   "path": "agents/szn/templates.md",
+   "description": "Complete reference: szn templates. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — checklists",
+   "path": "agents/szn/checklists.md",
+   "description": "Complete reference: szn checklists. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — safety and privacy",
+   "path": "agents/szn/safety-and-privacy.md",
+   "description": "Complete reference: szn safety and privacy. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "szn",
+   "title": "szn — sources",
+   "path": "agents/szn/sources.md",
+   "description": "Complete reference: szn sources. Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — overview",
+   "path": "agents/rabbit-os3/README.md",
+   "description": "Complete reference: rabbit OS3 overview. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — capabilities",
+   "path": "agents/rabbit-os3/capabilities.md",
+   "description": "Complete reference: rabbit OS3 capabilities. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — channels and integrations",
+   "path": "agents/rabbit-os3/channels-and-integrations.md",
+   "description": "Complete reference: rabbit OS3 channels and integrations. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — pricing and limits",
+   "path": "agents/rabbit-os3/pricing-and-limits.md",
+   "description": "Complete reference: rabbit OS3 pricing and limits. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — getting started",
+   "path": "agents/rabbit-os3/getting-started.md",
+   "description": "Complete reference: rabbit OS3 getting started. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — prompts",
+   "path": "agents/rabbit-os3/prompts.md",
+   "description": "Complete reference: rabbit OS3 prompts. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — templates",
+   "path": "agents/rabbit-os3/templates.md",
+   "description": "Complete reference: rabbit OS3 templates. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — checklists",
+   "path": "agents/rabbit-os3/checklists.md",
+   "description": "Complete reference: rabbit OS3 checklists. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — safety and privacy",
+   "path": "agents/rabbit-os3/safety-and-privacy.md",
+   "description": "Complete reference: rabbit OS3 safety and privacy. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "rabbit-os3",
+   "title": "rabbit OS3 — sources",
+   "path": "agents/rabbit-os3/sources.md",
+   "description": "Complete reference: rabbit OS3 sources. Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — overview",
+   "path": "agents/ohai/README.md",
+   "description": "Complete reference: Ohai overview. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — capabilities",
+   "path": "agents/ohai/capabilities.md",
+   "description": "Complete reference: Ohai capabilities. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — channels and integrations",
+   "path": "agents/ohai/channels-and-integrations.md",
+   "description": "Complete reference: Ohai channels and integrations. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — pricing and limits",
+   "path": "agents/ohai/pricing-and-limits.md",
+   "description": "Complete reference: Ohai pricing and limits. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — getting started",
+   "path": "agents/ohai/getting-started.md",
+   "description": "Complete reference: Ohai getting started. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — prompts",
+   "path": "agents/ohai/prompts.md",
+   "description": "Complete reference: Ohai prompts. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — templates",
+   "path": "agents/ohai/templates.md",
+   "description": "Complete reference: Ohai templates. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — checklists",
+   "path": "agents/ohai/checklists.md",
+   "description": "Complete reference: Ohai checklists. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — safety and privacy",
+   "path": "agents/ohai/safety-and-privacy.md",
+   "description": "Complete reference: Ohai safety and privacy. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "ohai",
+   "title": "Ohai — sources",
+   "path": "agents/ohai/sources.md",
+   "description": "Complete reference: Ohai sources. Household/family AI assistant; shared-calendar and task-coordination app. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — overview",
+   "path": "agents/genspark/README.md",
+   "description": "Complete reference: Genspark overview. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — capabilities",
+   "path": "agents/genspark/capabilities.md",
+   "description": "Complete reference: Genspark capabilities. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — channels and integrations",
+   "path": "agents/genspark/channels-and-integrations.md",
+   "description": "Complete reference: Genspark channels and integrations. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — pricing and limits",
+   "path": "agents/genspark/pricing-and-limits.md",
+   "description": "Complete reference: Genspark pricing and limits. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — getting started",
+   "path": "agents/genspark/getting-started.md",
+   "description": "Complete reference: Genspark getting started. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — prompts",
+   "path": "agents/genspark/prompts.md",
+   "description": "Complete reference: Genspark prompts. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — templates",
+   "path": "agents/genspark/templates.md",
+   "description": "Complete reference: Genspark templates. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — checklists",
+   "path": "agents/genspark/checklists.md",
+   "description": "Complete reference: Genspark checklists. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — safety and privacy",
+   "path": "agents/genspark/safety-and-privacy.md",
+   "description": "Complete reference: Genspark safety and privacy. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "genspark",
+   "title": "Genspark — sources",
+   "path": "agents/genspark/sources.md",
+   "description": "Complete reference: Genspark sources. General-purpose AI workspace / multi-agent productivity platform. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — overview",
+   "path": "agents/martin/README.md",
+   "description": "Complete reference: Martin overview. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — capabilities",
+   "path": "agents/martin/capabilities.md",
+   "description": "Complete reference: Martin capabilities. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — channels and integrations",
+   "path": "agents/martin/channels-and-integrations.md",
+   "description": "Complete reference: Martin channels and integrations. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — pricing and limits",
+   "path": "agents/martin/pricing-and-limits.md",
+   "description": "Complete reference: Martin pricing and limits. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — getting started",
+   "path": "agents/martin/getting-started.md",
+   "description": "Complete reference: Martin getting started. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — prompts",
+   "path": "agents/martin/prompts.md",
+   "description": "Complete reference: Martin prompts. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — templates",
+   "path": "agents/martin/templates.md",
+   "description": "Complete reference: Martin templates. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — checklists",
+   "path": "agents/martin/checklists.md",
+   "description": "Complete reference: Martin checklists. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — safety and privacy",
+   "path": "agents/martin/safety-and-privacy.md",
+   "description": "Complete reference: Martin safety and privacy. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "martin",
+   "title": "Martin — sources",
+   "path": "agents/martin/sources.md",
+   "description": "Complete reference: Martin sources. Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — overview",
+   "path": "agents/fambot/README.md",
+   "description": "Complete reference: Fambot overview. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — capabilities",
+   "path": "agents/fambot/capabilities.md",
+   "description": "Complete reference: Fambot capabilities. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — channels and integrations",
+   "path": "agents/fambot/channels-and-integrations.md",
+   "description": "Complete reference: Fambot channels and integrations. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — pricing and limits",
+   "path": "agents/fambot/pricing-and-limits.md",
+   "description": "Complete reference: Fambot pricing and limits. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — getting started",
+   "path": "agents/fambot/getting-started.md",
+   "description": "Complete reference: Fambot getting started. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — prompts",
+   "path": "agents/fambot/prompts.md",
+   "description": "Complete reference: Fambot prompts. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — templates",
+   "path": "agents/fambot/templates.md",
+   "description": "Complete reference: Fambot templates. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — checklists",
+   "path": "agents/fambot/checklists.md",
+   "description": "Complete reference: Fambot checklists. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — safety and privacy",
+   "path": "agents/fambot/safety-and-privacy.md",
+   "description": "Complete reference: Fambot safety and privacy. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "agents",
+   "category": "fambot",
+   "title": "Fambot — sources",
+   "path": "agents/fambot/sources.md",
+   "description": "Complete reference: Fambot sources. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
   }
  ]
 }

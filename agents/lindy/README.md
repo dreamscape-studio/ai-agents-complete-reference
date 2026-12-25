@@ -1,0 +1,69 @@
+# Lindy — complete reference
+
+[All agents](../README.md) | [Repository home](../../README.md)
+
+**Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
+
+> Unofficial community reference, checked 2026-12-25. Not affiliated with Lindy or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+
+## What it is
+
+Lindy connects to a team's inbox, calendar, CRM, documents and other tools, then carries out recurring or delegated work such as lead follow-up, scheduling, meeting notes, invoice chasing and reporting. It can work in shared Slack/Teams channels or privately with one user, with approvals for actions that have outside impact. Pricing is per active user with a shared monthly credit pool.
+
+| Field | Detail |
+|---|---|
+| Official name | Lindy |
+| Maker | Crivello Corp, doing business as Lindy (founder/CEO Flo Crivello per Lindy material) |
+| Type | Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools |
+| GitHub repository | No official public product repository found as of 2026-12-25 |
+| Checked | 2026-12-25 |
+
+## Documented capabilities at a glance
+
+- Inbox triage, reply drafting, scheduling, rescheduling and follow-ups
+- Meeting joining/recording/notes for Zoom, Google Meet and Microsoft Teams, with follow-up sending
+- CRM updates, lead response/prospecting, client reports, invoice chasing, review requests, ad-spend monitoring, competitor tracking, social-post drafting
+- Scheduled routines, daily briefs/nudges and persistent workspace memory/context
+- Computer/browser use for tools without an integration
+- Phone calls on its own number: answering, messages, booking meetings, making calls
+
+Full list with workflow patterns: [capabilities.md](capabilities.md).
+
+## Strengths
+
+- Strong team/Slack fit with shared context, approvals and admin controls
+- Very broad integration catalogue plus MCP/API/browser fallbacks
+- Meetings, phone, email, CRM and recurring operations in one agent
+- Published credit bands and pause-on-empty behaviour bound cost exposure
+
+## Honest limits
+
+- Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat
+- No permanent free plan; free credits/trial last 7 days
+- Monthly credits expire; heavy research/builds and premium models drain the pool
+- Official pricing pages conflict on entry price/credits — check checkout
+- Shared-channel write actions need guardrail configuration
+
+Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
+
+## In this section
+
+- [Capabilities](capabilities.md) — documented capabilities and how to delegate well
+- [Channels and integrations](channels-and-integrations.md) — where it lives and what it connects to
+- [Pricing and limits](pricing-and-limits.md) — published prices on 2026-12-25 and documented limits
+- [Getting started](getting-started.md) — a safe first-week plan
+- [Prompts](prompts.md) — original ready-to-copy prompts for Lindy
+- [Templates](templates.md) — original delegation and review templates
+- [Checklists](checklists.md) — original checklists before, during and after delegation
+- [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
+- [Sources](sources.md) — official links and sources checked
+
+## Official links
+
+- [Homepage](https://www.lindy.ai/)
+- [Pricing](https://wf.lindy.ai/pricing)
+- [Billing docs](https://docs.lindy.ai/teammate/lindy-teammate-billing)
+- [Credits/usage docs](https://docs.lindy.ai/account-billing/usage)
+- [Integrations docs](https://docs.lindy.ai/integrations/overview)
+- [Setup docs](https://docs.lindy.ai/teammate/setup)
+- [Terms](https://wf.lindy.ai/terms-of-service)

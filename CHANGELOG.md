@@ -1,5 +1,23 @@
 # Changelog
 
+## [6.0.0] - 2026-12-25
+
+- Renamed to AI Agents - Complete - Reference (repository
+  ai-agents-complete-reference; old links redirect). Muse remains a full
+  section inside the reference.
+- Nineteen complete personal-agent references added under agents/ (190
+  pages): Instinct, Hark Pro, Pally, Grok Bot, OpenClaw, Comma, Poke, Rene,
+  Ollie, Lindy, Town, Manus, Boski, szn, rabbit OS3, Ohai, Genspark,
+  Martin and Fambot — each with overview, capabilities, channels and
+  integrations, pricing and limits, getting started, original prompts,
+  templates and checklists, safety and privacy, and sources, checked
+  2026-12-25 with NOT VERIFIED marked where unconfirmed.
+- GitHub stars recorded only where an official public product repository
+  exists: OpenClaw 396,789 and Comma 855 as of 2026-12-25; the other 17
+  have no official public product repository.
+- Catalog grows to 8,867 items; README, banner, site and indexes updated;
+  verify_repo extended to the agents collection and its index.
+
 ## [5.0.0] - 2026-12-25
 
 - Competitive-scale expansion: 4181 skills, 1022 prompts, 1132 templates, 1002 scripts, 143 bundles, 204 connector guides, 173 examples, 140 checklists, 100 glossaries, 100 decision trees, 100 rubrics.

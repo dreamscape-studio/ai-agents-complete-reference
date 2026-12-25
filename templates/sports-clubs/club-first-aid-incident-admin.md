@@ -1,7 +1,7 @@
 # Sports First-Aid Incident Record (Admin) Template
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 ## Purpose

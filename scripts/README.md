@@ -973,7 +973,7 @@
 
 | Item | Description |
 |---|---|
-| [Find_Items](find_items.py) | """Search the Muse - Complete - Reference catalog from the terminal. |
+| [Find_Items](find_items.py) | """Search the AI Agents - Complete - Reference catalog from the terminal. |
 
 ## sports (13)
 

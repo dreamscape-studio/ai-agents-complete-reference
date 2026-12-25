@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Search the Muse - Complete - Reference catalog from the terminal.
+"""Search the AI Agents - Complete - Reference catalog from the terminal.
 
 Usage:
   python3 scripts/find_items.py invoice

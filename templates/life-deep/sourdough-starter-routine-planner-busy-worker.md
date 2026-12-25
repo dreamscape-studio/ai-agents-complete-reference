@@ -1,7 +1,7 @@
 # Sourdough Starter Routine Planner Busy Worker
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 ## Purpose

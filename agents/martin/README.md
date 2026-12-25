@@ -1,0 +1,66 @@
+# Martin — complete reference
+
+[All agents](../README.md) | [Repository home](../../README.md)
+
+**Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
+
+> Unofficial community reference, checked 2026-12-25. Not affiliated with Martin or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+
+## What it is
+
+Martin is a single-user assistant that manages inbox, calendar, to-dos and reminders and can be contacted like a human assistant by phone, text, email or Slack. It can also act outward — texting or calling contacts and drafting/sending email — subject to setup. Pro adds proactive background features such as wake-up briefing calls, email digest, Cc-to-schedule and proactive drafts.
+
+| Field | Detail |
+|---|---|
+| Official name | Martin |
+| Maker | DCWU, Inc. (App Store provider; developer name Martin AI). Founded 2023, Y Combinator Summer 2023 |
+| Type | Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels |
+| GitHub repository | No official public product repository found as of 2026-12-25 |
+| Checked | 2026-12-25 |
+
+## Documented capabilities at a glance
+
+- Read, draft and reply to email; label Gmail / folder Outlook mail
+- Read, create, update and reschedule calendar events, including recurring events and Meet links
+- To-dos, reminders and notes
+- Research tasks
+- Text and call contacts and carry on conversations on your behalf (after phone-number connection and iOS contact sync)
+- Analyse images and parse PDF/TXT/CSV across interfaces
+
+Full list with workflow patterns: [capabilities.md](capabilities.md).
+
+## Strengths
+
+- Widest reach-it-like-a-person channel set here: call, SMS, WhatsApp, email, Slack, app and web
+- Deep inbox and calendar integration across multiple accounts
+- Outward action: calls/texts contacts and handles email threads
+- Concrete proactive features: wake-up calls, digests, Cc-to-schedule
+
+## Honest limits
+
+- No free plan; Basic limited to 2 tasks at a time, limited proactive actions, basic models
+- Key background features are Pro-only
+- Contact texting/calling requires iOS contact sync; no Android app found
+- Continuity risk: secondary reporting says founders pivoted in Jan 2026 to another product while the site/app remained live and selling plans; no official status notice found — NOT VERIFIED
+- Model identities behind basic vs most advanced are not published
+
+Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
+
+## In this section
+
+- [Capabilities](capabilities.md) — documented capabilities and how to delegate well
+- [Channels and integrations](channels-and-integrations.md) — where it lives and what it connects to
+- [Pricing and limits](pricing-and-limits.md) — published prices on 2026-12-25 and documented limits
+- [Getting started](getting-started.md) — a safe first-week plan
+- [Prompts](prompts.md) — original ready-to-copy prompts for Martin
+- [Templates](templates.md) — original delegation and review templates
+- [Checklists](checklists.md) — original checklists before, during and after delegation
+- [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
+- [Sources](sources.md) — official links and sources checked
+
+## Official links
+
+- [Homepage/pricing](https://www.trymartin.com/pricing)
+- [Calendar docs](https://docs.trymartin.com/integrations/calendar)
+- [Inbox docs](https://docs.trymartin.com/integrations/inbox)
+- [Texting and calling docs](https://docs.trymartin.com/integrations/contacts)

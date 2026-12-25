@@ -1,7 +1,7 @@
 # Colour Grade Brief
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 ## Purpose

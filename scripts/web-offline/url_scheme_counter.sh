@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # url_scheme_counter.sh
 # Source: original (written for this reference collection; not collected from an external project)
-# Author: muse-complete-reference contributors
+# Author: ai-agents-complete-reference contributors
 # Licence: MIT
 # Source URL: none (original work)
 # Usage: bash url_scheme_counter.sh [FILE]

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # first_word_each_line.sh
 # Source: original (written for this reference collection; not collected from an external project)
-# Author: muse-complete-reference contributors
+# Author: ai-agents-complete-reference contributors
 # Licence: MIT
 # Source URL: none (original work)
 # Usage: bash first_word_each_line.sh [FILE]

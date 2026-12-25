@@ -1,8 +1,8 @@
-# Muse - Complete - Reference
+# AI Agents - Complete - Reference
 
-![Muse - Complete - Reference banner](assets/banner.svg)
+![AI Agents - Complete - Reference banner](assets/banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v5.0.0-blue)](RELEASE-NOTES.md)
+[![Release](https://img.shields.io/badge/release-v6.0.0-blue)](RELEASE-NOTES.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![skills](https://img.shields.io/badge/skills-4181-purple)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
@@ -23,10 +23,12 @@
 [![comparisons](https://img.shields.io/badge/comparisons-40-purple)](comparisons/README.md)
 [![worksheets](https://img.shields.io/badge/worksheets-60-purple)](worksheets/README.md)
 [![message-packs](https://img.shields.io/badge/message--packs-40-purple)](message-packs/README.md)
+[![agents](https://img.shields.io/badge/agents-19-purple)](agents/README.md)
 [![Unofficial](https://img.shields.io/badge/status-unofficial%20community-orange)](#important--unofficial)
 
 > **Important — unofficial.** This is a community reference written from
-> practical experience. It is not the Muse product, does not represent Meta,
+> practical experience and public sources. It is not the Muse product or any
+> other agent product covered here, does not represent Meta or any other maker,
 > and contains no internal code, internal system instructions, or private
 > data. Everything here is original explanation, examples, and templates, plus
 > collected items under permissive licences with full
@@ -36,11 +38,11 @@
 Muse is Meta's personal agent: each user gets an agent on its own dedicated
 computer that persists between conversations and can research, build,
 schedule, and act on connected accounts with the user's approval. This repo
-collects the full capability map and a searchable catalog of 8,677 items — 4,181 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
+collects the full capability map and a searchable catalog of 8,867 items — complete references for 19 personal AI agents alongside Muse, 4,181 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
 
 | [Quick start](#quick-start) | [Skills](skills/README.md) | [Prompts](prompts/README.md) | [Templates](templates/README.md) | [Scripts](scripts/README.md) | [Bundles](bundles/README.md) | [Examples](examples/README.md) |
 |---|---|---|---|---|---|---|
-| [Catalog search](site/index.html) | [Playbooks](playbooks/README.md) | [Troubleshooting](troubleshooting/README.md) | [Worksheets](worksheets/README.md) | [Message packs](message-packs/README.md) | [Comparisons](comparisons/README.md) | [Limits and safety](docs/06-limits-and-safety.md) |
+| [Agent references](agents/README.md) | [Catalog search](site/index.html) | [Playbooks](playbooks/README.md) | [Troubleshooting](troubleshooting/README.md) | [Worksheets](worksheets/README.md) | [Message packs](message-packs/README.md) | [Comparisons](comparisons/README.md) |
 | [Guides](#guides) | [Checklists](checklists/README.md) | [Glossaries](glossaries/README.md) | [Decision trees](decision-trees/README.md) | [Rubrics](rubrics/README.md) | [Connectors](docs/connectors/README.md) | [Limits and safety](docs/06-limits-and-safety.md) |
 
 ## Quick start
@@ -59,7 +61,8 @@ collects the full capability map and a searchable catalog of 8,677 items — 4,1
 
 | Collection | Count | What it is |
 |---|---:|---|
-| [Guides](docs/01-what-is-muse.md) | 24 | The product explained area by area |
+| [Agent references](agents/README.md) | 19 | Complete reference per personal AI agent: capabilities, channels, pricing, limits, prompts, templates, checklists, safety, sources (190 pages) |
+| [Guides](docs/01-what-is-muse.md) | 24 | Muse explained area by area |
 | [Capability pages](docs/capabilities/README.md) | 78 | One page per capability, with examples and limits |
 | [Connector guides](docs/connectors/README.md) | 204 | One guide per service: what connecting enables, tasks, limits |
 | [Skills](skills/README.md) | 4181 | Original skills by category and specialty plus collected, attributed skills |
@@ -80,7 +83,7 @@ collects the full capability map and a searchable catalog of 8,677 items — 4,1
 | [Glossaries](glossaries/README.md) | 100 | Specialised glossaries in plain English |
 | [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
 | [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
-| [Catalog](catalog.json) | 8677 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+| [Catalog](catalog.json) | 8867 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
 
 ![Skills by category](assets/skills-by-category.svg)
 
@@ -131,6 +134,20 @@ collects the full capability map and a searchable catalog of 8,677 items — 4,1
 Full searchable index: [skills/README.md](skills/README.md).
 
 </details>
+
+## Personal AI agent references
+
+Complete references for 19 personal AI agents besides Muse, each with
+overview, capabilities, channels and integrations, pricing and limits,
+getting started, original prompts, templates and checklists, safety and
+privacy, and sources — checked 2026-12-25, with NOT VERIFIED marked where
+official sources could not confirm a claim. GitHub stars are reported only
+where an official public product repository exists (OpenClaw 396,789;
+Comma 855; the other 17 have none).
+
+[All 19 agent references](agents/README.md): Instinct, Hark Pro, Pally,
+Grok Bot, OpenClaw, Comma, Poke, Rene, Ollie, Lindy, Town, Manus, Boski,
+szn, rabbit OS3, Ohai, Genspark, Martin and Fambot.
 
 ## Featured bundles
 
@@ -196,6 +213,7 @@ and rejected, and why.
 <details>
 <summary><strong>Every index</strong></summary>
 
+- [Agent references index](agents/README.md) — 19 personal AI agents, 190 pages
 - [Skills index](skills/README.md) — every skill by category
 - [Prompts index](prompts/README.md) — 1022 ready-to-copy prompts by category
 - [Templates index](templates/README.md) — every template by category
@@ -238,7 +256,7 @@ the real files. Counts in this README are therefore measured, not claimed.
 - [SUPPORT.md](SUPPORT.md) — where to ask what
 - [SECURITY.md](SECURITY.md) — reporting security problems
 - [CHANGELOG.md](CHANGELOG.md) and [RELEASE-NOTES.md](RELEASE-NOTES.md) —
-  version history; current release **v4.0.0**
+  version history; current release **v6.0.0**
 - [GROWTH.md](GROWTH.md) — how the library keeps growing with licence and
   quality checks
 - [GITHUB-SETUP.md](GITHUB-SETUP.md) — publishing settings, topics, and the

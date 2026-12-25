@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # image_megapixels_calc.py
 # Source: original (written for this reference collection; not collected from an external project)
-# Author: muse-complete-reference contributors
+# Author: ai-agents-complete-reference contributors
 # Licence: MIT
 # Source URL: none (original work)
 # Usage: python3 image_megapixels_calc.py --help

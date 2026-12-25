@@ -1,7 +1,7 @@
 # Meeting Notes Action Items Template
 
 Source: original
-Author: muse-complete-reference contributors
+Author: ai-agents-complete-reference contributors
 Licence: MIT
 
 Category: productivity / collaboration
