@@ -256,9 +256,9 @@ and rejected, and why.
 
 ## Repository structure
 
-![Repository structure](assets/repo-structure.svg)
+![Repository structure](assets/structure-v13.svg)
 
-![Growth by release](assets/growth-by-release.svg)
+![Growth by release](assets/growth-v13.svg)
 
 ## Quality checks
 
