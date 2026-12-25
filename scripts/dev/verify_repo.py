@@ -135,6 +135,22 @@ def check_indexes(root):
     return failures
 
 
+
+def check_no_stale_counts(root):
+    import re, subprocess
+    total=len(subprocess.check_output(['git','ls-files'],cwd=root,text=True).splitlines())
+    bad=[]
+    for f in ['README.md','LAUNCH-POSTS.md']:
+        txt=(root/f).read_text(errors='ignore')
+        for m in re.findall(r'([0-9]{1,3}(?:,[0-9]{3})+) files',txt):
+            if int(m.replace(',','')) not in (total,537,538) and int(m.replace(',',''))>1000:
+                bad.append(f'{f}: stale {m} files, total {total:,}')
+    for svg in (root/'assets').glob('*.svg'):
+        txt=svg.read_text(errors='ignore')
+        if 'Files by release' in txt and f'{total:,}' not in txt:
+            bad.append(f'{svg.name}: growth chart missing current total {total:,}')
+    return bad
+
 def main():
     root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
     files = list(iter_files(root))
@@ -144,6 +160,7 @@ def main():
         "licence/attribution": check_attribution(root),
         "README counts": check_badges(root),
         "indexes": check_indexes(root),
+        "no stale counts": check_no_stale_counts(root),
     }
     failed = 0
     for name, failures in checks.items():
