@@ -38,7 +38,7 @@
 Muse is Meta's personal agent: each user gets an agent on its own dedicated
 computer that persists between conversations and can research, build,
 schedule, and act on connected accounts with the user's approval. This repo
-collects the full capability map and a searchable catalog of 8,867 items — complete references for 19 personal AI agents alongside Muse, 4,181 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
+collects the full capability map and a searchable catalog of 8,868 items — complete references for 19 personal AI agents alongside Muse, 4,181 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
 
 | [Quick start](#quick-start) | [Skills](skills/README.md) | [Prompts](prompts/README.md) | [Templates](templates/README.md) | [Scripts](scripts/README.md) | [Bundles](bundles/README.md) | [Examples](examples/README.md) |
 |---|---|---|---|---|---|---|
@@ -83,7 +83,7 @@ collects the full capability map and a searchable catalog of 8,867 items — com
 | [Glossaries](glossaries/README.md) | 100 | Specialised glossaries in plain English |
 | [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
 | [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
-| [Catalog](catalog.json) | 8867 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+| [Catalog](catalog.json) | 8868 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
 
 ![Skills by category](assets/skills-by-category.svg)
 
@@ -213,6 +213,7 @@ and rejected, and why.
 <details>
 <summary><strong>Every index</strong></summary>
 
+- [Agent frameworks](docs/frameworks/README.md) — frameworks for building agents, starting with Google ADK for TypeScript
 - [Agent references index](agents/README.md) — 19 personal AI agents, 190 pages
 - [Skills index](skills/README.md) — every skill by category
 - [Prompts index](prompts/README.md) — 1022 ready-to-copy prompts by category

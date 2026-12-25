@@ -22,7 +22,7 @@
   "message-packs": 40,
   "connectors": 204,
   "bundles": 143,
-  "guides": 25,
+  "guides": 26,
   "capabilities": 78,
   "agents": 19
  },
@@ -62095,6 +62095,13 @@
    "title": "Fambot — sources",
    "path": "agents/fambot/sources.md",
    "description": "Complete reference: Fambot sources. Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product. Checked 2026-12-25."
+  },
+  {
+   "type": "guides",
+   "category": "frameworks",
+   "title": "Google ADK for TypeScript (adk-js) — agent framework reference",
+   "path": "docs/frameworks/google-adk-js.md",
+   "description": "Apache-2.0 TypeScript framework for building AI agents: capabilities, model cost boundary, staging test, integration risks. Checked 2026-12-25."
   }
  ]
 }

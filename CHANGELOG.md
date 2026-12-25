@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Added Google ADK for TypeScript (adk-js) framework reference under docs/frameworks/ with staging evaluation; catalog grows to 8,868 items.
+
 ## [6.0.0] - 2026-12-25
 
 - Renamed to AI Agents - Complete - Reference (repository
