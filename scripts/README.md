@@ -2,7 +2,7 @@
 
 [← Repository home](../README.md)
 
-**Total scripts: 1002** across 36 categories. Search everything in the [catalog site](../site/index.html) or with `python3 scripts/find_items.py <words>`.
+**Total scripts: 1003** across 36 categories. Search everything in the [catalog site](../site/index.html) or with `python3 scripts/find_items.py <words>`.
 
 | Category | Items |
 |---|---:|
@@ -13,7 +13,7 @@
 | [collected](#collected-13) | 13 |
 | [data](#data-55) | 55 |
 | [data-deep](#data-deep-13) | 13 |
-| [dev](#dev-46) | 46 |
+| [dev](#dev-47) | 47 |
 | [education](#education-13) | 13 |
 | [family](#family-13) | 13 |
 | [file](#file-39) | 39 |
@@ -284,11 +284,12 @@
 | [weighted_moving_average.py](data-deep/weighted_moving_average.py) | """Weighted moving average of the latest values. |
 | [zscore_list.py](data-deep/zscore_list.py) | """Z-scores for a list of numbers. |
 
-## dev (46)
+## dev (47)
 
 | Item | Description |
 |---|---|
 | [ascii_table_generator.py](dev/ascii_table_generator.py) | """Print the printable ASCII table with decimal and hex codes. |
+| [ast_grep_structural_search.py](dev/ast_grep_structural_search.py) | Structural code search via ast-grep (MIT), if it is installed. |
 | [binary_files_report.py](dev/binary_files_report.py) | """List files that look binary (contain NUL bytes). |
 | [checksum_files.py](dev/checksum_files.py) | import argparse, hashlib |
 | [chmod_octal_explain.py](dev/chmod_octal_explain.py) | """Explain an octal permission mode such as 755 as rwxr-xr-x. |

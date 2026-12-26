@@ -1,3 +1,17 @@
+## [Unreleased]
+
+- Agent ecosystem section (`docs/ecosystem/`): 15 licence-verified
+  references integrated from the resource-scout queue - A2A and AG-UI
+  protocols; Archify and nanolize; Orca, Girru and Juggler (AGPL-3.0,
+  reference only) harnesses; Muse Glimmer 1.5 and Ling-3.3-flash
+  open-weight models; lychee, ast-grep, MarkItDown and SkillSpector dev
+  tools; iroh and Centrifugo transport. Star counts recorded only where
+  the GitHub API answered; the rest marked NOT VERIFIED.
+- ast-grep trialled in isolation (ast-grep-cli 0.51.4) and wired in as
+  `scripts/dev/ast_grep_structural_search.py`, a wrapper that fails
+  clearly when the binary is absent.
+- Catalog grows to 29,175 items; 29,626 files.
+
 ## [14.0.0] - 2026-12-26
 
 - Three new complete personal-agent references: Pi (Inflection AI, free

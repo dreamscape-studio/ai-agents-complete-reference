@@ -7,7 +7,7 @@
 [![skills](https://img.shields.io/badge/skills-4216-purple)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
 [![templates](https://img.shields.io/badge/templates-1132-purple)](templates/README.md)
-[![scripts](https://img.shields.io/badge/scripts-1002-purple)](scripts/README.md)
+[![scripts](https://img.shields.io/badge/scripts-1003-purple)](scripts/README.md)
 [![bundles](https://img.shields.io/badge/bundles-143-purple)](bundles/README.md)
 [![connectors](https://img.shields.io/badge/connectors-204-purple)](docs/connectors/README.md)
 [![examples](https://img.shields.io/badge/examples-173-purple)](examples/README.md)
@@ -38,7 +38,7 @@
 Muse is Meta's personal agent: each user gets an agent on its own dedicated
 computer that persists between conversations and can research, build,
 schedule, and act on connected accounts with the user's approval. This repo
-collects the full capability map and a searchable catalog of 29,159 items — complete references for 34 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
+collects the full capability map and a searchable catalog of 29,175 items — complete references for 34 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,002 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
 
 | [Quick start](#quick-start) | [Skills](skills/README.md) | [Prompts](prompts/README.md) | [Templates](templates/README.md) | [Scripts](scripts/README.md) | [Bundles](bundles/README.md) | [Examples](examples/README.md) |
 |---|---|---|---|---|---|---|
@@ -78,7 +78,7 @@ collects the full capability map and a searchable catalog of 29,159 items — co
 | [Skills](skills/README.md) | 4216 | Original skills by category and specialty plus collected, attributed skills |
 | [Prompts](prompts/README.md) | 1022 | Ready-to-copy prompts with variables and expected outputs |
 | [Templates](templates/README.md) | 1132 | Templates for hundreds of document types by category |
-| [Scripts](scripts/README.md) | 1002 | Safe, offline, ready-to-use utilities, plus the catalog search tool |
+| [Scripts](scripts/README.md) | 1003 | Safe, offline, ready-to-use utilities, plus the catalog search tool |
 | [Bundles](bundles/README.md) | 143 | Profession and use-case packs with install guides and manifests |
 | [Examples](examples/README.md) | 173 | Worked examples and composite multi-capability workflows |
 | [Playbooks](playbooks/README.md) | 60 | Step-by-step playbooks with phases and checkpoints |
@@ -93,7 +93,7 @@ collects the full capability map and a searchable catalog of 29,159 items — co
 | [Glossaries](glossaries/README.md) | 100 | Specialised glossaries in plain English |
 | [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
 | [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
-| [Catalog](catalog.json) | 29,159 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+| [Catalog](catalog.json) | 29,175 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
 | [Skill packs](packs/README.md) | 34 | One-command installable pack per agent (2,720 deepened skills: worked example, failure modes, verification, safety, capability grounding) via the agentref CLI |
 | [agentref CLI](tools/README.md) | 1 | Search, compare pricing/limits, install packs; local or remote mode |
 | [Structured data](data/README.md) | 2 | agents.json and packs.json for building on the reference |
@@ -236,6 +236,7 @@ and rejected, and why.
 <summary><strong>Every index</strong></summary>
 
 - [Agent frameworks](docs/frameworks/README.md) — frameworks for building agents, starting with Google ADK for TypeScript
+- [Agent ecosystem](docs/ecosystem/README.md) — 15 protocol, model, harness, tool and transport references (A2A, AG-UI, Orca, iroh, ast-grep and more), licence-verified 2026-12-26
 - [Agent references index](agents/README.md) — 34 personal AI agents, 19,757 files
 - [Skills index](skills/README.md) — every skill by category
 - [Prompts index](prompts/README.md) — 1022 ready-to-copy prompts by category

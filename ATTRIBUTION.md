@@ -380,3 +380,27 @@ Ideas adopted with original wording; source and licence verified from the source
 | web-accessibility-audit | studio-methods | tech-leads-club/agent-skills (web-accessibility) | CC-BY-4.0 | https://github.com/tech-leads-club/agent-skills |
 | architecture-decision-records | studio-methods | tech-leads-club/agent-skills (create-adr) | CC-BY-4.0 | https://github.com/tech-leads-club/agent-skills |
 | research-synthesis | studio-methods | danielmiessler/LifeOS (ExtractWisdom) | MIT | https://github.com/danielmiessler/LifeOS |
+
+## Ecosystem references added 2026-12-26
+
+Original summaries in `docs/ecosystem/`; no upstream code copied. Licence
+verified from the GitHub/Hugging Face API or the root licence file at check
+time, as recorded on each page. Keep this attribution when redistributing.
+
+| Reference | Category | Source | Licence | Source URL |
+|---|---|---|---|---|
+| A2A protocol | Protocols | a2aproject/A2A | Apache-2.0 | https://github.com/a2aproject/A2A |
+| AG-UI protocol | Protocols | ag-ui-protocol/ag-ui | MIT | https://github.com/ag-ui-protocol/ag-ui |
+| Archify | Agent skills | tt-a1i/archify | Apache-2.0 | https://github.com/tt-a1i/archify |
+| nanolize | Agent tools | NVlabs/nanolize | Apache-2.0 | https://github.com/NVlabs/nanolize |
+| Orca | Agent harnesses | stablyai/orca | MIT | https://github.com/stablyai/orca |
+| Girru | Agent harnesses | Dpro-at/Girru | MIT | https://github.com/Dpro-at/Girru |
+| Juggler (reference only, no code copied) | Agent harnesses | juggler-ai/juggler | AGPL-3.0 | https://github.com/juggler-ai/juggler |
+| Muse Glimmer 1.5 | Models | meta-models (Meta) | Apache-2.0 | https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B |
+| Ling-3.3-flash | Models | inclusionAI (Ant Group) | MIT | https://huggingface.co/inclusionAI/Ling-3.3-flash |
+| lychee | Dev tools | lycheeverse/lychee | Apache-2.0 | https://github.com/lycheeverse/lychee |
+| ast-grep | Dev tools | ast-grep/ast-grep | MIT | https://github.com/ast-grep/ast-grep |
+| MarkItDown | Dev tools | microsoft/markitdown | MIT | https://github.com/microsoft/markitdown |
+| SkillSpector | Dev tools | NVIDIA/SkillSpector | Apache-2.0 | https://github.com/NVIDIA/SkillSpector |
+| iroh | Transport | n0-computer/iroh | MIT OR Apache-2.0 | https://github.com/n0-computer/iroh |
+| Centrifugo | Transport | centrifugal/centrifugo | Apache-2.0 | https://github.com/centrifugal/centrifugo |
