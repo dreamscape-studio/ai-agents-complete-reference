@@ -1,5 +1,14 @@
 # Release notes
 
+## v14.0.0 — 2026-12-26
+
+Three new complete references (Pi, Khoj, goose), four new categories in
+every one of the 34 agent references (benchmarks, governance, onboarding,
+support), 561 pairwise comparisons, 34 installable packs, and stale-count
+fixes in catalog.json and the banner. Catalog 29,159 items,
+29,609 files, verify PASS.
+
+
 ## v13.0.0 — 2026-12-25
 
 The three-plans release: community and contributors (guide, ladder,

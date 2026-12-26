@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Crivello Corp, doing business as Lindy (founder/CEO Flo Crivello per Lindy material)
 - Type: Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools
-- Reference: [Lindy reference](../../agents/lindy/README.md) (537 files, 80 skills)
+- Reference: [Lindy reference](../../agents/lindy/README.md) (581 files, 80 skills)
 - Pricing snapshot: Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase
 - Documented limits: Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: DCWU, Inc. (App Store provider; developer name Martin AI). Founded 2023, Y Combinator Summer 2023
 - Type: Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels
-- Reference: [Martin reference](../../agents/martin/README.md) (537 files, 80 skills)
+- Reference: [Martin reference](../../agents/martin/README.md) (581 files, 80 skills)
 - Pricing snapshot: Basic: $21/month billed yearly or $35/month billed monthly — basic models, limited proactive actions, 2 tasks at a time
 - Documented limits: No free plan; Basic limited to 2 tasks at a time, limited proactive actions, basic models
 - GitHub: No official public product repository found as of 2026-12-25

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Peacock Parent, Inc.; founder and CEO Christine Landis
 - Type: Hosted SMS/text personal agent; personal and work versions
-- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (537 files, 80 skills)
+- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: OpenAI
 - Type: Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser
-- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (537 files, 80 skills)
+- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed. An unrelated third-party repository also named "dots" exists and is not OpenAI's product

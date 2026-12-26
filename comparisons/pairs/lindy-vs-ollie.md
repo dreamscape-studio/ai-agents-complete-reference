@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Crivello Corp, doing business as Lindy (founder/CEO Flo Crivello per Lindy material)
 - Type: Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools
-- Reference: [Lindy reference](../../agents/lindy/README.md) (537 files, 80 skills)
+- Reference: [Lindy reference](../../agents/lindy/README.md) (581 files, 80 skills)
 - Pricing snapshot: Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase
 - Documented limits: Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Confabulation Corporation
 - Type: Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06
-- Reference: [Ollie reference](../../agents/ollie/README.md) (537 files, 80 skills)
+- Reference: [Ollie reference](../../agents/ollie/README.md) (581 files, 80 skills)
 - Pricing snapshot: No current price: Ollie shut down on 2026-11-06; billing was to be cancelled with refunds for partial/unused months
 - Documented limits: Service is closed; it cannot be adopted as a current product
 - GitHub: No official public product repository found as of 2026-12-25

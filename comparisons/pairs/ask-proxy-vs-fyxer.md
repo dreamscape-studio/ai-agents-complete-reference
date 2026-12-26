@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Peacock Parent, Inc.; founder and CEO Christine Landis
 - Type: Hosted SMS/text personal agent; personal and work versions
-- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (537 files, 80 skills)
+- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Fyxer AI Limited (official information page lists founders Richard Hollingsworth, Archie Hollingsworth, and Matthew Ffrench; launch 2024)
 - Type: Hosted AI assistant across email, chat, calendar, and meetings; works inside Gmail/Outlook rather than replacing them
-- Reference: [Fyxer reference](../../agents/fyxer/README.md) (537 files, 80 skills)
+- Reference: [Fyxer reference](../../agents/fyxer/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25, so no star count is given

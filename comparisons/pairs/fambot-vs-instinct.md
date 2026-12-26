@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (537 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (581 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Spear Street Technology, Inc. (doing business as Instinct)
 - Type: Closed cloud personal assistant, text and phone first
-- Reference: [Instinct reference](../../agents/instinct/README.md) (538 files, 80 skills)
+- Reference: [Instinct reference](../../agents/instinct/README.md) (582 files, 80 skills)
 - Pricing snapshot: Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present
 - Documented limits: Access has been invite/waitlist controlled; general availability is NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Boski, Inc. (founder Wojciech Kulikowski; team in Warsaw, Poland)
 - Type: Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping
-- Reference: [Boski reference](../../agents/boski/README.md) (537 files, 80 skills)
+- Reference: [Boski reference](../../agents/boski/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked
 - Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Spear Street Technology, Inc. (doing business as Instinct)
 - Type: Closed cloud personal assistant, text and phone first
-- Reference: [Instinct reference](../../agents/instinct/README.md) (538 files, 80 skills)
+- Reference: [Instinct reference](../../agents/instinct/README.md) (582 files, 80 skills)
 - Pricing snapshot: Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present
 - Documented limits: Access has been invite/waitlist controlled; general availability is NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25

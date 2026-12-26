@@ -1,0 +1,115 @@
+# Khoj — complete reference
+
+[All agents](../README.md) | [Repository home](../../README.md)
+
+> Unofficial community reference, checked 2026-12-26. Not affiliated with Khoj or
+> its maker. Where this page and official sources conflict, the official
+> source wins. Items marked NOT VERIFIED could not be confirmed from
+> official/public sources on the check date.
+
+## What it is
+
+Khoj is a self-hosted personal AI app: point it at your Markdown, org-mode, PDFs, Word documents, Notion or a GitHub repository and it indexes them for semantic search, then answers in chat with references, mixing in web results when your notes run out. It can use online or local LLMs, build custom agents, schedule automations and do deep research. The hosted Khoj Cloud has shut down, so Khoj is self-hosted only, and the project states it is in maintenance mode, with Pipali as the team's actively developed local AI coworker.
+
+| Field | Detail |
+|---|---|
+| Official name | Khoj |
+| Maker | Khoj Inc. and open-source contributors |
+| Type | Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations |
+| GitHub repository | khoj-ai/khoj (AGPL-3.0); about 39,000 GitHub stars reported 2026-12-26 (approximate, third-party count) |
+| Checked | 2026-12-26 |
+
+## Documented capabilities at a glance
+
+- Semantic search and cited answers over your own documents (Markdown, org-mode, PDF, Word, Notion, GitHub)
+- Web search answers mixed with private document retrieval
+- Any online or local LLM: GPT, Claude, Gemini, DeepSeek, Kimi or local models such as via Ollama
+- Custom agents with their own prompts and tools
+- Scheduled automations and deep research runs
+- Clients for browser, Obsidian, Emacs, desktop and phone; WhatsApp client reported (current status NOT VERIFIED)
+- Code execution, image generation and voice features documented in the project
+- Self-hosting with Docker Compose or pip install khoj
+- Scales from on-device personal use to multi-user deployment
+
+Full list with workflow patterns: [capabilities.md](capabilities.md).
+
+## Strengths
+
+- Your documents stay on infrastructure you control; no hosted cloud required
+- Model freedom: swap cloud and local LLMs without changing your knowledge base
+- Cited answers over private notes plus the web in one chat
+- Open source under AGPL-3.0 with a large public repository
+
+## Honest limits
+
+- Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
+- Khoj Cloud is shut down; self-hosting means you run, secure, back up and upgrade the server
+- AGPL-3.0 copyleft: network-facing modified deployments must offer source; unsuitable for closed embedding without advice
+- Telemetry on by default reported by third-party scans; check and disable if unwanted (NOT VERIFIED in current release)
+- Answer quality depends on your indexing, chunking and chosen model
+
+Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
+
+## In this section
+
+- [Capabilities](capabilities.md) — documented capabilities and how to delegate well
+- [Channels and integrations](channels-and-integrations.md) — where it lives and what it connects to
+- [Pricing and limits](pricing-and-limits.md) — published prices on 2026-12-26 and documented limits
+- [Getting started](getting-started.md) — a safe first-week plan
+- [Prompts](prompts.md) — original ready-to-copy prompts for Khoj
+- [Templates](templates.md) — original delegation and review templates
+- [Checklists](checklists.md) — original checklists before, during and after delegation
+- [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
+- [Sources](sources.md) — official links and sources checked
+
+## Expanded reference library
+
+Original, Khoj-specific material: 581 files in total — 10 overview pages,
+34 category indexes and 537 library items. Illustrative examples and case
+studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+
+| Category | Items |
+|---|---:|
+| [skills](skills/README.md) | 80 |
+| [prompts](prompts/README.md) | 60 |
+| [templates](templates/README.md) | 60 |
+| [examples](examples/README.md) | 26 |
+| [checklists](checklists/README.md) | 26 |
+| [glossaries](glossaries/README.md) | 8 |
+| [decision-trees](decision-trees/README.md) | 8 |
+| [rubrics](rubrics/README.md) | 8 |
+| [playbooks](playbooks/README.md) | 18 |
+| [case-studies](case-studies/README.md) | 6 |
+| [comparisons](comparisons/README.md) | 6 |
+| [troubleshooting](troubleshooting/README.md) | 18 |
+| [message-packs](message-packs/README.md) | 6 |
+| [study-plans](study-plans/README.md) | 5 |
+| [interview-kits](interview-kits/README.md) | 5 |
+| [worksheets](worksheets/README.md) | 8 |
+| [workflows](workflows/README.md) | 15 |
+| [integrations](integrations/README.md) | 12 |
+| [automations](automations/README.md) | 12 |
+| [evaluations](evaluations/README.md) | 10 |
+| [migration-guides](migration-guides/README.md) | 8 |
+| [accessibility](accessibility/README.md) | 8 |
+| [localization](localization/README.md) | 8 |
+| [security-audits](security-audits/README.md) | 10 |
+| [cost-models](cost-models/README.md) | 8 |
+| [failure-modes](failure-modes/README.md) | 10 |
+| [user-journeys](user-journeys/README.md) | 10 |
+| [data-exports](data-exports/README.md) | 8 |
+| [scripts](scripts/README.md) | 20 |
+| [bundles](bundles/README.md) | 10 |
+| [benchmarks](benchmarks/README.md) | 10 |
+| [governance](governance/README.md) | 10 |
+| [onboarding](onboarding/README.md) | 10 |
+| [support](support/README.md) | 10 |
+
+Measured counts: recount with `find agents/khoj -type f | wc -l` from the
+repository root.
+
+## Official links
+
+- [Khoj on GitHub](https://github.com/khoj-ai/khoj)
+- [Khoj docs](https://docs.khoj.dev)
+- [Khoj](https://khoj.dev)

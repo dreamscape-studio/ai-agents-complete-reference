@@ -108,3 +108,10 @@ Total expanded items: 282 before the 2026-12-25 expansion; see below, plus one i
 - [Homepage](https://openclaw.ai/)
 - [Documentation](https://docs.openclaw.ai/start/getting-started)
 - [GitHub repository](https://github.com/openclaw/openclaw)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+OpenClaw's documented shape and tied to its existing skills.

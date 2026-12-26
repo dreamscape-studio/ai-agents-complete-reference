@@ -111,3 +111,10 @@ Original MIT-licensed expansion grounded in the documented capabilities above (c
 - [Study plans](study-plans/README.md) — 5 items: short safe practice plans
 - [Interview kits](interview-kits/README.md) — 5 items: evaluation question kits
 - [Worksheets](worksheets/README.md) — 8 items: fill-in control worksheets
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Hark Pro's documented shape and tied to its existing skills.

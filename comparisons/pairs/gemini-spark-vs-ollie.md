@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Google
 - Type: Managed cloud personal agent inside the Gemini app (mobile, Mac, web)
-- Reference: [Gemini Spark reference](../../agents/gemini-spark/README.md) (537 files, 80 skills)
+- Reference: [Gemini Spark reference](../../agents/gemini-spark/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: Up to 15 tasks running at a given time; a schedule will not run while 15 are already running.
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Confabulation Corporation
 - Type: Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06
-- Reference: [Ollie reference](../../agents/ollie/README.md) (537 files, 80 skills)
+- Reference: [Ollie reference](../../agents/ollie/README.md) (581 files, 80 skills)
 - Pricing snapshot: No current price: Ollie shut down on 2026-11-06; billing was to be cancelled with refunds for partial/unused months
 - Documented limits: Service is closed; it cannot be adopted as a current product
 - GitHub: No official public product repository found as of 2026-12-25

@@ -108,3 +108,10 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 - [Dots for Business](https://openai.com/business/dots/)
 - [Getting started with your dot (Help Center)](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)
 - [ChatGPT pricing](https://chatgpt.com/pricing/)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+OpenAI dots's documented shape and tied to its existing skills.

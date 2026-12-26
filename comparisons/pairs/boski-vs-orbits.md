@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Boski, Inc. (founder Wojciech Kulikowski; team in Warsaw, Poland)
 - Type: Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping
-- Reference: [Boski reference](../../agents/boski/README.md) (537 files, 80 skills)
+- Reference: [Boski reference](../../agents/boski/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked
 - Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nemus AI, Inc.; founded by Nomaan Ahmed (CEO) and Erik Tillberg (CTO); Toronto and San Francisco per the company announcement
 - Type: Managed household app plus text/group-chat agent; shared Home and private You spaces
-- Reference: [Orbits reference](../../agents/orbits/README.md) (537 files, 80 skills)
+- Reference: [Orbits reference](../../agents/orbits/README.md) (581 files, 80 skills)
 - Pricing snapshot: **Homepage offer:** sign up today and use Orbits for free; subscriptions will be introduced for new users later, and people who join today are told Orbits will stay free for them. Conditions and duration of that promise 
 - Documented limits: Users must be at least 18 (or legal age in their jurisdiction) under the terms.
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed

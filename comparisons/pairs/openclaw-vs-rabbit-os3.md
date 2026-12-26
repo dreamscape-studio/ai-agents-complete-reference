@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
 - Type: Open-source, self-hosted personal-agent platform (MIT)
-- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (537 files, 80 skills)
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (581 files, 80 skills)
 - Pricing snapshot: OpenClaw software: $0 under the MIT licence
 - Documented limits: You own installation, updates, configuration, backups and security hardening
 - GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,789 stars as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: rabbit inc. (founded by Jesse Lyu)
 - Type: Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware
-- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (537 files, 80 skills)
+- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (581 files, 80 skills)
 - Pricing snapshot: New accounts: one-time free rabbit-hosted usage plus 30 free phone minutes, no card/key required
 - Documented limits: High-privilege local agent: terminal/file/app control is powerful and risky, especially in full-access modes
 - GitHub: No official public product repository found as of 2026-12-25

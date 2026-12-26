@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Boski, Inc. (founder Wojciech Kulikowski; team in Warsaw, Poland)
 - Type: Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping
-- Reference: [Boski reference](../../agents/boski/README.md) (537 files, 80 skills)
+- Reference: [Boski reference](../../agents/boski/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked
 - Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (537 files, 80 skills)
+- Reference: [szn reference](../../agents/szn/README.md) (581 files, 80 skills)
 - Pricing snapshot: Unpublished / NOT VERIFIED
 - Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nozomio Labs; legal name Nozomio, Inc. in privacy policy and terms
 - Type: Hosted messaging-native personal agent with characters, memory, skills, and a private cloud computer / sandbox per account (some accounts, per privacy policy)
-- Reference: [Folk reference](../../agents/folk/README.md) (537 files, 80 skills)
+- Reference: [Folk reference](../../agents/folk/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: NOT VERIFIED
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: DCWU, Inc. (App Store provider; developer name Martin AI). Founded 2023, Y Combinator Summer 2023
 - Type: Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels
-- Reference: [Martin reference](../../agents/martin/README.md) (537 files, 80 skills)
+- Reference: [Martin reference](../../agents/martin/README.md) (581 files, 80 skills)
 - Pricing snapshot: Basic: $21/month billed yearly or $35/month billed monthly — basic models, limited proactive actions, 2 tasks at a time
 - Documented limits: No free plan; Basic limited to 2 tasks at a time, limited proactive actions, basic models
 - GitHub: No official public product repository found as of 2026-12-25

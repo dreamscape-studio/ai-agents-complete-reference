@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Pally Technologies, Inc.
 - Type: Closed cloud assistant inside existing messaging apps; optional cloud Mac
-- Reference: [Pally reference](../../agents/pally/README.md) (538 files, 81 skills)
+- Reference: [Pally reference](../../agents/pally/README.md) (582 files, 81 skills)
 - Pricing snapshot: Free: $0, described as almost unlimited usage; the limit refills through the week and chat continues at the limit
 - Documented limits: Numerical usage limit is unpublished
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Town.com, Inc. (co-founded by Jean-Denis Greze and Tony Vincent); the assistant is called a Townie
 - Type: Hosted work-focused personal assistant/agent, one per user, with team plans
-- Reference: [Town reference](../../agents/town/README.md) (537 files, 80 skills)
+- Reference: [Town reference](../../agents/town/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free: $0 forever, no card; 30 chat messages/month, weekly morning briefing, 7-day Pro trial on signup
 - Documented limits: Credit metering makes real monthly cost hard to predict; per-task credit cost is not published in sources checked
 - GitHub: No official public product repository found as of 2026-12-25

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: NOT VERIFIED
 - Type: Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement — no official API/SDK page was found on 2026-12-25)
-- Reference: [Boardy reference](../../agents/boardy/README.md) (537 files, 80 skills)
+- Reference: [Boardy reference](../../agents/boardy/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Pally Technologies, Inc.
 - Type: Closed cloud assistant inside existing messaging apps; optional cloud Mac
-- Reference: [Pally reference](../../agents/pally/README.md) (538 files, 81 skills)
+- Reference: [Pally reference](../../agents/pally/README.md) (582 files, 81 skills)
 - Pricing snapshot: Free: $0, described as almost unlimited usage; the limit refills through the week and chat continues at the limit
 - Documented limits: Numerical usage limit is unpublished
 - GitHub: No official public product repository found as of 2026-12-25

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Hark (legal name reported as Hark Labs, Inc. — NOT VERIFIED from official pages checked)
 - Type: Closed cloud personal-agent app with a cloud computer-use agent (Handoff)
-- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (537 files, 80 skills)
+- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (581 files, 80 skills)
 - Pricing snapshot: Hark Pro: $0/month, all features, unpublished usage cap
 - Documented limits: Usage limits are described only as multiples, not concrete quotas
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Rene Labs LLC per current official Terms/Privacy (earlier store material names other entities; relationship NOT VERIFIED)
 - Type: Hosted messaging personal agent, currently positioned as a personal health/life-planning agent
-- Reference: [Rene reference](../../agents/rene/README.md) (537 files, 80 skills)
+- Reference: [Rene reference](../../agents/rene/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free to start, no credit card required (homepage)
 - Documented limits: Paid pricing, free limits, credits and entitlements are not clearly published on the official website
 - GitHub: No official public product repository found as of 2026-12-25

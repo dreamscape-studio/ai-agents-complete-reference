@@ -39,3 +39,6 @@ Every agent reference ships as an installable skill pack. Clone the repository a
 | [Town](town/README.md) | 80 | `python3 tools/agentref.py install town --target ./agent-skills` |
 
 Machine-readable index: [data/packs.json](../data/packs.json). CLI reference: [tools/README.md](../tools/README.md).
+| [Pi](pi/README.md) | 80 | `python3 tools/agentref.py install pi --target ./agent-skills` |
+| [Khoj](khoj/README.md) | 80 | `python3 tools/agentref.py install khoj --target ./agent-skills` |
+| [goose](goose/README.md) | 80 | `python3 tools/agentref.py install goose --target ./agent-skills` |

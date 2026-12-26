@@ -1,0 +1,32 @@
+# goose — checklists index
+
+[goose overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+26 items.
+
+- [CLI installation checklist](cli-installation.md)
+- [Desktop app setup checklist](desktop-app-setup.md)
+- [MCP extensions checklist](mcp-extensions.md)
+- [Model providers checklist](model-providers.md)
+- [Local models checklist](local-models.md)
+- [Recipes checklist](recipes.md)
+- [Sessions and history checklist](sessions-history.md)
+- [Shell commands checklist](shell-commands.md)
+- [File editing checklist](file-editing.md)
+- [Git workflow checklist](git-workflow.md)
+- [Testing loop checklist](testing-loop.md)
+- [Debugging session checklist](debugging-session.md)
+- [Code review checklist](code-review.md)
+- [Refactoring checklist](refactoring.md)
+- [Documentation writing checklist](documentation-writing.md)
+- [Data analysis checklist](data-analysis.md)
+- [Automation scripts checklist](automation-scripts.md)
+- [Approval modes checklist](approval-modes.md)
+- [Permissions boundary checklist](permissions-boundary.md)
+- [Sandboxing checklist](sandboxing.md)
+- [Config files checklist](config-files.md)
+- [API keys hygiene checklist](api-keys-hygiene.md)
+- [Cost tracking checklist](cost-tracking.md)
+- [Context management checklist](context-management.md)
+- [Extension marketplace checklist](extension-marketplace.md)
+- [Custom extension checklist](custom-extension.md)

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: OpenAI
 - Type: Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser
-- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (537 files, 80 skills)
+- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed. An unrelated third-party repository also named "dots" exists and is not OpenAI's product
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: rabbit inc. (founded by Jesse Lyu)
 - Type: Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware
-- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (537 files, 80 skills)
+- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (581 files, 80 skills)
 - Pricing snapshot: New accounts: one-time free rabbit-hosted usage plus 30 free phone minutes, no card/key required
 - Documented limits: High-privilege local agent: terminal/file/app control is powerful and risky, especially in full-access modes
 - GitHub: No official public product repository found as of 2026-12-25

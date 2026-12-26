@@ -11,8 +11,8 @@ Shared facts block (verify before each send):
 - Repository: https://github.com/dreamscape-studio/ai-agents-complete-reference
 - Catalog: https://dreamscape-studio.github.io/ai-agents-complete-reference/site/
 - Unofficial, MIT-licensed; not affiliated with Meta or any maker covered.
-- Muse plus 31 personal-agent references; 4,216 SKILL.md skills;
-  1,022 prompts; 1,132 templates; 1,002 scripts; catalog of 25,952 items.
+- Muse plus 34 personal-agent references; 4,216 SKILL.md skills;
+  1,022 prompts; 1,132 templates; 1,002 scripts; catalog of 29,159 items.
 - Dated snapshots from public sources; NOT VERIFIED where unconfirmed.
 
 ---
@@ -35,7 +35,7 @@ One entry in **[Section]**, placed [alphabetically / per your format]:
 - AI Agents - Complete - Reference — unofficial, MIT-licensed reference
   for personal AI agents: Muse plus 31 agent references, 4,216
   SKILL.md skills, 1,022 prompts, 1,132 templates, 1,002 scripts, and a
-  searchable catalog of 25,952 items. Claims are dated snapshots from
+  searchable catalog of 29,159 items. Claims are dated snapshots from
   public sources, with NOT VERIFIED marked where unconfirmed. It is not
   affiliated with Meta or any agent maker covered.
 
@@ -59,9 +59,9 @@ self-submission.
 Project: AI Agents - Complete - Reference
 Repository: https://github.com/dreamscape-studio/ai-agents-complete-reference
 What it is: an unofficial, MIT-licensed reference for personal AI
-agents (Muse plus 31 agents), with 4,216 SKILL.md skills, 1,022
+agents (Muse plus 34 agents), with 4,216 SKILL.md skills, 1,022
 prompts, 1,132 templates, 1,002 scripts, and a searchable catalog of
-25,952 items. Dated, sourced, NOT VERIFIED where unconfirmed.
+29,159 items. Dated, sourced, NOT VERIFIED where unconfirmed.
 Suggested category: [existing category name]
 Activity evidence: created [date]; latest release [version, date];
 commits on the default branch within the last six months: [yes, link].
@@ -120,7 +120,7 @@ Genspark, Lindy and 26 more), but comparing them means 32 marketing
 pages with incompatible claims. AI Agents - Complete - Reference puts
 every agent in one structure — capabilities, pricing, limits, channels,
 safety, sources — plus 4,216 usable SKILL.md skills and a searchable
-25,952-item catalog. Unofficial, MIT, dated snapshots, NOT VERIFIED
+29,159-item catalog. Unofficial, MIT, dated snapshots, NOT VERIFIED
 where unconfirmed, updated daily.
 
 Repo: https://github.com/dreamscape-studio/ai-agents-complete-reference

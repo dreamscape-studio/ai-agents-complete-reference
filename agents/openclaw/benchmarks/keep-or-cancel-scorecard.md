@@ -1,0 +1,44 @@
+# OpenClaw — Keep or cancel scorecard
+
+[OpenClaw overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+## Why this matters for OpenClaw
+
+OpenClaw is open-source, self-hosted personal-agent platform (mit). This benchmark guide is written for that shape,
+and it ties directly to your clawhub listing evaluation skill work: measure and govern the real
+workflow, not a demo. Added in v14.0.0 (2026-12-26); unconfirmed product
+claims are marked NOT VERIFIED.
+
+## Inputs
+
+- Your current clawhub listing evaluation skill setup and one recent real example
+- The outcome you want, with a date and a cost or time ceiling
+- What must never happen without your explicit approval
+
+## Steps
+
+1. Write the baseline down: how this works today, with numbers where you
+   have them and NOT VERIFIED where you do not.
+2. Change one variable at a time; keep the approval gate before any
+   external effect, spend or deletion.
+3. Run it on real work for a week; log completions, corrections, cost
+   and anything that surprised you.
+4. Compare against the baseline honestly. Keep, adjust or drop based on
+   evidence, not enthusiasm.
+5. Record the decision and the date so the next review starts from facts.
+
+## Approval gate
+
+Spending, sending in your name, deleting data or changing accounts waits
+for your explicit yes. Specific caution: you own installation, updates, configuration, backups and security hardening.
+
+## Evidence of done
+
+- The log or scorecard itself, dated, with the numbers you measured
+- Open questions listed instead of guessed
+- A named owner for the next review date
+
+## Limits
+
+- Broad host/account access means mistakes or compromise can affect files, credentials, messages and connected services
+- Vendor claims are documented claims, not independent tests.

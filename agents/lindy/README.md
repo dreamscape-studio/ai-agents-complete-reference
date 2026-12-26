@@ -119,3 +119,10 @@ Measured counts: each category index lists its items; recount with `find agents/
 - [Integrations docs](https://docs.lindy.ai/integrations/overview)
 - [Setup docs](https://docs.lindy.ai/teammate/setup)
 - [Terms](https://wf.lindy.ai/terms-of-service)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Lindy's documented shape and tied to its existing skills.

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Hark (legal name reported as Hark Labs, Inc. — NOT VERIFIED from official pages checked)
 - Type: Closed cloud personal-agent app with a cloud computer-use agent (Handoff)
-- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (537 files, 80 skills)
+- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (581 files, 80 skills)
 - Pricing snapshot: Hark Pro: $0/month, all features, unpublished usage cap
 - Documented limits: Usage limits are described only as multiples, not concrete quotas
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Spear Street Technology, Inc. (doing business as Instinct)
 - Type: Closed cloud personal assistant, text and phone first
-- Reference: [Instinct reference](../../agents/instinct/README.md) (538 files, 80 skills)
+- Reference: [Instinct reference](../../agents/instinct/README.md) (582 files, 80 skills)
 - Pricing snapshot: Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present
 - Documented limits: Access has been invite/waitlist controlled; general availability is NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25

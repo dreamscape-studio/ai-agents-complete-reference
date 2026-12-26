@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Butterfly Effect (Singapore-headquartered; founded by Xiao Hong, Ji Yichao and Zhang Tao). Meta agreed to acquire it in Dec 2025; China's regulator blocked the deal in Apr 2026 and Manus reported resuming independent ope
 - Type: Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API
-- Reference: [Manus reference](../../agents/manus/README.md) (537 files, 80 skills)
+- Reference: [Manus reference](../../agents/manus/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free: $0/month; 300 credits/day, Manus 2.0 Lite, 3 tasks at once, 2 automations
 - Documented limits: Credit system with no fixed published per-task price; cost predictability is weak
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nemus AI, Inc.; founded by Nomaan Ahmed (CEO) and Erik Tillberg (CTO); Toronto and San Francisco per the company announcement
 - Type: Managed household app plus text/group-chat agent; shared Home and private You spaces
-- Reference: [Orbits reference](../../agents/orbits/README.md) (537 files, 80 skills)
+- Reference: [Orbits reference](../../agents/orbits/README.md) (581 files, 80 skills)
 - Pricing snapshot: **Homepage offer:** sign up today and use Orbits for free; subscriptions will be introduced for new users later, and people who join today are told Orbits will stay free for them. Conditions and duration of that promise 
 - Documented limits: Users must be at least 18 (or legal age in their jurisdiction) under the terms.
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed

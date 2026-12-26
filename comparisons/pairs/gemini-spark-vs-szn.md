@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Google
 - Type: Managed cloud personal agent inside the Gemini app (mobile, Mac, web)
-- Reference: [Gemini Spark reference](../../agents/gemini-spark/README.md) (537 files, 80 skills)
+- Reference: [Gemini Spark reference](../../agents/gemini-spark/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: Up to 15 tasks running at a given time; a schedule will not run while 15 are already running.
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (537 files, 80 skills)
+- Reference: [szn reference](../../agents/szn/README.md) (581 files, 80 skills)
 - Pricing snapshot: Unpublished / NOT VERIFIED
 - Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Spear Street Technology, Inc. (doing business as Instinct)
 - Type: Closed cloud personal assistant, text and phone first
-- Reference: [Instinct reference](../../agents/instinct/README.md) (538 files, 80 skills)
+- Reference: [Instinct reference](../../agents/instinct/README.md) (582 files, 80 skills)
 - Pricing snapshot: Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present
 - Documented limits: Access has been invite/waitlist controlled; general availability is NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Pally Technologies, Inc.
 - Type: Closed cloud assistant inside existing messaging apps; optional cloud Mac
-- Reference: [Pally reference](../../agents/pally/README.md) (538 files, 81 skills)
+- Reference: [Pally reference](../../agents/pally/README.md) (582 files, 81 skills)
 - Pricing snapshot: Free: $0, described as almost unlimited usage; the limit refills through the week and chat continues at the limit
 - Documented limits: Numerical usage limit is unpublished
 - GitHub: No official public product repository found as of 2026-12-25

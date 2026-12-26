@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nemus AI, Inc.; founded by Nomaan Ahmed (CEO) and Erik Tillberg (CTO); Toronto and San Francisco per the company announcement
 - Type: Managed household app plus text/group-chat agent; shared Home and private You spaces
-- Reference: [Orbits reference](../../agents/orbits/README.md) (537 files, 80 skills)
+- Reference: [Orbits reference](../../agents/orbits/README.md) (581 files, 80 skills)
 - Pricing snapshot: **Homepage offer:** sign up today and use Orbits for free; subscriptions will be introduced for new users later, and people who join today are told Orbits will stay free for them. Conditions and duration of that promise 
 - Documented limits: Users must be at least 18 (or legal age in their jurisdiction) under the terms.
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Rene Labs LLC per current official Terms/Privacy (earlier store material names other entities; relationship NOT VERIFIED)
 - Type: Hosted messaging personal agent, currently positioned as a personal health/life-planning agent
-- Reference: [Rene reference](../../agents/rene/README.md) (537 files, 80 skills)
+- Reference: [Rene reference](../../agents/rene/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free to start, no credit card required (homepage)
 - Documented limits: Paid pricing, free limits, credits and entitlements are not clearly published on the official website
 - GitHub: No official public product repository found as of 2026-12-25

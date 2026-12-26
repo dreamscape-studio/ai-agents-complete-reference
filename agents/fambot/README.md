@@ -118,3 +118,10 @@ Expanded existing categories (new totals):
 - [FAQs](https://fambot.com/faqs)
 - [Trust and safety](https://fambot.com/trust-and-safety)
 - [Pricing/beta explainer](https://fambot.com/post/is-fambot-free-in-2026-pricing-beta-access-and-what-parents-get-today)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Fambot's documented shape and tied to its existing skills.

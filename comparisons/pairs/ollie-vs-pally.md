@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Confabulation Corporation
 - Type: Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06
-- Reference: [Ollie reference](../../agents/ollie/README.md) (537 files, 80 skills)
+- Reference: [Ollie reference](../../agents/ollie/README.md) (581 files, 80 skills)
 - Pricing snapshot: No current price: Ollie shut down on 2026-11-06; billing was to be cancelled with refunds for partial/unused months
 - Documented limits: Service is closed; it cannot be adopted as a current product
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Pally Technologies, Inc.
 - Type: Closed cloud assistant inside existing messaging apps; optional cloud Mac
-- Reference: [Pally reference](../../agents/pally/README.md) (538 files, 81 skills)
+- Reference: [Pally reference](../../agents/pally/README.md) (582 files, 81 skills)
 - Pricing snapshot: Free: $0, described as almost unlimited usage; the limit refills through the week and chat continues at the limit
 - Documented limits: Numerical usage limit is unpublished
 - GitHub: No official public product repository found as of 2026-12-25

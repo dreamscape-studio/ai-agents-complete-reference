@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Pally Technologies, Inc.
 - Type: Closed cloud assistant inside existing messaging apps; optional cloud Mac
-- Reference: [Pally reference](../../agents/pally/README.md) (538 files, 81 skills)
+- Reference: [Pally reference](../../agents/pally/README.md) (582 files, 81 skills)
 - Pricing snapshot: Free: $0, described as almost unlimited usage; the limit refills through the week and chat continues at the limit
 - Documented limits: Numerical usage limit is unpublished
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Rene Labs LLC per current official Terms/Privacy (earlier store material names other entities; relationship NOT VERIFIED)
 - Type: Hosted messaging personal agent, currently positioned as a personal health/life-planning agent
-- Reference: [Rene reference](../../agents/rene/README.md) (537 files, 80 skills)
+- Reference: [Rene reference](../../agents/rene/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free to start, no credit card required (homepage)
 - Documented limits: Paid pricing, free limits, credits and entitlements are not clearly published on the official website
 - GitHub: No official public product repository found as of 2026-12-25

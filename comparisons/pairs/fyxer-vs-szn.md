@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Fyxer AI Limited (official information page lists founders Richard Hollingsworth, Archie Hollingsworth, and Matthew Ffrench; launch 2024)
 - Type: Hosted AI assistant across email, chat, calendar, and meetings; works inside Gmail/Outlook rather than replacing them
-- Reference: [Fyxer reference](../../agents/fyxer/README.md) (537 files, 80 skills)
+- Reference: [Fyxer reference](../../agents/fyxer/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25, so no star count is given
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (537 files, 80 skills)
+- Reference: [szn reference](../../agents/szn/README.md) (581 files, 80 skills)
 - Pricing snapshot: Unpublished / NOT VERIFIED
 - Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25

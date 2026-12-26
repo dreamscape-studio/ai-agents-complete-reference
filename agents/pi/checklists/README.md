@@ -1,0 +1,32 @@
+# Pi — checklists index
+
+[Pi overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+26 items.
+
+- [Voice conversation checklist](voice-conversation.md)
+- [Memory review checklist](memory-review.md)
+- [Journaling activity checklist](journaling.md)
+- [Language practice checklist](language-practice.md)
+- [Decision talk-through checklist](decision-talk-through.md)
+- [Brainstorming session checklist](brainstorming-session.md)
+- [Message drafting checklist](message-drafting.md)
+- [Reminders setup checklist](reminders-setup.md)
+- [To-do list talk checklist](todo-list-talk.md)
+- [Shopping list checklist](shopping-list.md)
+- [Daily check-in checklist](daily-check-in.md)
+- [Study partner checklist](study-partner.md)
+- [Interview rehearsal checklist](interview-rehearsal.md)
+- [Story ideas checklist](story-ideas.md)
+- [Travel talk checklist](travel-talk.md)
+- [Habit talk checklist](habit-talk.md)
+- [Family conversation prep checklist](family-conversation-prep.md)
+- [Apology drafting checklist](apology-drafting.md)
+- [Negotiation rehearsal checklist](negotiation-rehearsal.md)
+- [Book discussion checklist](book-discussion.md)
+- [Philosophy talk checklist](philosophy-talk.md)
+- [Creative writing checklist](creative-writing.md)
+- [Loneliness boundary checklist](loneliness-boundary.md)
+- [Sleep wind-down checklist](sleep-wind-down.md)
+- [Morning planning checklist](morning-planning.md)
+- [Weekly reflection checklist](weekly-reflection.md)

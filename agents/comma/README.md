@@ -116,3 +116,10 @@ Expanded existing categories (new totals):
 - [Docs](https://comma.surf/docs/agent)
 - [Self-host](https://comma.surf/self-host)
 - [GitHub repository](https://github.com/AFK-surf/Comma)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Comma's documented shape and tied to its existing skills.

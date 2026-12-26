@@ -1,6 +1,6 @@
 {
  "schema": "ai-agents-complete-reference/packs@1",
- "count": 31,
+ "count": 34,
  "packs": [
   {
    "agent": "ask-proxy",
@@ -187,6 +187,24 @@
    "name": "Town",
    "skills": 80,
    "path": "packs/town/pack.json"
+  },
+  {
+   "agent": "pi",
+   "name": "Pi",
+   "skills": 80,
+   "path": "packs/pi/pack.json"
+  },
+  {
+   "agent": "khoj",
+   "name": "Khoj",
+   "skills": 80,
+   "path": "packs/khoj/pack.json"
+  },
+  {
+   "agent": "goose",
+   "name": "goose",
+   "skills": 80,
+   "path": "packs/goose/pack.json"
   }
  ]
 }

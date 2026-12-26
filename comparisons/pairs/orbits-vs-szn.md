@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nemus AI, Inc.; founded by Nomaan Ahmed (CEO) and Erik Tillberg (CTO); Toronto and San Francisco per the company announcement
 - Type: Managed household app plus text/group-chat agent; shared Home and private You spaces
-- Reference: [Orbits reference](../../agents/orbits/README.md) (537 files, 80 skills)
+- Reference: [Orbits reference](../../agents/orbits/README.md) (581 files, 80 skills)
 - Pricing snapshot: **Homepage offer:** sign up today and use Orbits for free; subscriptions will be introduced for new users later, and people who join today are told Orbits will stay free for them. Conditions and duration of that promise 
 - Documented limits: Users must be at least 18 (or legal age in their jurisdiction) under the terms.
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (537 files, 80 skills)
+- Reference: [szn reference](../../agents/szn/README.md) (581 files, 80 skills)
 - Pricing snapshot: Unpublished / NOT VERIFIED
 - Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25

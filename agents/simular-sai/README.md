@@ -77,3 +77,10 @@ Simular reports OSWorld 2.1 partial score 77.3% on a single run (79.38%/79.4% co
 | Failure Modes | 10 | [failure-modes/README.md](failure-modes/README.md) |
 | User Journeys | 10 | [user-journeys/README.md](user-journeys/README.md) |
 | Data Exports | 8 | [data-exports/README.md](data-exports/README.md) |
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Simular Sai's documented shape and tied to its existing skills.

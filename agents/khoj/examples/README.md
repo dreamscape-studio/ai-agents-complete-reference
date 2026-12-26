@@ -1,0 +1,32 @@
+# Khoj — examples index
+
+[Khoj overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+26 items.
+
+- [Illustrative example: Docker self-hosting](docker-self-hosting.md)
+- [Illustrative example: pip install](pip-install.md)
+- [Illustrative example: Markdown indexing](markdown-indexing.md)
+- [Illustrative example: PDF indexing](pdf-indexing.md)
+- [Illustrative example: Notion sync](notion-sync.md)
+- [Illustrative example: GitHub repo indexing](github-repo-indexing.md)
+- [Illustrative example: Obsidian client](obsidian-client.md)
+- [Illustrative example: Emacs client](emacs-client.md)
+- [Illustrative example: Web answers](web-answers.md)
+- [Illustrative example: Custom agents](custom-agents.md)
+- [Illustrative example: Scheduled automations](scheduled-automations.md)
+- [Illustrative example: Deep research](deep-research.md)
+- [Illustrative example: Local LLM with Ollama](local-llm-ollama.md)
+- [Illustrative example: Model provider keys](model-provider-keys.md)
+- [Illustrative example: Embeddings tuning](embeddings-tuning.md)
+- [Illustrative example: Backup and restore](backup-and-restore.md)
+- [Illustrative example: Upgrade runbook](upgrade-runbook.md)
+- [Illustrative example: Reverse proxy and HTTPS](reverse-proxy-https.md)
+- [Illustrative example: User authentication](user-authentication.md)
+- [Illustrative example: Telemetry privacy](telemetry-privacy.md)
+- [Illustrative example: AGPL compliance](agpl-compliance.md)
+- [Illustrative example: Maintenance mode risk](maintenance-mode-risk.md)
+- [Illustrative example: Pipali migration](pipali-migration.md)
+- [Illustrative example: Desktop client](desktop-client.md)
+- [Illustrative example: API access](api-access.md)
+- [Illustrative example: Code execution sandbox](code-execution-sandbox.md)

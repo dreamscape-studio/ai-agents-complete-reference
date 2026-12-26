@@ -110,3 +110,10 @@ This section now contains 537 files in total. The categories below were added in
 - [failure-modes](failure-modes/README.md) - 10 items plus index
 - [user-journeys](user-journeys/README.md) - 10 items plus index
 - [data-exports](data-exports/README.md) - 8 items plus index
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Boardy's documented shape and tied to its existing skills.

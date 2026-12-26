@@ -112,3 +112,10 @@ Full list with delegation patterns: [capabilities.md](capabilities.md).
 - [Privacy](https://tryorbits.com/privacy)
 - [Terms](https://tryorbits.com/tos)
 - [App Store listing](https://apps.apple.com/us/app/orbits-your-home-handled/id6751995632)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Orbits's documented shape and tied to its existing skills.

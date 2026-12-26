@@ -1,0 +1,32 @@
+# Pi — examples index
+
+[Pi overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+26 items.
+
+- [Illustrative example: Voice conversation](voice-conversation.md)
+- [Illustrative example: Memory review](memory-review.md)
+- [Illustrative example: Journaling activity](journaling.md)
+- [Illustrative example: Language practice](language-practice.md)
+- [Illustrative example: Decision talk-through](decision-talk-through.md)
+- [Illustrative example: Brainstorming session](brainstorming-session.md)
+- [Illustrative example: Message drafting](message-drafting.md)
+- [Illustrative example: Reminders setup](reminders-setup.md)
+- [Illustrative example: To-do list talk](todo-list-talk.md)
+- [Illustrative example: Shopping list](shopping-list.md)
+- [Illustrative example: Daily check-in](daily-check-in.md)
+- [Illustrative example: Study partner](study-partner.md)
+- [Illustrative example: Interview rehearsal](interview-rehearsal.md)
+- [Illustrative example: Story ideas](story-ideas.md)
+- [Illustrative example: Travel talk](travel-talk.md)
+- [Illustrative example: Habit talk](habit-talk.md)
+- [Illustrative example: Family conversation prep](family-conversation-prep.md)
+- [Illustrative example: Apology drafting](apology-drafting.md)
+- [Illustrative example: Negotiation rehearsal](negotiation-rehearsal.md)
+- [Illustrative example: Book discussion](book-discussion.md)
+- [Illustrative example: Philosophy talk](philosophy-talk.md)
+- [Illustrative example: Creative writing](creative-writing.md)
+- [Illustrative example: Loneliness boundary](loneliness-boundary.md)
+- [Illustrative example: Sleep wind-down](sleep-wind-down.md)
+- [Illustrative example: Morning planning](morning-planning.md)
+- [Illustrative example: Weekly reflection](weekly-reflection.md)

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nozomio Labs; legal name Nozomio, Inc. in privacy policy and terms
 - Type: Hosted messaging-native personal agent with characters, memory, skills, and a private cloud computer / sandbox per account (some accounts, per privacy policy)
-- Reference: [Folk reference](../../agents/folk/README.md) (537 files, 80 skills)
+- Reference: [Folk reference](../../agents/folk/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: NOT VERIFIED
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Butterfly Effect (Singapore-headquartered; founded by Xiao Hong, Ji Yichao and Zhang Tao). Meta agreed to acquire it in Dec 2025; China's regulator blocked the deal in Apr 2026 and Manus reported resuming independent ope
 - Type: Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API
-- Reference: [Manus reference](../../agents/manus/README.md) (537 files, 80 skills)
+- Reference: [Manus reference](../../agents/manus/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free: $0/month; 300 credits/day, Manus 2.0 Lite, 3 tasks at once, 2 automations
 - Documented limits: Credit system with no fixed published per-task price; cost predictability is weak
 - GitHub: No official public product repository found as of 2026-12-25

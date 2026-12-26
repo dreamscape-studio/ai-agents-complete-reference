@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Hark (legal name reported as Hark Labs, Inc. — NOT VERIFIED from official pages checked)
 - Type: Closed cloud personal-agent app with a cloud computer-use agent (Handoff)
-- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (537 files, 80 skills)
+- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (581 files, 80 skills)
 - Pricing snapshot: Hark Pro: $0/month, all features, unpublished usage cap
 - Documented limits: Usage limits are described only as multiples, not concrete quotas
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nemus AI, Inc.; founded by Nomaan Ahmed (CEO) and Erik Tillberg (CTO); Toronto and San Francisco per the company announcement
 - Type: Managed household app plus text/group-chat agent; shared Home and private You spaces
-- Reference: [Orbits reference](../../agents/orbits/README.md) (537 files, 80 skills)
+- Reference: [Orbits reference](../../agents/orbits/README.md) (581 files, 80 skills)
 - Pricing snapshot: **Homepage offer:** sign up today and use Orbits for free; subscriptions will be introduced for new users later, and people who join today are told Orbits will stay free for them. Conditions and duration of that promise 
 - Documented limits: Users must be at least 18 (or legal age in their jurisdiction) under the terms.
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed

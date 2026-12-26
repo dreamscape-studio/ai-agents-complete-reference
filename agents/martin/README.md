@@ -115,3 +115,10 @@ Original expansion material for Martin's documented executive-assistant work —
 | **Total expansion items** | **497** |
 
 Plus one README index per category (30 index pages). Skills and bundles are user-side playbooks and reading paths in this reference, not Martin product features. Case studies and examples are illustrative. Anything not confirmed from official sources remains NOT VERIFIED, including Telegram scope, announced Drive/ClickUp/Notion integrations, Business tier details and continuity reporting.
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Martin's documented shape and tied to its existing skills.

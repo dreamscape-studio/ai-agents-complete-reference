@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (537 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (581 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: DCWU, Inc. (App Store provider; developer name Martin AI). Founded 2023, Y Combinator Summer 2023
 - Type: Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels
-- Reference: [Martin reference](../../agents/martin/README.md) (537 files, 80 skills)
+- Reference: [Martin reference](../../agents/martin/README.md) (581 files, 80 skills)
 - Pricing snapshot: Basic: $21/month billed yearly or $35/month billed monthly — basic models, limited proactive actions, 2 tasks at a time
 - Documented limits: No free plan; Basic limited to 2 tasks at a time, limited proactive actions, basic models
 - GitHub: No official public product repository found as of 2026-12-25

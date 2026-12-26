@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: SpaceXSI per current official Grok documentation (formerly xAI per secondary sources)
 - Type: Closed cloud agent product: named Bots on a persistent shared cloud computer
-- Reference: [Grok Bot reference](../../agents/grok-bot/README.md) (537 files, 80 skills)
+- Reference: [Grok Bot reference](../../agents/grok-bot/README.md) (581 files, 80 skills)
 - Pricing snapshot: No standalone price; bundled into The X Subscription
 - Documented limits: No free or Plus access to Grok Bot
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: NOT VERIFIED
 - Type: Hosted messaging-native personal assistant; beta reported
-- Reference: [Maverick reference](../../agents/maverick/README.md) (537 files, 80 skills)
+- Reference: [Maverick reference](../../agents/maverick/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed

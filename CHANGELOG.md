@@ -1,3 +1,24 @@
+## [14.0.0] - 2026-12-26
+
+- Three new complete personal-agent references: Pi (Inflection AI, free
+  conversational companion), Khoj (self-hosted open-source second brain,
+  AGPL-3.0, maintenance mode stated) and goose (Apache-2.0 local agent,
+  Agentic AI Foundation), each 581 files with the full category set,
+  checked 2026-12-26 with NOT VERIFIED marked and GitHub stars recorded only
+  where an official public repository exists (Khoj about 39,000, goose
+  about 58,000, both approximate third-party counts).
+- Equal expansion of every one of the 34 references: four new categories
+  (benchmarks, governance, onboarding, support), 10 items each plus
+  indexes, 44 new files per agent tied to its documented shape and skills.
+  Every agent now has 581-582 files; 19,757 agent files in total.
+- Pairwise comparisons grow to 561 pages (every pair of 34 agents);
+  installable packs to 34 (2,720 skills); site agent pages, pricing page,
+  sitemap, data API and catalog regenerated.
+- Review fixes: catalog.json version was stale at 9.0.0 and its comparison
+  count disagreed with the README badge; banner file count was stale
+  (26,332 vs 26,395 measured). All counts now measured this release.
+- Catalog grows to 29,159 items; 29,609 files.
+
 ## [13.0.0] - 2026-12-25
 
 - Three-plans release. Community and contributors: community guide,

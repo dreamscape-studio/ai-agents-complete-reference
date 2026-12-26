@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "agents": [
   {
    "slug": "ask-proxy",
@@ -133,7 +133,7 @@
    "slug": "boardy",
    "name": "Boardy",
    "maker": "NOT VERIFIED",
-   "type": "Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement \u2014 no official API/SDK page was found on 2026-12-25)",
+   "type": "Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement — no official API/SDK page was found on 2026-12-25)",
    "github": "No official public product repository found as of 2026-12-25; no star count is claimed",
    "checked": "2026-12-25",
    "pricing_snapshot": [],
@@ -529,7 +529,7 @@
    "name": "Comma",
    "maker": "AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED)",
    "type": "Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks",
-   "github": "[AFK-surf/Comma](https://github.com/AFK-surf/Comma) \u2014 855 stars as of 2026-12-25",
+   "github": "[AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 855 stars as of 2026-12-25",
    "checked": "2026-12-25",
    "pricing_snapshot": [
     "Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models",
@@ -818,7 +818,7 @@
    ],
    "documented_limits": [
     "Beta product launched September 2026; pricing, limits and features can change before general availability",
-    "Integration scope narrow or unclear: FAQ says Gmail/Google Calendar today, other material names more \u2014 NOT VERIFIED which is live for a new user",
+    "Integration scope narrow or unclear: FAQ says Gmail/Google Calendar today, other material names more — NOT VERIFIED which is live for a new user",
     "Read-only posture: will not send email for you or edit calendar without permission; less autonomous than general agents",
     "Requires connecting family email/calendar with children's school and routine information",
     "Family email/calendar details go to AI providers in the USA, deleted within 30 days per Fambot; independent audit NOT VERIFIED",
@@ -1341,10 +1341,10 @@
    "github": "No official public product repository found as of 2026-12-25",
    "checked": "2026-12-25",
    "pricing_snapshot": [
-    "Free: $0 \u2014 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week",
-    "Plus: $24.99/month or $19.99/month billed annually ($239.99/year) \u2014 from 10,000 credits/month, 50 GB AI Drive, weekly Free Quota, commercial use",
-    "Pro: $249.99/month or $199.99/month billed annually ($2,399.99/year) \u2014 from 125,000 credits/month, 1 TB AI Drive, 10x Plus Free Quota, commercial use",
-    "Team: official membership page lists $35/seat/month; other pages conflict \u2014 NOT VERIFIED, check in-product",
+    "Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week",
+    "Plus: $24.99/month or $19.99/month billed annually ($239.99/year) — from 10,000 credits/month, 50 GB AI Drive, weekly Free Quota, commercial use",
+    "Pro: $249.99/month or $199.99/month billed annually ($2,399.99/year) — from 125,000 credits/month, 1 TB AI Drive, 10x Plus Free Quota, commercial use",
+    "Team: official membership page lists $35/seat/month; other pages conflict — NOT VERIFIED, check in-product",
     "Enterprise: custom / contact sales",
     "Benefits stated valid through 2027-06-30; credits do not roll over on downgrade; free daily refill stops after the lifetime allowance"
    ],
@@ -1352,7 +1352,7 @@
     "Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply",
     "Free plan is effectively a capped trial: daily credits end permanently once the lifetime allowance is used",
     "Plan benefits, model lineups and prices change; in-product pricing is authoritative",
-    "Team pricing/credits inconsistent across pages \u2014 NOT VERIFIED",
+    "Team pricing/credits inconsistent across pages — NOT VERIFIED",
     "Not a household/family coordinator by design",
     "SOC 2 Type II / ISO 27001 claimed in help material; certificates NOT VERIFIED independently"
    ],
@@ -1493,7 +1493,7 @@
    ],
    "documented_limits": [
     "No free or Plus access to Grok Bot",
-    "All personal Bots share one computer, files and sign-ins \u2014 separate Bots are not a security boundary",
+    "All personal Bots share one computer, files and sign-ins — separate Bots are not a security boundary",
     "Shared weekly usage pool can be consumed by other Grok activity",
     "Some sign-in steps still need the human (passkeys, some CAPTCHAs, QR/device approvals, bank verification)",
     "Model selection per Bot task is NOT VERIFIED",
@@ -1621,7 +1621,7 @@
   {
    "slug": "hark-pro",
    "name": "Hark Pro",
-   "maker": "Hark (legal name reported as Hark Labs, Inc. \u2014 NOT VERIFIED from official pages checked)",
+   "maker": "Hark (legal name reported as Hark Labs, Inc. — NOT VERIFIED from official pages checked)",
    "type": "Closed cloud personal-agent app with a cloud computer-use agent (Handoff)",
    "github": "No official public product repository found as of 2026-12-25",
    "checked": "2026-12-25",
@@ -1904,7 +1904,7 @@
    "github": "No official public product repository found as of 2026-12-25",
    "checked": "2026-12-25",
    "pricing_snapshot": [
-    "Official pages conflicted on 2026-12-25 \u2014 verify in workspace Billing before purchase",
+    "Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase",
     "Homepage version: free to start with $50 credits for 7 days; Team from $49.99/month per active user, 5,000 credits each pooled; top-ups $10 per 1,000 credits; Enterprise custom",
     "Pricing-page version: Plus $29.99/month per user (3,000 credits), Pro $99.99 (15,000), Max $199.99 (35,000), Enterprise custom",
     "Every active user takes a paid seat, including people who start in Slack; monthly credits do not roll over; actions pause when the pool empties",
@@ -1914,7 +1914,7 @@
     "Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat",
     "No permanent free plan; free credits/trial last 7 days",
     "Monthly credits expire; heavy research/builds and premium models drain the pool",
-    "Official pricing pages conflict on entry price/credits \u2014 check checkout",
+    "Official pricing pages conflict on entry price/credits — check checkout",
     "Shared-channel write actions need guardrail configuration",
     "Lindy docs warn it can make mistakes; check important actions",
     "HIPAA requires Enterprise with a signed BAA"
@@ -2056,7 +2056,7 @@
    "documented_limits": [
     "Credit system with no fixed published per-task price; cost predictability is weak",
     "Free tier uses a lighter model with low concurrency/automation caps",
-    "2026 ownership disruption, including a reported data backup/deletion window during the Meta unwind \u2014 continuity risk",
+    "2026 ownership disruption, including a reported data backup/deletion window during the Meta unwind — continuity risk",
     "Autonomous browsing/code/app actions need review; treat vendor capability claims as unproven for high-stakes work",
     "Cloud processing of connected-account data; review trust centre/data region before sensitive use"
    ],
@@ -2187,16 +2187,16 @@
    "github": "No official public product repository found as of 2026-12-25",
    "checked": "2026-12-25",
    "pricing_snapshot": [
-    "Basic: $21/month billed yearly or $35/month billed monthly \u2014 basic models, limited proactive actions, 2 tasks at a time",
-    "Pro: $30/month billed yearly or $49/month billed monthly \u2014 most advanced models, unlimited proactive actions and custom tasks",
+    "Basic: $21/month billed yearly or $35/month billed monthly — basic models, limited proactive actions, 2 tasks at a time",
+    "Pro: $30/month billed yearly or $49/month billed monthly — most advanced models, unlimited proactive actions and custom tasks",
     "7-day free trial, cancel anytime; no permanent free plan listed",
-    "Business tier price/details did not render and secondary sources conflict \u2014 NOT VERIFIED"
+    "Business tier price/details did not render and secondary sources conflict — NOT VERIFIED"
    ],
    "documented_limits": [
     "No free plan; Basic limited to 2 tasks at a time, limited proactive actions, basic models",
     "Key background features are Pro-only",
     "Contact texting/calling requires iOS contact sync; no Android app found",
-    "Continuity risk: secondary reporting says founders pivoted in Jan 2026 to another product while the site/app remained live and selling plans; no official status notice found \u2014 NOT VERIFIED",
+    "Continuity risk: secondary reporting says founders pivoted in Jan 2026 to another product while the site/app remained live and selling plans; no official status notice found — NOT VERIFIED",
     "Model identities behind basic vs most advanced are not published"
    ],
    "reference_files": 537,
@@ -2591,7 +2591,7 @@
    "slug": "ollie",
    "name": "Ollie",
    "maker": "Confabulation Corporation",
-   "type": "Hosted text-message family/personal assistant \u2014 SHUT DOWN effective 2026-11-06",
+   "type": "Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06",
    "github": "No official public product repository found as of 2026-12-25",
    "checked": "2026-12-25",
    "pricing_snapshot": [
@@ -2861,7 +2861,7 @@
    "name": "OpenClaw",
    "maker": "OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)",
    "type": "Open-source, self-hosted personal-agent platform (MIT)",
-   "github": "[openclaw/openclaw](https://github.com/openclaw/openclaw) \u2014 396,789 stars as of 2026-12-25",
+   "github": "[openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,789 stars as of 2026-12-25",
    "checked": "2026-12-25",
    "pricing_snapshot": [
     "OpenClaw software: $0 under the MIT licence",
@@ -3572,7 +3572,7 @@
     "Free to start, no credit card required (homepage)",
     "No public pricing page with exact paid-plan prices was found on rene.co",
     "Terms allow paid plans/subscriptions/credits with prices subject to change; app-store subscriptions are managed by Apple/Google",
-    "Secondary summaries list Pro/Premium figures with conflicting billing periods \u2014 NOT VERIFIED; check the checkout offer"
+    "Secondary summaries list Pro/Premium figures with conflicting billing periods — NOT VERIFIED; check the checkout offer"
    ],
    "documented_limits": [
     "Paid pricing, free limits, credits and entitlements are not clearly published on the official website",
@@ -3846,7 +3846,7 @@
     "Invitation/access-code gating; unclear country eligibility, usage caps and spending/approval rules",
     "No published pricing, changelog, status page or integration catalogue found",
     "Call recordings, transcripts, messages and task history retained until task/account deletion; operated in the United States",
-    "Claims such as a dedicated model per customer were reported but not independently audited \u2014 NOT VERIFIED"
+    "Claims such as a dedicated model per customer were reported but not independently audited — NOT VERIFIED"
    ],
    "reference_files": 537,
    "categories": [
@@ -4236,6 +4236,66 @@
    ],
    "reference_path": "agents/town/README.md",
    "pricing_path": "agents/town/pricing-and-limits.md"
+  },
+  {
+   "slug": "pi",
+   "name": "Pi",
+   "maker": "Inflection AI",
+   "type": "Hosted conversational personal AI companion for web, iPhone and Android, centred on voice conversation, memory and everyday talk",
+   "pricing_snapshot": [
+    "Free: $0 on web, iPhone and Android; no paid consumer tier and no in-app purchases found 2026-12-26",
+    "Usage caps/cooldowns ration heavy free use; numeric cap NOT VERIFIED",
+    "Inflection for Enterprise is a separate custom-quoted product, not a Pi upgrade"
+   ],
+   "documented_limits": [
+    "No documented connectors to email, calendar, files or office apps; it talks, it does not execute delegated work",
+    "No image generation, upload or editing documented in sources checked",
+    "Usage caps and cooldowns for heavy use, with no paid tier to raise them; exact cap NOT VERIFIED",
+    "Inflection's focus is enterprise, so consumer Pi is maintained, not the company's main roadmap; do not make it load-bearing",
+    "18+ only; not a therapist, doctor or emergency service"
+   ],
+   "reference_files": 581,
+   "skill_count": 80
+  },
+  {
+   "slug": "khoj",
+   "name": "Khoj",
+   "maker": "Khoj Inc. and open-source contributors",
+   "type": "Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations",
+   "pricing_snapshot": [
+    "Self-hosted software: $0 licence fee under AGPL-3.0",
+    "You pay your own server and any cloud LLM API usage; local models can cost $0 in API fees",
+    "No hosted Khoj Cloud plan: the cloud service has shut down (checked 2026-12-26)"
+   ],
+   "documented_limits": [
+    "Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali",
+    "Khoj Cloud is shut down; self-hosting means you run, secure, back up and upgrade the server",
+    "AGPL-3.0 copyleft: network-facing modified deployments must offer source; unsuitable for closed embedding without advice",
+    "Telemetry on by default reported by third-party scans; check and disable if unwanted (NOT VERIFIED in current release)",
+    "Answer quality depends on your indexing, chunking and chosen model"
+   ],
+   "reference_files": 581,
+   "skill_count": 80
+  },
+  {
+   "slug": "goose",
+   "name": "goose",
+   "maker": "Agentic AI Foundation (Linux Foundation); originally created by Block",
+   "type": "Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic",
+   "pricing_snapshot": [
+    "goose software: $0 under Apache-2.0",
+    "Cloud models: pay your provider's token prices; local models: $0 API cost",
+    "No goose subscription documented as of 2026-12-26"
+   ],
+   "documented_limits": [
+    "It can run real shell commands: wrong approvals can damage files or leak data; review before allowing",
+    "Quality and cost depend entirely on the model you connect; local models may be weaker",
+    "No hosted service: installation, updates and provider keys are yours to manage",
+    "Docs and repository moved from Block to aaif-goose/goose and goose-docs.ai; old tutorials may mislead",
+    "Autonomous multi-step runs need budgets, checkpoints and tests, not blind trust"
+   ],
+   "reference_files": 581,
+   "skill_count": 80
   }
  ]
 }

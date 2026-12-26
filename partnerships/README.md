@@ -5,7 +5,7 @@ Partnership and listing programme for **AI Agents - Complete - Reference**
 unofficial, MIT-licensed community reference for personal AI agents:
 Muse plus 31 agent references, 4,216 SKILL.md skills, 1,022 prompts,
 1,132 templates, 1,002 scripts, 143 bundles, and a searchable catalog of
-25,952 items (v12.0.0, checked 2026-12-25). It is not affiliated with Meta
+29,159 items (v12.0.0, checked 2026-12-25). It is not affiliated with Meta
 or any agent maker covered.
 
 ## Disclosure rule (non-negotiable)

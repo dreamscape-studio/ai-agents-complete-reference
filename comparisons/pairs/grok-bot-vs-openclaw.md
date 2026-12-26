@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: SpaceXSI per current official Grok documentation (formerly xAI per secondary sources)
 - Type: Closed cloud agent product: named Bots on a persistent shared cloud computer
-- Reference: [Grok Bot reference](../../agents/grok-bot/README.md) (537 files, 80 skills)
+- Reference: [Grok Bot reference](../../agents/grok-bot/README.md) (581 files, 80 skills)
 - Pricing snapshot: No standalone price; bundled into The X Subscription
 - Documented limits: No free or Plus access to Grok Bot
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
 - Type: Open-source, self-hosted personal-agent platform (MIT)
-- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (537 files, 80 skills)
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (581 files, 80 skills)
 - Pricing snapshot: OpenClaw software: $0 under the MIT licence
 - Documented limits: You own installation, updates, configuration, backups and security hardening
 - GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,789 stars as of 2026-12-25

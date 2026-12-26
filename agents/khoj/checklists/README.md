@@ -1,0 +1,32 @@
+# Khoj — checklists index
+
+[Khoj overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+26 items.
+
+- [Docker self-hosting checklist](docker-self-hosting.md)
+- [pip install checklist](pip-install.md)
+- [Markdown indexing checklist](markdown-indexing.md)
+- [PDF indexing checklist](pdf-indexing.md)
+- [Notion sync checklist](notion-sync.md)
+- [GitHub repo indexing checklist](github-repo-indexing.md)
+- [Obsidian client checklist](obsidian-client.md)
+- [Emacs client checklist](emacs-client.md)
+- [Web answers checklist](web-answers.md)
+- [Custom agents checklist](custom-agents.md)
+- [Scheduled automations checklist](scheduled-automations.md)
+- [Deep research checklist](deep-research.md)
+- [Local LLM with Ollama checklist](local-llm-ollama.md)
+- [Model provider keys checklist](model-provider-keys.md)
+- [Embeddings tuning checklist](embeddings-tuning.md)
+- [Backup and restore checklist](backup-and-restore.md)
+- [Upgrade runbook checklist](upgrade-runbook.md)
+- [Reverse proxy and HTTPS checklist](reverse-proxy-https.md)
+- [User authentication checklist](user-authentication.md)
+- [Telemetry privacy checklist](telemetry-privacy.md)
+- [AGPL compliance checklist](agpl-compliance.md)
+- [Maintenance mode risk checklist](maintenance-mode-risk.md)
+- [Pipali migration checklist](pipali-migration.md)
+- [Desktop client checklist](desktop-client.md)
+- [API access checklist](api-access.md)
+- [Code execution sandbox checklist](code-execution-sandbox.md)

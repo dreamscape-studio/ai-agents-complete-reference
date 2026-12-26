@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Hark (legal name reported as Hark Labs, Inc. — NOT VERIFIED from official pages checked)
 - Type: Closed cloud personal-agent app with a cloud computer-use agent (Handoff)
-- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (537 files, 80 skills)
+- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (581 files, 80 skills)
 - Pricing snapshot: Hark Pro: $0/month, all features, unpublished usage cap
 - Documented limits: Usage limits are described only as multiples, not concrete quotas
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: DCWU, Inc. (App Store provider; developer name Martin AI). Founded 2023, Y Combinator Summer 2023
 - Type: Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels
-- Reference: [Martin reference](../../agents/martin/README.md) (537 files, 80 skills)
+- Reference: [Martin reference](../../agents/martin/README.md) (581 files, 80 skills)
 - Pricing snapshot: Basic: $21/month billed yearly or $35/month billed monthly — basic models, limited proactive actions, 2 tasks at a time
 - Documented limits: No free plan; Basic limited to 2 tasks at a time, limited proactive actions, basic models
 - GitHub: No official public product repository found as of 2026-12-25

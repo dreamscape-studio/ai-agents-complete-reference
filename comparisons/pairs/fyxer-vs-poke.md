@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Fyxer AI Limited (official information page lists founders Richard Hollingsworth, Archie Hollingsworth, and Matthew Ffrench; launch 2024)
 - Type: Hosted AI assistant across email, chat, calendar, and meetings; works inside Gmail/Outlook rather than replacing them
-- Reference: [Fyxer reference](../../agents/fyxer/README.md) (537 files, 80 skills)
+- Reference: [Fyxer reference](../../agents/fyxer/README.md) (581 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25, so no star count is given
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: The Interaction Company of California Inc.; acquired by Cognition in July 2026 per Cognition/press reporting
 - Type: Hosted messaging-native personal assistant; no separate app required for the core experience
-- Reference: [Poke reference](../../agents/poke/README.md) (537 files, 80 skills)
+- Reference: [Poke reference](../../agents/poke/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free: $0/month, no credit card; connect apps/email/calendar; small usage allowance, then a lighter mode until refill
 - Documented limits: Free/Pro allowances are not published as exact numeric quotas; after the allowance Poke continues in a lighter/slower mode
 - GitHub: No official public product repository found as of 2026-12-25

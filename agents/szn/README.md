@@ -124,3 +124,10 @@ Measured counts of new items added to this section (plus one index README per ca
 - [Product](https://theszn.ai/)
 - [Privacy](https://www.nomadicfutures.ai/privacy)
 - [Acceptable use](https://theszn.ai/aup)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+szn's documented shape and tied to its existing skills.

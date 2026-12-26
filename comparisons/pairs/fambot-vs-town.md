@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (537 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (581 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Town.com, Inc. (co-founded by Jean-Denis Greze and Tony Vincent); the assistant is called a Townie
 - Type: Hosted work-focused personal assistant/agent, one per user, with team plans
-- Reference: [Town reference](../../agents/town/README.md) (537 files, 80 skills)
+- Reference: [Town reference](../../agents/town/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free: $0 forever, no card; 30 chat messages/month, weekly morning briefing, 7-day Pro trial on signup
 - Documented limits: Credit metering makes real monthly cost hard to predict; per-task credit cost is not published in sources checked
 - GitHub: No official public product repository found as of 2026-12-25

@@ -87,3 +87,10 @@ Tomo is a personal AI assistant by Mapo Labs, Inc. that lives in text messages. 
 - Privacy: https://www.tomo.ai/privacy
 - Terms: https://www.tomo.ai/terms
 - App Store: https://apps.apple.com/us/app/tomo-your-personal-ai/id6757726935
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Tomo's documented shape and tied to its existing skills.

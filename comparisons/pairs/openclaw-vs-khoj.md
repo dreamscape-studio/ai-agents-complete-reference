@@ -1,0 +1,27 @@
+# OpenClaw vs Khoj
+
+[All pairwise comparisons](README.md) · [Repository home](../../README.md)
+
+Dated snapshot checked 2026-12-26 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+
+## OpenClaw
+
+- Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
+- Type: Open-source, self-hosted personal-agent platform (MIT)
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (581 files, 80 skills)
+- Pricing snapshot: OpenClaw software: $0 under the MIT licence
+- Documented limits: You own installation, updates, configuration, backups and security hardening
+- GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,789 stars as of 2026-12-25
+
+## Khoj
+
+- Maker: Khoj Inc. and open-source contributors
+- Type: Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations
+- Reference: [Khoj reference](../../agents/khoj/README.md) (581 files, 80 skills)
+- Pricing snapshot: Self-hosted software: $0 licence fee under AGPL-3.0
+- Documented limits: Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
+- GitHub: khoj-ai/khoj (AGPL-3.0); about 39,000 GitHub stars reported 2026-12-26 (approximate, third-party count)
+
+## Decide in one week
+
+Run the same five real tasks on both, score completion and corrections, test data export/deletion, and keep the one whose documented limits fit your volume. See [use-case guides](../../guides/choose-agent/README.md).

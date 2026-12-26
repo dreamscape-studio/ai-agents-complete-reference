@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: DCWU, Inc. (App Store provider; developer name Martin AI). Founded 2023, Y Combinator Summer 2023
 - Type: Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels
-- Reference: [Martin reference](../../agents/martin/README.md) (537 files, 80 skills)
+- Reference: [Martin reference](../../agents/martin/README.md) (581 files, 80 skills)
 - Pricing snapshot: Basic: $21/month billed yearly or $35/month billed monthly — basic models, limited proactive actions, 2 tasks at a time
 - Documented limits: No free plan; Basic limited to 2 tasks at a time, limited proactive actions, basic models
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Ohai.ai (founded by Sheila Lirio Marcelo, previously founder of Care.com); assistant named 'O'
 - Type: Household/family AI assistant; shared-calendar and task-coordination app
-- Reference: [Ohai reference](../../agents/ohai/README.md) (537 files, 80 skills)
+- Reference: [Ohai reference](../../agents/ohai/README.md) (581 files, 80 skills)
 - Pricing snapshot: Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished
 - Documented limits: Shared household calendars and family task coordination are Premium features
 - GitHub: No official public product repository found as of 2026-12-25

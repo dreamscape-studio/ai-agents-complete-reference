@@ -1,0 +1,32 @@
+# goose — examples index
+
+[goose overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+26 items.
+
+- [Illustrative example: CLI installation](cli-installation.md)
+- [Illustrative example: Desktop app setup](desktop-app-setup.md)
+- [Illustrative example: MCP extensions](mcp-extensions.md)
+- [Illustrative example: Model providers](model-providers.md)
+- [Illustrative example: Local models](local-models.md)
+- [Illustrative example: Recipes](recipes.md)
+- [Illustrative example: Sessions and history](sessions-history.md)
+- [Illustrative example: Shell commands](shell-commands.md)
+- [Illustrative example: File editing](file-editing.md)
+- [Illustrative example: Git workflow](git-workflow.md)
+- [Illustrative example: Testing loop](testing-loop.md)
+- [Illustrative example: Debugging session](debugging-session.md)
+- [Illustrative example: Code review](code-review.md)
+- [Illustrative example: Refactoring](refactoring.md)
+- [Illustrative example: Documentation writing](documentation-writing.md)
+- [Illustrative example: Data analysis](data-analysis.md)
+- [Illustrative example: Automation scripts](automation-scripts.md)
+- [Illustrative example: Approval modes](approval-modes.md)
+- [Illustrative example: Permissions boundary](permissions-boundary.md)
+- [Illustrative example: Sandboxing](sandboxing.md)
+- [Illustrative example: Config files](config-files.md)
+- [Illustrative example: API keys hygiene](api-keys-hygiene.md)
+- [Illustrative example: Cost tracking](cost-tracking.md)
+- [Illustrative example: Context management](context-management.md)
+- [Illustrative example: Extension marketplace](extension-marketplace.md)
+- [Illustrative example: Custom extension](custom-extension.md)

@@ -118,3 +118,10 @@ Original, unofficial, MIT-licensed expansion for Genspark: 215 new content items
 | checklists | 26 | [checklists/README.md](checklists/README.md) |
 | playbooks | 18 | [playbooks/README.md](playbooks/README.md) |
 | troubleshooting | 18 | [troubleshooting/README.md](troubleshooting/README.md) |
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Genspark's documented shape and tied to its existing skills.

@@ -113,3 +113,10 @@ Updated category totals: skills 80, prompts 60, templates 60, examples 26, check
 - [How it works / pricing FAQ](https://www.ohai.ai/how-it-works/)
 - [About](https://www.ohai.ai/about-us/)
 - [Features example](https://www.ohai.ai/features/ai-household-collaboration-tools/)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Ohai's documented shape and tied to its existing skills.

@@ -1,0 +1,27 @@
+# Comma vs Pi
+
+[All pairwise comparisons](README.md) · [Repository home](../../README.md)
+
+Dated snapshot checked 2026-12-26 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+
+## Comma
+
+- Maker: AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED)
+- Type: Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks
+- Reference: [Comma reference](../../agents/comma/README.md) (581 files, 80 skills)
+- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models
+- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan
+- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 855 stars as of 2026-12-25
+
+## Pi
+
+- Maker: Inflection AI
+- Type: Hosted conversational personal AI companion for web, iPhone and Android, centred on voice conversation, memory and everyday talk
+- Reference: [Pi reference](../../agents/pi/README.md) (581 files, 80 skills)
+- Pricing snapshot: Free: $0 on web, iPhone and Android; no paid consumer tier and no in-app purchases found 2026-12-26
+- Documented limits: No documented connectors to email, calendar, files or office apps; it talks, it does not execute delegated work
+- GitHub: No official public product repository found as of 2026-12-26; no star count claimed
+
+## Decide in one week
+
+Run the same five real tasks on both, score completion and corrections, test data export/deletion, and keep the one whose documented limits fit your volume. See [use-case guides](../../guides/choose-agent/README.md).

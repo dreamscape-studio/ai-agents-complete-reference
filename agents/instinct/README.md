@@ -113,3 +113,10 @@ Original, Instinct-specific material grounded in the documented capabilities, ch
 - [Privacy](https://instinct.com/privacy-policy)
 - [WhatsApp transition page](https://instinct.com/whatsapp)
 - [App page](https://instinct.com/app)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Instinct's documented shape and tied to its existing skills.

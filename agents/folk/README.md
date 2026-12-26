@@ -135,3 +135,10 @@ Expanded existing categories (new totals):
 - [FAQ](https://www.folk.com/faq)
 - [Privacy policy](https://www.folk.com/privacy)
 - [Terms](https://www.folk.com/terms)
+
+## v14.0.0 expansion (2026-12-26)
+
+44 new files: four new categories — [benchmarks](benchmarks/README.md),
+[governance](governance/README.md), [onboarding](onboarding/README.md) and
+[support](support/README.md) — 10 items each plus indexes, written for
+Folk's documented shape and tied to its existing skills.
