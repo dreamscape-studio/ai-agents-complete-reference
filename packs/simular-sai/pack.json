@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "simular-sai",
  "name": "Simular Sai",
- "checked": "2026-12-25",
+ "checked": "2026-12-27",
  "licence": "MIT",
  "skills": [
   "access-review-evidence-pack",

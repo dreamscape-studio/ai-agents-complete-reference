@@ -94,7 +94,7 @@ Beyond the ten overview pages above, this section holds 497 original items speci
 
 ## Expansion library (added 2026-12-25)
 
-215 further original items were added for rabbit OS3: 119 items in twelve new categories (each with its own index), plus 96 items expanding existing categories (skills +20 to 80, prompts +20 to 60, templates +20 to 60, examples +10 to 26, checklists +10 to 26, playbooks +8 to 18, troubleshooting +8 to 18). Every expansion item states when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED marks. Section totals after expansion: **497 library items**, 30 category index pages, 10 overview pages, **537 files**. Counts were measured from the files on disk.
+215 further original items were added for rabbit OS3: 119 items in twelve new categories (each with its own index), plus 96 items expanding existing categories (skills +20 to 80, prompts +20 to 60, templates +20 to 60, examples +10 to 26, checklists +10 to 26, playbooks +8 to 18, troubleshooting +8 to 18). Every expansion item states when to use it, inputs, steps, an approval gate, evidence of done, and limits with NOT VERIFIED marks. Section totals after expansion: **497 library items**, 30 category index pages, 10 overview pages, **625 files**. Counts were measured from the files on disk.
 
 | New category | Items | Index |
 |---|---:|---|

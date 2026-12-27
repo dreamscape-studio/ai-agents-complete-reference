@@ -1,6 +1,6 @@
 {
  "schema": "ai-agents-complete-reference/api@1",
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "license": "MIT",
  "endpoints": {
   "agents": "data/api/agents.json",

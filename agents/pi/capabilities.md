@@ -18,7 +18,7 @@ or deadlines.
 |---|---|
 | Voice conversation in the mobile apps; Speak Aloud voices on the web (exact web call features NOT VERIFIED) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
 | Memory of lasting facts across chats, viewable, editable and deletable in Settings (reported from 2026) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Activities forjournaling, language practice and drafting messages | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Activities for journaling, language practice and drafting messages | State the goal, the deadline, the approval limit, and what evidence proves it is done |
 | Reminders, to-do lists and shopping tools (announced in Inflection's July 2026 Pi update) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
 | Pi Journeys experimental life-stage guidance from Inflection AI Labs (experimental; availability NOT VERIFIED) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
 | Talking through decisions, brainstorming, rehearsing conversations and practising languages | State the goal, the deadline, the approval limit, and what evidence proves it is done |

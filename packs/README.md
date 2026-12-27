@@ -1,8 +1,8 @@
-# One-command skill packs
+# Agent skill packs
 
 [Repository home](../README.md)
 
-Every agent reference ships as an installable skill pack. Clone the repository and run one command, or use the CLI in remote mode without cloning. The installer copies only SKILL.md skill folders, never overwrites existing files unless `--force` is given, and prints a manifest of what it installed.
+One-command installable skill pack per agent: 37 packs, 2,961 original MIT skills in total, checked 2026-12-27. Install with `python3 tools/agentref.py install <agent> --target ./agent-skills`; the installer never overwrites existing files unless `--force` is given.
 
 | Pack | Skills | Install |
 |---|---:|---|
@@ -37,8 +37,11 @@ Every agent reference ships as an installable skill pack. Clone the repository a
 | [szn](szn/README.md) | 80 | `python3 tools/agentref.py install szn --target ./agent-skills` |
 | [Tomo](tomo/README.md) | 80 | `python3 tools/agentref.py install tomo --target ./agent-skills` |
 | [Town](town/README.md) | 80 | `python3 tools/agentref.py install town --target ./agent-skills` |
-
-Machine-readable index: [data/packs.json](../data/packs.json). CLI reference: [tools/README.md](../tools/README.md).
 | [Pi](pi/README.md) | 80 | `python3 tools/agentref.py install pi --target ./agent-skills` |
 | [Khoj](khoj/README.md) | 80 | `python3 tools/agentref.py install khoj --target ./agent-skills` |
 | [goose](goose/README.md) | 80 | `python3 tools/agentref.py install goose --target ./agent-skills` |
+| [Delphi](delphi/README.md) | 80 | `python3 tools/agentref.py install delphi --target ./agent-skills` |
+| [Leon](leon/README.md) | 80 | `python3 tools/agentref.py install leon --target ./agent-skills` |
+| [Jan](jan/README.md) | 80 | `python3 tools/agentref.py install jan --target ./agent-skills` |
+
+Machine-readable index: [data/packs.json](../data/packs.json). Use-case packs: [use-cases](use-cases/README.md).

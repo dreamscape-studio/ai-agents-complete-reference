@@ -88,7 +88,7 @@ Measured counts of new items added to this section (plus one index README per ca
 
 ## Second expansion (2026-12-25)
 
-227 new files added in this expansion (215 content items plus 12 new category index READMEs), taking this section from 310 to 537 files. All material is original, English-only and MIT-licensed; unconfirmed capabilities are marked NOT VERIFIED.
+227 new files added in this expansion (215 content items plus 12 new category index READMEs), taking this section from 310 to 625 files. All material is original, English-only and MIT-licensed; unconfirmed capabilities are marked NOT VERIFIED.
 
 ### New categories (119 items + 12 indexes)
 

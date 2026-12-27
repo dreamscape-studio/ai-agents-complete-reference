@@ -1,0 +1,31 @@
+# Delphi vs Jan
+
+[All pairwise comparisons](README.md) · [Repository home](../../README.md)
+
+Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+
+## Delphi
+
+- Maker: Delphi, founded by Dara Ladjevardian
+- Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
+- Reference: [Delphi reference](../../agents/delphi/README.md) (625 files, 80 skills)
+- Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
+- Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
+- GitHub: No official public product repository verified as of 2026-12-27; no star count claimed
+
+## Jan
+
+- Maker: Menlo Research
+- Type: Open-source local-first desktop AI assistant and model runner (Apache-2.0)
+- Reference: [Jan reference](../../agents/jan/README.md) (625 files, 80 skills)
+- Pricing snapshot: Jan desktop app: $0, open source; no paid desktop tier verified
+- Documented limits: Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS
+- GitHub: Official repository janhq/jan: 46,915 stars, 3,385 forks, measured 2026-12-27 via GitHub API
+
+## Cost note
+
+Compare the dated pricing snapshots above and confirm on official pages before paying; free tiers and usage caps change quietly.
+
+## Decide in one week
+
+Run the same five real tasks on both, score completion and corrections, test data export/deletion, and keep the one whose documented limits fit your volume. See [use-case guides](../../guides/choose-agent/README.md).

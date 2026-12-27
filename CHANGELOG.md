@@ -1,16 +1,13 @@
 ## [Unreleased]
 
-- Agent ecosystem section (`docs/ecosystem/`): 15 licence-verified
-  references integrated from the resource-scout queue - A2A and AG-UI
-  protocols; Archify and nanolize; Orca, Girru and Juggler (AGPL-3.0,
-  reference only) harnesses; Muse Glimmer 1.5 and Ling-3.3-flash
-  open-weight models; lychee, ast-grep, MarkItDown and SkillSpector dev
-  tools; iroh and Centrifugo transport. Star counts recorded only where
-  the GitHub API answered; the rest marked NOT VERIFIED.
-- ast-grep trialled in isolation (ast-grep-cli 0.51.4) and wired in as
-  `scripts/dev/ast_grep_structural_search.py`, a wrapper that fails
-  clearly when the binary is absent.
-- Catalog grows to 29,175 items; 29,626 files.
+## [15.0.0] - 2026-12-27
+
+- Three new complete personal-agent references: Delphi (hosted Digital Mind, free tier plus $5,000/year Scaler), Leon (MIT self-hosted agent, 17,800 GitHub stars) and Jan (Apache-2.0 local-first desktop assistant, 46,915 GitHub stars), each with the full category set, checked 2026-12-27 with NOT VERIFIED marked.
+- Equal expansion of every one of the 37 references: four new categories (research-methods, quality-assurance, community, lifecycle), 10 items each plus indexes, 44 new files per agent tied to its documented shape and skills. Every agent now has 625-626 files; 23,127 agent files in total.
+- Pairwise comparisons grow to 666 pages (every pair of 37 agents); installable packs to 37 (2,961 skills); site agent pages, pricing page, sitemap, data API and catalog regenerated.
+- Ecosystem references integrated from the resource-scout queue (15 licence-verified references: A2A, AG-UI, Archify, nanolize, Orca, Girru, Juggler AGPL reference-only, Muse Glimmer 1.5, Ling-3.3-flash, lychee, ast-grep, MarkItDown, SkillSpector, iroh, Centrifugo) plus the ast-grep dev wrapper.
+- Review fixes: release-completeness gate in verify_repo.py (a pushed version without its GitHub Release fails); stale README skills-by-category table and chart regenerated; pack skill total corrected; data/api agents and pricing regenerated (cost calculator KeyError fixed); packs index table, sitemap lastmod, site agents JSON-LD, Fyxer catalog titles, Pi journaling typos, quick-start numbering, videos line, docs index, NOTICE with Apache-2.0 text.
+- Catalog grows to 32,655 items; 33,116 files.
 
 ## [14.0.0] - 2026-12-26
 
@@ -26,7 +23,7 @@
   indexes, 44 new files per agent tied to its documented shape and skills.
   Every agent now has 581-582 files; 19,757 agent files in total.
 - Pairwise comparisons grow to 561 pages (every pair of 34 agents);
-  installable packs to 34 (2,720 skills); site agent pages, pricing page,
+  installable packs to 34 (2,721 skills); site agent pages, pricing page,
   sitemap, data API and catalog regenerated.
 - Review fixes: catalog.json version was stale at 9.0.0 and its comparison
   count disagreed with the README badge; banner file count was stale

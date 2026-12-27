@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Hark Pro
 
 - Maker: Hark (legal name reported as Hark Labs, Inc. — NOT VERIFIED from official pages checked)
 - Type: Closed cloud personal-agent app with a cloud computer-use agent (Handoff)
-- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (581 files, 80 skills)
+- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (625 files, 80 skills)
 - Pricing snapshot: Hark Pro: $0/month, all features, unpublished usage cap
 - Documented limits: Usage limits are described only as multiples, not concrete quotas
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,14 +17,14 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (581 files, 80 skills)
+- Reference: [szn reference](../../agents/szn/README.md) (625 files, 80 skills)
 - Pricing snapshot: Unpublished / NOT VERIFIED
 - Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note
 
-NOT VERIFIED — at least one side has no documented monthly price in the snapshot.
+Compare the dated pricing snapshots above and confirm on official pages before paying; free tiers and usage caps change quietly.
 
 ## Decide in one week
 

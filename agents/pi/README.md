@@ -9,7 +9,7 @@
 
 ## What it is
 
-Pi is Inflection AI's personal AI companion: a conversational assistant built for talking things through rather than executing office work. It runs on the web at pi.ai and in iPhone and Android apps, with voice conversation, memory across chats that the user can review, and activities such asjournaling, language practice and drafting messages. Inflection's main business is enterprise licensing; consumer Pi remains free with no paid tier, rationed by usage caps instead of a bill.
+Pi is Inflection AI's personal AI companion: a conversational assistant built for talking things through rather than executing office work. It runs on the web at pi.ai and in iPhone and Android apps, with voice conversation, memory across chats that the user can review, and activities such as journaling, language practice and drafting messages. Inflection's main business is enterprise licensing; consumer Pi remains free with no paid tier, rationed by usage caps instead of a bill.
 
 | Field | Detail |
 |---|---|
@@ -23,7 +23,7 @@ Pi is Inflection AI's personal AI companion: a conversational assistant built fo
 
 - Voice conversation in the mobile apps; Speak Aloud voices on the web (exact web call features NOT VERIFIED)
 - Memory of lasting facts across chats, viewable, editable and deletable in Settings (reported from 2026)
-- Activities forjournaling, language practice and drafting messages
+- Activities for journaling, language practice and drafting messages
 - Reminders, to-do lists and shopping tools (announced in Inflection's July 2026 Pi update)
 - Pi Journeys experimental life-stage guidance from Inflection AI Labs (experimental; availability NOT VERIFIED)
 - Talking through decisions, brainstorming, rehearsing conversations and practising languages
@@ -64,8 +64,8 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Pi-specific material: 581 files in total — 10 overview pages,
-34 category indexes and 537 library items. Illustrative examples and case
+Original, Pi-specific material: 625 files in total — 10 overview pages,
+38 category indexes and 577 library items. Illustrative examples and case
 studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
@@ -104,6 +104,14 @@ studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 | [governance](governance/README.md) | 10 |
 | [onboarding](onboarding/README.md) | 10 |
 | [support](support/README.md) | 10 |
+
+| [research-methods](research-methods/README.md) | 10 |
+
+| [quality-assurance](quality-assurance/README.md) | 10 |
+
+| [community](community/README.md) | 10 |
+
+| [lifecycle](lifecycle/README.md) | 10 |
 
 Measured counts: recount with `find agents/pi -type f | wc -l` from the
 repository root.

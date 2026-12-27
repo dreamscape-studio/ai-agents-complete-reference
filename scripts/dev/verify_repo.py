@@ -8,13 +8,23 @@ Checks, all offline and read-only:
    licence and source header and appears in ATTRIBUTION.md.
 4. Counts claimed in the README badges match the real file counts.
 5. VERSION matches the release badge in the README.
+6. Release completeness: a pushed VERSION has a matching GitHub Release
+   (tag v<VERSION>, marked Latest) on the public repo. A pushed version
+   without its Release FAILS. An unpushed version bump, or gh/network
+   being unavailable, produces a loud WARNING -- never a silent pass.
 
 Usage: python3 scripts/dev/verify_repo.py [repo-root]
-Exit code 0 = all checks passed, 1 = at least one failure.
+Exit code 0 = all checks passed (warnings may still be printed),
+1 = at least one failure.
 """
+import os
 import pathlib
 import re
+import shutil
+import subprocess
 import sys
+
+GITHUB_REPO = "dreamscape-studio/ai-agents-complete-reference"
 
 ARABIC = re.compile(r"[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]")
 LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
@@ -152,6 +162,80 @@ def check_no_stale_counts(root):
             bad.append(f'{svg.name}: growth chart missing current total {total:,}')
     return bad
 
+def check_release_completeness(root, version=None):
+    """Return (failures, warnings) for the GitHub Release gate.
+
+    The gate binds once VERSION is pushed: if origin/main carries this
+    VERSION, tag v<VERSION> must exist as the Latest GitHub Release.
+    Before the push (local bump only) or when gh/network is unavailable
+    it warns explicitly instead of passing silently.
+    VERIFY_RELEASE_VERSION=<x> overrides VERSION and treats it as pushed
+    (gate self-test hook, e.g. a fake version must FAIL).
+    """
+    failures, warnings = [], []
+    version = version or (root / "VERSION").read_text().strip()
+    tag = f"v{version}"
+    # Is this VERSION already pushed?
+    try:
+        remote_version = subprocess.run(
+            ["git", "show", "origin/main:VERSION"], cwd=root,
+            capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        warnings.append(f"release gate UNVERIFIED: cannot read origin/main:VERSION ({exc}); "
+                        f"confirm GitHub Release {tag} exists on {GITHUB_REPO}")
+        return failures, warnings
+    if remote_version.returncode != 0:
+        warnings.append("release gate UNVERIFIED: origin/main:VERSION unreadable "
+                        f"(fetch first); confirm GitHub Release {tag} exists on {GITHUB_REPO}")
+        return failures, warnings
+    if remote_version.stdout.strip() != version and not os.environ.get("VERIFY_RELEASE_VERSION"):
+        warnings.append(f"release gate pending: VERSION {version} not pushed yet "
+                        f"(origin/main has {remote_version.stdout.strip()}); "
+                        f"GitHub Release {tag} must be created at publish time")
+        return failures, warnings
+    # Pushed: the Release must exist and be Latest.
+    if not shutil.which("gh"):
+        warnings.append(f"release gate UNVERIFIED: gh CLI unavailable; cannot confirm "
+                        f"GitHub Release {tag} on {GITHUB_REPO} -- check manually")
+        return failures, warnings
+    try:
+        view = subprocess.run(
+            ["gh", "release", "view", tag, "--repo", GITHUB_REPO,
+             "--json", "tagName,isDraft,isPrerelease"],
+            capture_output=True, text=True, timeout=60)
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        warnings.append(f"release gate UNVERIFIED: gh release view {tag} errored ({exc}); "
+                        "check the Releases page manually")
+        return failures, warnings
+    if view.returncode != 0:
+        err = (view.stderr or view.stdout).strip()
+        if "not found" in err.lower() or "404" in err:
+            failures.append(f"pushed VERSION {version} has no GitHub Release {tag} on "
+                            f"{GITHUB_REPO} -- release is incomplete until it is created")
+        else:
+            warnings.append(f"release gate UNVERIFIED: gh release view {tag} failed "
+                            f"({err[:200]}); check the Releases page manually")
+        return failures, warnings
+    if '"isDraft":true' in view.stdout.replace(" ", ""):
+        failures.append(f"GitHub Release {tag} exists but is still a draft -- publish it")
+        return failures, warnings
+    try:
+        latest = subprocess.run(
+            ["gh", "api", f"repos/{GITHUB_REPO}/releases/latest",
+             "--jq", ".tag_name"],
+            capture_output=True, text=True, timeout=60)
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        warnings.append(f"release gate UNVERIFIED: cannot read Latest release ({exc})")
+        return failures, warnings
+    if latest.returncode != 0:
+        warnings.append("release gate UNVERIFIED: cannot read Latest release "
+                        f"({(latest.stderr or latest.stdout).strip()[:200]})")
+    elif latest.stdout.strip() != tag:
+        failures.append(f"GitHub Releases Latest is {latest.stdout.strip()}, not {tag} "
+                        f"for pushed VERSION {version} -- release is incomplete")
+    return failures, warnings
+
+
 def main():
     root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
     files = list(iter_files(root))
@@ -163,6 +247,9 @@ def main():
         "indexes": check_indexes(root),
         "no stale counts": check_no_stale_counts(root),
     }
+    release_failures, release_warnings = check_release_completeness(
+        root, version=os.environ.get("VERIFY_RELEASE_VERSION") or None)
+    checks["release completeness (GitHub Release)"] = release_failures
     failed = 0
     for name, failures in checks.items():
         status = "PASS" if not failures else f"FAIL ({len(failures)})"
@@ -170,10 +257,17 @@ def main():
         for failure in failures:
             print(f"  - {failure}")
         failed += len(failures)
+    for warning in release_warnings:
+        print(f"[WARN] {warning}")
     counts = real_counts(root)
     print("counts:", ", ".join(f"{k}={v}" for k, v in counts.items()),
           f"| files={len(files)}")
-    print("RESULT:", "PASS" if failed == 0 else f"FAIL ({failed} problems)")
+    if failed:
+        print(f"RESULT: FAIL ({failed} problems)")
+    elif release_warnings:
+        print("RESULT: PASS WITH WARNINGS (release gate not fully verified -- see [WARN] above)")
+    else:
+        print("RESULT: PASS")
     return 0 if failed == 0 else 1
 
 

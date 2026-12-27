@@ -83,12 +83,12 @@ Original MIT material written for Fambot's documented job — school-email triag
 | [Interview kits](interview-kits/README.md) | 5 | Evaluating Fambot, parent needs, school office, beta reflection, caregiver handoff |
 | [Worksheets](worksheets/README.md) | 8 | Missed-deadline cost, evening time, digest score, balance, coverage, privacy inventory |
 
-Total expanded content after the 2026-12-25 expansion: 497 content items plus 30 category indexes, alongside the 10 overview pages above (537 files in this section).
+Total expanded content after the 2026-12-25 expansion: 497 content items plus 30 category indexes, alongside the 10 overview pages above (625 files in this section).
 
 
 ## Expansion categories (added 2026-12-25)
 
-This section now holds 537 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
+This section now holds 625 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
 
 - [Workflows](workflows/README.md) - 15 files plus index
 - [Integrations](integrations/README.md) - 12 files plus index

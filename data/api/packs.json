@@ -1,6 +1,6 @@
 {
  "schema": "ai-agents-complete-reference/packs@1",
- "count": 34,
+ "count": 37,
  "packs": [
   {
    "agent": "ask-proxy",
@@ -205,6 +205,24 @@
    "name": "goose",
    "skills": 80,
    "path": "packs/goose/pack.json"
+  },
+  {
+   "agent": "delphi",
+   "name": "Delphi",
+   "skills": 80,
+   "path": "packs/delphi/pack.json"
+  },
+  {
+   "agent": "leon",
+   "name": "Leon",
+   "skills": 80,
+   "path": "packs/leon/pack.json"
+  },
+  {
+   "agent": "jan",
+   "name": "Jan",
+   "skills": 80,
+   "path": "packs/jan/pack.json"
   }
  ]
 }

@@ -61,7 +61,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded library
 
-Measured after the 2026-12-25 expansion: 497 content files plus 30 category indexes, in addition to the 10 overview pages (537 files in this section). Original MIT wording throughout; Comma itself is AGPL-3.0, so no Comma code or text is copied here. Unconfirmed items are marked NOT VERIFIED.
+Measured after the 2026-12-25 expansion: 497 content files plus 30 category indexes, in addition to the 10 overview pages (625 files in this section). Original MIT wording throughout; Comma itself is AGPL-3.0, so no Comma code or text is copied here. Unconfirmed items are marked NOT VERIFIED.
 
 - [Skills](skills/README.md) - 80 files
 - [Prompts](prompts/README.md) - 60 files
@@ -84,7 +84,7 @@ Measured after the 2026-12-25 expansion: 497 content files plus 30 category inde
 
 ## Expansion categories (added 2026-12-25)
 
-This section now holds 537 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
+This section now holds 625 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
 
 - [Workflows](workflows/README.md) - 15 files plus index
 - [Integrations](integrations/README.md) - 12 files plus index

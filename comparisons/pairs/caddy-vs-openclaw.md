@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Caddy
 
 - Maker: Caddy Technologies Inc (named in its privacy policy)
 - Type: Hosted messaging assistant; optional iOS/Android management apps
-- Reference: [Caddy reference](../../agents/caddy/README.md) (581 files, 80 skills)
+- Reference: [Caddy reference](../../agents/caddy/README.md) (625 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25. The well-known `caddyserver/caddy` repository is an unrelated web server and must not be cited for this product.
@@ -17,14 +17,14 @@ Dated snapshot checked 2026-12-25 from [data/agents.json](../../data/agents.json
 
 - Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
 - Type: Open-source, self-hosted personal-agent platform (MIT)
-- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (581 files, 80 skills)
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (625 files, 80 skills)
 - Pricing snapshot: OpenClaw software: $0 under the MIT licence
 - Documented limits: You own installation, updates, configuration, backups and security hardening
 - GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,789 stars as of 2026-12-25
 
 ## Cost note
 
-NOT VERIFIED — at least one side has no documented monthly price in the snapshot.
+Compare the dated pricing snapshots above and confirm on official pages before paying; free tiers and usage caps change quietly.
 
 ## Decide in one week
 

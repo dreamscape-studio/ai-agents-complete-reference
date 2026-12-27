@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "boardy",
  "name": "Boardy",
- "checked": "2026-12-25",
+ "checked": "2026-12-27",
  "licence": "MIT",
  "skills": [
   "advisor-ask",

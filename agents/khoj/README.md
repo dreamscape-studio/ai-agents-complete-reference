@@ -64,8 +64,8 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Khoj-specific material: 581 files in total — 10 overview pages,
-34 category indexes and 537 library items. Illustrative examples and case
+Original, Khoj-specific material: 625 files in total — 10 overview pages,
+38 category indexes and 577 library items. Illustrative examples and case
 studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
@@ -104,6 +104,14 @@ studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 | [governance](governance/README.md) | 10 |
 | [onboarding](onboarding/README.md) | 10 |
 | [support](support/README.md) | 10 |
+
+| [research-methods](research-methods/README.md) | 10 |
+
+| [quality-assurance](quality-assurance/README.md) | 10 |
+
+| [community](community/README.md) | 10 |
+
+| [lifecycle](lifecycle/README.md) | 10 |
 
 Measured counts: recount with `find agents/khoj -type f | wc -l` from the
 repository root.

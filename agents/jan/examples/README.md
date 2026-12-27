@@ -1,0 +1,32 @@
+# Jan — examples index
+
+[Jan overview](../README.md) | [All agents](../../README.md)
+
+26 items, added in v15.0.0 (2026-12-27).
+
+- [Jan first launch setup](jan-first-launch-setup.md)
+- [Hardware fit model selection](hardware-fit-model-selection.md)
+- [Gguf quantisation choice](gguf-quantisation-choice.md)
+- [Hugging face model import](hugging-face-model-import.md)
+- [Private and gated model tokens](private-and-gated-model-tokens.md)
+- [Model storage cleanup](model-storage-cleanup.md)
+- [Local versus cloud routing](local-versus-cloud-routing.md)
+- [Openai provider setup](openai-provider-setup.md)
+- [Anthropic provider setup](anthropic-provider-setup.md)
+- [Custom endpoint setup](custom-endpoint-setup.md)
+- [Offline privacy checklist](offline-privacy-checklist.md)
+- [Custom assistant design](custom-assistant-design.md)
+- [Project workspace organisation](project-workspace-organisation.md)
+- [Autonomous agent guardrails](autonomous-agent-guardrails.md)
+- [Mcp server selection](mcp-server-selection.md)
+- [Mcp permission review](mcp-permission-review.md)
+- [Built in web search workflow](built-in-web-search-workflow.md)
+- [Exa mcp search setup](exa-mcp-search-setup.md)
+- [Local api server setup](local-api-server-setup.md)
+- [Api key protection for localhost](api-key-protection-for-localhost.md)
+- [Jan code 4b coding workflow](jan-code-4b-coding-workflow.md)
+- [Jan v2 vl visual task workflow](jan-v2-vl-visual-task-workflow.md)
+- [Jan nano research workflow](jan-nano-research-workflow.md)
+- [Small model prompt design](small-model-prompt-design.md)
+- [Context window budgeting](context-window-budgeting.md)
+- [Long document local analysis](long-document-local-analysis.md)

@@ -86,6 +86,14 @@ Original, Lindy-specific material expanding the ten overview pages above: Slack/
 | Category indexes | 30 |
 | Overview pages (pre-existing) | 10 |
 
+| [research-methods](research-methods/README.md) | 10 |
+
+| [quality-assurance](quality-assurance/README.md) | 10 |
+
+| [community](community/README.md) | 10 |
+
+| [lifecycle](lifecycle/README.md) | 10 |
+
 Measured counts: each category index lists its items; recount with `find agents/lindy/<category> -type f | wc -l` from the repository root (skills and bundles contain one directory per item; scripts are `.py` files plus their index).
 
 

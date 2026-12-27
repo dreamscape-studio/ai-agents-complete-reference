@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "genspark",
  "name": "Genspark",
- "checked": "2026-12-25",
+ "checked": "2026-12-27",
  "licence": "MIT",
  "skills": [
   "accessibility-review",

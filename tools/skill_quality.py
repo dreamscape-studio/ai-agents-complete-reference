@@ -49,7 +49,7 @@ def main():
         problems = check(path)
         if problems:
             failures[str(path.relative_to(ROOT))] = problems
-    report = {"checked": "2026-12-25", "skills_checked": len(skills),
+    report = {"checked": __import__("datetime").date.today().isoformat(), "skills_checked": len(skills),
               "passed": len(skills) - len(failures), "failed": len(failures),
               "failures": failures}
     if args.json:

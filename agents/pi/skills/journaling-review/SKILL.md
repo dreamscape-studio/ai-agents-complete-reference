@@ -9,7 +9,7 @@ description: "Journaling activity review with Pi."
 
 ## When to use this
 
-Use this when you want to review and improve yourjournaling activity practice: turn a spoken day recap into a dated journal entry with Pi. It is written for
+Use this when you want to review and improve your journaling activity practice: turn a spoken day recap into a dated journal entry with Pi. It is written for
 Pi's actual shape — hosted conversational personal ai companion for web, iphone and android, centred on voice conversation, memory and everyday talk — not as a generic chatbot
 exercise. Checked 2026-12-26; unconfirmed product claims are marked NOT VERIFIED.
 

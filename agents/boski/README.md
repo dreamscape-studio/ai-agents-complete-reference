@@ -96,7 +96,7 @@ Original workflows specific to Boski's documented focus - consumer messaging-fir
 
 ## New reference categories (added 2026-12-25)
 
-This section now contains 537 files in total. The categories below were added in the 2026-12-25 expansion; each has its own index README with links and counts. Expanded existing categories now hold: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+This section now contains 625 files in total. The categories below were added in the 2026-12-25 expansion; each has its own index README with links and counts. Expanded existing categories now hold: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
 
 - [workflows](workflows/README.md) - 15 items plus index
 - [integrations](integrations/README.md) - 12 items plus index

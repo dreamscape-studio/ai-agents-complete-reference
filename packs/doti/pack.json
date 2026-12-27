@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "doti",
  "name": "Doti",
- "checked": "2026-12-25",
+ "checked": "2026-12-27",
  "licence": "MIT",
  "skills": [
   "account-connection-audit",
