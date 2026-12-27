@@ -1,0 +1,11 @@
+# Personal.ai — study-plans index
+
+[Personal.ai overview](../README.md) | [All agents](../../README.md)
+
+5 items, added in v16.0.0 (2026-12-27).
+
+- [Memory stack curation](memory-stack-curation.md)
+- [Memory block writing](memory-block-writing.md)
+- [Persona creation](persona-creation.md)
+- [Persona directives](persona-directives.md)
+- [Ai copilot drafting](ai-copilot-drafting.md)

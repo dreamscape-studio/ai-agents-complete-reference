@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Ohai.ai (founded by Sheila Lirio Marcelo, previously founder of Care.com); assistant named 'O'
 - Type: Household/family AI assistant; shared-calendar and task-coordination app
-- Reference: [Ohai reference](../../agents/ohai/README.md) (625 files, 80 skills)
+- Reference: [Ohai reference](../../agents/ohai/README.md) (669 files, 80 skills)
 - Pricing snapshot: Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished
 - Documented limits: Shared household calendars and family task coordination are Premium features
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Menlo Research
 - Type: Open-source local-first desktop AI assistant and model runner (Apache-2.0)
-- Reference: [Jan reference](../../agents/jan/README.md) (625 files, 80 skills)
+- Reference: [Jan reference](../../agents/jan/README.md) (669 files, 80 skills)
 - Pricing snapshot: Jan desktop app: $0, open source; no paid desktop tier verified
 - Documented limits: Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS
 - GitHub: Official repository janhq/jan: 46,915 stars, 3,385 forks, measured 2026-12-27 via GitHub API

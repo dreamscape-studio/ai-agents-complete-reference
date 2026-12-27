@@ -1,0 +1,32 @@
+# Personal.ai — checklists index
+
+[Personal.ai overview](../README.md) | [All agents](../../README.md)
+
+26 items, added in v16.0.0 (2026-12-27).
+
+- [Memory stack curation](memory-stack-curation.md)
+- [Memory block writing](memory-block-writing.md)
+- [Persona creation](persona-creation.md)
+- [Persona directives](persona-directives.md)
+- [Ai copilot drafting](ai-copilot-drafting.md)
+- [Ai autopilot guardrails](ai-autopilot-guardrails.md)
+- [Personal score review](personal-score-review.md)
+- [Document upload training](document-upload-training.md)
+- [Integration stacking](integration-stacking.md)
+- [Gmail memory ingestion](gmail-memory-ingestion.md)
+- [Outlook memory ingestion](outlook-memory-ingestion.md)
+- [Slack channel replies](slack-channel-replies.md)
+- [Zapier memory automation](zapier-memory-automation.md)
+- [Channel group chat](channel-group-chat.md)
+- [Direct message invites](direct-message-invites.md)
+- [Branded ai domain](branded-ai-domain.md)
+- [Voice agent design](voice-agent-design.md)
+- [Text agent design](text-agent-design.md)
+- [Model 4 identity binding](model-4-identity-binding.md)
+- [Connected memory design](connected-memory-design.md)
+- [Episodic memory review](episodic-memory-review.md)
+- [Working memory context](working-memory-context.md)
+- [Graph memory mapping](graph-memory-mapping.md)
+- [On network slm routing](on-network-slm-routing.md)
+- [Executive assistant agent](executive-assistant-agent.md)
+- [24 7 assistant routines](24-7-assistant-routines.md)

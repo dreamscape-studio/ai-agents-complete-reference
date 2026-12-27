@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Nozomio Labs; legal name Nozomio, Inc. in privacy policy and terms
 - Type: Hosted messaging-native personal agent with characters, memory, skills, and a private cloud computer / sandbox per account (some accounts, per privacy policy)
-- Reference: [Folk reference](../../agents/folk/README.md) (625 files, 80 skills)
+- Reference: [Folk reference](../../agents/folk/README.md) (669 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: NOT VERIFIED
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (625 files, 80 skills)
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (669 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: NOT VERIFIED

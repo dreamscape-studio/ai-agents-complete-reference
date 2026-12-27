@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Inflection AI
 - Type: Hosted conversational personal AI companion for web, iPhone and Android, centred on voice conversation, memory and everyday talk
-- Reference: [Pi reference](../../agents/pi/README.md) (625 files, 80 skills)
+- Reference: [Pi reference](../../agents/pi/README.md) (669 files, 80 skills)
 - Pricing snapshot: Free: $0 on web, iPhone and Android; no paid consumer tier and no in-app purchases found 2026-12-26
 - Documented limits: No documented connectors to email, calendar, files or office apps; it talks, it does not execute delegated work
 - GitHub: No official public product repository found as of 2026-12-26; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (625 files, 80 skills)
+- Reference: [Leon reference](../../agents/leon/README.md) (669 files, 80 skills)
 - Pricing snapshot: Leon software: $0, open source under MIT
 - Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
 - GitHub: Official repository leon-ai/leon: 17,800 stars, 1,503 forks, measured 2026-12-27 via GitHub API

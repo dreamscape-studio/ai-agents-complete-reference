@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Crivello Corp, doing business as Lindy (founder/CEO Flo Crivello per Lindy material)
 - Type: Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools
-- Reference: [Lindy reference](../../agents/lindy/README.md) (625 files, 80 skills)
+- Reference: [Lindy reference](../../agents/lindy/README.md) (669 files, 80 skills)
 - Pricing snapshot: Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase
 - Documented limits: Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Inflection AI
 - Type: Hosted conversational personal AI companion for web, iPhone and Android, centred on voice conversation, memory and everyday talk
-- Reference: [Pi reference](../../agents/pi/README.md) (625 files, 80 skills)
+- Reference: [Pi reference](../../agents/pi/README.md) (669 files, 80 skills)
 - Pricing snapshot: Free: $0 on web, iPhone and Android; no paid consumer tier and no in-app purchases found 2026-12-26
 - Documented limits: No documented connectors to email, calendar, files or office apps; it talks, it does not execute delegated work
 - GitHub: No official public product repository found as of 2026-12-26; no star count claimed

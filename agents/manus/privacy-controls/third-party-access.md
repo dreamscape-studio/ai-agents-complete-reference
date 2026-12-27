@@ -1,0 +1,37 @@
+# Manus — Third party access (privacy-control)
+
+[Manus overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+## Why this matters for Manus
+
+Manus is hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. This privacy-control guide is written for that shape and ties directly to your desktop studio permissions work: use the documented surface, not a demo. Checked 2026-12-27; unconfirmed product claims are marked NOT VERIFIED.
+
+## Inputs
+
+- Your current desktop studio permissions setup and one recent real example
+- The outcome you want, with a date and a cost or time ceiling
+- What must never happen without your explicit approval
+
+## Steps
+
+1. Inventory what data the agent holds and what each connection can reach.
+2. Remove access you no longer use; least privilege first.
+3. Run the deletion and export paths before you depend on them.
+4. Write the rules for sensitive topics and other people's data.
+
+## Approval gate
+
+Spending, sending in your name, deleting data or changing accounts waits for your explicit yes. Specific caution: credit system with no fixed published per-task price; cost predictability is weak.
+
+## Evidence of done
+
+- The output itself, saved or linked, dated, with numbers you measured
+- Open questions listed instead of guessed
+- A named owner for the next review date
+
+## Limits
+
+- Credit system with no fixed published per-task price; cost predictability is weak
+- Free tier uses a lighter model with low concurrency/automation caps
+- 2026 ownership disruption, including a reported data backup/deletion window during the Meta unwind — continuity risk
+- Vendor claims are documented claims, not independent tests.

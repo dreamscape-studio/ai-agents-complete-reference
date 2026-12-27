@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Spear Street Technology, Inc. (doing business as Instinct)
 - Type: Closed cloud personal assistant, text and phone first
-- Reference: [Instinct reference](../../agents/instinct/README.md) (626 files, 80 skills)
+- Reference: [Instinct reference](../../agents/instinct/README.md) (670 files, 80 skills)
 - Pricing snapshot: Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present
 - Documented limits: Access has been invite/waitlist controlled; general availability is NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (625 files, 80 skills)
+- Reference: [goose reference](../../agents/goose/README.md) (669 files, 80 skills)
 - Pricing snapshot: goose software: $0 under Apache-2.0
 - Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
 - GitHub: aaif-goose/goose (Apache-2.0); about 58,000 GitHub stars reported 2026-12-23 (approximate, third-party count)

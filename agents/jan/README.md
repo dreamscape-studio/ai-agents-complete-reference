@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Jan-specific material: 625 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Jan-specific material: 669 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -108,6 +108,14 @@ Original, Jan-specific material: 625 files in total — 10 overview pages, 38 ca
 | [community](community/README.md) | 10 |
 
 | [lifecycle](lifecycle/README.md) | 10 |
+
+| [memory-design](memory-design/README.md) | 10 |
+
+| [voice-interaction](voice-interaction/README.md) | 10 |
+
+| [privacy-controls](privacy-controls/README.md) | 10 |
+
+| [decision-support](decision-support/README.md) | 10 |
 
 Measured counts: recount with `find agents/jan -type f | wc -l` from the repository root.
 

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: rabbit inc. (founded by Jesse Lyu)
 - Type: Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware
-- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (625 files, 80 skills)
+- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (669 files, 80 skills)
 - Pricing snapshot: New accounts: one-time free rabbit-hosted usage plus 30 free phone minutes, no card/key required
 - Documented limits: High-privilege local agent: terminal/file/app control is powerful and risky, especially in full-access modes
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Delphi, founded by Dara Ladjevardian
 - Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
-- Reference: [Delphi reference](../../agents/delphi/README.md) (625 files, 80 skills)
+- Reference: [Delphi reference](../../agents/delphi/README.md) (669 files, 80 skills)
 - Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
 - Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed

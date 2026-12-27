@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Wordbricks, Inc.
 - Type: Hosted, messaging-first personal AI agent; individual consumers, 18+
-- Reference: [Doti reference](../../agents/doti/README.md) (625 files, 80 skills)
+- Reference: [Doti reference](../../agents/doti/README.md) (669 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: 18 or older; individual consumers only.
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Khoj Inc. and open-source contributors
 - Type: Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations
-- Reference: [Khoj reference](../../agents/khoj/README.md) (625 files, 80 skills)
+- Reference: [Khoj reference](../../agents/khoj/README.md) (669 files, 80 skills)
 - Pricing snapshot: Self-hosted software: $0 licence fee under AGPL-3.0
 - Documented limits: Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
 - GitHub: khoj-ai/khoj (AGPL-3.0); about 39,000 GitHub stars reported 2026-12-26 (approximate, third-party count)

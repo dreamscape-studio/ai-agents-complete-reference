@@ -1,5 +1,10 @@
 # Release notes
 
+## v16.0.0 — 2026-12-27
+
+Three new complete references (Personal.ai, Open Interpreter, LM Studio), four new categories in every one of the 40 agent references (memory-design, voice-interaction, privacy-controls, decision-support), 780 pairwise comparisons, 40 installable packs, ROADMAP/LAUNCH-POSTS stale-count fixes, and counts regenerated across README, site, data API and catalog. Catalog 36,407 items, 36,876 files, verify PASS.
+
+
 ## v15.0.0 — 2026-12-27
 
 Three new complete references (Delphi, Leon, Jan), four new categories in every one of the 37 agent references (research-methods, quality-assurance, community, lifecycle), 666 pairwise comparisons, 37 installable packs, the 15 ecosystem references, a release-completeness gate, and stale-count fixes across README, site, data API and catalog. Catalog 32,655 items, 33,116 files, verify PASS.

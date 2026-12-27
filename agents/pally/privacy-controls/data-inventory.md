@@ -1,0 +1,37 @@
+# Pally — Data inventory (privacy-control)
+
+[Pally overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+## Why this matters for Pally
+
+Pally is closed cloud assistant inside existing messaging apps; optional cloud Mac. This privacy-control guide is written for that shape and ties directly to your escalation rules work: use the documented surface, not a demo. Checked 2026-12-27; unconfirmed product claims are marked NOT VERIFIED.
+
+## Inputs
+
+- Your current escalation rules setup and one recent real example
+- The outcome you want, with a date and a cost or time ceiling
+- What must never happen without your explicit approval
+
+## Steps
+
+1. Inventory what data the agent holds and what each connection can reach.
+2. Remove access you no longer use; least privilege first.
+3. Run the deletion and export paths before you depend on them.
+4. Write the rules for sensitive topics and other people's data.
+
+## Approval gate
+
+Spending, sending in your name, deleting data or changing accounts waits for your explicit yes. Specific caution: numerical usage limit is unpublished.
+
+## Evidence of done
+
+- The output itself, saved or linked, dated, with numbers you measured
+- Open questions listed instead of guessed
+- A named owner for the next review date
+
+## Limits
+
+- Numerical usage limit is unpublished
+- Privacy policy states data may train/evaluate Pally models unless you opt out (Google data excluded from generalised training)
+- Connecting WhatsApp, iMessage, email, banking and saved logins is extensive exposure
+- Vendor claims are documented claims, not independent tests.

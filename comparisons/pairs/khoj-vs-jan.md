@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Khoj Inc. and open-source contributors
 - Type: Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations
-- Reference: [Khoj reference](../../agents/khoj/README.md) (625 files, 80 skills)
+- Reference: [Khoj reference](../../agents/khoj/README.md) (669 files, 80 skills)
 - Pricing snapshot: Self-hosted software: $0 licence fee under AGPL-3.0
 - Documented limits: Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
 - GitHub: khoj-ai/khoj (AGPL-3.0); about 39,000 GitHub stars reported 2026-12-26 (approximate, third-party count)
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Menlo Research
 - Type: Open-source local-first desktop AI assistant and model runner (Apache-2.0)
-- Reference: [Jan reference](../../agents/jan/README.md) (625 files, 80 skills)
+- Reference: [Jan reference](../../agents/jan/README.md) (669 files, 80 skills)
 - Pricing snapshot: Jan desktop app: $0, open source; no paid desktop tier verified
 - Documented limits: Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS
 - GitHub: Official repository janhq/jan: 46,915 stars, 3,385 forks, measured 2026-12-27 via GitHub API

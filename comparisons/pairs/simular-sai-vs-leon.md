@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (625 files, 80 skills)
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (669 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: NOT VERIFIED
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (625 files, 80 skills)
+- Reference: [Leon reference](../../agents/leon/README.md) (669 files, 80 skills)
 - Pricing snapshot: Leon software: $0, open source under MIT
 - Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
 - GitHub: Official repository leon-ai/leon: 17,800 stars, 1,503 forks, measured 2026-12-27 via GitHub API

@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: MainFunc Inc. / Genspark (co-founders reported as Eric Jing and Kay Zhu, 2023); core agent: Super Agent
 - Type: General-purpose AI workspace / multi-agent productivity platform
-- Reference: [Genspark reference](../../agents/genspark/README.md) (625 files, 80 skills)
+- Reference: [Genspark reference](../../agents/genspark/README.md) (669 files, 80 skills)
 - Pricing snapshot: Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week
 - Documented limits: Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Menlo Research
 - Type: Open-source local-first desktop AI assistant and model runner (Apache-2.0)
-- Reference: [Jan reference](../../agents/jan/README.md) (625 files, 80 skills)
+- Reference: [Jan reference](../../agents/jan/README.md) (669 files, 80 skills)
 - Pricing snapshot: Jan desktop app: $0, open source; no paid desktop tier verified
 - Documented limits: Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS
 - GitHub: Official repository janhq/jan: 46,915 stars, 3,385 forks, measured 2026-12-27 via GitHub API

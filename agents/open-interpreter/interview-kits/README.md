@@ -1,0 +1,11 @@
+# Open Interpreter — interview-kits index
+
+[Open Interpreter overview](../README.md) | [All agents](../../README.md)
+
+5 items, added in v16.0.0 (2026-12-27).
+
+- [Sandbox permission profiles](sandbox-permission-profiles.md)
+- [Approval prompt review](approval-prompt-review.md)
+- [Agents md authoring](agents-md-authoring.md)
+- [Agents skills authoring](agents-skills-authoring.md)
+- [Mcp server configuration](mcp-server-configuration.md)

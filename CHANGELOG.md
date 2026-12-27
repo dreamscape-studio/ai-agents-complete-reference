@@ -1,5 +1,13 @@
 ## [Unreleased]
 
+## [16.0.0] - 2026-12-27
+
+- Three new complete personal-agent references: Personal.ai (identity-bound AI memory platform, sales-led pricing, no self-serve plans verified), Open Interpreter (Apache-2.0 terminal computer agent, 69,130 GitHub stars) and LM Studio (free local-LLM desktop app with local API server, MCP host and SDKs), each with the full category set, checked 2026-12-27 with NOT VERIFIED marked.
+- Equal expansion of every one of the 40 references: four new categories (memory-design, voice-interaction, privacy-controls, decision-support), 10 items each plus indexes, 44 new files per agent tied to its documented shape and skills. Every agent now has 669-670 files; 26,762 agent files in total.
+- Pairwise comparisons grow to 780 pages (every pair of 40 agents); installable packs to 40 (3,201 skills); site agent pages, pricing page, sitemap, data API and catalog regenerated.
+- Review fixes: ROADMAP stale agent count (31) and date corrected; LAUNCH-POSTS script count made consistent (1,003); stale counts swept across README, site, data API, banner and charts.
+- Catalog grows to 36,407 items; 36,876 files.
+
 ## [15.0.0] - 2026-12-27
 
 - Three new complete personal-agent references: Delphi (hosted Digital Mind, free tier plus $5,000/year Scaler), Leon (MIT self-hosted agent, 17,800 GitHub stars) and Jan (Apache-2.0 local-first desktop assistant, 46,915 GitHub stars), each with the full category set, checked 2026-12-27 with NOT VERIFIED marked.
@@ -80,6 +88,14 @@
 - Every agent reference expanded to 310-311 files with the full Muse category set; 12 new personal agents added (Tomo, Simular Sai, Doti, Fyxer, Boardy, Caddy, Folk, Ask Proxy, Maverick, Orbits, OpenAI dots, Gemini Spark), for 31 agent references and 9612 agent files; catalog grows to 18,325 items.
 
 ## [Unreleased]
+
+## [16.0.0] - 2026-12-27
+
+- Three new complete personal-agent references: Personal.ai (identity-bound AI memory platform, sales-led pricing, no self-serve plans verified), Open Interpreter (Apache-2.0 terminal computer agent, 69,130 GitHub stars) and LM Studio (free local-LLM desktop app with local API server, MCP host and SDKs), each with the full category set, checked 2026-12-27 with NOT VERIFIED marked.
+- Equal expansion of every one of the 40 references: four new categories (memory-design, voice-interaction, privacy-controls, decision-support), 10 items each plus indexes, 44 new files per agent tied to its documented shape and skills. Every agent now has 669-670 files; 26,762 agent files in total.
+- Pairwise comparisons grow to 780 pages (every pair of 40 agents); installable packs to 40 (3,201 skills); site agent pages, pricing page, sitemap, data API and catalog regenerated.
+- Review fixes: ROADMAP stale agent count (31) and date corrected; LAUNCH-POSTS script count made consistent (1,003); stale counts swept across README, site, data API, banner and charts.
+- Catalog grows to 36,407 items; 36,876 files.
 
 - Added 20 studio-method skills adopted with original wording from anthropics/skills (Apache-2.0), obra/superpowers (MIT), mattpocock/skills (MIT), danielmiessler/LifeOS (MIT), and tech-leads-club/agent-skills (CC-BY-4.0); skills 4,216, catalog 8,903 items.
 

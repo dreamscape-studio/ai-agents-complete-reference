@@ -94,6 +94,14 @@ Original, Lindy-specific material expanding the ten overview pages above: Slack/
 
 | [lifecycle](lifecycle/README.md) | 10 |
 
+| [memory-design](memory-design/README.md) | 10 |
+
+| [voice-interaction](voice-interaction/README.md) | 10 |
+
+| [privacy-controls](privacy-controls/README.md) | 10 |
+
+| [decision-support](decision-support/README.md) | 10 |
+
 Measured counts: each category index lists its items; recount with `find agents/lindy/<category> -type f | wc -l` from the repository root (skills and bundles contain one directory per item; scripts are `.py` files plus their index).
 
 

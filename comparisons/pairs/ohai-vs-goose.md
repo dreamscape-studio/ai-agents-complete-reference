@@ -8,7 +8,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Ohai.ai (founded by Sheila Lirio Marcelo, previously founder of Care.com); assistant named 'O'
 - Type: Household/family AI assistant; shared-calendar and task-coordination app
-- Reference: [Ohai reference](../../agents/ohai/README.md) (625 files, 80 skills)
+- Reference: [Ohai reference](../../agents/ohai/README.md) (669 files, 80 skills)
 - Pricing snapshot: Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished
 - Documented limits: Shared household calendars and family task coordination are Premium features
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (625 files, 80 skills)
+- Reference: [goose reference](../../agents/goose/README.md) (669 files, 80 skills)
 - Pricing snapshot: goose software: $0 under Apache-2.0
 - Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
 - GitHub: aaif-goose/goose (Apache-2.0); about 58,000 GitHub stars reported 2026-12-23 (approximate, third-party count)

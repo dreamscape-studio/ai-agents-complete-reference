@@ -1,6 +1,6 @@
 {
  "schema": "ai-agents-complete-reference/packs@1",
- "count": 37,
+ "count": 40,
  "packs": [
   {
    "agent": "ask-proxy",
@@ -223,6 +223,24 @@
    "name": "Jan",
    "skills": 80,
    "path": "packs/jan/pack.json"
+  },
+  {
+   "agent": "personal-ai",
+   "name": "Personal.ai",
+   "skills": 80,
+   "path": "packs/personal-ai/pack.json"
+  },
+  {
+   "agent": "open-interpreter",
+   "name": "Open Interpreter",
+   "skills": 80,
+   "path": "packs/open-interpreter/pack.json"
+  },
+  {
+   "agent": "lm-studio",
+   "name": "LM Studio",
+   "skills": 80,
+   "path": "packs/lm-studio/pack.json"
   }
  ]
 }

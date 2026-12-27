@@ -589,6 +589,60 @@
     "0.x versioning: settings, CLI surface and integrations may change between releases",
     "Small local models can produce confident errors; source checking still required for professional, medical, legal or financial work"
    ]
+  },
+  {
+   "slug": "personal-ai",
+   "name": "Personal.ai",
+   "lowest_documented_monthly_usd": null,
+   "pricing_snapshot": [
+    "Official pricing page: no plans, prices, free tier or billing periods published; MODEL-4 is deployed on the operator's network under one scoped agreement",
+    "Call to action is sales-led (carrier briefing / talk to sales); enterprise quote required",
+    "Legacy third-party listings (Starter ~$15/month, Pro ~$40/month) appear discontinued: NOT VERIFIED as currently purchasable",
+    "Free tier or trial for new individual users: NOT VERIFIED"
+   ],
+   "documented_limits": [
+    "No transparent self-serve pricing: the official pricing page publishes no consumer plans; buying is sales-led",
+    "Consumer product deprioritised in 2026 positioning, which leads with telecom operators",
+    "Document uploads limited to PDF, DOCX, MD and TXT under 10MB",
+    "Apple sign-up/login documented as iOS-only; web/desktop need email verification-code login",
+    "No official GitHub repository verified and memory/model export NOT VERIFIED on official pages checked"
+   ]
+  },
+  {
+   "slug": "open-interpreter",
+   "name": "Open Interpreter",
+   "lowest_documented_monthly_usd": 0.0,
+   "pricing_snapshot": [
+    "Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees",
+    "Desktop Free: $0/month reported by third-party summaries: NOT VERIFIED on an official pricing page",
+    "Desktop Pro: $20/month reported by third-party summaries: NOT VERIFIED on an official pricing page",
+    "Desktop Business/custom: $60/month and custom pricing reported by third parties; per-user terms NOT VERIFIED"
+   ],
+   "documented_limits": [
+    "Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals",
+    "Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary",
+    "Quality depends heavily on the chosen model and harness; low-cost models are less reliable on ambiguous long-horizon work",
+    "Product-line confusion: Rust terminal agent, desktop app, legacy Python project and dormant 01 device work are distinct",
+    "Hosted-model requests are routed through Open Interpreter servers and logged up to 30 days per official docs; desktop control availability NOT VERIFIED"
+   ]
+  },
+  {
+   "slug": "lm-studio",
+   "name": "LM Studio",
+   "lowest_documented_monthly_usd": 0.0,
+   "pricing_snapshot": [
+    "LM Studio app + llmster (local): $0, free for personal and work use since 2025-07-08; you supply the hardware",
+    "Bionic Free: $0/month, local models, offline voice transcription, LM Link up to 5 devices, limited web search",
+    "Bionic+: $20/month, US-hosted open-weight cloud models, web search and page extraction, LM Link up to 20 devices",
+    "Pro: $100/month, 5x usage limits, LM Link up to 100 devices, frontier-model usage; Teams/Enterprise exact price NOT VERIFIED"
+   ],
+   "documented_limits": [
+    "Proprietary app: GUI and llmster runtime are closed-source; only CLI, SDKs and MLX engine are MIT",
+    "Hardware-bound quality and speed: small local models are far weaker than frontier cloud models at tool calling and long-context reasoning",
+    "macOS requires Apple Silicon; Windows needs AVX2 with 16GB+ RAM recommended; Linux ships as AppImage",
+    "A model runner/workbench, not a full autonomous agent by itself; untrusted MCP servers can run arbitrary code",
+    "No built-in cloud fallback in the core app; hosted models, web search and team features need the separate Bionic app and paid tiers"
+   ]
   }
  ]
 }

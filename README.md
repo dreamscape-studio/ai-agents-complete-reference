@@ -2,7 +2,7 @@
 
 ![AI Agents - Complete - Reference banner](assets/banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v15.0.0-blue)](RELEASE-NOTES.md)
+[![Release](https://img.shields.io/badge/release-v16.0.0-blue)](RELEASE-NOTES.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![skills](https://img.shields.io/badge/skills-4216-purple)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
@@ -23,7 +23,7 @@
 [![comparisons](https://img.shields.io/badge/comparisons-41-purple)](comparisons/README.md)
 [![worksheets](https://img.shields.io/badge/worksheets-60-purple)](worksheets/README.md)
 [![message-packs](https://img.shields.io/badge/message--packs-40-purple)](message-packs/README.md)
-[![agents](https://img.shields.io/badge/agents-37-purple)](agents/README.md)
+[![agents](https://img.shields.io/badge/agents-40-purple)](agents/README.md)
 [![Unofficial](https://img.shields.io/badge/status-unofficial%20community-orange)](#important--unofficial)
 
 > **Important — unofficial.** This is a community reference written from
@@ -38,7 +38,7 @@
 Muse is Meta's personal agent: each user gets an agent on its own dedicated
 computer that persists between conversations and can research, build,
 schedule, and act on connected accounts with the user's approval. This repo
-collects the full capability map and a searchable catalog of 32,655 items — complete references for 37 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,003 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
+collects the full capability map and a searchable catalog of 36,407 items — complete references for 40 personal AI agents alongside Muse, 4,216 skills, 1,022 prompts, 1,132 templates, 1,003 scripts, 143 bundles, playbooks, case studies, interview kits, study plans, troubleshooting guides, comparisons, worksheets, message packs, checklists, glossaries, decision trees, rubrics, connector guides, examples, and honest limits — in one place.
 
 | [Quick start](#quick-start) | [Skills](skills/README.md) | [Prompts](prompts/README.md) | [Templates](templates/README.md) | [Scripts](scripts/README.md) | [Bundles](bundles/README.md) | [Examples](examples/README.md) |
 |---|---|---|---|---|---|---|
@@ -48,7 +48,7 @@ collects the full capability map and a searchable catalog of 32,655 items — co
 ## Start on the web
 
 - [Searchable catalog](https://dreamscape-studio.github.io/ai-agents-complete-reference/site/) — every item, one search box, cost calculator.
-- [All 37 agents](https://dreamscape-studio.github.io/ai-agents-complete-reference/site/agents/) — one landing page per agent with pricing, skills and comparisons.
+- [All 40 agents](https://dreamscape-studio.github.io/ai-agents-complete-reference/site/agents/) — one landing page per agent with pricing, skills and comparisons.
 - [Pricing compared](https://dreamscape-studio.github.io/ai-agents-complete-reference/site/pricing.html) — dated snapshots, NOT VERIFIED marked.
 - [Choose-agent guides](https://dreamscape-studio.github.io/ai-agents-complete-reference/site/guides.html) — 24 use-case shortlists with trial plans.
 - [Weekly updates](updates/README.md) — verified changes every week; subscribe by [RSS](site/feed.xml).
@@ -71,7 +71,7 @@ collects the full capability map and a searchable catalog of 32,655 items — co
 
 | Collection | Count | What it is |
 |---|---:|---|
-| [Agent references](agents/README.md) | 37 | Complete reference per personal AI agent: capabilities, channels, pricing, limits, prompts, templates, checklists, safety, sources (23,127 files) |
+| [Agent references](agents/README.md) | 40 | Complete reference per personal AI agent: capabilities, channels, pricing, limits, prompts, templates, checklists, safety, sources (26,762 files) |
 | [Guides](docs/01-what-is-muse.md) | 24 | Muse explained area by area |
 | [Capability pages](docs/capabilities/README.md) | 78 | One page per capability, with examples and limits |
 | [Connector guides](docs/connectors/README.md) | 204 | One guide per service: what connecting enables, tasks, limits |
@@ -93,16 +93,16 @@ collects the full capability map and a searchable catalog of 32,655 items — co
 | [Glossaries](glossaries/README.md) | 100 | Specialised glossaries in plain English |
 | [Decision trees](decision-trees/README.md) | 100 | Structured choices with criteria and red flags |
 | [Rubrics](rubrics/README.md) | 100 | Evaluation rubrics with level descriptors and evidence |
-| [Catalog](catalog.json) | 32,655 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
-| [Skill packs](packs/README.md) | 37 | One-command installable pack per agent (2,961 deepened skills: worked example, failure modes, verification, safety, capability grounding) via the agentref CLI |
+| [Catalog](catalog.json) | 36,407 | Machine-readable index of every item; search it at site/index.html or with scripts/find_items.py |
+| [Skill packs](packs/README.md) | 40 | One-command installable pack per agent (3,201 deepened skills: worked example, failure modes, verification, safety, capability grounding) via the agentref CLI |
 | [agentref CLI](tools/README.md) | 1 | Search, compare pricing/limits, install packs; local or remote mode |
 | [Structured data](data/README.md) | 7 | agents, packs, catalog, API index, price history, price changes, skill quality |
 | [Runnable examples](examples-runnable/README.md) | 4 | Tested working code over the structured data |
 | [Choose-agent guides](guides/choose-agent/README.md) | 24 | Use-case shortlists with one-week trial plans |
-| [Pairwise comparisons](comparisons/pairs/README.md) | 666 | One documented comparison page per agent pair |
+| [Pairwise comparisons](comparisons/pairs/README.md) | 780 | One documented comparison page per agent pair |
 | [Use-case packs](packs/use-cases/README.md) | 16 | Complete packs by job, installable with agentref |
 | [Data API](docs/data-api.md) | 10 | Static JSON endpoints, price history, RSS feed |
-| [Skill quality gate](tools/skill_quality.py) | 7,177 | Automatic structure/depth check for every skill, in CI |
+| [Skill quality gate](tools/skill_quality.py) | 7,417 | Automatic structure/depth check for every skill, in CI |
 | [Cost calculator](site/index.html) | 1 | Interactive months/seats/budget calculator on the site |
 | [Video scripts](videos/README.md) | 12 | Complete shooting scripts; 12 produced explainer MP4s with subtitles and thumbnails |
 | [Roadmap](ROADMAP.md) | 1 | Direction, non-goals, contribution routes |
@@ -153,7 +153,7 @@ Full searchable index: [skills/README.md](skills/README.md).
 
 ## Personal AI agent references
 
-Complete references for 37 personal AI agents besides Muse, each with
+Complete references for 40 personal AI agents besides Muse, each with
 overview, capabilities, channels and integrations, pricing and limits,
 getting started, original prompts, templates and checklists, safety and
 privacy, and sources — checked 2026-12-25 to 2026-12-27, with NOT VERIFIED marked
@@ -161,7 +161,7 @@ where official sources could not confirm a claim. GitHub stars are
 reported only where an official public product repository exists; see
 each reference for its dated count.
 
-[All 37 agent references](agents/README.md): Ask Proxy, Boardy, Boski, Caddy, Comma, Delphi, Doti, Fambot, Folk, Fyxer, Gemini Spark, Genspark, goose, Grok Bot, Hark Pro, Instinct, Jan, Khoj, Leon, Lindy, Manus, Martin, Maverick, Ohai, Ollie, OpenAI dots, OpenClaw, Orbits, Pally, Pi, Poke, rabbit OS3, Rene, Simular Sai, szn, Tomo, Town.
+[All 40 agent references](agents/README.md): Ask Proxy, Boardy, Boski, Caddy, Comma, Delphi, Doti, Fambot, Folk, Fyxer, Gemini Spark, Genspark, goose, Grok Bot, Hark Pro, Instinct, Jan, Khoj, Leon, Lindy, LM Studio, Manus, Martin, Maverick, Ohai, Ollie, Open Interpreter, OpenAI dots, OpenClaw, Orbits, Pally, Personal.ai, Pi, Poke, rabbit OS3, Rene, Simular Sai, szn, Tomo, Town.
 
 ## Featured bundles
 
@@ -229,7 +229,7 @@ and rejected, and why.
 
 - [Agent frameworks](docs/frameworks/README.md) — frameworks for building agents, starting with Google ADK for TypeScript
 - [Agent ecosystem](docs/ecosystem/README.md) — 15 protocol, model, harness, tool and transport references (A2A, AG-UI, Orca, iroh, ast-grep and more), licence-verified 2026-12-26
-- [Agent references index](agents/README.md) — 37 personal AI agents, 23,127 files
+- [Agent references index](agents/README.md) — 40 personal AI agents, 26,762 files
 - [Skills index](skills/README.md) — every skill by category
 - [Prompts index](prompts/README.md) — 1022 ready-to-copy prompts by category
 - [Templates index](templates/README.md) — every template by category
@@ -249,9 +249,9 @@ and rejected, and why.
 
 ## Repository structure
 
-![Repository structure](assets/structure-v15.svg)
+![Repository structure](assets/structure-v16.svg)
 
-![Growth by release](assets/growth-v15.svg)
+![Growth by release](assets/growth-v16.svg)
 
 ## Quality checks
 
@@ -272,7 +272,7 @@ the real files. Counts in this README are therefore measured, not claimed.
 - [SUPPORT.md](SUPPORT.md) — where to ask what
 - [SECURITY.md](SECURITY.md) — reporting security problems
 - [CHANGELOG.md](CHANGELOG.md) and [RELEASE-NOTES.md](RELEASE-NOTES.md) —
-  version history; current release **v15.0.0**
+  version history; current release **v16.0.0**
 - [GROWTH.md](GROWTH.md) — how the library keeps growing with licence and
   quality checks
 - [GITHUB-SETUP.md](GITHUB-SETUP.md) — publishing settings, topics, and the

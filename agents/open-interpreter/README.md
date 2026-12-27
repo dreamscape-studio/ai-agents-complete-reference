@@ -1,0 +1,123 @@
+# Open Interpreter — complete reference
+
+[All agents](../README.md) | [Repository home](../../README.md)
+
+> Unofficial community reference, checked 2026-12-27. Not affiliated with Open Interpreter or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+
+## What it is
+
+Open Interpreter began in 2023 as a local natural-language code-execution agent; the current official terminal product is a Rust agent designed for low-cost and open-weight models such as Kimi, Qwen and DeepSeek. It reads and edits project files, runs commands inside an OS-level sandbox, supports many hosted and local providers, and reuses portable configuration such as AGENTS.md, skills and MCP servers. A related desktop app extends the approach to files, browsers and Office documents. The original Python implementation continues separately as a community fork; do not confuse the two.
+
+| Field | Detail |
+|---|---|
+| Official name | Open Interpreter |
+| Maker | Open Interpreter project, created by Killian Lucas |
+| Type | Open-source terminal coding/computer agent (Apache-2.0 Rust version), provider-agnostic and optimised for low-cost and open-weight models, plus a related desktop workstation app |
+| GitHub repository | Official repository openinterpreter/openinterpreter: 69,130 stars, 5,957 forks, measured 2026-12-27 via GitHub |
+| Checked | 2026-12-27 |
+
+## Documented capabilities at a glance
+
+- Reads project files, edits code, reviews changes and runs terminal commands from natural language
+- Native OS-level sandboxing on macOS, Linux and Windows
+- Sandbox mode separated from approval policy: read-only, workspace-write and full-access profiles
+- Filesystem and network gating with explicit approval before escalating beyond the workspace
+- Switch providers and models from the terminal UI with /model
+- Built-in providers (OpenAI, Amazon Bedrock, Ollama, LM Studio) plus a catalog including Anthropic, OpenRouter, DeepSeek, Kimi, Qwen and Groq
+- Custom OpenAI-compatible, Responses-compatible and Anthropic Messages-compatible providers
+- Model-specific harnesses switchable with /harness, including Claude Code, Kimi CLI, Qwen Code and SWE-agent shapes
+- Reuses AGENTS.md, shared .agents/skills, skills, MCP servers and hooks
+- Session resume/fork, non-interactive exec, ACP editor integration and a built-in QA skill for testing interfaces
+
+Full list with workflow patterns: [capabilities.md](capabilities.md).
+
+## Strengths
+
+- Model choice and cost control: harnesses tuned for low-cost/open-weight models reduce single-vendor dependence
+- Local and bring-your-own-key options keep requests off Open Interpreter servers, per the official FAQ
+- Portability through AGENTS.md, .agents/skills, MCP and ACP standards
+- Sandbox-first execution with explicit permission profiles and approval prompts
+
+## Honest limits
+
+- Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals
+- Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary
+- Quality depends heavily on the chosen model and harness; low-cost models are less reliable on ambiguous long-horizon work
+- Product-line confusion: Rust terminal agent, desktop app, legacy Python project and dormant 01 device work are distinct
+- Hosted-model requests are routed through Open Interpreter servers and logged up to 30 days per official docs; desktop control availability NOT VERIFIED
+
+Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
+
+## In this section
+
+- [Capabilities](capabilities.md) — documented capabilities and how to delegate well
+- [Channels and integrations](channels-and-integrations.md) — where it lives and what it connects to
+- [Pricing and limits](pricing-and-limits.md) — published prices on 2026-12-27 and documented limits
+- [Getting started](getting-started.md) — a safe first-week plan
+- [Prompts](prompts.md) — original ready-to-copy prompts for Open Interpreter
+- [Templates](templates.md) — original delegation and review templates
+- [Checklists](checklists.md) — original checklists before, during and after delegation
+- [Safety and privacy](safety-and-privacy.md) — trust boundary, approvals and data hygiene
+- [Sources](sources.md) — official links and sources checked
+
+## Expanded reference library
+
+Original, Open Interpreter-specific material: 669 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+
+| Category | Items |
+|---|---:|
+| [skills](skills/README.md) | 80 |
+| [prompts](prompts/README.md) | 60 |
+| [templates](templates/README.md) | 60 |
+| [examples](examples/README.md) | 26 |
+| [checklists](checklists/README.md) | 26 |
+| [glossaries](glossaries/README.md) | 8 |
+| [decision-trees](decision-trees/README.md) | 8 |
+| [rubrics](rubrics/README.md) | 8 |
+| [playbooks](playbooks/README.md) | 18 |
+| [case-studies](case-studies/README.md) | 6 |
+| [comparisons](comparisons/README.md) | 6 |
+| [troubleshooting](troubleshooting/README.md) | 18 |
+| [message-packs](message-packs/README.md) | 6 |
+| [study-plans](study-plans/README.md) | 5 |
+| [interview-kits](interview-kits/README.md) | 5 |
+| [worksheets](worksheets/README.md) | 8 |
+| [workflows](workflows/README.md) | 15 |
+| [integrations](integrations/README.md) | 12 |
+| [automations](automations/README.md) | 12 |
+| [evaluations](evaluations/README.md) | 10 |
+| [migration-guides](migration-guides/README.md) | 8 |
+| [accessibility](accessibility/README.md) | 8 |
+| [localization](localization/README.md) | 8 |
+| [security-audits](security-audits/README.md) | 10 |
+| [cost-models](cost-models/README.md) | 8 |
+| [failure-modes](failure-modes/README.md) | 10 |
+| [user-journeys](user-journeys/README.md) | 10 |
+| [data-exports](data-exports/README.md) | 8 |
+| [scripts](scripts/README.md) | 20 |
+| [bundles](bundles/README.md) | 10 |
+| [benchmarks](benchmarks/README.md) | 10 |
+| [governance](governance/README.md) | 10 |
+| [onboarding](onboarding/README.md) | 10 |
+| [support](support/README.md) | 10 |
+| [research-methods](research-methods/README.md) | 10 |
+| [quality-assurance](quality-assurance/README.md) | 10 |
+| [community](community/README.md) | 10 |
+| [lifecycle](lifecycle/README.md) | 10 |
+
+| [memory-design](memory-design/README.md) | 10 |
+
+| [voice-interaction](voice-interaction/README.md) | 10 |
+
+| [privacy-controls](privacy-controls/README.md) | 10 |
+
+| [decision-support](decision-support/README.md) | 10 |
+
+Measured counts: recount with `find agents/open-interpreter -type f | wc -l` from the repository root.
+
+## Official links
+
+- [Open Interpreter](https://www.openinterpreter.com/)
+- [Open Interpreter CLI](https://www.openinterpreter.com/cli)
+- [Open Interpreter on GitHub](https://github.com/openinterpreter/openinterpreter)
+- [Terminal models documentation](https://www.openinterpreter.com/docs/terminal/models)
