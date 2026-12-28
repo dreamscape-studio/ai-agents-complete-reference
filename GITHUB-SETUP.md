@@ -7,7 +7,7 @@ word in the description and at the top of the README.
 - Display name: AI Agents - Complete - Reference
 - Licence: MIT (Copyright (c) 2026 DreamScape) for original material;
   collected items keep their licences in ATTRIBUTION.md
-- Description (v17.0.0 published numbers, applied 2026-12-28): AI Agents - Complete -
+- Description (v17.0.1 published numbers, applied 2026-12-28): AI Agents - Complete -
   Reference: the complete unofficial reference for personal AI agents —
   Muse plus 43 agent references, 4216 skills, 1022 prompts, 1132
   templates, 1003 safe scripts, 143 bundles, playbooks, checklists,
@@ -17,8 +17,7 @@ word in the description and at the top of the README.
 - Social preview image: upload `assets/social-preview.png` (1280x640)
   under Settings -> General -> Social preview.
 - Banner: `assets/banner.svg` is linked at the top of the README.
-- Release: latest published tag `v17.0.0`, title `v17.0.0 — 43 agents: Aider,
-  AnythingLLM, GPT4All added`, notes from RELEASE-NOTES.md. A pushed VERSION
+- Release: latest published tag `v17.0.1`, title `v17.0.1 — site touch-target patch fix`, notes from RELEASE-NOTES.md. A pushed VERSION
   without its matching GitHub Release (marked Latest) is an incomplete
   release; `scripts/dev/verify_repo.py` gates on this.
 - GitHub Pages (catalog site): Settings -> Pages -> Build and deployment

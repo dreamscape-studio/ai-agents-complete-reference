@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [17.0.1] - 2026-12-28
+
+- Patch fix published immediately, not held for the next daily release: site navigation and footer links now meet the 44px touch-target minimum (min-height 44px, inline-flex), and tools/design_gate.py enforces it — a planted 30px reduction fails the gate as required. No catalog or agent content changes; counts unchanged (43 agents, catalog 40,432 items, 40,912 files).
+
 ## [17.0.0] - 2026-12-28
 
 - Three new complete personal-agent references: Aider (Apache-2.0 terminal AI pair-programming tool, 50,628 GitHub stars), AnythingLLM (MIT local-first document/agent workspace, 69,704 stars, Cloud $50/$99 per month) and GPT4All (MIT local-LLM desktop app and SDK, 77,338 stars, maintenance appears frozen since February 2025), each with the full category set, checked 2026-12-28 with NOT VERIFIED marked.

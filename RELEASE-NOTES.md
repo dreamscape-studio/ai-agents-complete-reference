@@ -1,5 +1,9 @@
 # Release notes
 
+## v17.0.1 — 2026-12-28
+
+Immediate patch fix: site navigation and footer links meet the 44px touch-target minimum, enforced by tools/design_gate.py (planted 30px reduction fails). No content or count changes: 43 agents, catalog 40,432 items, 40,912 files, verify PASS.
+
 ## v17.0.0 — 2026-12-28
 
 Three new complete references (Aider, AnythingLLM, GPT4All), four new categories in every one of the 43 agent references (tool-use-design, human-handoff, reliability-engineering, knowledge-management), 903 pairwise comparisons, 43 installable packs, LAUNCH-POSTS/site-updates stale-count fixes, and counts regenerated across README, site, data API and catalog. Catalog 40,432 items, 40,912 files, verify PASS.
