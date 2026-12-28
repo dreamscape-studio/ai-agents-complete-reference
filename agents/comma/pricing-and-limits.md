@@ -18,7 +18,7 @@ Prices change. Treat this as a dated snapshot and confirm on the official pricin
 - Self-hosted: no Comma plan/card/credits; you pay infrastructure and model providers
 - Credits display as 1,000 = $1, do not roll over; cloud computer/storage consume credits while used
 
-GitHub repository  [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 855 stars as of 2026-12-25
+GitHub repository  [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 863 stars, 77 forks, AGPL-3.0, measured 2026-12-28 via GitHub API
 
 ## Documented limits and risks
 

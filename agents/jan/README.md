@@ -13,7 +13,7 @@ Jan is a local-first desktop assistant for Windows, macOS and Linux: download an
 | Official name | Jan |
 | Maker | Menlo Research |
 | Type | Open-source local-first desktop AI assistant and model runner (Apache-2.0) |
-| GitHub repository | Official repository janhq/jan: 46,915 stars, 3,385 forks, measured 2026-12-27 via GitHub API |
+| GitHub repository | Official repository janhq/jan: 46,928 stars, 3,387 forks, measured 2026-12-28 via GitHub API |
 | Checked | 2026-12-27 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Jan-specific material: 669 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Jan-specific material: 713 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -116,6 +116,14 @@ Original, Jan-specific material: 669 files in total — 10 overview pages, 38 ca
 | [privacy-controls](privacy-controls/README.md) | 10 |
 
 | [decision-support](decision-support/README.md) | 10 |
+
+| [tool-use-design](tool-use-design/README.md) | 10 |
+
+| [human-handoff](human-handoff/README.md) | 10 |
+
+| [reliability-engineering](reliability-engineering/README.md) | 10 |
+
+| [knowledge-management](knowledge-management/README.md) | 10 |
 
 Measured counts: recount with `find agents/jan -type f | wc -l` from the repository root.
 

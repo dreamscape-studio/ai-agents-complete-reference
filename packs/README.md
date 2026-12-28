@@ -2,7 +2,7 @@
 
 [Repository home](../README.md)
 
-One-command installable skill pack per agent: 40 packs, 3,201 original MIT skills in total, checked 2026-12-27. Install with `python3 tools/agentref.py install <agent> --target ./agent-skills`; the installer never overwrites existing files unless `--force` is given.
+One-command installable skill pack per agent: 43 packs, 3,441 original MIT skills in total, checked 2026-12-28. Install with `python3 tools/agentref.py install <agent> --target ./agent-skills`; the installer never overwrites existing files unless `--force` is given.
 
 | Pack | Skills | Install |
 |---|---:|---|
@@ -46,5 +46,8 @@ One-command installable skill pack per agent: 40 packs, 3,201 original MIT skill
 | [Personal.ai](personal-ai/README.md) | 80 | `python3 tools/agentref.py install personal-ai --target ./agent-skills` |
 | [Open Interpreter](open-interpreter/README.md) | 80 | `python3 tools/agentref.py install open-interpreter --target ./agent-skills` |
 | [LM Studio](lm-studio/README.md) | 80 | `python3 tools/agentref.py install lm-studio --target ./agent-skills` |
+| [Aider](aider/README.md) | 80 | `python3 tools/agentref.py install aider --target ./agent-skills` |
+| [AnythingLLM](anythingllm/README.md) | 80 | `python3 tools/agentref.py install anythingllm --target ./agent-skills` |
+| [GPT4All](gpt4all/README.md) | 80 | `python3 tools/agentref.py install gpt4all --target ./agent-skills` |
 
 Machine-readable index: [data/packs.json](../data/packs.json). Use-case packs: [use-cases](use-cases/README.md).

@@ -2,22 +2,22 @@
 
 [All use-case guides](README.md) · [Repository home](../../README.md)
 
-Checked 2026-12-25 against the dated snapshots in [data/agents.json](../../data/agents.json).
-Ranking method, stated plainly: keyword match between this use case and each
+Checked 2026-12-28 against the dated snapshots in [data/agents.json](../../data/agents.json),
+covering all 43 agent references. Ranking method, stated plainly: keyword match between this use case and each
 agent's documented type, skill names and pricing snapshot in this reference.
 It is a shortlist generator, not a benchmark. Confirm pricing and limits on
 the official site before paying; anything unconfirmed is marked NOT VERIFIED.
 
 | Rank | Agent | Documented type | Pricing snapshot (first line) | First documented limit |
 |---:|---|---|---|---|
-| 1 | [Comma](../../agents/comma/README.md) | Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks | Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models | Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan |
-| 2 | [Grok Bot](../../agents/grok-bot/README.md) | Closed cloud agent product: named Bots on a persistent shared cloud computer | No standalone price; bundled into The X Subscription | No free or Plus access to Grok Bot |
-| 3 | [Folk](../../agents/folk/README.md) | Hosted messaging-native personal agent with characters, memory, skills, and a private cloud computer / sandbox per account (some accounts, per privacy policy) | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
-| 4 | [Doti](../../agents/doti/README.md) | Hosted, messaging-first personal AI agent; individual consumers, 18+ | NOT VERIFIED — no pricing snapshot recorded | 18 or older; individual consumers only. |
-| 5 | [Gemini Spark](../../agents/gemini-spark/README.md) | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) | NOT VERIFIED — no pricing snapshot recorded | Up to 15 tasks running at a given time; a schedule will not run while 15 are already running. |
-| 6 | [Genspark](../../agents/genspark/README.md) | General-purpose AI workspace / multi-agent productivity platform | Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week | Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply |
-| 7 | [Manus](../../agents/manus/README.md) | Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API | Free: $0/month; 300 credits/day, Manus 2.0 Lite, 3 tasks at once, 2 automations | Credit system with no fixed published per-task price; cost predictability is weak |
-| 8 | [Maverick](../../agents/maverick/README.md) | Hosted messaging-native personal assistant; beta reported | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
+| 1 | [Aider](../../agents/aider/README.md) | Open-source terminal AI pair-programming tool that edits code in a local Git repository using a chosen LLM | Snapshot checked 2026-12-28: Aider itself is free open-source software under Apache-2.0, with no Aider subscription or seat price found on its official site | A capable model is still required: hosted APIs need an account and key, while local models need suitable hardware and context settings |
+| 2 | [Jan](../../agents/jan/README.md) | Open-source local-first desktop AI assistant and model runner (Apache-2.0) | Jan desktop app: $0, open source; no paid desktop tier verified | Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS |
+| 3 | [Open Interpreter](../../agents/open-interpreter/README.md) | Open-source terminal coding/computer agent (Apache-2.0 Rust version), provider-agnostic and optimised for low-cost and open-weight models, plus a related desktop workstation app | Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees | Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals |
+| 4 | [Comma](../../agents/comma/README.md) | Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks | Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models | Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan |
+| 5 | [Grok Bot](../../agents/grok-bot/README.md) | Closed cloud agent product: named Bots on a persistent shared cloud computer | No standalone price; bundled into The X Subscription | No free or Plus access to Grok Bot |
+| 6 | [AnythingLLM](../../agents/anythingllm/README.md) | A local-first, open-source AI workspace for document chat, retrieval-augmented generation, and agents across desktop, self-hosted, and managed-cloud deployments | Snapshot checked 2026-12-28: AnythingLLM Desktop for macOS, Windows, and Linux is free, and the MIT-licensed Docker edition is free to self-host, excluding infrastructure and any external model costs | Hosted Cloud has no built-in LLM and requires a connected local runtime or a cloud-provider API key |
+| 7 | [Delphi](../../agents/delphi/README.md) | Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice | Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages | Primarily an audience-facing representation of a person, not a general task-performing personal assistant |
+| 8 | [goose](../../agents/goose/README.md) | Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic | goose software: $0 under Apache-2.0 | It can run real shell commands: wrong approvals can damage files or leak data; review before allowing |
 
 ## One-week trial plan
 

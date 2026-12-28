@@ -1,6 +1,6 @@
 {
  "schema": "ai-agents-complete-reference/packs@1",
- "count": 40,
+ "count": 43,
  "packs": [
   {
    "agent": "ask-proxy",
@@ -241,6 +241,25 @@
    "name": "LM Studio",
    "skills": 80,
    "path": "packs/lm-studio/pack.json"
+  },
+  {
+   "agent": "aider",
+   "name": "Aider",
+   "skills": 80,
+   "path": "packs/aider/pack.json"
+  },
+  {
+   "agent": "anythingllm",
+   "name": "AnythingLLM",
+   "skills": 80,
+   "path": "packs/anythingllm/pack.json"
+  },
+  {
+   "agent": "gpt4all",
+   "name": "GPT4All",
+   "skills": 80,
+   "path": "packs/gpt4all/pack.json"
   }
- ]
+ ],
+ "checked": "2026-12-28"
 }

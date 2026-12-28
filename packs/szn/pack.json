@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "szn",
  "name": "szn",
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "licence": "MIT",
  "skills": [
   "access-code-handling",

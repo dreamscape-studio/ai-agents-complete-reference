@@ -7,13 +7,13 @@ word in the description and at the top of the README.
 - Display name: AI Agents - Complete - Reference
 - Licence: MIT (Copyright (c) 2026 DreamScape) for original material;
   collected items keep their licences in ATTRIBUTION.md
-- Description (published v16.0.0 numbers; update only when a new release
-  is actually published, not for unreleased main): AI Agents - Complete -
+- Description (v17.0.0 prep numbers, NOT yet published; apply only when the
+  v17.0.0 release is actually published at delivery, not for unreleased main): AI Agents - Complete -
   Reference: the complete unofficial reference for personal AI agents —
-  Muse plus 40 agent references, 4216 skills, 1022 prompts, 1132
+  Muse plus 43 agent references, 4216 skills, 1022 prompts, 1132
   templates, 1003 safe scripts, 143 bundles, playbooks, checklists,
   glossaries, decision trees, rubrics, connector guides and workflows,
-  with a searchable catalog of 36407 items. MIT.
+  with a searchable catalog of 40,432 items. MIT.
 - Topics: ai-agents, personal-agent, muse, ai-agent, agent-skills, skills, templates, scripts, prompts, playbooks, checklists, automation, productivity, ai-tools, reference, bundles, prompt-engineering, catalog
 - Social preview image: upload `assets/social-preview.png` (1280x640)
   under Settings -> General -> Social preview.

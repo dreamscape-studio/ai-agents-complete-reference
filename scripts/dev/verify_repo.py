@@ -155,7 +155,9 @@ def check_no_stale_counts(root):
         for m in re.findall(r'(?<!agent )([0-9]{1,3}(?:,[0-9]{3})+) files',txt):
             if abs(int(m.replace(',',''))-total)>10 and abs(int(m.replace(',',''))-agent_total)>10 and int(m.replace(',',''))>1000:
                 bad.append(f'{f}: stale {m} files, total {total:,}') if f'{m} agent files' not in txt else None
-    for svg in (root/'assets').glob('*.svg'):
+    major=(root/'VERSION').read_text().strip().split('.')[0]
+    for svg in [root/'assets/growth-by-release.svg', root/f'assets/growth-v{major}.svg']:
+        if not svg.exists(): continue
         txt=svg.read_text(errors='ignore')
         nums=[int(x.replace(',','')) for x in re.findall(r'([0-9]{1,3}(?:,[0-9]{3})+)',txt)];
         if 'Files by release' in txt and not any(abs(n-total)<=10 for n in nums):

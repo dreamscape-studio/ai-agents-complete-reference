@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fambot
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (669 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (713 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Hark (legal name reported as Hark Labs, Inc. — NOT VERIFIED from official pages checked)
 - Type: Closed cloud personal-agent app with a cloud computer-use agent (Handoff)
-- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (669 files, 80 skills)
+- Reference: [Hark Pro reference](../../agents/hark-pro/README.md) (713 files, 80 skills)
 - Pricing snapshot: Hark Pro: $0/month, all features, unpublished usage cap
 - Documented limits: Usage limits are described only as multiples, not concrete quotas
 - GitHub: No official public product repository found as of 2026-12-25

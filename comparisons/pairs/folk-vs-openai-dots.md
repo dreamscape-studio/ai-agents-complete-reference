@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Folk
 
 - Maker: Nozomio Labs; legal name Nozomio, Inc. in privacy policy and terms
 - Type: Hosted messaging-native personal agent with characters, memory, skills, and a private cloud computer / sandbox per account (some accounts, per privacy policy)
-- Reference: [Folk reference](../../agents/folk/README.md) (669 files, 80 skills)
+- Reference: [Folk reference](../../agents/folk/README.md) (713 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: NOT VERIFIED
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: OpenAI
 - Type: Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser
-- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (669 files, 80 skills)
+- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (713 files, 80 skills)
 - Pricing snapshot: NOT VERIFIED — none recorded
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed. An unrelated third-party repository also named "dots" exists and is not OpenAI's product

@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "hark-pro",
  "name": "Hark Pro",
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "licence": "MIT",
  "skills": [
   "accessibility-preferences-setup",

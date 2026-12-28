@@ -2,14 +2,14 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Personal.ai
 
 - Maker: Human AI Labs, Inc. (founded 2020 by Suman Kanuganti, Sharon Zhang and Kristie Kaiser)
 - Type: Identity-bound AI memory and personal-intelligence platform: a personal model trained on your own messages and documents, now positioned mainly as MODEL-4 infrastructure for telecom operators
-- Reference: [Personal.ai reference](../../agents/personal-ai/README.md) (669 files, 80 skills)
-- Pricing snapshot: Official pricing page: no plans, prices, free tier or billing periods published; MODEL-4 is deployed on the operator's network under one scoped agreement
+- Reference: [Personal.ai reference](../../agents/personal-ai/README.md) (713 files, 80 skills)
+- Pricing snapshot: Official pricing page returned 404 on the 2026-12-28 check (it published no consumer plans when checked 2026-12-27); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED
 - Documented limits: No transparent self-serve pricing: the official pricing page publishes no consumer plans; buying is sales-led
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed
 
@@ -17,10 +17,10 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Open Interpreter project, created by Killian Lucas
 - Type: Open-source terminal coding/computer agent (Apache-2.0 Rust version), provider-agnostic and optimised for low-cost and open-weight models, plus a related desktop workstation app
-- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (669 files, 80 skills)
+- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (713 files, 80 skills)
 - Pricing snapshot: Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees
 - Documented limits: Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals
-- GitHub: Official repository openinterpreter/openinterpreter: 69,130 stars, 5,957 forks, measured 2026-12-27 via GitHub
+- GitHub: Official repository openinterpreter/openinterpreter: 69,134 stars, 5,958 forks, measured 2026-12-28 via GitHub
 
 ## Cost note
 

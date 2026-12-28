@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "town",
  "name": "Town",
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "licence": "MIT",
  "skills": [
   "action-items-extraction",

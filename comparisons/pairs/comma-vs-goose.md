@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Comma
 
 - Maker: AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED)
 - Type: Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks
-- Reference: [Comma reference](../../agents/comma/README.md) (669 files, 80 skills)
+- Reference: [Comma reference](../../agents/comma/README.md) (713 files, 80 skills)
 - Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models
 - Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan
-- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 855 stars as of 2026-12-25
+- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 863 stars, 77 forks, AGPL-3.0, measured 2026-12-28 via GitHub API
 
 ## goose
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (669 files, 80 skills)
+- Reference: [goose reference](../../agents/goose/README.md) (713 files, 80 skills)
 - Pricing snapshot: goose software: $0 under Apache-2.0
 - Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
-- GitHub: aaif-goose/goose (Apache-2.0); about 58,000 GitHub stars reported 2026-12-23 (approximate, third-party count)
+- GitHub: aaif-goose/goose (Apache-2.0): 58,295 stars, 6,852 forks, measured 2026-12-28 via GitHub API
 
 ## Cost note
 

@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "comma",
  "name": "Comma",
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "licence": "MIT",
  "skills": [
   "agent-incident-response",

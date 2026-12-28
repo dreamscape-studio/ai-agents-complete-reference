@@ -12,6 +12,6 @@ Checked 2026-12-26. Official sources win over this reference.
 - [goose docs](https://goose-docs.ai)
 - [goose on GitHub](https://github.com/aaif-goose/goose)
 
-- GitHub: aaif-goose/goose (Apache-2.0); about 58,000 GitHub stars reported 2026-12-23 (approximate, third-party count)
+- GitHub: aaif-goose/goose (Apache-2.0): 58,295 stars, 6,852 forks, measured 2026-12-28 via GitHub API
 - Pricing and capability claims in this reference are dated snapshots from
   official/public sources; anything unconfirmed is marked NOT VERIFIED.

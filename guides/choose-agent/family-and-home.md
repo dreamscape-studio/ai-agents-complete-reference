@@ -2,22 +2,22 @@
 
 [All use-case guides](README.md) · [Repository home](../../README.md)
 
-Checked 2026-12-25 against the dated snapshots in [data/agents.json](../../data/agents.json).
-Ranking method, stated plainly: keyword match between this use case and each
+Checked 2026-12-28 against the dated snapshots in [data/agents.json](../../data/agents.json),
+covering all 43 agent references. Ranking method, stated plainly: keyword match between this use case and each
 agent's documented type, skill names and pricing snapshot in this reference.
 It is a shortlist generator, not a benchmark. Confirm pricing and limits on
 the official site before paying; anything unconfirmed is marked NOT VERIFIED.
 
 | Rank | Agent | Documented type | Pricing snapshot (first line) | First documented limit |
 |---:|---|---|---|---|
-| 1 | [Orbits](../../agents/orbits/README.md) | Managed household app plus text/group-chat agent; shared Home and private You spaces | **Homepage offer:** sign up today and use Orbits for free; subscriptions will be introduced for new users later, and people who join today are told Orbits will stay free for them. Conditions and duration of that promise  | Users must be at least 18 (or legal age in their jurisdiction) under the terms. |
-| 2 | [Ask Proxy](../../agents/ask-proxy/README.md) | Hosted SMS/text personal agent; personal and work versions | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
-| 3 | [Ohai](../../agents/ohai/README.md) | Household/family AI assistant; shared-calendar and task-coordination app | Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished | Shared household calendars and family task coordination are Premium features |
-| 4 | [Caddy](../../agents/caddy/README.md) | Hosted messaging assistant; optional iOS/Android management apps | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
-| 5 | [Fambot](../../agents/fambot/README.md) | Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product | Current: free while in beta, $0, no credit card required | Beta product launched September 2026; pricing, limits and features can change before general availability |
-| 6 | [Hark Pro](../../agents/hark-pro/README.md) | Closed cloud personal-agent app with a cloud computer-use agent (Handoff) | Hark Pro: $0/month, all features, unpublished usage cap | Usage limits are described only as multiples, not concrete quotas |
-| 7 | [Boski](../../agents/boski/README.md) | Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping | Free: free usage allowance that refills each week; exact allowance unpublished in sources checked | Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin |
-| 8 | [Doti](../../agents/doti/README.md) | Hosted, messaging-first personal AI agent; individual consumers, 18+ | NOT VERIFIED — no pricing snapshot recorded | 18 or older; individual consumers only. |
+| 1 | [Ask Proxy](../../agents/ask-proxy/README.md) | Hosted SMS/text personal agent; personal and work versions | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
+| 2 | [Ohai](../../agents/ohai/README.md) | Household/family AI assistant; shared-calendar and task-coordination app | Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished | Shared household calendars and family task coordination are Premium features |
+| 3 | [Orbits](../../agents/orbits/README.md) | Managed household app plus text/group-chat agent; shared Home and private You spaces | **Homepage offer:** sign up today and use Orbits for free; subscriptions will be introduced for new users later, and people who join today are told Orbits will stay free for them. Conditions and duration of that promise are NOT VERIFIED beyond the homepage wording. | Users must be at least 18 (or legal age in their jurisdiction) under the terms. |
+| 4 | [Fambot](../../agents/fambot/README.md) | Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product | Current: free while in beta, $0, no credit card required | Beta product launched September 2026; pricing, limits and features can change before general availability |
+| 5 | [Ollie](../../agents/ollie/README.md) | Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06 | No current price: Ollie shut down on 2026-11-06; billing was to be cancelled with refunds for partial/unused months | Service is closed; it cannot be adopted as a current product |
+| 6 | [Caddy](../../agents/caddy/README.md) | Hosted messaging assistant; optional iOS/Android management apps | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
+| 7 | [Hark Pro](../../agents/hark-pro/README.md) | Closed cloud personal-agent app with a cloud computer-use agent (Handoff) | Hark Pro: $0/month, all features, unpublished usage cap | Usage limits are described only as multiples, not concrete quotas |
+| 8 | [Gemini Spark](../../agents/gemini-spark/README.md) | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) | NOT VERIFIED — no pricing snapshot recorded | Up to 15 tasks running at a given time; a schedule will not run while 15 are already running. |
 
 ## One-week trial plan
 

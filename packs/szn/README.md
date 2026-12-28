@@ -2,7 +2,7 @@
 
 [All packs](../README.md) | [Repository home](../../README.md)
 
-80 original MIT skills for szn, checked 2026-12-27. Install with:
+80 original MIT skills for szn, checked 2026-12-28. Install with:
 
 `python3 tools/agentref.py install szn --target ./agent-skills`
 

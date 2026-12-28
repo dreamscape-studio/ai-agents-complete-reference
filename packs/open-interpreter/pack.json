@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "open-interpreter",
  "name": "Open Interpreter",
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "licence": "MIT",
  "skills": [
   "acp-editor-integration",

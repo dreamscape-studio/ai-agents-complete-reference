@@ -1,4 +1,15 @@
+# Changelog
+
 ## [Unreleased]
+
+## [17.0.0] - 2026-12-28
+
+- Three new complete personal-agent references: Aider (Apache-2.0 terminal AI pair-programming tool, 50,628 GitHub stars), AnythingLLM (MIT local-first document/agent workspace, 69,704 stars, Cloud $50/$99 per month) and GPT4All (MIT local-LLM desktop app and SDK, 77,338 stars, maintenance appears frozen since February 2025), each with the full category set, checked 2026-12-28 with NOT VERIFIED marked.
+- Equal expansion of every one of the 43 references: four new categories (tool-use-design, human-handoff, reliability-engineering, knowledge-management), 10 items each plus indexes, 44 new files per agent tied to its documented shape and skills. Every agent now has 713-714 files; 30,661 agent files in total.
+- Pairwise comparisons grow to 903 pages (every pair of 43 agents); installable packs to 43 (3,441 skills); site agent pages, pricing page, sitemap, data API and catalog regenerated.
+- Review fixes: LAUNCH-POSTS stale "Muse plus 37 agents" line and v16 facts corrected; site updates v14 section agent count corrected (34, was 37); social-preview image regenerated (was still v15 counts); site og/twitter agent count corrected; README checked-date and ROADMAP date refreshed; stale counts swept across README, site, data API, banner and charts; GitHub star counts re-measured 2026-12-28 for Comma, OpenClaw, Khoj, goose, Leon, Jan and Open Interpreter; 24 choose-agent guides regenerated over all 43 references (were checked 2026-12-25).
+- Site redesign: locked design system in DESIGN.md (editorial navy-gold atlas, one shared stylesheet for all 48 site pages, serif display, stat band, chip agent index, designed empty states, rich footer, focus/reduced-motion/RTL rules), banner redrawn to the same tokens, stale interface counts fixed (43 agents in all six interface languages, calculator now covers all 43 agents, index links all 43), and tools/design_gate.py fails any release that regenerates the old inline style or stale counts.
+- Catalog grows to 40,432 items; 40,912 files.
 
 ## [16.0.0] - 2026-12-27
 
@@ -81,13 +92,11 @@
 
 - Second expansion wave: every one of the 31 agent references grew by 227 files (215 new items + 12 new category indexes) to 537-538 files each, 16,649 agent files in total. New categories per agent: workflows, integrations, automations, evaluations, migration guides, accessibility, localization, security audits, cost models, failure modes, user journeys and data exports, plus expanded skills, prompts, templates, examples, checklists, playbooks and troubleshooting. Catalog grows to 25,362 items.
 
-# Changelog
 
 ## [7.0.0] - 2026-12-25
 
 - Every agent reference expanded to 310-311 files with the full Muse category set; 12 new personal agents added (Tomo, Simular Sai, Doti, Fyxer, Boardy, Caddy, Folk, Ask Proxy, Maverick, Orbits, OpenAI dots, Gemini Spark), for 31 agent references and 9612 agent files; catalog grows to 18,325 items.
 
-## [Unreleased]
 
 ## [16.0.0] - 2026-12-27
 

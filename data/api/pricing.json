@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "agents": [
   {
    "slug": "ask-proxy",
@@ -595,7 +595,7 @@
    "name": "Personal.ai",
    "lowest_documented_monthly_usd": null,
    "pricing_snapshot": [
-    "Official pricing page: no plans, prices, free tier or billing periods published; MODEL-4 is deployed on the operator's network under one scoped agreement",
+    "Official pricing page returned 404 on the 2026-12-28 check (it published no consumer plans when checked 2026-12-27); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED",
     "Call to action is sales-led (carrier briefing / talk to sales); enterprise quote required",
     "Legacy third-party listings (Starter ~$15/month, Pro ~$40/month) appear discontinued: NOT VERIFIED as currently purchasable",
     "Free tier or trial for new individual users: NOT VERIFIED"
@@ -642,6 +642,60 @@
     "macOS requires Apple Silicon; Windows needs AVX2 with 16GB+ RAM recommended; Linux ships as AppImage",
     "A model runner/workbench, not a full autonomous agent by itself; untrusted MCP servers can run arbitrary code",
     "No built-in cloud fallback in the core app; hosted models, web search and team features need the separate Bionic app and paid tiers"
+   ]
+  },
+  {
+   "slug": "aider",
+   "name": "Aider",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Snapshot checked 2026-12-28: Aider itself is free open-source software under Apache-2.0, with no Aider subscription or seat price found on its official site",
+    "Lowest self-serve monthly Aider price: $0 USD",
+    "Hosted LLM use is paid separately to the chosen provider, normally by token usage on the user's own API key",
+    "Local-model use can avoid per-token API charges, but the user bears hardware and electricity costs"
+   ],
+   "documented_limits": [
+    "A capable model is still required: hosted APIs need an account and key, while local models need suitable hardware and context settings",
+    "Hosted-model token costs vary with repository context, added files, chat history, and model choice, so monthly spend is not fixed",
+    "Edit quality depends heavily on the selected model and can produce incorrect or incomplete changes that require review and testing",
+    "The primary experience is terminal- and Git-centred rather than a full graphical IDE, despite editor-watching and browser options",
+    "Official homepage model examples checked on 2026-12-28 still highlighted older model generations, so built-in aliases and examples may lag the newest releases; the pace of future releases is NOT VERIFIED"
+   ]
+  },
+  {
+   "slug": "anythingllm",
+   "name": "AnythingLLM",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Snapshot checked 2026-12-28: AnythingLLM Desktop for macOS, Windows, and Linux is free, and the MIT-licensed Docker edition is free to self-host, excluding infrastructure and any external model costs",
+    "AnythingLLM Cloud Basic is listed at $50 per month for a private hosted instance with a custom subdomain; users bring their own LLM API key",
+    "AnythingLLM Cloud Pro is listed at $99 per month with priority resources and a 72-hour support SLA; model-provider charges remain separate",
+    "Enterprise pricing is by quotation for options such as on-premise deployment, SSO, RBAC, custom integrations, and a custom SLA; an optional Desktop Pro tier removes daily limits on selected Magic features, but its current price is NOT VERIFIED"
+   ],
+   "documented_limits": [
+    "Hosted Cloud has no built-in LLM and requires a connected local runtime or a cloud-provider API key",
+    "Hosted Cloud does not support custom coded agents or MCP servers, according to the official limitations page",
+    "Multi-user permissioning, custom roles, white-labeling, and the embeddable widget are Docker-version features rather than desktop features",
+    "Local-model quality and speed depend heavily on available RAM, CPU, GPU, and model size; the default LanceDB path also has an AVX2 requirement on x86 systems",
+    "Anonymous telemetry is present unless disabled, and prompts or documents sent to a selected cloud provider leave the local machine; the current Desktop Pro subscription price was NOT VERIFIED from an official pricing page"
+   ]
+  },
+  {
+   "slug": "gpt4all",
+   "name": "GPT4All",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Snapshot checked 2026-12-28: GPT4All desktop app is free and open source, with no subscription fees or API charges stated on Nomic's official GPT4All page",
+    "Python SDK and local server are included at no licence cost under the MIT-licensed project; commercial use of the software is permitted",
+    "Real costs are local hardware, electricity, disk space for multi-gigabyte model files and any optional third-party remote provider or Nomic API use the user separately enables",
+    "No GPT4All paid tier was listed on the official page checked 2026-12-28; separate Nomic Platform pricing is a different product and is not GPT4All pricing"
+   ],
+   "documented_limits": [
+    "Maintenance appears frozen: latest release v3.10.0 was in February 2025 and the main branch last pushed 2025-05-27; a reported non-maintained maintenance mode statement is NOT VERIFIED from a primary Nomic notice on the official download page",
+    "Newer GGUF architectures released after its bundled backend may fail to load, and the curated model catalog can lag current releases",
+    "Quality and speed are bounded by local hardware; larger models need substantial RAM or VRAM and CPU-only generation can be slow",
+    "LocalDocs is snippet retrieval, not whole-document understanding: defaults retrieve few short excerpts and answers can still hallucinate",
+    "Linux build is x86-64 only with no ARM build, macOS requires Monterey 12.6 or newer, and individual model licences vary despite the app being MIT"
    ]
   }
  ]

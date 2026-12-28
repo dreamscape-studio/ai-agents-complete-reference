@@ -15,7 +15,7 @@ OpenClaw is software you install and run yourself, centred on a long-running Gat
 | Official name | OpenClaw |
 | Maker | OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources) |
 | Type | Open-source, self-hosted personal-agent platform (MIT) |
-| GitHub repository | [openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,789 stars as of 2026-12-25 |
+| GitHub repository | [openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,940 stars, 83,314 forks, MIT, measured 2026-12-28 via GitHub API |
 | Checked | 2026-12-25 |
 
 ## Documented capabilities at a glance

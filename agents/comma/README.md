@@ -15,7 +15,7 @@ Comma keeps one continuing agent, memory and task list across devices instead of
 | Official name | Comma |
 | Maker | AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED) |
 | Type | Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks |
-| GitHub repository | [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 855 stars as of 2026-12-25 |
+| GitHub repository | [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 863 stars, 77 forks, AGPL-3.0, measured 2026-12-28 via GitHub API |
 | Checked | 2026-12-25 |
 
 ## Documented capabilities at a glance

@@ -1,0 +1,11 @@
+# GPT4All — interview-kits index
+
+[GPT4All overview](../README.md) | [All agents](../../README.md)
+
+5 items, added in v17.0.0 (2026-12-28).
+
+- [Installing gpt4all on windows](installing-gpt4all-on-windows.md)
+- [Installing gpt4all on macos](installing-gpt4all-on-macos.md)
+- [Installing gpt4all on ubuntu](installing-gpt4all-on-ubuntu.md)
+- [Choosing a first gguf model](choosing-a-first-gguf-model.md)
+- [Model gallery and downloads](model-gallery-and-downloads.md)

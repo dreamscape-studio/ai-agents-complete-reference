@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Grok Bot
 
 - Maker: SpaceXSI per current official Grok documentation (formerly xAI per secondary sources)
 - Type: Closed cloud agent product: named Bots on a persistent shared cloud computer
-- Reference: [Grok Bot reference](../../agents/grok-bot/README.md) (669 files, 80 skills)
+- Reference: [Grok Bot reference](../../agents/grok-bot/README.md) (713 files, 80 skills)
 - Pricing snapshot: No standalone price; bundled into The X Subscription
 - Documented limits: No free or Plus access to Grok Bot
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-27 from [data/agents.json](../../data/agents.json
 
 - Maker: Element Labs, Inc. (founded by Yagil Burowski)
 - Type: Free proprietary desktop app for macOS, Windows and Linux to download, chat with and serve open-weight LLMs locally, plus headless daemon, CLI and SDKs
-- Reference: [LM Studio reference](../../agents/lm-studio/README.md) (669 files, 80 skills)
+- Reference: [LM Studio reference](../../agents/lm-studio/README.md) (713 files, 80 skills)
 - Pricing snapshot: LM Studio app + llmster (local): $0, free for personal and work use since 2025-07-08; you supply the hardware
 - Documented limits: Proprietary app: GUI and llmster runtime are closed-source; only CLI, SDKs and MLX engine are MIT
 - GitHub: Desktop app is proprietary; official org lmstudio-ai open-source components measured 2026-12-27: lms CLI ~5.5k stars, lmstudio-js ~1.8k, mlx-engine ~1.2k, lmstudio-python ~900

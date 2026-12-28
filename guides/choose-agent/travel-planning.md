@@ -2,8 +2,8 @@
 
 [All use-case guides](README.md) · [Repository home](../../README.md)
 
-Checked 2026-12-25 against the dated snapshots in [data/agents.json](../../data/agents.json).
-Ranking method, stated plainly: keyword match between this use case and each
+Checked 2026-12-28 against the dated snapshots in [data/agents.json](../../data/agents.json),
+covering all 43 agent references. Ranking method, stated plainly: keyword match between this use case and each
 agent's documented type, skill names and pricing snapshot in this reference.
 It is a shortlist generator, not a benchmark. Confirm pricing and limits on
 the official site before paying; anything unconfirmed is marked NOT VERIFIED.
@@ -13,11 +13,11 @@ the official site before paying; anything unconfirmed is marked NOT VERIFIED.
 | 1 | [Instinct](../../agents/instinct/README.md) | Closed cloud personal assistant, text and phone first | Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present | Access has been invite/waitlist controlled; general availability is NOT VERIFIED |
 | 2 | [Hark Pro](../../agents/hark-pro/README.md) | Closed cloud personal-agent app with a cloud computer-use agent (Handoff) | Hark Pro: $0/month, all features, unpublished usage cap | Usage limits are described only as multiples, not concrete quotas |
 | 3 | [Gemini Spark](../../agents/gemini-spark/README.md) | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) | NOT VERIFIED — no pricing snapshot recorded | Up to 15 tasks running at a given time; a schedule will not run while 15 are already running. |
-| 4 | [Rene](../../agents/rene/README.md) | Hosted messaging personal agent, currently positioned as a personal health/life-planning agent | Free to start, no credit card required (homepage) | Paid pricing, free limits, credits and entitlements are not clearly published on the official website |
-| 5 | [Doti](../../agents/doti/README.md) | Hosted, messaging-first personal AI agent; individual consumers, 18+ | NOT VERIFIED — no pricing snapshot recorded | 18 or older; individual consumers only. |
-| 6 | [Folk](../../agents/folk/README.md) | Hosted messaging-native personal agent with characters, memory, skills, and a private cloud computer / sandbox per account (some accounts, per privacy policy) | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
-| 7 | [Ohai](../../agents/ohai/README.md) | Household/family AI assistant; shared-calendar and task-coordination app | Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished | Shared household calendars and family task coordination are Premium features |
-| 8 | [Ask Proxy](../../agents/ask-proxy/README.md) | Hosted SMS/text personal agent; personal and work versions | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
+| 4 | [Doti](../../agents/doti/README.md) | Hosted, messaging-first personal AI agent; individual consumers, 18+ | NOT VERIFIED — no pricing snapshot recorded | 18 or older; individual consumers only. |
+| 5 | [Folk](../../agents/folk/README.md) | Hosted messaging-native personal agent with characters, memory, skills, and a private cloud computer / sandbox per account (some accounts, per privacy policy) | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
+| 6 | [Rene](../../agents/rene/README.md) | Hosted messaging personal agent, currently positioned as a personal health/life-planning agent | Free to start, no credit card required (homepage) | Paid pricing, free limits, credits and entitlements are not clearly published on the official website |
+| 7 | [Caddy](../../agents/caddy/README.md) | Hosted messaging assistant; optional iOS/Android management apps | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
+| 8 | [Ohai](../../agents/ohai/README.md) | Household/family AI assistant; shared-calendar and task-coordination app | Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished | Shared household calendars and family task coordination are Premium features |
 
 ## One-week trial plan
 

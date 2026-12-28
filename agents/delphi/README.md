@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Delphi-specific material: 669 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Delphi-specific material: 713 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -116,6 +116,14 @@ Original, Delphi-specific material: 669 files in total — 10 overview pages, 38
 | [privacy-controls](privacy-controls/README.md) | 10 |
 
 | [decision-support](decision-support/README.md) | 10 |
+
+| [tool-use-design](tool-use-design/README.md) | 10 |
+
+| [human-handoff](human-handoff/README.md) | 10 |
+
+| [reliability-engineering](reliability-engineering/README.md) | 10 |
+
+| [knowledge-management](knowledge-management/README.md) | 10 |
 
 Measured counts: recount with `find agents/delphi -type f | wc -l` from the repository root.
 
