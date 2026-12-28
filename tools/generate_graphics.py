@@ -25,6 +25,7 @@ N_AGENTS, N_CATALOG = len(agents), len(items)
 N_SKILLS = len(list(ROOT.glob("skills/**/SKILL.md")))
 N_COMPARE = N_AGENTS * (N_AGENTS - 1) // 2
 VERSION = (ROOT / "VERSION").read_text().strip()
+MAJOR = VERSION.split(".")[0]
 tracked = len(subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines())
 untracked = subprocess.check_output(
     ["git", "ls-files", "--others", "--exclude-standard"], cwd=ROOT, text=True).splitlines()
@@ -173,7 +174,7 @@ def structure():
 
 def growth():
     data = [("v1", 244), ("v5", 8971), ("v7", 18622), ("v8", 25661), ("v11", 26291),
-            ("v13", 26395), ("v14", 29609), ("v15", 33116), ("v16", 36876), ("v17", N_FILES)]
+            ("v13", 26395), ("v14", 29609), ("v15", 33116), ("v16", 36876), (f"v{MAJOR}", N_FILES)]
     x0, x1, y0, y1 = 90, 1110, 470, 120
     pts = [(x0 + (x1 - x0) * i / (len(data) - 1), y0 - (y0 - y1) * n / N_FILES) for i, (_, n) in enumerate(data)]
     path = f"M {pts[0][0]:.0f} {pts[0][1]:.0f} " + " ".join(
@@ -185,7 +186,7 @@ def growth():
                   f'<circle cx="{x:.0f}" cy="{y:.0f}" r="5" fill="{BRIGHT}"/>'
                   f'<text x="{x:.0f}" y="{y-20:.0f}" text-anchor="middle" fill="{TEXT}" font-size="14.5" font-family="{MONO}">{n:,}</text>'
                   f'<text x="{x:.0f}" y="512" text-anchor="middle" fill="{FAINT}" font-size="16" font-family="{MONO}">{label}</text>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Files by release, {N_FILES:,} at v17">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Files by release, {N_FILES:,} at v{MAJOR}">
 <rect width="1200" height="560" fill="{NAVY}"/>{stars(1200,560,60,23)}
 <rect width="1200" height="5" fill="{GOLD}"/>
 <text x="64" y="70" fill="{TEXT}" font-size="42" font-weight="bold" font-family="{SERIF}">Files by release</text>
@@ -199,8 +200,8 @@ def growth():
 
 if __name__ == "__main__":
     out = {"banner.svg": banner(), "social-preview.svg": social(),
-           "skills-by-category.svg": skills_chart(), "structure-v17.svg": structure(),
-           "repo-structure.svg": structure(), "growth-v17.svg": growth(),
+           "skills-by-category.svg": skills_chart(), f"structure-v{MAJOR}.svg": structure(),
+           "repo-structure.svg": structure(), f"growth-v{MAJOR}.svg": growth(),
            "growth-by-release.svg": growth()}
     for name, svg in out.items():
         (ROOT / "assets" / name).write_text(svg + "\n")

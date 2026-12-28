@@ -86,9 +86,31 @@ else:
     head = png.read_bytes()[:24]
     if head[:8] != b"\x89PNG\r\n\x1a\n" or int.from_bytes(head[16:20], "big") != 1280 or int.from_bytes(head[20:24], "big") != 640:
         problems.append("assets/social-preview.png: not a 1280x640 PNG")
-for name in ("skills-by-category.svg", "structure-v17.svg", "growth-v17.svg"):
-    if not (root / "assets" / name).exists():
-        problems.append(f"assets/{name}: missing")
+# A39: graphics regenerate every release — gate derives the current
+# major from VERSION (never a hardcoded release) and checks every
+# generated graphic carries measured counts / current version.
+major = version.split(".")[0]
+n_skills = len(list(root.glob("skills/**/SKILL.md")))
+graphics = {
+    "banner.svg": [n_agents, n_catalog, n_skills],
+    "social-preview.svg": [n_agents, n_catalog, n_skills],
+    "skills-by-category.svg": [n_skills],
+    f"structure-v{major}.svg": [n_agents, n_catalog],
+    "repo-structure.svg": [n_agents, n_catalog],
+    f"growth-v{major}.svg": [],
+    "growth-by-release.svg": [],
+}
+for name, counts in graphics.items():
+    f = root / "assets" / name
+    if not f.exists():
+        problems.append(f"assets/{name}: missing for v{version} (regenerate graphics every release)")
+        continue
+    text = f.read_text(errors="replace")
+    for n in counts:
+        if f"{n:,}" not in text and str(n) not in text:
+            problems.append(f"assets/{name}: stale/missing count (measured {n:,}; regenerate graphics)")
+    if name.startswith("growth") and f"v{major}" not in text:
+        problems.append(f"assets/{name}: stale release label (current v{major}; regenerate graphics)")
 
 print(f"measured: agents={n_agents} catalog={n_catalog:,} pages={len(pages)}")
 if problems:
