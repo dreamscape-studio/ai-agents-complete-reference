@@ -38,7 +38,8 @@ h1 .thin{font-weight:400;color:var(--muted)}
 .lede strong{color:var(--text);font-weight:650}
 nav{display:flex;flex-wrap:wrap;gap:var(--s2);margin:0 0 var(--s5)}
 nav a{border:1px solid var(--line);background:var(--bg);color:var(--text);
-  padding:8px 14px;border-radius:999px;font-size:14px;line-height:1.3}
+  padding:8px 14px;border-radius:999px;font-size:14px;line-height:1.3;
+  display:inline-flex;align-items:center;min-height:44px}
 nav a:hover{border-color:var(--gold);color:var(--gold-bright);text-decoration:none}
 nav a.primary{background:var(--gold);border-color:var(--gold);color:var(--on-gold);font-weight:700}
 nav a.primary:hover{background:var(--gold-bright)}
@@ -135,7 +136,8 @@ footer{background:var(--surface);border-top:1px solid var(--line);padding:var(--
 .foot h3{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
   color:var(--faint);margin:0 0 var(--s3)}
 .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--s2);font-size:14.5px}
-.foot a{color:var(--muted)} .foot a:hover{color:var(--gold-bright)}
+.foot a{color:var(--muted);display:inline-flex;align-items:center;min-height:44px}
+.foot a:hover{color:var(--gold-bright)}
 .legal{border-top:1px solid var(--line);padding-top:var(--s4);color:var(--faint);font-size:13px}
 .langrow{display:flex;align-items:center;gap:var(--s3);margin:0 0 var(--s4)}
 .langrow select{width:auto;min-height:44px;padding:8px 12px;font-size:14px}

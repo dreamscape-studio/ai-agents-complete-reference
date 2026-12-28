@@ -32,6 +32,12 @@ else:
         problems.append("site.css lacks prefers-reduced-motion")
     if ":focus-visible" not in text:
         problems.append("site.css lacks visible focus style")
+    # Touch targets: nav and footer links must declare min-height >= 44px.
+    for selector in ("nav a", ".foot a"):
+        m = re.search(re.escape(selector) + r"\{([^}]*)\}", text)
+        h = re.search(r"min-height:(\d+)px", m.group(1)) if m else None
+        if not h or int(h.group(1)) < 44:
+            problems.append(f"site.css {selector} touch target < 44px")
 
 if not (root / "DESIGN.md").exists():
     problems.append("DESIGN.md missing at repo root")
