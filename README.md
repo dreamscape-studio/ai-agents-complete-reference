@@ -2,7 +2,7 @@
 
 ![AI Agents - Complete - Reference banner](assets/banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v17.0.4-d4af37)](RELEASE-NOTES.md)
+[![Release](https://img.shields.io/badge/release-v17.0.5-d4af37)](RELEASE-NOTES.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-0d1b31)](LICENSE)
 [![skills](https://img.shields.io/badge/skills-4216-122540)](skills/README.md)
 [![prompts](https://img.shields.io/badge/prompts-1022-122540)](prompts/README.md)
@@ -274,7 +274,7 @@ the real files. Counts in this README are therefore measured, not claimed.
 - [SUPPORT.md](SUPPORT.md) — where to ask what
 - [SECURITY.md](SECURITY.md) — reporting security problems
 - [CHANGELOG.md](CHANGELOG.md) and [RELEASE-NOTES.md](RELEASE-NOTES.md) —
-  version history; current release **v17.0.4**
+  version history; current release **v17.0.5**
 - [GROWTH.md](GROWTH.md) — how the library keeps growing with licence and
   quality checks
 - [GITHUB-SETUP.md](GITHUB-SETUP.md) — publishing settings, topics, and the

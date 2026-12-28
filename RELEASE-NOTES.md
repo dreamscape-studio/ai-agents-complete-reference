@@ -1,5 +1,9 @@
 # Release notes
 
+## v17.0.5 — 2026-12-28
+
+Graphics gate patch: graphics regenerate from measured counts with every release, design gate derives the major from VERSION and fails on missing/stale graphics, banner carries current version and file count. 43 agents, catalog 40,432 items, 40,914 files, verify PASS.
+
 ## v17.0.4 — 2026-12-28
 
 Graphics consistency: favicon on all 48 pages, OG/Twitter social image everywhere, brand-coloured README badges. 43 agents, catalog 40,432 items, 40,914 files, verify PASS.

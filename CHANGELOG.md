@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [17.0.5] - 2026-12-28
+
+- Graphics gate patch published immediately: tools/generate_graphics.py and tools/design_gate.py derive the current major from VERSION instead of a hardcoded release name, the design gate fails on any missing or stale graphic, and the banner carries the current version and measured file count. Graphics regenerate from measured counts with every release. No catalog content changes; 43 agents, catalog 40,432 items, 40,914 files.
+
 ## [17.0.4] - 2026-12-28
 
 - Graphics consistency patch published immediately: crescent favicon on all 48 site pages, Open Graph image on pricing and agents index, Twitter card image on every page, README badges recoloured to the navy-gold brand. No catalog content changes; 43 agents, catalog 40,432 items, 40,914 files.
