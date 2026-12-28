@@ -103,6 +103,7 @@ def banner():
 <text x="72" y="338" fill="{MUTED}" font-size="25" font-family="{SANS}">pricing, limits, safety, skills, comparisons.</text>
 <text x="72" y="388" fill="{TEAL}" font-size="17" letter-spacing="2" font-family="{MONO}">ONE NODE PER AGENT · DATED · SOURCED · NOT VERIFIED WHERE UNCONFIRMED</text>
 {stat_pills(72,424,STATS,1456)}
+<text x="72" y="540" fill="{FAINT}" font-size="16" font-family="{MONO}">v{VERSION} · {N_FILES:,} files · unofficial community reference</text>
 </svg>'''
 
 
