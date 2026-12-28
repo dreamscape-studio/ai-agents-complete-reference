@@ -1,5 +1,9 @@
 # Release notes
 
+## v17.0.4 — 2026-12-28
+
+Graphics consistency: favicon on all 48 pages, OG/Twitter social image everywhere, brand-coloured README badges. 43 agents, catalog 40,432 items, 40,914 files, verify PASS.
+
 ## v17.0.3 — 2026-12-28
 
 Site Agent Atlas motif completed: CSS orbit rings/star dots, agent node dots, hover lift, design gate graphics checks in CI, RSS release item. 43 agents, catalog 40,432 items, 40,914 files, verify PASS.

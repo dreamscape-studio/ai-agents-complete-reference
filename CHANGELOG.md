@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [17.0.4] - 2026-12-28
+
+- Graphics consistency patch published immediately: crescent favicon on all 48 site pages, Open Graph image on pricing and agents index, Twitter card image on every page, README badges recoloured to the navy-gold brand. No catalog content changes; 43 agents, catalog 40,432 items, 40,914 files.
+
 ## [17.0.3] - 2026-12-28
 
 - Site graphics motif completed and published immediately: CSS orbit rings and star dots in header/CTA, node dots and hover lift on agent cards, coloured stat numbers; DESIGN.md records the Agent Atlas motif; design gate checks banner motif, social-preview version/size and chart presence, and now runs in CI; RSS feed gains the release item. No catalog content changes; 43 agents, catalog 40,432 items, 40,914 files.

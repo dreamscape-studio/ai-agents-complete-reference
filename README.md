@@ -2,29 +2,29 @@
 
 ![AI Agents - Complete - Reference banner](assets/banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v17.0.3-blue)](RELEASE-NOTES.md)
-[![Licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
-[![skills](https://img.shields.io/badge/skills-4216-purple)](skills/README.md)
-[![prompts](https://img.shields.io/badge/prompts-1022-purple)](prompts/README.md)
-[![templates](https://img.shields.io/badge/templates-1132-purple)](templates/README.md)
-[![scripts](https://img.shields.io/badge/scripts-1003-purple)](scripts/README.md)
-[![bundles](https://img.shields.io/badge/bundles-143-purple)](bundles/README.md)
-[![connectors](https://img.shields.io/badge/connectors-204-purple)](docs/connectors/README.md)
-[![examples](https://img.shields.io/badge/examples-173-purple)](examples/README.md)
-[![checklists](https://img.shields.io/badge/checklists-140-purple)](checklists/README.md)
-[![glossaries](https://img.shields.io/badge/glossaries-100-purple)](glossaries/README.md)
-[![decision-trees](https://img.shields.io/badge/decision--trees-100-purple)](decision-trees/README.md)
-[![rubrics](https://img.shields.io/badge/rubrics-100-purple)](rubrics/README.md)
-[![playbooks](https://img.shields.io/badge/playbooks-60-purple)](playbooks/README.md)
-[![case-studies](https://img.shields.io/badge/case--studies-40-purple)](case-studies/README.md)
-[![interview-kits](https://img.shields.io/badge/interview--kits-40-purple)](interview-kits/README.md)
-[![study-plans](https://img.shields.io/badge/study--plans-40-purple)](study-plans/README.md)
-[![troubleshooting](https://img.shields.io/badge/troubleshooting-60-purple)](troubleshooting/README.md)
-[![comparisons](https://img.shields.io/badge/comparisons-41-purple)](comparisons/README.md)
-[![worksheets](https://img.shields.io/badge/worksheets-60-purple)](worksheets/README.md)
-[![message-packs](https://img.shields.io/badge/message--packs-40-purple)](message-packs/README.md)
-[![agents](https://img.shields.io/badge/agents-43-purple)](agents/README.md)
-[![Unofficial](https://img.shields.io/badge/status-unofficial%20community-orange)](#important--unofficial)
+[![Release](https://img.shields.io/badge/release-v17.0.4-d4af37)](RELEASE-NOTES.md)
+[![Licence](https://img.shields.io/badge/licence-MIT-0d1b31)](LICENSE)
+[![skills](https://img.shields.io/badge/skills-4216-122540)](skills/README.md)
+[![prompts](https://img.shields.io/badge/prompts-1022-122540)](prompts/README.md)
+[![templates](https://img.shields.io/badge/templates-1132-122540)](templates/README.md)
+[![scripts](https://img.shields.io/badge/scripts-1003-122540)](scripts/README.md)
+[![bundles](https://img.shields.io/badge/bundles-143-122540)](bundles/README.md)
+[![connectors](https://img.shields.io/badge/connectors-204-122540)](docs/connectors/README.md)
+[![examples](https://img.shields.io/badge/examples-173-122540)](examples/README.md)
+[![checklists](https://img.shields.io/badge/checklists-140-122540)](checklists/README.md)
+[![glossaries](https://img.shields.io/badge/glossaries-100-122540)](glossaries/README.md)
+[![decision-trees](https://img.shields.io/badge/decision--trees-100-122540)](decision-trees/README.md)
+[![rubrics](https://img.shields.io/badge/rubrics-100-122540)](rubrics/README.md)
+[![playbooks](https://img.shields.io/badge/playbooks-60-122540)](playbooks/README.md)
+[![case-studies](https://img.shields.io/badge/case--studies-40-122540)](case-studies/README.md)
+[![interview-kits](https://img.shields.io/badge/interview--kits-40-122540)](interview-kits/README.md)
+[![study-plans](https://img.shields.io/badge/study--plans-40-122540)](study-plans/README.md)
+[![troubleshooting](https://img.shields.io/badge/troubleshooting-60-122540)](troubleshooting/README.md)
+[![comparisons](https://img.shields.io/badge/comparisons-41-122540)](comparisons/README.md)
+[![worksheets](https://img.shields.io/badge/worksheets-60-122540)](worksheets/README.md)
+[![message-packs](https://img.shields.io/badge/message--packs-40-122540)](message-packs/README.md)
+[![agents](https://img.shields.io/badge/agents-43-122540)](agents/README.md)
+[![Unofficial](https://img.shields.io/badge/status-unofficial%20community-fb923c)](#important--unofficial)
 
 <a id="important--unofficial"></a>
 
@@ -274,7 +274,7 @@ the real files. Counts in this README are therefore measured, not claimed.
 - [SUPPORT.md](SUPPORT.md) — where to ask what
 - [SECURITY.md](SECURITY.md) — reporting security problems
 - [CHANGELOG.md](CHANGELOG.md) and [RELEASE-NOTES.md](RELEASE-NOTES.md) —
-  version history; current release **v17.0.3**
+  version history; current release **v17.0.4**
 - [GROWTH.md](GROWTH.md) — how the library keeps growing with licence and
   quality checks
 - [GITHUB-SETUP.md](GITHUB-SETUP.md) — publishing settings, topics, and the

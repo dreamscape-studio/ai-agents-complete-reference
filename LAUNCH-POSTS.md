@@ -7,7 +7,7 @@ Disclosure in every post: the poster maintains this repository.
 Repository: https://github.com/dreamscape-studio/ai-agents-complete-reference
 Catalog: https://dreamscape-studio.github.io/ai-agents-complete-reference/site/
 
-Facts used below describe the **v17.0.3 release published 2026-12-28**
+Facts used below describe the **v17.0.4 release published 2026-12-28**
 and marked Latest (per GITHUB-SETUP.md): unofficial MIT
 reference; Muse plus 43 personal AI agent references, each agent
 reference 713+ files; 4,216 skills, 1,022 prompts, 1,132 templates, 1,003
