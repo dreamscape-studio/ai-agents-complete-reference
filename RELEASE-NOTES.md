@@ -1,6 +1,12 @@
 # Release notes
 
+## v17.0.3 — 2026-12-28
+
+Site Agent Atlas motif completed: CSS orbit rings/star dots, agent node dots, hover lift, design gate graphics checks in CI, RSS release item. 43 agents, catalog 40,432 items, 40,914 files, verify PASS.
+
 ## v17.0.2 — 2026-12-28
+
+Creative graphics redesign (Agent Atlas) published immediately: star-chart banner/social preview with 43 orbiting agent nodes, constellation skills chart, orbit structure map, milestone growth path, CSS orbit motif on the site. Counts measured: 43 agents, catalog 40,432 items, 40,914 files, verify PASS.
 
 Immediate patch fix: banner version synced (repo gate caught it still showing v17.0.0). No content or count changes, verify PASS.
 

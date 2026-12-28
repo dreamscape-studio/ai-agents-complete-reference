@@ -7,11 +7,11 @@ Disclosure in every post: the poster maintains this repository.
 Repository: https://github.com/dreamscape-studio/ai-agents-complete-reference
 Catalog: https://dreamscape-studio.github.io/ai-agents-complete-reference/site/
 
-Facts used below describe the **v17.0.2 release published 2026-12-28**
+Facts used below describe the **v17.0.3 release published 2026-12-28**
 and marked Latest (per GITHUB-SETUP.md): unofficial MIT
 reference; Muse plus 43 personal AI agent references, each agent
 reference 713+ files; 4,216 skills, 1,022 prompts, 1,132 templates, 1,003
-safe scripts, 143 bundles; file count 40,912; searchable catalog of
+safe scripts, 143 bundles; file count 40,914; searchable catalog of
 40,432 items; dated snapshots,
 NOT VERIFIED where unconfirmed; collected items keep licences with
 attribution; no affiliation implied.
@@ -35,7 +35,7 @@ studies, comparisons, troubleshooting, message packs, study plans, interview
 kits and worksheets.
 
 Totals: 4,216 skills (SKILL.md format), 1,022 prompts, 1,132 templates,
-1,003 safe scripts, file count 40,912, and a searchable catalog of
+1,003 safe scripts, file count 40,914, and a searchable catalog of
 40,432 items.
 
 Honesty rules are built in: prices and capabilities are dated snapshots from
@@ -80,7 +80,7 @@ confirmed. GitHub stars are listed only where an official public product
 repo exists.
 
 Numbers: 4,216 skills, 1,022 prompts, 1,132 templates, 1,003 scripts,
-file count 40,912, catalog of 40,432 items. MIT, English, grows daily.
+file count 40,914, catalog of 40,432 items. MIT, English, grows daily.
 
 Repo: https://github.com/dreamscape-studio/ai-agents-complete-reference
 Catalog search: https://dreamscape-studio.github.io/ai-agents-complete-reference/site/

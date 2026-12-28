@@ -73,6 +73,22 @@ banner = (root / "assets/banner.svg").read_text(errors="replace")
 for n in (n_agents, n_catalog):
     if f"{n:,}" not in banner and str(n) not in banner:
         problems.append(f"assets/banner.svg: stale/missing count (measured {n:,})")
+if "agent-atlas" not in banner:
+    problems.append("assets/banner.svg: Agent Atlas motif missing (regenerate graphics)")
+version = (root / "VERSION").read_text().strip()
+social_svg = root / "assets/social-preview.svg"
+if not social_svg.exists() or f"v{version}" not in social_svg.read_text(errors="replace"):
+    problems.append("assets/social-preview.svg: missing or stale version")
+png = root / "assets/social-preview.png"
+if not png.exists() or png.stat().st_size < 20000:
+    problems.append("assets/social-preview.png: missing or suspiciously small")
+else:
+    head = png.read_bytes()[:24]
+    if head[:8] != b"\x89PNG\r\n\x1a\n" or int.from_bytes(head[16:20], "big") != 1280 or int.from_bytes(head[20:24], "big") != 640:
+        problems.append("assets/social-preview.png: not a 1280x640 PNG")
+for name in ("skills-by-category.svg", "structure-v17.svg", "growth-v17.svg"):
+    if not (root / "assets" / name).exists():
+        problems.append(f"assets/{name}: missing")
 
 print(f"measured: agents={n_agents} catalog={n_catalog:,} pages={len(pages)}")
 if problems:

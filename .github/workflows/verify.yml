@@ -18,6 +18,8 @@ jobs:
           python-version: "3.x"
       - name: Check links, English-only, attribution, and README counts
         run: python3 scripts/dev/verify_repo.py
+      - name: Design gate (site, banner, graphics counts)
+        run: python3 tools/design_gate.py
       - name: Compile all Python scripts
         run: python3 -m compileall -q scripts tools examples-runnable
       - name: Syntax-check Bash scripts

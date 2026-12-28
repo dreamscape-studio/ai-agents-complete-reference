@@ -151,3 +151,38 @@ footer{background:var(--surface);border-top:1px solid var(--line);padding:var(--
   nav a{padding:8px 12px;font-size:13.5px}
   .kicker{font-size:11px;letter-spacing:.1em}
   .sec-head p{flex-basis:100%}}
+
+/* Agent Atlas motif (v17.0.2): star field + orbit rings, CSS only.
+   No linear gradients, no glass, no images; reduced-motion safe. */
+header{position:relative;overflow:hidden;
+  background-image:radial-gradient(circle at 88% 18%,rgba(212,175,55,.16) 0 2px,transparent 3px),
+  radial-gradient(circle at 76% 64%,rgba(94,234,212,.20) 0 2px,transparent 3px),
+  radial-gradient(circle at 94% 72%,rgba(238,242,248,.28) 0 1.5px,transparent 2.5px),
+  radial-gradient(circle at 64% 22%,rgba(238,242,248,.18) 0 1.5px,transparent 2.5px),
+  radial-gradient(circle at 83% 42%,rgba(255,217,112,.22) 0 1.5px,transparent 2.5px)}
+header::before,header::after{content:"";position:absolute;border:1.5px solid rgba(212,175,55,.34);
+  border-radius:50%;pointer-events:none;transform:rotate(-18deg)}
+header::before{width:560px;height:205px;inset-inline-end:-130px;top:34px}
+header::after{width:410px;height:150px;inset-inline-end:-55px;top:62px;border-color:rgba(94,234,212,.28)}
+.masthead{position:relative;z-index:1}
+.stat b{color:var(--gold-bright)}
+.stat:nth-child(2) b{color:#5eead4}.stat:nth-child(4) b{color:#fb923c}
+.sec-head .no{border:1px solid var(--gold);border-radius:999px;padding:3px 9px}
+.card,.agents a{transition:transform .16s ease,border-color .16s ease,background .16s ease}
+.card:hover,.agents a:hover{transform:translateY(-3px);border-color:var(--gold);background:var(--surface-2)}
+.agents a{position:relative;padding-inline-start:34px}
+.agents a::before{content:"";position:absolute;inset-inline-start:14px;top:17px;width:9px;height:9px;
+  border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(212,175,55,.16)}
+.agents li:nth-child(4n+2) a::before{background:#5eead4;box-shadow:0 0 0 4px rgba(94,234,212,.15)}
+.agents li:nth-child(4n+3) a::before{background:var(--gold-bright);box-shadow:0 0 0 4px rgba(255,217,112,.15)}
+.agents li:nth-child(4n) a::before{background:#fb923c;box-shadow:0 0 0 4px rgba(251,146,60,.15)}
+input[type=search]{box-shadow:0 0 0 4px rgba(212,175,55,.10)}
+.cta{position:relative;overflow:hidden}
+.cta::before,.cta::after{content:"";position:absolute;border:1.5px solid rgba(212,175,55,.30);
+  border-radius:50%;pointer-events:none;transform:rotate(-18deg)}
+.cta::before{width:430px;height:155px;inset-inline-end:-150px;top:-55px}
+.cta::after{width:300px;height:108px;inset-inline-start:-120px;bottom:-48px;border-color:rgba(94,234,212,.24)}
+@media(max-width:760px){header::before{width:380px;height:140px;inset-inline-end:-190px}
+  header::after{width:270px;height:100px;inset-inline-end:-135px}}
+
+.agents a small{font-size:10.5px;white-space:nowrap}
