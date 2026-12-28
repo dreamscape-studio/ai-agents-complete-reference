@@ -1,5 +1,9 @@
 # Release notes
 
+## v17.0.2 — 2026-12-28
+
+Immediate patch fix: banner version synced (repo gate caught it still showing v17.0.0). No content or count changes, verify PASS.
+
 ## v17.0.1 — 2026-12-28
 
 Immediate patch fix: site navigation and footer links meet the 44px touch-target minimum, enforced by tools/design_gate.py (planted 30px reduction fails). No content or count changes: 43 agents, catalog 40,432 items, 40,912 files, verify PASS.

@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [17.0.2] - 2026-12-28
+
+- Immediate patch fix: banner version synced to the current release (the repo gate caught assets/banner.svg still showing v17.0.0 after the v17.0.1 patch). No content or count changes.
+
 ## [17.0.1] - 2026-12-28
 
 - Patch fix published immediately, not held for the next daily release: site navigation and footer links now meet the 44px touch-target minimum (min-height 44px, inline-flex), and tools/design_gate.py enforces it — a planted 30px reduction fails the gate as required. No catalog or agent content changes; counts unchanged (43 agents, catalog 40,432 items, 40,912 files).
