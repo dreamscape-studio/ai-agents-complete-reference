@@ -40,13 +40,13 @@ Run an awards ceremony: categories, presenters, winners handling, timings.
 
 - [1
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Item
@@ -65,13 +65,13 @@ Run an awards ceremony: categories, presenters, winners handling, timings.
 
 - [2
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Item
@@ -90,13 +90,13 @@ Run an awards ceremony: categories, presenters, winners handling, timings.
 
 - [3
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

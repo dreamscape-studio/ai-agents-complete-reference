@@ -1,6 +1,7 @@
 ---
 name: holiday-promotion-planner
 description: "Use to plan a holiday promotion with margin, stock, and shipping cutoffs."
+license: MIT
 ---
 
 # Holiday Promotion Planner

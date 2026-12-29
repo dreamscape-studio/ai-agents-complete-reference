@@ -36,29 +36,10 @@ Record temperatures through storage and transport for chilled or frozen goods.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Date/time
-
-
-## Location
-
-
-## Temperature
-
-
-## Initials
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Date/time
@@ -74,10 +55,29 @@ Record temperatures through storage and transport for chilled or frozen goods.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Date/time
+
+
+## Location
+
+
+## Temperature
+
+
+## Initials
+
+- [
+
+##
+
+
+##
 
 
 ## ]

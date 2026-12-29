@@ -1,6 +1,6 @@
 ---
 name: parenting-single-parent-support-system
-description: Build a single-parent support system: backup care, finances, rest, and community.
+description: "Build a single-parent support system: backup care, finances, rest, and community."
 license: MIT
 ---
 

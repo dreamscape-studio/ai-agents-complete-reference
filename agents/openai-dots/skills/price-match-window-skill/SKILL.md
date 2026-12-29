@@ -1,6 +1,6 @@
 ---
 name: price-match-window-skill
-description: Skill: price-match refund window tracking for OpenAI dots — watching a purchase for a price drop inside the policy window. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: price-match refund window tracking for OpenAI dots — watching a purchase for a price drop inside the policy window. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: price-match refund window tracking — OpenAI dots

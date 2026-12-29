@@ -19,3 +19,16 @@ Renewal control.. Fill every field; an empty field is a decision Hark will make 
 Mark unseen subscriptions honestly.
 
 [All Hark Pro templates](README.md) | [Overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | subscription register |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

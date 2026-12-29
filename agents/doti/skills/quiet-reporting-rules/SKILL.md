@@ -1,6 +1,6 @@
 ---
 name: doti-quiet-reporting-rules
-description: Quiet Reporting Rules with Doti, the texting AI assistant. Use when: Doti texts too often, or at the wrong moments.
+description: "Quiet Reporting Rules with Doti, the texting AI assistant. Use when: Doti texts too often, or at the wrong moments."
 ---
 
 # Quiet Reporting Rules (Doti)

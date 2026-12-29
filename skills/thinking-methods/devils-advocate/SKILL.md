@@ -1,6 +1,7 @@
 ---
 name: devils-advocate
-description: Before committing to a decision, argue the strongest possible case against it: dismantle its assumptions, steel-man the alternatives, and only proceed if the choice survives.
+description: "Before committing to a decision, argue the strongest possible case against it: dismantle its assumptions, steel-man the alternatives, and only proceed if the choice survives."
+license: MIT
 ---
 
 # Devil's Advocate

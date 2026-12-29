@@ -2,14 +2,14 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Maverick
 
 - Maker: NOT VERIFIED
 - Type: Hosted messaging-native personal assistant; beta reported
-- Reference: [Maverick reference](../../agents/maverick/README.md) (713 files, 80 skills)
-- Pricing snapshot: NOT VERIFIED — none recorded
+- Reference: [Maverick reference](../../agents/maverick/README.md) (757 files, 80 skills)
+- Pricing snapshot: No specific public price is published on the official homepage or terms (checked 2026-12-29); terms say fees and billing terms are shown at checkout and vary by region, bundle, and duration
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
 
@@ -17,10 +17,10 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: Khoj Inc. and open-source contributors
 - Type: Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations
-- Reference: [Khoj reference](../../agents/khoj/README.md) (713 files, 80 skills)
+- Reference: [Khoj reference](../../agents/khoj/README.md) (757 files, 80 skills)
 - Pricing snapshot: Self-hosted software: $0 licence fee under AGPL-3.0
 - Documented limits: Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
-- GitHub: khoj-ai/khoj (AGPL-3.0): 38,554 stars, 2,610 forks, measured 2026-12-28 via GitHub API
+- GitHub: khoj-ai/khoj (AGPL-3.0): 38,560 stars, 2,611 forks, measured 2026-12-29 via GitHub API
 
 ## Cost note
 

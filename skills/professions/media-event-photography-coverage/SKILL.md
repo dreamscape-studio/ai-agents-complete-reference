@@ -1,6 +1,6 @@
 ---
 name: media-event-photography-coverage
-description: Cover events photographically: key moments, VIPs, delivery speed, and consent.
+description: "Cover events photographically: key moments, VIPs, delivery speed, and consent."
 license: MIT
 ---
 

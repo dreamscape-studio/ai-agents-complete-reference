@@ -1,6 +1,7 @@
 ---
 name: health-insurance-comparison-guide
 description: "Use to compare health plans on total cost and coverage, not premium alone."
+license: MIT
 ---
 
 # Health Insurance Comparison Guide

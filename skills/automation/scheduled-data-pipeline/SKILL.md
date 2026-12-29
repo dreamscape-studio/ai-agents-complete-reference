@@ -1,6 +1,7 @@
 ---
 name: scheduled-data-pipeline
 description: "Use when designing extract, transform, load pipelines between systems."
+license: MIT
 ---
 
 # Scheduled Data Pipeline

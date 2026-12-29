@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: threat-modeling
-description: Threats before building: assets, trust boundaries, attack paths, controls ranked by risk.
+description: "Threats before building: assets, trust boundaries, attack paths, controls ranked by risk."
 ---
 
 # Threat Modeling

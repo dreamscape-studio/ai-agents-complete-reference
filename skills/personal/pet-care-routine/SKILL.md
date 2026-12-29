@@ -1,6 +1,7 @@
 ---
 name: pet-care-routine
 description: "Use when organising feeding, exercise, grooming, and vet care for a pet."
+license: MIT
 ---
 
 # Pet Care Routine

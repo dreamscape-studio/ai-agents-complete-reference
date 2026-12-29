@@ -1,6 +1,6 @@
 ---
 name: electrical-rewire-project-coordination
-description: Coordinate full or partial rewires: scope, sequencing, occupants, making good.
+description: "Coordinate full or partial rewires: scope, sequencing, occupants, making good."
 license: MIT
 ---
 

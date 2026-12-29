@@ -1,6 +1,7 @@
 ---
 name: form-to-spreadsheet-flow
 description: "Use when sending form submissions into a spreadsheet with notifications and validation."
+license: MIT
 ---
 
 # Form to Spreadsheet Flow

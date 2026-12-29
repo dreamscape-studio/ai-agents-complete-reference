@@ -1,6 +1,7 @@
 ---
 name: video-color-grading
 description: "Use when matching and grading video colour across clips and cameras."
+license: MIT
 ---
 
 # Video Color Grading

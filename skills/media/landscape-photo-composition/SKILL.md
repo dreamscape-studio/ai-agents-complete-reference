@@ -1,6 +1,7 @@
 ---
 name: landscape-photo-composition
 description: "Use when composing landscape photos with depth, leading lines, and planned light."
+license: MIT
 ---
 
 # Landscape Photo Composition

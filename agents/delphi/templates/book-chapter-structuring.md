@@ -36,3 +36,16 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Own-channel deployment is expensive: the first Premium tier is $5,000/year with no monthly option
 - SMS and WhatsApp are restricted to the tailored Immortal tier
 - Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Book chapter structuring |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

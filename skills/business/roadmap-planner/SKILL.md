@@ -1,6 +1,7 @@
 ---
 name: roadmap-planner
 description: "Use to build a roadmap by outcomes and horizons, not feature dates."
+license: MIT
 ---
 
 # Roadmap Planner

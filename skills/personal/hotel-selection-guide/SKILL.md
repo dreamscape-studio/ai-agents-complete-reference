@@ -1,6 +1,7 @@
 ---
 name: hotel-selection-guide
 description: "Use when choosing accommodation by location, total cost, and real reviews."
+license: MIT
 ---
 
 # Hotel Selection Guide

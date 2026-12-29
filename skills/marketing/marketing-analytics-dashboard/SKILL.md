@@ -1,6 +1,7 @@
 ---
 name: marketing-analytics-dashboard
 description: "Use to design a marketing dashboard tying spend to pipeline and revenue."
+license: MIT
 ---
 
 # Marketing Analytics Dashboard

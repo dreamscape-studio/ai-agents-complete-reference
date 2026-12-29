@@ -1,6 +1,7 @@
 ---
 name: gantt-chart-planner
 description: "Use to plan a Gantt chart that stays readable and current."
+license: MIT
 ---
 
 # Gantt Chart Planner

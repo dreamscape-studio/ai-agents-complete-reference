@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     new=a.level_db-20*math.log10(a.distance_m/a.ref_m)
-    return f"level at {a.distance_m:g} m: {new:.2f} dB\nchange: {new-a.level_db:.2f} dB\nintensity ratio: {10**((new-a.level_db)/10):.6f}" 
+    return f"level at {a.distance_m:g} m: {new:.2f} dB\nchange: {new-a.level_db:.2f} dB\nintensity ratio: {10**((new-a.level_db)/10):.6f}"
 
 
 def main():

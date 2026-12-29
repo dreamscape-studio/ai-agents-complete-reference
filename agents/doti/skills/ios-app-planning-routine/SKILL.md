@@ -1,6 +1,6 @@
 ---
 name: doti-ios-app-planning-routine
-description: Optional iOS App: Planning Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Optional iOS App: Planning Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Optional iOS App: Planning Routine

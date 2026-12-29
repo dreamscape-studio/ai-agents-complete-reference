@@ -1,6 +1,7 @@
 ---
 name: working-capital-planner
 description: "Use to manage receivables, payables, and inventory timing for cash health."
+license: MIT
 ---
 
 # Working Capital Planner

@@ -1,6 +1,6 @@
 ---
 name: travel-mode-operator-skill
-description: Skill: travel mode operator settings for OpenClaw — running the Gateway unattended while you travel. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: travel mode operator settings for OpenClaw — running the Gateway unattended while you travel. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: travel mode operator settings — OpenClaw

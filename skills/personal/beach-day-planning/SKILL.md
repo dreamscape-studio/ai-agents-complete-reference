@@ -1,6 +1,7 @@
 ---
 name: beach-day-planning
 description: "Use when planning a beach day with sun safety, swimming conditions, and logistics."
+license: MIT
 ---
 
 # Beach Day Planning

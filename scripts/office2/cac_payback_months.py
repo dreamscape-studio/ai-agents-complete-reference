@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     monthly_margin=a.monthly_revenue*a.margin_percent/100
-    return f"monthly gross margin: {monthly_margin:.2f}\npayback months: {a.cac/monthly_margin:.2f}" 
+    return f"monthly gross margin: {monthly_margin:.2f}\npayback months: {a.cac/monthly_margin:.2f}"
 
 
 def main():

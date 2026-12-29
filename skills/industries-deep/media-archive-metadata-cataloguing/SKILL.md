@@ -1,6 +1,6 @@
 ---
 name: media-archive-metadata-cataloguing
-description: Catalogue a media archive so footage is findable: taxonomy, rights, and quality flags.
+description: "Catalogue a media archive so footage is findable: taxonomy, rights, and quality flags."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: audiologist-career-path
-description: "Plan entry and progression as a audiologist, covering the entry route, core tools, and hearing assessment and hearing-aid fitting."
+description: "Plan entry and progression as an audiologist, covering the entry route, core tools, and hearing assessment and hearing-aid fitting."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / healthcare
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Audiologist in healthcare, especially around hearing assessment and hearing-aid fitting. Use it to turn the entry route (audiology degree and registration) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Audiologist in healthcare, especially around hearing assessment and hearing-aid fitting. Use it to turn the entry route (audiology degree and registration) into dated milestones with supervised evidence.
 
 ## Inputs
 

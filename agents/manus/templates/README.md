@@ -7,72 +7,72 @@ autonomous task agent with a cloud sandbox/computer, desktop app and API,
 metered in credits. Each entry is specific to long multi-step research and
 build tasks, credit budgeting or deliverable review - no name-swapped filler.
 
-- [Long-run task brief](long-run-brief.md) - delegating an hours-long autonomous run
-- [Credit budget sheet](credit-budget-sheet.md) - keeping a finite credit pool solvent
-- [Wide Research lane map](wide-research-lane-map.md) - parallel research without overlap
-- [Source table](source-table.md) - auditing what a report rests on
-- [Deliverable specification](deliverable-spec.md) - judging finished work without taste disputes
-- [Acceptance test record](acceptance-test-record.md) - recording verification honestly
-- [Revision request](revision-request.md) - one-pass revisions
-- [Checkpoint schedule](checkpoint-schedule.md) - placing human approval correctly
-- [Connector register](connector-register.md) - least-privilege account hygiene
-- [Automation specification](automation-spec.md) - recurring work that reports change only
-- [Mail trigger rules](mail-trigger-rules.md) - safe Mail Manus use
-- [Browser scope card](browser-scope-card.md) - bounded autonomous browsing
-- [Desktop permission map](desktop-permission-map.md) - Manus Studio boundaries
-- [Parallel task board](parallel-task-board.md) - concurrency without collisions
-- [Assumption register](assumption-register.md) - visible uncertainty
-- [Cost-per-deliverable ledger](cost-per-deliverable-ledger.md) - unit-cost honesty
-- [Prompt iteration log](iteration-log.md) - evidence-based prompt improvement
-- [Failure report](failure-report.md) - learning from stalled runs
-- [Incident note](incident-note.md) - containing agent mistakes
-- [Capability claim test card](claim-test-card.md) - testing before trusting
-- [Research question set](research-question-set.md) - answerable research
-- [Competitor matrix](competitor-matrix.md) - sourced landscape tracking
-- [Market sizing sheet](market-sizing-sheet.md) - defensible sizing
-- [Data cleaning log](data-cleaning-log.md) - auditable cleaning
-- [Spreadsheet audit sheet](spreadsheet-audit-sheet.md) - workbook verification
-- [Chart review sheet](chart-review-sheet.md) - honest visualisation
-- [Deck outline](deck-outline.md) - one-claim-per-slide decks
-- [Web app brief](web-app-brief.md) - bounded app builds
-- [Figma deviation list](figma-deviation-list.md) - design-to-code review
-- [API integration sketch](api-integration-sketch.md) - programmatic task control
-- [MCP connector evaluation](mcp-evaluation-note.md) - vetting custom connectors
-- [Prompt-injection drill record](injection-drill-record.md) - proving injection defence
-- [Redaction log](redaction-log.md) - data minimisation evidence
-- [Exit pack inventory](exit-pack-inventory.md) - leaving without loss
-- [Team handoff note](handoff-note.md) - colleague-ready transfer
-- [Weekly agent review](weekly-review.md) - routine oversight
-- [Monthly value review](monthly-value-review.md) - subscription decisions without invented savings
-- [Standing rules card](standing-rules-card.md) - durable guardrails
-- [Experiment card](experiment-card.md) - landing-page tests
-- [Knowledge capture page](knowledge-capture-page.md) - Notion-ready capture
+- [Template: Long-run task brief](long-run-brief.md)
+- [Template: Credit budget sheet](credit-budget-sheet.md)
+- [Template: Wide Research lane map](wide-research-lane-map.md)
+- [Template: Source table](source-table.md)
+- [Template: Deliverable specification](deliverable-spec.md)
+- [Template: Acceptance test record](acceptance-test-record.md)
+- [Template: Revision request](revision-request.md)
+- [Template: Checkpoint schedule](checkpoint-schedule.md)
+- [Template: Connector register](connector-register.md)
+- [Template: Automation specification](automation-spec.md)
+- [Template: Mail trigger rules](mail-trigger-rules.md)
+- [Template: Browser scope card](browser-scope-card.md)
+- [Template: Desktop permission map](desktop-permission-map.md)
+- [Template: Parallel task board](parallel-task-board.md)
+- [Template: Assumption register](assumption-register.md)
+- [Template: Cost-per-deliverable ledger](cost-per-deliverable-ledger.md)
+- [Template: Prompt iteration log](iteration-log.md)
+- [Template: Failure report](failure-report.md)
+- [Template: Incident note](incident-note.md)
+- [Template: Capability claim test card](claim-test-card.md)
+- [Template: Research question set](research-question-set.md)
+- [Template: Competitor matrix](competitor-matrix.md)
+- [Template: Market sizing sheet](market-sizing-sheet.md)
+- [Template: Data cleaning log](data-cleaning-log.md)
+- [Template: Spreadsheet audit sheet](spreadsheet-audit-sheet.md)
+- [Template: Chart review sheet](chart-review-sheet.md)
+- [Template: Deck outline](deck-outline.md)
+- [Template: Web app brief](web-app-brief.md)
+- [Template: Figma deviation list](figma-deviation-list.md)
+- [Template: API integration sketch](api-integration-sketch.md)
+- [Template: MCP connector evaluation](mcp-evaluation-note.md)
+- [Template: Prompt-injection drill record](injection-drill-record.md)
+- [Template: Redaction log](redaction-log.md)
+- [Template: Exit pack inventory](exit-pack-inventory.md)
+- [Template: Team handoff note](handoff-note.md)
+- [Template: Weekly agent review](weekly-review.md)
+- [Template: Monthly value review](monthly-value-review.md)
+- [Template: Standing rules card](standing-rules-card.md)
+- [Template: Experiment card](experiment-card.md)
+- [Template: Knowledge capture page](knowledge-capture-page.md)
 
 ## Related
 
-- [Manus overview](../README.md)
+- [complete reference](../README.md)
 
 ## Expansion additions (2026-12-25) — 20 new items
 
-- [Pricing comparison sheet](pricing-comparison-sheet.md) — Comparing dated pricing pages.
-- [Interview theme sheet](interview-theme-sheet.md) — Recording themes and checked quotes.
-- [Model review sheet](model-review-sheet.md) — Recording model errors and assumptions.
-- [SEO audit sheet](seo-audit-sheet.md) — Recording content audit findings.
-- [Accessibility defect sheet](accessibility-defect-sheet.md) — Recording defects by severity.
-- [Brand asset brief template](brand-asset-brief.md) — Briefing brand assets and licences.
-- [Podcast clip sheet](podcast-clip-sheet.md) — Recording clips and transcript evidence.
-- [Ebook proof sheet](ebook-proof-sheet.md) — Recording proofing checks.
-- [Deduplication log template](dedupe-log.md) — Recording database cleaning changes.
-- [Map privacy sheet](map-privacy-sheet.md) — Recording aggregation and privacy choices.
-- [Sentiment report sheet](sentiment-report-sheet.md) — Reporting sentiment with caveats.
-- [Contract clause map sheet](contract-clause-map-sheet.md) — Mapping contract clauses.
-- [Training pack index](training-pack-index.md) — Indexing training materials and reviews.
-- [Image selection log](image-selection-log.md) — Recording image selection and rejections.
-- [Voiceover script sheet](voiceover-script-sheet.md) — Timing narration to cuts.
-- [Listing claims sheet](listing-claims-sheet.md) — Checking store listing claims.
-- [Investor numbers sheet](investor-numbers-sheet.md) — Auditing deck numbers to sources.
-- [Policy review sheet](policy-review-sheet.md) — Tracking policy draft reviews.
-- [Curriculum map sheet](curriculum-map-sheet.md) — Mapping objectives to lessons.
-- [Usability test sheet](usability-test-sheet.md) — Recording test tasks and results.
+- [Manus template](pricing-comparison-sheet.md)
+- [Manus template](interview-theme-sheet.md)
+- [Manus template](model-review-sheet.md)
+- [Manus template](seo-audit-sheet.md)
+- [Manus template](accessibility-defect-sheet.md)
+- [Manus template](brand-asset-brief.md)
+- [Manus template](podcast-clip-sheet.md)
+- [Manus template](ebook-proof-sheet.md)
+- [Manus template](dedupe-log.md)
+- [Manus template](map-privacy-sheet.md)
+- [Manus template](sentiment-report-sheet.md)
+- [Manus template](contract-clause-map-sheet.md)
+- [Manus template](training-pack-index.md)
+- [Manus template](image-selection-log.md)
+- [Manus template](voiceover-script-sheet.md)
+- [Manus template](listing-claims-sheet.md)
+- [Manus template](investor-numbers-sheet.md)
+- [Manus template](policy-review-sheet.md)
+- [Manus template](curriculum-map-sheet.md)
+- [Manus template](usability-test-sheet.md)
 
 [Back to Manus overview](../README.md)

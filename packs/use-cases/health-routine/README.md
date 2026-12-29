@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-19 skills selected across agent references by documented skill names. Install with:
+27 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase health-routine --target ./agent-skills
@@ -14,9 +14,17 @@ Skills:
 - [workout-plan-nudges-from-calendar-gaps](../../../agents/caddy/skills/workout-plan-nudges-from-calendar-gaps/SKILL.md) (caddy)
 - [sleep-wind-down](../../../agents/folk/skills/sleep-wind-down/SKILL.md) (folk)
 - [workout-accountability](../../../agents/folk/skills/workout-accountability/SKILL.md) (folk)
+- [household-routine-assistant](../../../agents/leon/skills/household-routine-assistant/SKILL.md) (leon)
+- [household-routine-assistant-review](../../../agents/leon/skills/household-routine-assistant-review/SKILL.md) (leon)
+- [setup-health-check](../../../agents/leon/skills/setup-health-check/SKILL.md) (leon)
+- [setup-health-check-review](../../../agents/leon/skills/setup-health-check-review/SKILL.md) (leon)
 - [health-check-interpretation](../../../agents/openclaw/skills/health-check-interpretation/SKILL.md) (openclaw)
 - [health-appointment-list-prep](../../../agents/orbits/skills/health-appointment-list-prep/SKILL.md) (orbits)
 - [health-appointment-prep-skill](../../../agents/orbits/skills/health-appointment-prep-skill/SKILL.md) (orbits)
+- [24-7-assistant-routines](../../../agents/personal-ai/skills/24-7-assistant-routines/SKILL.md) (personal-ai)
+- [24-7-assistant-routines-review](../../../agents/personal-ai/skills/24-7-assistant-routines-review/SKILL.md) (personal-ai)
+- [smart-device-routine-memory](../../../agents/personal-ai/skills/smart-device-routine-memory/SKILL.md) (personal-ai)
+- [smart-device-routine-memory-review](../../../agents/personal-ai/skills/smart-device-routine-memory-review/SKILL.md) (personal-ai)
 - [apple-health-category-consent](../../../agents/rene/skills/apple-health-category-consent/SKILL.md) (rene)
 - [health-data-sharing-minimisation](../../../agents/rene/skills/health-data-sharing-minimisation/SKILL.md) (rene)
 - [sleep-aware-day-planning](../../../agents/rene/skills/sleep-aware-day-planning/SKILL.md) (rene)

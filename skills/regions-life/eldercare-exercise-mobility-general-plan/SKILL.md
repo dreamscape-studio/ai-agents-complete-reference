@@ -1,6 +1,6 @@
 ---
 name: eldercare-exercise-mobility-general-plan
-description: Plan general mobility exercise within clinician guidance: strength, balance, and walking.
+description: "Plan general mobility exercise within clinician guidance: strength, balance, and walking."
 license: MIT
 ---
 

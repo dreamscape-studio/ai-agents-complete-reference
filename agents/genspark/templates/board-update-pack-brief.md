@@ -41,3 +41,16 @@ Known limits the receiver must be told:
 ## Template note
 
 Boards punish inconsistent numbers more than bad ones; reconcile before polishing design. A filled template is also your audit trail when a deliverable is challenged weeks later.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | board update pack brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

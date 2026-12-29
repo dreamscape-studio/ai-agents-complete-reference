@@ -36,3 +36,16 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary
 - Quality depends heavily on the chosen model and harness; low-cost models are less reliable on ambiguous long-horizon work
 - Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Provider and model switching with /model |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

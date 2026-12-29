@@ -1,6 +1,6 @@
 ---
 name: doti-duplicate-action-check
-description: Duplicate Action Check with Doti, the texting AI assistant. Use when: A task timed out or seemed to fail mid-action.
+description: "Duplicate Action Check with Doti, the texting AI assistant. Use when: A task timed out or seemed to fail mid-action."
 ---
 
 # Duplicate Action Check (Doti)

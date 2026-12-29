@@ -1,6 +1,6 @@
 ---
 name: energy-ev-charging-installation-plan
-description: Plan home or workplace EV charging: capacity, location, and smart tariffs.
+description: "Plan home or workplace EV charging: capacity, location, and smart tariffs."
 license: MIT
 ---
 

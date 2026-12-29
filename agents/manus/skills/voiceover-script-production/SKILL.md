@@ -1,6 +1,6 @@
 ---
 name: manus-voiceover-script-production
-description: Voiceover script production with Manus: writing voiceover scripts timed to video cuts.
+description: "Voiceover script production with Manus: writing voiceover scripts timed to video cuts."
 ---
 
 # Voiceover script production — Manus skill

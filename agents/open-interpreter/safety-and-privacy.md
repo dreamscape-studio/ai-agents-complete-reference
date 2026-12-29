@@ -18,3 +18,7 @@
 - Quality depends heavily on the chosen model and harness; low-cost models are less reliable on ambiguous long-horizon work
 - Product-line confusion: Rust terminal agent, desktop app, legacy Python project and dormant 01 device work are distinct
 - Hosted-model requests are routed through Open Interpreter servers and logged up to 30 days per official docs; desktop control availability NOT VERIFIED
+
+## Network exposure
+
+Local or self-hosted does not mean unreachable: keep any local API bound to localhost unless you deliberately put it behind authentication and a proxy, treat API keys and model-provider keys as secrets that never go into prompts or shared configs, and assume content the tool reads (web pages, files, tool output) can carry prompt injection aimed at the model.

@@ -1,6 +1,7 @@
 ---
 name: milestone-tracker-builder
 description: "Use to build a milestone tracker with owners and evidence of done."
+license: MIT
 ---
 
 # Milestone Tracker Builder

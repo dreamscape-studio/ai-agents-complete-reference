@@ -1,6 +1,6 @@
 ---
 name: energy-heat-pump-retrofit-assessment
-description: Assess whether a building suits a heat pump: emitters, fabric, flow temperature, and running cost.
+description: "Assess whether a building suits a heat pump: emitters, fabric, flow temperature, and running cost."
 license: MIT
 ---
 

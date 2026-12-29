@@ -1,6 +1,7 @@
 ---
 name: press-release-drafter
 description: "Use to write a press release journalists can lift facts from directly."
+license: MIT
 ---
 
 # Press Release Drafter

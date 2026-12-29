@@ -1,6 +1,6 @@
 ---
 name: legal-witness-statement-admin
-description: Administer witness statement drafting logistics: appointments, exhibits, and signing.
+description: "Administer witness statement drafting logistics: appointments, exhibits, and signing."
 license: MIT
 ---
 

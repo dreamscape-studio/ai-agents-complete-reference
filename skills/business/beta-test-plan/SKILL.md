@@ -1,6 +1,7 @@
 ---
 name: beta-test-plan
 description: "Use to recruit beta testers and collect usable feedback."
+license: MIT
 ---
 
 # Beta Test Plan

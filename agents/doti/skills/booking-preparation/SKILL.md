@@ -1,6 +1,6 @@
 ---
 name: doti-booking-preparation
-description: Booking Preparation with Doti, the texting AI assistant. Use when: Travel, tickets, or reservations with real money attached.
+description: "Booking Preparation with Doti, the texting AI assistant. Use when: Travel, tickets, or reservations with real money attached."
 ---
 
 # Booking Preparation (Doti)

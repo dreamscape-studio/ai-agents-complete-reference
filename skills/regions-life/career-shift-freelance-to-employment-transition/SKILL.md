@@ -1,6 +1,6 @@
 ---
 name: career-shift-freelance-to-employment-transition
-description: Move from freelance to employment: packaging client work, references, and salary framing.
+description: "Move from freelance to employment: packaging client work, references, and salary framing."
 license: MIT
 ---
 

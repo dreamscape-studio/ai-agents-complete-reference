@@ -23,7 +23,7 @@ def run(a):
         for j1,cy in enumerate(y,1):
             cur=dp[j1]; dp[j1]=min(dp[j1]+1,dp[j1-1]+1,prev+(cx!=cy)); prev=cur
     dist=dp[-1]; sim=1-dist/max(len(x),len(y),1)
-    return f"distance: {dist}\nsimilarity: {sim:.4f}" 
+    return f"distance: {dist}\nsimilarity: {sim:.4f}"
 
 
 def main():

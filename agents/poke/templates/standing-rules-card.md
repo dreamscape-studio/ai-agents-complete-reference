@@ -11,10 +11,10 @@ Standing Rules Card
 Purpose: Your approval gates, ceilings, and never-list on one card.
 Fields: May act alone, must ask, never, ceiling, quiet hours
 
-- Write rules as testable lines: 
-- Date the card: 
-- Send to Poke, request readback: 
-- Update card and Poke together: 
+- Write rules as testable lines:
+- Date the card:
+- Send to Poke, request readback:
+- Update card and Poke together:
 Guardrail: Card and Poke must never drift apart.
 Result wanted: Rules in sync
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | standing rules card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

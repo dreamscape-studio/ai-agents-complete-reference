@@ -1,6 +1,7 @@
 ---
 name: wardrobe-organization
 description: "Use when organising clothes by season, use, and outfit logic."
+license: MIT
 ---
 
 # Wardrobe Organization

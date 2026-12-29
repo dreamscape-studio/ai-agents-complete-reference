@@ -1,6 +1,6 @@
 ---
 name: grok-bot-bot-retirement-skill
-description: Retire a Bot: export, revoke, reassign routines, delete, verify. Use with Grok Bot via the named Bot.
+description: "Retire a Bot: export, revoke, reassign routines, delete, verify. Use with Grok Bot via the named Bot."
 ---
 
 # Bot retirement skill — Grok Bot

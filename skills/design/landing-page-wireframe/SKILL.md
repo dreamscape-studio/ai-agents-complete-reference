@@ -1,6 +1,7 @@
 ---
 name: landing-page-wireframe
 description: "Use when wireframing a landing page structure before visual design begins."
+license: MIT
 ---
 
 # Landing Page Wireframe

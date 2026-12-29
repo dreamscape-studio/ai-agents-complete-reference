@@ -1,6 +1,6 @@
 ---
 name: doti-irreversible-action-review
-description: Irreversible Action Review with Doti, the texting AI assistant. Use when: An action cannot be undone once executed.
+description: "Irreversible Action Review with Doti, the texting AI assistant. Use when: An action cannot be undone once executed."
 ---
 
 # Irreversible Action Review (Doti)

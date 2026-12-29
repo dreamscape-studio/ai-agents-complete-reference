@@ -1,6 +1,7 @@
 ---
 name: profit-margin-calculator-guide
 description: "Use to compute gross, operating, and net margins and interpret them."
+license: MIT
 ---
 
 # Profit Margin Calculator Guide

@@ -38,13 +38,13 @@ List defects to fix before handover with owner and re-inspection dates.
 
 - [1
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; No.
@@ -63,13 +63,13 @@ List defects to fix before handover with owner and re-inspection dates.
 
 - [2
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; No.
@@ -88,13 +88,13 @@ List defects to fix before handover with owner and re-inspection dates.
 
 - [3
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

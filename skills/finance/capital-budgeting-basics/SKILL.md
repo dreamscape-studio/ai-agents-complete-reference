@@ -1,6 +1,7 @@
 ---
 name: capital-budgeting-basics
 description: "Use to evaluate a capital project with payback and discounted cash flow concepts."
+license: MIT
 ---
 
 # Capital Budgeting Basics

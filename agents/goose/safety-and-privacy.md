@@ -31,3 +31,7 @@ confident assistant: useful, and wrong often enough that checking matters.
 - No hosted service: installation, updates and provider keys are yours to manage
 - Docs and repository moved from Block to aaif-goose/goose and goose-docs.ai; old tutorials may mislead
 - Autonomous multi-step runs need budgets, checkpoints and tests, not blind trust
+
+## Network exposure
+
+Local or self-hosted does not mean unreachable: keep any local API bound to localhost unless you deliberately put it behind authentication and a proxy, treat API keys and model-provider keys as secrets that never go into prompts or shared configs, and assume content the tool reads (web pages, files, tool output) can carry prompt injection aimed at the model.

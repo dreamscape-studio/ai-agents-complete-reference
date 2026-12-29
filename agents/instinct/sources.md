@@ -16,10 +16,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://instinct.com/>
-- <https://instinct.com/terms>
-- <https://instinct.com/privacy-policy>
-- <https://instinct.com/whatsapp>
 
 ## Method and honesty notes
 

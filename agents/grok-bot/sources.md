@@ -18,12 +18,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://docs.grok.com/x-subscription/pricing>
-- <https://docs.grok.com/grok-bot/get-started>
-- <https://docs.grok.com/grok-bot/faq>
-- <https://docs.grok.com/grok-bot/computer-and-apps>
-- <https://docs.grok.com/grok-bot/security/approvals-and-auto-review>
-- <https://docs.grok.com/grok-bot/teams-and-enterprises>
 
 ## Method and honesty notes
 

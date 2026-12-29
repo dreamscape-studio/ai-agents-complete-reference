@@ -20,7 +20,7 @@ def run(a):
     out=re.sub(r'[<>:"/\\|?*\x00-\x1f]',"_",a.name).strip(" .")
     stem=out.rsplit(".",1)[0].upper()
     if stem in {"CON","PRN","AUX","NUL"} or re.fullmatch(r"(COM|LPT)[1-9]",stem): out="_"+out
-    return f"original: {a.name}\nsanitised: {out}" 
+    return f"original: {a.name}\nsanitised: {out}"
 
 
 def main():

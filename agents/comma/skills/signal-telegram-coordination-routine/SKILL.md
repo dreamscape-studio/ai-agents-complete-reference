@@ -1,6 +1,6 @@
 ---
 name: comma-signal-telegram-coordination-routine
-description: Signal and Telegram Channels: Coordination Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Signal and Telegram Channels: Coordination Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Signal and Telegram Channels: Coordination Routine

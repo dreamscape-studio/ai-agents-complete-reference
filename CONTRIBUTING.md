@@ -8,7 +8,7 @@ are welcome under these rules. By taking part you agree to the
 
 1. **Original or permissively licensed only.** Your own explanations, examples,
    and templates — or collected material under a clear permissive licence
-   (MIT, Apache-2.0, BSD, CC0) with source, author, and licence recorded in the
+   (MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, CC0, or CC-BY-4.0 with attribution) with source, author, and licence recorded in the
    file header and in [ATTRIBUTION.md](ATTRIBUTION.md). No internal code, no
    copied protected text, no unclear-licence content.
 2. **No private data, ever.** No people's names or accounts, invite links,
@@ -35,7 +35,8 @@ check on every push and pull request.
 
 If you add or remove items, update the matching index
 ([skills/README.md](skills/README.md), [scripts/README.md](scripts/README.md),
-[templates/README.md](templates/README.md), [bundles/README.md](bundles/README.md)),
+[templates/README.md](templates/README.md), [bundles/README.md](bundles/README.md),
+[agents/README.md](agents/README.md)), plus `catalog.json` and the site where counts change,
 the README counts, and [CHANGELOG.md](CHANGELOG.md).
 
 ## Where to add
@@ -46,6 +47,7 @@ the README counts, and [CHANGELOG.md](CHANGELOG.md).
 - Script: `scripts/<category>/` with a header stating what it does
 - Template: `templates/` or `templates/<category>/`
 - Bundle: `bundles/<name>/` with `README.md` and `MANIFEST.md`
+- Agent reference: `agents/<slug>/` following an existing agent's structure, with dated sources and NOT VERIFIED marks
 
 ## Reporting problems
 

@@ -1,6 +1,7 @@
 ---
 name: proofreading-pass
 description: "Use to proofread a near-final document systematically."
+license: MIT
 ---
 
 # Proofreading Pass

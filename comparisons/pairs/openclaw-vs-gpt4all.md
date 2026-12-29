@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## OpenClaw
 
 - Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
 - Type: Open-source, self-hosted personal-agent platform (MIT)
-- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (713 files, 80 skills)
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (757 files, 80 skills)
 - Pricing snapshot: OpenClaw software: $0 under the MIT licence
 - Documented limits: You own installation, updates, configuration, backups and security hardening
-- GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 396,940 stars, 83,314 forks, MIT, measured 2026-12-28 via GitHub API
+- GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,003 stars, 83,298 forks, MIT, measured 2026-12-29 via GitHub API
 
 ## GPT4All
 
 - Maker: Nomic AI
 - Type: Free MIT-licensed desktop app, Python SDK and local inference ecosystem for running open-weight LLMs on consumer hardware
-- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (713 files, 80 skills)
+- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (757 files, 80 skills)
 - Pricing snapshot: Snapshot checked 2026-12-28: GPT4All desktop app is free and open source, with no subscription fees or API charges stated on Nomic's official GPT4All page
 - Documented limits: Maintenance appears frozen: latest release v3.10.0 was in February 2025 and the main branch last pushed 2025-05-27; a reported non-maintained maintenance mode statement is NOT VERIFIED from a primary Nomic notice on the official download page
-- GitHub: nomic-ai/gpt4all measured 2026-12-28 on GitHub: 77,338 stars, 8,240 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27
+- GitHub: nomic-ai/gpt4all measured 2026-12-29 on GitHub: 77,336 stars, 8,239 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27
 
 ## Cost note
 

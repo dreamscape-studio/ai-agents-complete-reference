@@ -1,6 +1,6 @@
 ---
 name: migration-relocation-household-shipping-plan
-description: Plan household shipping for relocation: inventory, customs lists, insurance, and timing.
+description: "Plan household shipping for relocation: inventory, customs lists, insurance, and timing."
 license: MIT
 ---
 

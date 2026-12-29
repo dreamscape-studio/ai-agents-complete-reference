@@ -1,6 +1,6 @@
 ---
 name: career-shift-layoff-recovery-plan
-description: Recover from layoff: finances runway, benefits deadlines, search rhythm, and morale.
+description: "Recover from layoff: finances runway, benefits deadlines, search rhythm, and morale."
 license: MIT
 ---
 

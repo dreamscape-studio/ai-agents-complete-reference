@@ -1,6 +1,6 @@
 ---
 name: masonry-repointing-estimate
-description: Estimate brick or stone repointing: mortar matching, access, quantities.
+description: "Estimate brick or stone repointing: mortar matching, access, quantities."
 license: MIT
 ---
 

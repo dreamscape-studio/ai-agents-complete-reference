@@ -1,6 +1,6 @@
 ---
 name: retail-supplier-terms-negotiation-prep
-description: Prepare supplier terms negotiation: total cost, rebates, payment days, and service levels.
+description: "Prepare supplier terms negotiation: total cost, rebates, payment days, and service levels."
 license: MIT
 ---
 

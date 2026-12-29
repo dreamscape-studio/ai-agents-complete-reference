@@ -1,6 +1,6 @@
 ---
 name: retail-omnichannel-pickup-operations
-description: Run click-and-collect pickup: pick accuracy, ready-time promise, and handover flow.
+description: "Run click-and-collect pickup: pick accuracy, ready-time promise, and handover flow."
 license: MIT
 ---
 

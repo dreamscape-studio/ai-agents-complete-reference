@@ -1,6 +1,6 @@
 ---
 name: instinct-florist-order-errand
-description: Florist order errand with Instinct: ordering flowers with message card and delivery window.
+description: "Florist order errand with Instinct: ordering flowers with message card and delivery window."
 ---
 
 # Florist order errand — Instinct skill

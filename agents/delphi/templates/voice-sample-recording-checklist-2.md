@@ -1,24 +1,23 @@
-# Delphi — Voice-sample recording checklist (template)
+# Delphi — Voice-sample recording checklist (advanced variant) (template)
 
 [Delphi overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
 ## Why this matters for Delphi
 
-Delphi is hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice. This template guide is written for that shape and ties directly to your voice-sample recording checklist work: use the documented surface, not a demo. Checked 2026-12-27; unconfirmed product claims are marked NOT VERIFIED.
+Delphi is hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice. This template guide is written for that shape and ties directly to your voice-sample recording checklist — advanced variant work: use the documented surface, not a demo. Checked 2026-12-29; unconfirmed product claims are marked NOT VERIFIED.
 
 ## Inputs
 
-- Your current voice-sample recording checklist setup and one recent real example
+- Your current voice-sample recording checklist — advanced variant setup and one recent real example
 - The outcome you want, with a date and a cost or time ceiling
 - What must never happen without your explicit approval
 
 ## Steps
 
-1. State the goal for voice-sample recording checklist in one sentence, with constraints and a deadline.
-2. Prepare the inputs only you know; remove secrets and other people's private data.
-3. Run a small first pass with Delphi and read the result critically.
-4. Correct course explicitly: name what to keep and what to change.
-5. Save the useful output where you will actually find it again.
+1. Revisit voice-sample recording checklist after the basic pass works: name what still fails or costs too much.
+2. Add the hard cases: missing inputs, conflicting sources, tight deadlines.
+3. Tighten the approval gate for the advanced variant and log every override.
+4. Compare against the basic version on the same real example and keep the better one.
 
 ## Approval gate
 
@@ -36,3 +35,23 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Own-channel deployment is expensive: the first Premium tier is $5,000/year with no monthly option
 - SMS and WhatsApp are restricted to the tailored Immortal tier
 - Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Voice-sample recording checklist |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |
+
+## Hard cases for this variant
+
+- **Missing input:** the key fact for voice-sample recording checklist is absent — ask once, name exactly what is missing, do not guess it.
+- **Conflicting sources:** two sources disagree — show both, rank by source priority, escalate the tie.
+- **Tight deadline:** state what can be done safely in the time left and what must wait.
+- **Approval pressure:** a committing step is requested without a clear yes — stop at the gate and log the override request.

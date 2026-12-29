@@ -1,6 +1,7 @@
 ---
 name: time-blocking-planner
 description: "Use to assign tasks to calendar blocks that match energy and duration."
+license: MIT
 ---
 
 # Time Blocking Planner

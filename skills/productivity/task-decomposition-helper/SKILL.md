@@ -1,6 +1,7 @@
 ---
 name: task-decomposition-helper
 description: "Use to break a vague large task into concrete next actions."
+license: MIT
 ---
 
 # Task Decomposition Helper

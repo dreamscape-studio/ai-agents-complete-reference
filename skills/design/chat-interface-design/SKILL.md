@@ -1,6 +1,7 @@
 ---
 name: chat-interface-design
 description: "Use when designing messaging screens with bubbles, input, and presence."
+license: MIT
 ---
 
 # Chat Interface Design

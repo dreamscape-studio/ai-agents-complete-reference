@@ -1,6 +1,7 @@
 ---
 name: quote-to-cash-checklist
 description: "Use to tighten the path from quote approval to cash collected."
+license: MIT
 ---
 
 # Quote To Cash Checklist

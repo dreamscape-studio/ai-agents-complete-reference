@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     cpi=a.earned_value/a.actual_cost; spi=a.earned_value/a.planned_value
     eac=a.budget_total/cpi
-    return f"CPI: {cpi:.4f} ({'over budget' if cpi<1 else 'under budget'})\nSPI: {spi:.4f} ({'behind schedule' if spi<1 else 'ahead'})\nEAC: {eac:.2f}\nvariance at completion: {a.budget_total-eac:.2f}" 
+    return f"CPI: {cpi:.4f} ({'over budget' if cpi<1 else 'under budget'})\nSPI: {spi:.4f} ({'behind schedule' if spi<1 else 'ahead'})\nEAC: {eac:.2f}\nvariance at completion: {a.budget_total-eac:.2f}"
 
 
 def main():

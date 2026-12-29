@@ -5,3 +5,5 @@
 **When it helps:** The stronger plan shows its value in long projects and parallel execution, not in short questions.
 **Limits:** Prices, availability, and models change; do not rely on copied numbers. Manage the subscription from the platform where you bought it (app store or web).
 **General activation status:** Available depending on region and account; check the official subscription page inside the product.
+
+Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 46 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

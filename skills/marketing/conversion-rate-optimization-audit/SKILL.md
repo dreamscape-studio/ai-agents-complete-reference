@@ -1,6 +1,7 @@
 ---
 name: conversion-rate-optimization-audit
 description: "Use to audit a funnel for conversion leaks and test ideas."
+license: MIT
 ---
 
 # Conversion Rate Optimization Audit

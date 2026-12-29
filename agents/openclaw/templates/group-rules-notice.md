@@ -31,3 +31,16 @@ How to reach the human directly:
 
 Post it where members can find it. Never record passwords, one-time codes or full credential values in
 any template; record where a credential lives and how it is revoked instead.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | group rules notice |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

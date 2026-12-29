@@ -49,3 +49,16 @@ The final shopping list and receipt compared against it. Keep it outside the con
 - [Pricing and limits](../pricing-and-limits.md)
 - [Sources](../sources.md)
 - [Category index](README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | pantry stocktake before big shop template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

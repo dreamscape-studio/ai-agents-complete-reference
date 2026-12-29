@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     daily=a.used_gb/a.day_of_month; projected=daily*a.days_in_month
     runs_out=a.allowance_gb/daily if daily else float("inf")
-    return f"daily average GB: {daily:.3f}\nprojected month GB: {projected:.2f}\nallowance lasts until day: {runs_out:.1f}" 
+    return f"daily average GB: {daily:.3f}\nprojected month GB: {projected:.2f}\nallowance lasts until day: {runs_out:.1f}"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: cloud-mac-terminal-skill
-description: Skill: Cloud Mac terminal scope for Pally — terminal work on the Cloud Mac with command guardrails. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Cloud Mac terminal scope for Pally — terminal work on the Cloud Mac with command guardrails. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Cloud Mac terminal scope — Pally

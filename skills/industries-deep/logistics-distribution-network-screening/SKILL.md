@@ -1,6 +1,6 @@
 ---
 name: logistics-distribution-network-screening
-description: Screen distribution network options: depot count, service radius, and cost trade-offs.
+description: "Screen distribution network options: depot count, service radius, and cost trade-offs."
 license: MIT
 ---
 

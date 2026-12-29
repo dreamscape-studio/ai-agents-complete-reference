@@ -1,6 +1,6 @@
 ---
 name: town-free-tier-maximising
-description: Get real value from Free: 30 chat messages/month and a weekly morning briefing, no card. Use with Town, the work-focused assistant (one Townie per user).
+description: "Get real value from Free: 30 chat messages/month and a weekly morning briefing, no card. Use with Town, the work-focused assistant (one Townie per user)."
 ---
 
 # Town skill: Free Tier Maximising

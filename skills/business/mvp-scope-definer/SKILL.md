@@ -1,6 +1,7 @@
 ---
 name: mvp-scope-definer
 description: "Use to cut a product to the smallest version that tests the core hypothesis."
+license: MIT
 ---
 
 # MVP Scope Definer

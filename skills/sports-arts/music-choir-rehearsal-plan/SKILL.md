@@ -1,6 +1,6 @@
 ---
 name: music-choir-rehearsal-plan
-description: Run choir rehearsals: warm-ups, part learning, blend, concert preparation.
+description: "Run choir rehearsals: warm-ups, part learning, blend, concert preparation."
 license: MIT
 ---
 

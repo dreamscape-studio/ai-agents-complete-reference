@@ -4,13 +4,15 @@ measured counts. Fails on the primitive-page regression class:
 inline legacy styles, gradients/glass, missing shared stylesheet,
 stale agent/catalog counts, missing agent links on the index.
 
-Usage: python3 scripts/dev/design_gate.py [--root .]
+Usage: python3 tools/design_gate.py [--root .]
 Exit 0 = pass, 1 = violations listed. Read-only.
 """
 import json, re, sys
 from pathlib import Path
 
-root = Path(sys.argv[sys.argv.index("--root") + 1]) if "--root" in sys.argv else Path(".")
+root = (Path(sys.argv[sys.argv.index("--root") + 1])
+        if "--root" in sys.argv and sys.argv.index("--root") + 1 < len(sys.argv)
+        else Path(__file__).resolve().parent.parent)
 site = root / "site"
 problems = []
 

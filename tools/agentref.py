@@ -144,7 +144,7 @@ def main(argv=None):
     p.add_argument("--remote", action="store_true", help="fetch from GitHub instead of the local checkout")
     sub = p.add_subparsers(dest="cmd", required=True)
     common = argparse.ArgumentParser(add_help=False)
-    common.add_argument("--remote", action="store_true", help="fetch from GitHub instead of the local checkout")
+    common.add_argument("--remote", action="store_true", default=__import__("argparse").SUPPRESS, help="fetch from GitHub instead of the local checkout")
     s = sub.add_parser("search", parents=[common], help="search the full catalog")
     s.add_argument("query"); s.add_argument("--type"); s.add_argument("--limit", type=int, default=20)
     s.set_defaults(fn=cmd_search)

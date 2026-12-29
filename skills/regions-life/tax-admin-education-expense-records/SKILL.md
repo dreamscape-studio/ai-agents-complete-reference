@@ -1,6 +1,6 @@
 ---
 name: tax-admin-education-expense-records
-description: Keep education expense records: tuition statements, fees, and course materials.
+description: "Keep education expense records: tuition statements, fees, and course materials."
 license: MIT
 ---
 

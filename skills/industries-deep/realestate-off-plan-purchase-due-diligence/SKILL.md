@@ -1,6 +1,6 @@
 ---
 name: realestate-off-plan-purchase-due-diligence
-description: Due-diligence an off-plan purchase: developer record, escrow, spec, and exit clauses.
+description: "Due-diligence an off-plan purchase: developer record, escrow, spec, and exit clauses."
 license: MIT
 ---
 

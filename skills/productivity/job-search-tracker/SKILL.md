@@ -1,6 +1,7 @@
 ---
 name: job-search-tracker
 description: "Use to track applications, contacts, and follow-ups in a job search."
+license: MIT
 ---
 
 # Job Search Tracker

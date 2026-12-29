@@ -1,6 +1,7 @@
 ---
 name: crm-lead-routing
 description: "Use when routing new leads to owners by territory, product, or round-robin rules."
+license: MIT
 ---
 
 # CRM Lead Routing

@@ -1,6 +1,7 @@
 ---
 name: inventory-alert-system
 description: "Use when alerting on low stock, slow movers, and reorder points."
+license: MIT
 ---
 
 # Inventory Alert System

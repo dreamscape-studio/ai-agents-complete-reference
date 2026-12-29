@@ -1,6 +1,7 @@
 ---
 name: tagline-generator-workshop
 description: "Use to create taglines that promise a benefit memorably."
+license: MIT
 ---
 
 # Tagline Generator Workshop

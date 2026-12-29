@@ -1,6 +1,6 @@
 ---
 name: environmental-health-officer-career-path
-description: "Plan entry and progression as a environmental health officer, covering the entry route, core tools, and food hygiene, housing standards, and nuisance investigation."
+description: "Plan entry and progression as an environmental health officer, covering the entry route, core tools, and food hygiene, housing standards, and nuisance investigation."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / public services
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Environmental Health Officer in public services, especially around food hygiene, housing standards, and nuisance investigation. Use it to turn the entry route (environmental health degree and registration) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Environmental Health Officer in public services, especially around food hygiene, housing standards, and nuisance investigation. Use it to turn the entry route (environmental health degree and registration) into dated milestones with supervised evidence.
 
 ## Inputs
 

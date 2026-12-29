@@ -1,6 +1,7 @@
 ---
 name: logo-brief-builder
 description: "Use to write a logo design brief a designer can execute without guessing."
+license: MIT
 ---
 
 # Logo Brief Builder

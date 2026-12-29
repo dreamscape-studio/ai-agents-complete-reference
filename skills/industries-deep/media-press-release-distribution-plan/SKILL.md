@@ -1,6 +1,6 @@
 ---
 name: media-press-release-distribution-plan
-description: Plan press-release distribution: target list, embargo, assets, and follow-up tracking.
+description: "Plan press-release distribution: target list, embargo, assets, and follow-up tracking."
 license: MIT
 ---
 

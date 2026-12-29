@@ -1,6 +1,7 @@
 ---
 name: testimonial-video-plan
 description: "Use when planning customer testimonial videos that sound natural and specific."
+license: MIT
 ---
 
 # Testimonial Video Plan

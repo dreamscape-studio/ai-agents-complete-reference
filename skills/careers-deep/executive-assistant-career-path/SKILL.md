@@ -1,6 +1,6 @@
 ---
 name: executive-assistant-career-path
-description: "Plan entry and progression as a executive assistant, covering the entry route, core tools, and diary, travel, and board-meeting support."
+description: "Plan entry and progression as an executive assistant, covering the entry route, core tools, and diary, travel, and board-meeting support."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / administration
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Executive Assistant in administration, especially around diary, travel, and board-meeting support. Use it to turn the entry route (administration qualification route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Executive Assistant in administration, especially around diary, travel, and board-meeting support. Use it to turn the entry route (administration qualification route) into dated milestones with supervised evidence.
 
 ## Inputs
 

@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Boski
 
 - Maker: Boski, Inc. (founder Wojciech Kulikowski; team in Warsaw, Poland)
 - Type: Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping
-- Reference: [Boski reference](../../agents/boski/README.md) (713 files, 80 skills)
+- Reference: [Boski reference](../../agents/boski/README.md) (757 files, 80 skills)
 - Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked
 - Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,10 +17,10 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: Open Interpreter project, created by Killian Lucas
 - Type: Open-source terminal coding/computer agent (Apache-2.0 Rust version), provider-agnostic and optimised for low-cost and open-weight models, plus a related desktop workstation app
-- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (713 files, 80 skills)
+- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (757 files, 80 skills)
 - Pricing snapshot: Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees
 - Documented limits: Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals
-- GitHub: Official repository openinterpreter/openinterpreter: 69,134 stars, 5,958 forks, measured 2026-12-28 via GitHub
+- GitHub: Official repository openinterpreter/openinterpreter: 69,142 stars, 5,959 forks, measured 2026-12-29 via GitHub
 
 ## Cost note
 

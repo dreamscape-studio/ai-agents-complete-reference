@@ -1,6 +1,7 @@
 ---
 name: mentorship-meeting-prep
 description: "Use to prepare for mentor meetings so advice turns into action."
+license: MIT
 ---
 
 # Mentorship Meeting Prep

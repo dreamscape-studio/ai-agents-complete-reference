@@ -1,6 +1,7 @@
 ---
 name: email-attachment-filing
 description: "Use when automatically saving email attachments to organised folders with naming rules."
+license: MIT
 ---
 
 # Email Attachment Filing

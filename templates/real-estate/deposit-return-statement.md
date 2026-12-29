@@ -35,29 +35,10 @@ Show deductions from a tenancy deposit with evidence and balance returned.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Item
-
-
-## Reason
-
-
-## Evidence
-
-
-## Amount
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Item
@@ -73,10 +54,29 @@ Show deductions from a tenancy deposit with evidence and balance returned.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Item
+
+
+## Reason
+
+
+## Evidence
+
+
+## Amount
+
+- [
+
+##
+
+
+##
 
 
 ## ]

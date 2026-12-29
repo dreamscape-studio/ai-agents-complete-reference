@@ -1,6 +1,6 @@
 ---
 name: hark-pro-charity-event-organising
-description: Charity event organising with Hark Pro: organising a small charity event Project with permits and donations.
+description: "Charity event organising with Hark Pro: organising a small charity event Project with permits and donations."
 ---
 
 # Charity event organising — Hark Pro skill

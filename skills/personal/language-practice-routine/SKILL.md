@@ -1,6 +1,7 @@
 ---
 name: language-practice-routine
 description: "Use when building daily language practice across listening, speaking, reading, and writing."
+license: MIT
 ---
 
 # Language Practice Routine

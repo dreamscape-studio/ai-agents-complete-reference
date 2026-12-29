@@ -1,6 +1,7 @@
 ---
 name: lower-third-graphics
 description: "Use when designing name and title graphics for interviews and presentations."
+license: MIT
 ---
 
 # Lower Third Graphics

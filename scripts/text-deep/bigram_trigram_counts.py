@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     w=re.findall(r"[a-z']+",a.text.lower())
     bi=Counter(zip(w,w[1:])); tri=Counter(zip(w,w[1:],w[2:]))
-    return f"bigrams: {bi.most_common(5)}\ntrigrams: {tri.most_common(5)}" 
+    return f"bigrams: {bi.most_common(5)}\ntrigrams: {tri.most_common(5)}"
 
 
 def main():

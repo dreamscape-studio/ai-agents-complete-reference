@@ -1,6 +1,6 @@
 ---
 name: text-opt-in-numbers-skill
-description: Skill: text opt-in and registered numbers for Orbits — registering numbers, STOP opt-out, and carrier fees. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: text opt-in and registered numbers for Orbits — registering numbers, STOP opt-out, and carrier fees. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: text opt-in and registered numbers — Orbits

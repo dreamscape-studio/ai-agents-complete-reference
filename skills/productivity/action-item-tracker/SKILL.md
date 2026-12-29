@@ -1,6 +1,7 @@
 ---
 name: action-item-tracker
 description: "Use to set up a tracker so commitments stop falling through cracks."
+license: MIT
 ---
 
 # Action Item Tracker

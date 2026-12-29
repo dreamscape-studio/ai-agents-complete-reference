@@ -1,6 +1,7 @@
 ---
 name: bill-calendar-builder
 description: "Use to map bill due dates against paydays to avoid late fees."
+license: MIT
 ---
 
 # Bill Calendar Builder

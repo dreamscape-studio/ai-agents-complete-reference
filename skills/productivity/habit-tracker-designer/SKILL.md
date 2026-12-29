@@ -1,6 +1,7 @@
 ---
 name: habit-tracker-designer
 description: "Use to design a habit tracker that motivates without guilt spirals."
+license: MIT
 ---
 
 # Habit Tracker Designer

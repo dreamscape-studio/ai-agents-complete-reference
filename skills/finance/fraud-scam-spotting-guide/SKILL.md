@@ -1,6 +1,7 @@
 ---
 name: fraud-scam-spotting-guide
 description: "Use to spot financial scams and verify offers before sending money."
+license: MIT
 ---
 
 # Fraud Scam Spotting Guide

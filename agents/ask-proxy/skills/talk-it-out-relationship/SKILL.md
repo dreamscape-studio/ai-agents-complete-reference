@@ -1,6 +1,6 @@
 ---
 name: ask-proxy-talk-it-out-relationship
-description: Talk it out: relationship friction with Ask Proxy, the SMS personal agent that anticipates needs. Use for privately thinking through a partner disagreement before speaking.
+description: "Talk it out: relationship friction with Ask Proxy, the SMS personal agent that anticipates needs. Use for privately thinking through a partner disagreement before speaking."
 ---
 
 # Ask Proxy — Talk it out: relationship friction

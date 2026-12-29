@@ -1,6 +1,7 @@
 ---
 name: backlink-outreach-planner
 description: "Use to earn backlinks through useful assets and targeted outreach."
+license: MIT
 ---
 
 # Backlink Outreach Planner

@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     duplex_pages=a.pages*a.duplex_percent/100
     sheets=a.pages-duplex_pages/2; saved=a.pages-sheets
-    return f"sheets used: {sheets:.0f}\nsheets saved: {saved:.0f}\nmoney saved: {saved*a.sheet_cost:.2f}" 
+    return f"sheets used: {sheets:.0f}\nsheets saved: {saved:.0f}\nmoney saved: {saved*a.sheet_cost:.2f}"
 
 
 def main():

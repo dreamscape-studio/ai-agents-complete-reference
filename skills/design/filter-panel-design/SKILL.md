@@ -1,6 +1,7 @@
 ---
 name: filter-panel-design
 description: "Use when designing faceted filters for catalogues, listings, or data tables."
+license: MIT
 ---
 
 # Filter Panel Design

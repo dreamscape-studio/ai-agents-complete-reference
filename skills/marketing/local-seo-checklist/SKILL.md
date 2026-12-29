@@ -1,6 +1,7 @@
 ---
 name: local-seo-checklist
 description: "Use to improve local search visibility for a physical business."
+license: MIT
 ---
 
 # Local SEO Checklist

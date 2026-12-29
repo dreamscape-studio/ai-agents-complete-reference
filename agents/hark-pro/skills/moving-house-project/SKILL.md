@@ -1,6 +1,6 @@
 ---
 name: hark-pro-moving-house-project
-description: Coordinate a house move as a Project: viewings, contracts, utilities, address changes.
+description: "Coordinate a house move as a Project: viewings, contracts, utilities, address changes."
 ---
 
 # Moving House Project (Hark Pro skill)

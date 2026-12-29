@@ -16,14 +16,7 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://www.sai.work/pricing> — plans, credits, BYOD, approval channels, FAQ claims
 - <https://www.sai.work/llms.txt> and <https://www.simular.ai/llms.txt> — official product/company summaries, pricing, benchmarks, API surface
-- <https://academy.simular.ai/guides> — robosecretary definition, VM View, approval queue, routines, model claims, OSWorld table
-- <https://academy.simular.ai/guides/get-started> — task cards, In Motion, Sai Needs You, Completed Tasks, Abilities/Skills/Library, Screens, routines
-- <https://www.simular.ai/articles/sai-tops-osworld-2-0> — OSWorld 2.0/2.1 vendor-reported scores and costs
-- <https://platform.simular.ai/documentation/quickstart> — cloud vs own computer, Sai Agent install, API keys
-- <https://www.sai.work/privacy> — data collection, screen observations, training opt-in statement
-- <https://github.com/simular-ai/Agent-S> — stars, licence, framework scope
 
 ## Method and honesty notes
 

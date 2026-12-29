@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: teaching-new-agents
-description: Teach a new or lost agent: diagnose gap, small real task, strong review, gradually larger tasks.
+description: "Teach a new or lost agent: diagnose gap, small real task, strong review, gradually larger tasks."
 ---
 
 # Teaching New Agents

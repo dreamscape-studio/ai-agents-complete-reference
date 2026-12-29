@@ -1,6 +1,6 @@
 ---
 name: hark-pro-dentist-and-optician-admin
-description: Dentist and optician admin with Hark Pro: coordinating dental and optical appointments, recalls and claims.
+description: "Dentist and optician admin with Hark Pro: coordinating dental and optical appointments, recalls and claims."
 ---
 
 # Dentist and optician admin — Hark Pro skill

@@ -1,6 +1,6 @@
 ---
 name: town-recurring-meeting-audit
-description: Audit recurring meetings quarterly: purpose, attendees, cost in hours, keep or kill. Use with Town, the work-focused assistant (one Townie per user).
+description: "Audit recurring meetings quarterly: purpose, attendees, cost in hours, keep or kill. Use with Town, the work-focused assistant (one Townie per user)."
 ---
 
 # Town skill: Recurring Meeting Audit

@@ -17,3 +17,16 @@ Gate: verify before any non-refundable booking
 
 ## Note
 Doti research does not replace official entry rules.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | travel documents check |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

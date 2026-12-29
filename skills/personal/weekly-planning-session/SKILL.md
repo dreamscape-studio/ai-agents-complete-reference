@@ -1,6 +1,7 @@
 ---
 name: weekly-planning-session
 description: "Use when planning the week ahead in one short sitting: priorities, calendar, and meals."
+license: MIT
 ---
 
 # Weekly Planning Session

@@ -1,6 +1,7 @@
 ---
 name: photo-retouching-plan
 description: "Use when planning retouching levels so edits stay natural and within consent."
+license: MIT
 ---
 
 # Photo Retouching Plan

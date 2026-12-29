@@ -20,7 +20,7 @@ def run(a):
     tiers=[(500,0.20),(100,0.10),(50,0.05),(0,0.0)]
     rate=next(r for threshold,r in tiers if a.quantity>=threshold)
     total=a.quantity*a.unit_price*(1-rate)
-    return f"discount rate: {rate*100:.0f}%\nlist total: {a.quantity*a.unit_price:.2f}\nquoted total: {total:.2f}\neffective unit: {total/a.quantity:.2f}" 
+    return f"discount rate: {rate*100:.0f}%\nlist total: {a.quantity*a.unit_price:.2f}\nquoted total: {total:.2f}\neffective unit: {total/a.quantity:.2f}"
 
 
 def main():

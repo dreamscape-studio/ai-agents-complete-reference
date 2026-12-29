@@ -6,16 +6,18 @@
 
 ## Documented capabilities
 
-| Edit files in a local Git repository through a terminal chat session | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Build a repository map that supplies codebase structure as model context | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Connect to many hosted LLM providers, including Anthropic, OpenAI, Gemini, DeepSeek, and OpenRouter | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Use local models through routes such as Ollama and LM Studio | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Automatically commit accepted changes to Git with generated commit messages | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Run configured linters and tests after edits and attempt fixes from their output | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Work across more than 100 programming and markup languages | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Use code, architect, ask, and help chat modes for different kinds of interaction | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Add images and web pages to a chat as visual or reference context | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Watch for AI comments in an editor, accept voice requests, and support scripted command-line or Python use | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Capability | Verify |
+|---|---|
+| Edit files in a local Git repository through a terminal chat session | Verify with one low-stakes real task and compare against your own records |
+| Build a repository map that supplies codebase structure as model context | Check the approval gate before anything sends, spends or deletes |
+| Connect to many hosted LLM providers, including Anthropic, OpenAI, Gemini, DeepSeek, and OpenRouter | Test export and deletion before depending on this |
+| Use local models through routes such as Ollama and LM Studio | Confirm current limits on the official page; pricing and caps change quietly |
+| Automatically commit accepted changes to Git with generated commit messages | Keep secrets and other people's private data out of the first test |
+| Run configured linters and tests after edits and attempt fixes from their output | Measure time and corrections, not just whether it answered |
+| Work across more than 100 programming and markup languages | Re-check after updates; documented behaviour can drift |
+| Use code, architect, ask, and help chat modes for different kinds of interaction | Name the evidence that proves it worked before you start |
+| Add images and web pages to a chat as visual or reference context | Try the failure case once: missing input, wrong name, tight deadline |
+| Watch for AI comments in an editor, accept voice requests, and support scripted command-line or Python use | Save the output where you will find it again, dated |
 
 ## How to delegate well
 

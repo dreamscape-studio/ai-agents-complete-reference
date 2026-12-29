@@ -1,6 +1,7 @@
 ---
 name: newsletter-outline-builder
 description: "Use to outline a newsletter issue readers open and finish."
+license: MIT
 ---
 
 # Newsletter Outline Builder

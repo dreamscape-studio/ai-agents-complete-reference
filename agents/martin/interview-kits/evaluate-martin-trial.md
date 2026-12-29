@@ -9,20 +9,20 @@ Questions to answer before paying. Record answers with evidence, not impressions
 
 ## Questions
 1. Which tasks did Martin complete correctly with evidence?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 2. Where did drafts need heavy edits?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 3. Did queue limits or proactive limits bind?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 4. Which channel did you actually use daily?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 5. What would break if the service closed tomorrow?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 
 ## Scoring the session
 - Answers with dates, counts or artefacts outrank confident generalities.

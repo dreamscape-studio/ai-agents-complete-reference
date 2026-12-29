@@ -88,7 +88,7 @@ Total expanded content after the 2026-12-25 expansion: 497 content items plus 30
 
 ## Expansion categories (added 2026-12-25)
 
-This section now holds 625 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
+After that expansion this section held 625 files; it has since grown to 757 files (measured 2026-12-29). Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
 
 - [Workflows](workflows/README.md) - 15 files plus index
 - [Integrations](integrations/README.md) - 12 files plus index
@@ -125,3 +125,5 @@ Expanded existing categories (new totals):
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Fambot's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

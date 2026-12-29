@@ -1,6 +1,6 @@
 ---
 name: environment-spill-response-readiness-check
-description: Check spill readiness: containment, kits, training, and notification duties.
+description: "Check spill readiness: containment, kits, training, and notification duties."
 license: MIT
 ---
 

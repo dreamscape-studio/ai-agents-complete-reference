@@ -1,6 +1,6 @@
 ---
 name: parenting-leaving-home-transition-plan
-description: Plan a young adult leaving home: housing, budget, documents, and family contact rhythm.
+description: "Plan a young adult leaving home: housing, budget, documents, and family contact rhythm."
 license: MIT
 ---
 

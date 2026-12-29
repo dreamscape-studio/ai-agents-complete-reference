@@ -1,6 +1,7 @@
 ---
 name: upsell-opportunity-mapper
 description: "Use to find expansion opportunities inside existing accounts."
+license: MIT
 ---
 
 # Upsell Opportunity Mapper

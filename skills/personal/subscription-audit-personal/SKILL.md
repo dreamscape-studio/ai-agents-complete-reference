@@ -1,6 +1,7 @@
 ---
 name: subscription-audit-personal
 description: "Use when reviewing personal subscriptions and cancelling what is not used."
+license: MIT
 ---
 
 # Personal Subscription Audit

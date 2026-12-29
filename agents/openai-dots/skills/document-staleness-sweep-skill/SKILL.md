@@ -1,6 +1,6 @@
 ---
 name: document-staleness-sweep-skill
-description: Skill: document staleness sweep for OpenAI dots — finding shared documents whose facts no longer match newer sources. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: document staleness sweep for OpenAI dots — finding shared documents whose facts no longer match newer sources. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: document staleness sweep — OpenAI dots

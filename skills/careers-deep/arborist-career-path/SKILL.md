@@ -1,6 +1,6 @@
 ---
 name: arborist-career-path
-description: "Plan entry and progression as a arborist, covering the entry route, core tools, and tree climbing, pruning, and dismantling."
+description: "Plan entry and progression as an arborist, covering the entry route, core tools, and tree climbing, pruning, and dismantling."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / land and environment
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Arborist in land and environment, especially around tree climbing, pruning, and dismantling. Use it to turn the entry route (arboriculture qualifications and aerial rescue training) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Arborist in land and environment, especially around tree climbing, pruning, and dismantling. Use it to turn the entry route (arboriculture qualifications and aerial rescue training) into dated milestones with supervised evidence.
 
 ## Inputs
 

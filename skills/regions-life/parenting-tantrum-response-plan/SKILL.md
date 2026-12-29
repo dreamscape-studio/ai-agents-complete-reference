@@ -1,6 +1,6 @@
 ---
 name: parenting-tantrum-response-plan
-description: Plan calm tantrum responses: triggers, safety, co-regulation, and recovery.
+description: "Plan calm tantrum responses: triggers, safety, co-regulation, and recovery."
 license: MIT
 ---
 

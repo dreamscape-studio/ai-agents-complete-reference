@@ -1,6 +1,6 @@
 ---
 name: lindy-hiring-scorecard-admin
-description: Hiring scorecard admin with Lindy: collecting interview scorecards and scheduling debriefs.
+description: "Hiring scorecard admin with Lindy: collecting interview scorecards and scheduling debriefs."
 ---
 
 # Hiring scorecard admin — Lindy skill

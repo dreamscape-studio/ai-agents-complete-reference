@@ -1,6 +1,6 @@
 ---
 name: revenue-review-refresh-skill
-description: Skill: weekly revenue review refresh for OpenAI dots — gathering figures and refreshing the review pack for sign-off. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: weekly revenue review refresh for OpenAI dots — gathering figures and refreshing the review pack for sign-off. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: weekly revenue review refresh — OpenAI dots

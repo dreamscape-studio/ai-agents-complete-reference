@@ -1,6 +1,7 @@
 ---
 name: landing-page-copy-builder
 description: "Use to write landing page copy that converts one audience to one action."
+license: MIT
 ---
 
 # Landing Page Copy Builder

@@ -1,6 +1,7 @@
 ---
 name: competitor-ad-analysis
 description: "Use to analyse competitor advertising for messages, offers, and gaps."
+license: MIT
 ---
 
 # Competitor Ad Analysis

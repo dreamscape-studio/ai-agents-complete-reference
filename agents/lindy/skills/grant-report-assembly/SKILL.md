@@ -1,6 +1,6 @@
 ---
 name: lindy-grant-report-assembly
-description: Grant report assembly with Lindy: assembling grant reports from programme records.
+description: "Grant report assembly with Lindy: assembling grant reports from programme records."
 ---
 
 # Grant report assembly — Lindy skill

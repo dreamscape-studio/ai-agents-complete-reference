@@ -1,6 +1,6 @@
 ---
 name: history-digital-archives-research
-description: Use digitised archives critically: search bias, OCR errors, and metadata.
+description: "Use digitised archives critically: search bias, OCR errors, and metadata."
 license: MIT
 ---
 

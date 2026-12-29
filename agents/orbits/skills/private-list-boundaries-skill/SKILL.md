@@ -1,6 +1,6 @@
 ---
 name: private-list-boundaries-skill
-description: Skill: private list boundary setting for Orbits — which lists stay in You and which move to Home. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: private list boundary setting for Orbits — which lists stay in You and which move to Home. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: private list boundary setting — Orbits

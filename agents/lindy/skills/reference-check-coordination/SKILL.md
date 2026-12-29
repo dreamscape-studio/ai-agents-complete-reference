@@ -1,6 +1,6 @@
 ---
 name: lindy-reference-check-coordination
-description: Reference check coordination with Lindy: scheduling reference checks with consent and notes.
+description: "Reference check coordination with Lindy: scheduling reference checks with consent and notes."
 ---
 
 # Reference check coordination — Lindy skill

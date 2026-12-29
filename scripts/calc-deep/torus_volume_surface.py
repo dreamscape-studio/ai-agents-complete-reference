@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     R,r=a.major_radius,a.minor_radius
-    return f"volume: {2*math.pi**2*R*r*r:.6f}\nsurface area: {4*math.pi**2*R*r:.6f}\ninner hole radius: {R-r:.6f}" 
+    return f"volume: {2*math.pi**2*R*r*r:.6f}\nsurface area: {4*math.pi**2*R*r:.6f}\ninner hole radius: {R-r:.6f}"
 
 
 def main():

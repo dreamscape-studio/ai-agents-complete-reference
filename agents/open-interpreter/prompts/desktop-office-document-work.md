@@ -36,3 +36,15 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary
 - Quality depends heavily on the chosen model and harness; low-cost models are less reliable on ambiguous long-horizon work
 - Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with desktop office-document work.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

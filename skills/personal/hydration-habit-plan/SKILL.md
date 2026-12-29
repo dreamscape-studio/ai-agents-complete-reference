@@ -1,6 +1,7 @@
 ---
 name: hydration-habit-plan
 description: "Use when building a water-drinking habit through cues and accessible bottles."
+license: MIT
 ---
 
 # Hydration Habit Plan

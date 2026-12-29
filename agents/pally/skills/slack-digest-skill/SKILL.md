@@ -1,6 +1,6 @@
 ---
 name: slack-digest-skill
-description: Skill: Slack digest by channel for Pally — channel summaries with decisions and mentions separated. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Slack digest by channel for Pally — channel summaries with decisions and mentions separated. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Slack digest by channel — Pally

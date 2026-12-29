@@ -26,7 +26,7 @@ def run(a):
         if x[i1-1]==y[j1-1]: out.append(x[i1-1]); i1-=1; j1-=1
         elif dp[i1-1][j1]>=dp[i1][j1-1]: i1-=1
         else: j1-=1
-    return f"LCS: {''.join(reversed(out))!r}\nlength: {dp[-1][-1]}" 
+    return f"LCS: {''.join(reversed(out))!r}\nlength: {dp[-1][-1]}"
 
 
 def main():

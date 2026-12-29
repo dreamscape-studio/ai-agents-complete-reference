@@ -36,3 +36,15 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Offline applies to local-model use; cloud providers, web search/fetch, downloads and external MCP services send data outside the machine
 - Principally single-user desktop; no official mobile or multi-user team edition verified
 - Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with jan-v2-vl visual-task workflow.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

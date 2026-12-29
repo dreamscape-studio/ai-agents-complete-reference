@@ -1,6 +1,7 @@
 ---
 name: spacing-scale-design
 description: "Use when defining a spacing scale so padding and gaps stop being guessed per screen."
+license: MIT
 ---
 
 # Spacing Scale Design

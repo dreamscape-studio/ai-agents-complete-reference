@@ -1,6 +1,6 @@
 ---
 name: drive-doc-search-skill
-description: Skill: Drive document search with citations for Pally — finding the right document and quoting the relevant part. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Drive document search with citations for Pally — finding the right document and quoting the relevant part. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Drive document search with citations — Pally

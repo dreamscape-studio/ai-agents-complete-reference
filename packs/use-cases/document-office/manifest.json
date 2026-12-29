@@ -2,8 +2,18 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "document-office",
  "title": "Document office",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
+  {
+   "agent": "anythingllm",
+   "skill": "document-ingestion",
+   "path": "agents/anythingllm/skills/document-ingestion/SKILL.md"
+  },
+  {
+   "agent": "anythingllm",
+   "skill": "document-ingestion-review",
+   "path": "agents/anythingllm/skills/document-ingestion-review/SKILL.md"
+  },
   {
    "agent": "ask-proxy",
    "skill": "family-documents-location-talk",
@@ -28,6 +38,21 @@
    "agent": "comma",
    "skill": "calendar-integration-documentation-routine",
    "path": "agents/comma/skills/calendar-integration-documentation-routine/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "book-chapter-structuring",
+   "path": "agents/delphi/skills/book-chapter-structuring/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "citation-quality-review",
+   "path": "agents/delphi/skills/citation-quality-review/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "contact-import-hygiene",
+   "path": "agents/delphi/skills/contact-import-hygiene/SKILL.md"
   },
   {
    "agent": "doti",
@@ -120,6 +145,26 @@
    "path": "agents/genspark/skills/travel-itinerary-document/SKILL.md"
   },
   {
+   "agent": "goose",
+   "skill": "documentation-writing",
+   "path": "agents/goose/skills/documentation-writing/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "documentation-writing-review",
+   "path": "agents/goose/skills/documentation-writing-review/SKILL.md"
+  },
+  {
+   "agent": "gpt4all",
+   "skill": "private-document-question-answering",
+   "path": "agents/gpt4all/skills/private-document-question-answering/SKILL.md"
+  },
+  {
+   "agent": "gpt4all",
+   "skill": "private-document-question-answering-review",
+   "path": "agents/gpt4all/skills/private-document-question-answering-review/SKILL.md"
+  },
+  {
    "agent": "grok-bot",
    "skill": "document-summarisation",
    "path": "agents/grok-bot/skills/document-summarisation/SKILL.md"
@@ -155,6 +200,26 @@
    "path": "agents/instinct/skills/travel-document-readiness/SKILL.md"
   },
   {
+   "agent": "jan",
+   "skill": "long-document-local-analysis",
+   "path": "agents/jan/skills/long-document-local-analysis/SKILL.md"
+  },
+  {
+   "agent": "jan",
+   "skill": "long-document-local-analysis-review",
+   "path": "agents/jan/skills/long-document-local-analysis-review/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "multilingual-documents",
+   "path": "agents/khoj/skills/multilingual-documents/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "multilingual-documents-review",
+   "path": "agents/khoj/skills/multilingual-documents-review/SKILL.md"
+  },
+  {
    "agent": "lindy",
    "skill": "document-summary-to-action",
    "path": "agents/lindy/skills/document-summary-to-action/SKILL.md"
@@ -163,6 +228,16 @@
    "agent": "lindy",
    "skill": "spreadsheet-update-from-email",
    "path": "agents/lindy/skills/spreadsheet-update-from-email/SKILL.md"
+  },
+  {
+   "agent": "lm-studio",
+   "skill": "chat-with-documents-offline-rag-workflow",
+   "path": "agents/lm-studio/skills/chat-with-documents-offline-rag-workflow/SKILL.md"
+  },
+  {
+   "agent": "lm-studio",
+   "skill": "chat-with-documents-offline-rag-workflow-review",
+   "path": "agents/lm-studio/skills/chat-with-documents-offline-rag-workflow-review/SKILL.md"
   },
   {
    "agent": "manus",
@@ -203,6 +278,56 @@
    "agent": "ohai",
    "skill": "document-expiry-tracking",
    "path": "agents/ohai/skills/document-expiry-tracking/SKILL.md"
+  },
+  {
+   "agent": "ollama",
+   "skill": "rag-over-local-documents",
+   "path": "agents/ollama/skills/rag-over-local-documents/SKILL.md"
+  },
+  {
+   "agent": "ollama",
+   "skill": "rag-over-local-documents-review",
+   "path": "agents/ollama/skills/rag-over-local-documents-review/SKILL.md"
+  },
+  {
+   "agent": "ollama",
+   "skill": "summarising-local-documents",
+   "path": "agents/ollama/skills/summarising-local-documents/SKILL.md"
+  },
+  {
+   "agent": "ollama",
+   "skill": "summarising-local-documents-review",
+   "path": "agents/ollama/skills/summarising-local-documents-review/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "desktop-office-document-work",
+   "path": "agents/open-interpreter/skills/desktop-office-document-work/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "desktop-office-document-work-review",
+   "path": "agents/open-interpreter/skills/desktop-office-document-work-review/SKILL.md"
+  },
+  {
+   "agent": "open-webui",
+   "skill": "document-upload-and-extraction",
+   "path": "agents/open-webui/skills/document-upload-and-extraction/SKILL.md"
+  },
+  {
+   "agent": "open-webui",
+   "skill": "document-upload-and-extraction-review",
+   "path": "agents/open-webui/skills/document-upload-and-extraction-review/SKILL.md"
+  },
+  {
+   "agent": "personal-ai",
+   "skill": "document-upload-training",
+   "path": "agents/personal-ai/skills/document-upload-training/SKILL.md"
+  },
+  {
+   "agent": "personal-ai",
+   "skill": "document-upload-training-review",
+   "path": "agents/personal-ai/skills/document-upload-training-review/SKILL.md"
   }
  ]
 }

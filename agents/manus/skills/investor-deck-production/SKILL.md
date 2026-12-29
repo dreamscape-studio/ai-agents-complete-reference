@@ -1,6 +1,6 @@
 ---
 name: manus-investor-deck-production
-description: Investor deck production with Manus: producing investor decks from metrics with source discipline.
+description: "Investor deck production with Manus: producing investor decks from metrics with source discipline."
 ---
 
 # Investor deck production — Manus skill

@@ -67,20 +67,20 @@ Prices need to go up - because of inflation, value improvements, or market repos
 Every pricing decision lives across three axes. Get all three right.
 
 ```
-         
+
             PACKAGING       What's in each tier?
-           (what you get) 
-         
-                  
-         
+           (what you get)
+
+
+
            VALUE METRIC     What do you charge for?
-          (how it scales) 
-         
-                  
-         
+          (how it scales)
+
+
+
            PRICE POINT      How much?
-             (the number) 
-         
+             (the number)
+
 ```
 
 Most teams skip straight to price point. That's backwards. Lock in the metric first, then packaging, then test the number.

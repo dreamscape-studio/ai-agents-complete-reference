@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     ratio=a.chainring/a.cog; development=ratio*math.pi*a.wheel_diameter_m
     speed=development*a.cadence_rpm*60/1000
-    return f"gear ratio: {ratio:.3f}\nmetres per pedal turn: {development:.3f}\nspeed km/h: {speed:.2f}" 
+    return f"gear ratio: {ratio:.3f}\nmetres per pedal turn: {development:.3f}\nspeed km/h: {speed:.2f}"
 
 
 def main():

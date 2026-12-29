@@ -1,6 +1,7 @@
 ---
 name: testimonial-section-design
 description: "Use when designing social proof sections with quotes, ratings, and logos."
+license: MIT
 ---
 
 # Testimonial Section Design

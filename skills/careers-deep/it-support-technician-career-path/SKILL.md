@@ -1,6 +1,6 @@
 ---
 name: it-support-technician-career-path
-description: "Plan entry and progression as a it support technician, covering the entry route, core tools, and helpdesk triage, imaging, and account support."
+description: "Plan entry and progression as an it support technician, covering the entry route, core tools, and helpdesk triage, imaging, and account support."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / technology
 
 ## When to use
 
-You are entering, retraining into, or progressing as a IT Support Technician in technology, especially around helpdesk triage, imaging, and account support. Use it to turn the entry route (IT support certification and lab practice) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an IT Support Technician in technology, especially around helpdesk triage, imaging, and account support. Use it to turn the entry route (IT support certification and lab practice) into dated milestones with supervised evidence.
 
 ## Inputs
 

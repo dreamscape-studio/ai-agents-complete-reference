@@ -11,10 +11,10 @@ Reservation Spec Sheet
 Purpose: Reservation errand details.
 Fields: Venue, window, party, deal-breakers, deposit cap
 
-- Window over single slot: 
-- Deal-breakers explicit: 
-- Deposit cap in currency: 
-- Confirmation name/number fields: 
+- Window over single slot:
+- Deal-breakers explicit:
+- Deposit cap in currency:
+- Confirmation name/number fields:
 Guardrail: Wrong-name bookings are failures.
 Result wanted: Usable reservations
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | reservation spec sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

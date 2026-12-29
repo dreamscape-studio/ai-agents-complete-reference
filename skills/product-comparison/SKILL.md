@@ -1,6 +1,7 @@
 ---
 name: product-comparison
 description: Compare products or options by delivered total cost and fit for a stated use, with live-checked prices. Use before any purchase decision.
+license: MIT
 ---
 
 # Product Comparison

@@ -1,6 +1,6 @@
 ---
 name: doti-fax-documents-onboarding-routine
-description: Fax and Document Sending: Onboarding Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Fax and Document Sending: Onboarding Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Fax and Document Sending: Onboarding Routine

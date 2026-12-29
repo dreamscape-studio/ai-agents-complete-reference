@@ -1,6 +1,6 @@
 ---
 name: comma-credits-audit-routine
-description: Credit Budgeting: Audit Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Credit Budgeting: Audit Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Credit Budgeting: Audit Routine

@@ -22,7 +22,7 @@ def run(a):
     for t,cf in enumerate(fl):
         cum+=cf/(1+a.rate)**t
         if cum>=0 and payback.startswith("not"): payback=f"year {t}"
-    return f"NPV: {npv:.2f}\ndiscounted payback: {payback}" 
+    return f"NPV: {npv:.2f}\ndiscounted payback: {payback}"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: family-elderly-parent-care-plan
-description: Organise care for an ageing parent: needs, services, costs, and family roles.
+description: "Organise care for an ageing parent: needs, services, costs, and family roles."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: standard-operating-procedure-writer
 description: "Use to write an SOP a new hire can follow without asking questions."
+license: MIT
 ---
 
 # Standard Operating Procedure Writer

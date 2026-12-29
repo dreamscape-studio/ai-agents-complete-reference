@@ -1,6 +1,6 @@
 ---
 name: literature-banned-books-history
-description: Study censorship cases: challengers, justifications, outcomes, and effects.
+description: "Study censorship cases: challengers, justifications, outcomes, and effects."
 license: MIT
 ---
 

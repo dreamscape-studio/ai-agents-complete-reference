@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     real_yield=a.rated_yield*5/a.coverage_percent
-    return f"real yield pages: {real_yield:.0f}\ncost per page: {a.cartridge_price/real_yield:.4f}" 
+    return f"real yield pages: {real_yield:.0f}\ncost per page: {a.cartridge_price/real_yield:.4f}"
 
 
 def main():

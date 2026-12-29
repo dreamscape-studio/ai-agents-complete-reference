@@ -1,6 +1,7 @@
 ---
 name: study-schedule-builder
 description: "Use to build a study schedule covering all topics before an exam."
+license: MIT
 ---
 
 # Study Schedule Builder

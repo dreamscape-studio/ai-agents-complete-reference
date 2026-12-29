@@ -1,6 +1,6 @@
 ---
 name: school-supplies-list-skill
-description: Skill: school supplies list from school requirements for Orbits — turning a school list into bought and packed status. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: school supplies list from school requirements for Orbits — turning a school list into bought and packed status. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: school supplies list from school requirements — Orbits

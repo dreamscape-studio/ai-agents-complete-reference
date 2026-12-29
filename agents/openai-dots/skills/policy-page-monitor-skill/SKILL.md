@@ -1,6 +1,6 @@
 ---
 name: policy-page-monitor-skill
-description: Skill: policy page change monitor for OpenAI dots — watching named policy pages and quoting changed lines with dates. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: policy page change monitor for OpenAI dots — watching named policy pages and quoting changed lines with dates. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: policy page change monitor — OpenAI dots

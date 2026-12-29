@@ -1,6 +1,6 @@
 ---
 name: folk-code-requests-verification-routine
-description: Code Writing Requests: Verification Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Code Writing Requests: Verification Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Code Writing Requests: Verification Routine

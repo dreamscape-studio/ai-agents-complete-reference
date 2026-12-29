@@ -44,10 +44,10 @@ Record lab safety training completed before independent lab access.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Equipment
@@ -63,10 +63,10 @@ Record lab safety training completed before independent lab access.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

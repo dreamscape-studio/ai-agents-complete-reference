@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     fan=a.celsius-20; fahrenheit=a.celsius*9/5+32
     gas=max(1,round((a.celsius-121)/14)) if a.celsius>=121 else 1
-    return f"conventional: {a.celsius:.0f} C / {fahrenheit:.0f} F\nfan oven: {fan:.0f} C\ngas mark approx: {gas}" 
+    return f"conventional: {a.celsius:.0f} C / {fahrenheit:.0f} F\nfan oven: {fan:.0f} C\ngas mark approx: {gas}"
 
 
 def main():

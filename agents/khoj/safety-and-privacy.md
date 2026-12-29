@@ -31,3 +31,7 @@ confident assistant: useful, and wrong often enough that checking matters.
 - AGPL-3.0 copyleft: network-facing modified deployments must offer source; unsuitable for closed embedding without advice
 - Telemetry on by default reported by third-party scans; check and disable if unwanted (NOT VERIFIED in current release)
 - Answer quality depends on your indexing, chunking and chosen model
+
+## Network exposure
+
+Local or self-hosted does not mean unreachable: keep any local API bound to localhost unless you deliberately put it behind authentication and a proxy, treat API keys and model-provider keys as secrets that never go into prompts or shared configs, and assume content the tool reads (web pages, files, tool output) can carry prompt injection aimed at the model.

@@ -1,6 +1,6 @@
 ---
 name: media-newsroom-story-budget-planning
-description: Plan a newsroom story budget: assignments, deadlines, art, and legal-review flags.
+description: "Plan a newsroom story budget: assignments, deadlines, art, and legal-review flags."
 license: MIT
 ---
 

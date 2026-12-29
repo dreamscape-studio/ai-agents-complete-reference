@@ -1,6 +1,6 @@
 ---
 name: town-customer-escalation-brief
-description: Turn an escalation thread into a one-page brief: impact, timeline, owner, next update time. Use with Town, the work-focused assistant (one Townie per user).
+description: "Turn an escalation thread into a one-page brief: impact, timeline, owner, next update time. Use with Town, the work-focused assistant (one Townie per user)."
 ---
 
 # Town skill: Customer Escalation Brief

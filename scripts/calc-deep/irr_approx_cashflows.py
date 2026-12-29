@@ -24,7 +24,7 @@ def run(a):
         mid=(lo+hi)/2
         if npv(lo)*npv(mid)<=0: hi=mid
         else: lo=mid
-    return f"IRR approx: {(lo+hi)/2*100:.4f}%\nNPV at IRR: {npv((lo+hi)/2):.6f}" 
+    return f"IRR approx: {(lo+hi)/2*100:.4f}%\nNPV at IRR: {npv((lo+hi)/2):.6f}"
 
 
 def main():

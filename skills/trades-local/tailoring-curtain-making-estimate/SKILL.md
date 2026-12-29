@@ -1,6 +1,6 @@
 ---
 name: tailoring-curtain-making-estimate
-description: Estimate curtains: fabric quantities, lining, headings, and fitting.
+description: "Estimate curtains: fabric quantities, lining, headings, and fitting."
 license: MIT
 ---
 

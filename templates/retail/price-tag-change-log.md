@@ -39,38 +39,13 @@ Log shelf price changes so tags, till, and signage agree.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; SKU
-
-
-## Product
-
-
-## Old price
-
-
-## New price
-
-
-## Locations
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; SKU
@@ -89,13 +64,38 @@ Log shelf price changes so tags, till, and signage agree.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; SKU
+
+
+## Product
+
+
+## Old price
+
+
+## New price
+
+
+## Locations
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

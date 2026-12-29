@@ -1,6 +1,7 @@
 ---
 name: store-layout-planner
 description: "Use to plan retail layout for flow, visibility, and basket size."
+license: MIT
 ---
 
 # Store Layout Planner

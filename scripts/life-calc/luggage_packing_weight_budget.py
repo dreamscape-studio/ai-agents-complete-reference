@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     items=[(k,float(v)) for k,v in (x.split(":") for x in a.items.split(","))]
     total=sum(v for _,v in items)
-    return "\n".join(f"{k}: {v} kg" for k,v in items)+f"\ntotal: {total:.2f} kg\nremaining allowance: {a.allowance_kg-total:.2f} kg" 
+    return "\n".join(f"{k}: {v} kg" for k,v in items)+f"\ntotal: {total:.2f} kg\nremaining allowance: {a.allowance_kg-total:.2f} kg"
 
 
 def main():

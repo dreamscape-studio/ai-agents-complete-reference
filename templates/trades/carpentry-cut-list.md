@@ -42,47 +42,16 @@ List timber cuts with dimensions, grain direction, and material totals.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Part
-
-
-## Qty
-
-
-## Length
-
-
-## Width
-
-
-## Grain direction
-
-
-## Notes
-
-- [
-
-## 
-
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Part
@@ -104,16 +73,47 @@ List timber cuts with dimensions, grain direction, and material totals.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Part
+
+
+## Qty
+
+
+## Length
+
+
+## Width
+
+
+## Grain direction
+
+
+## Notes
+
+- [
+
+##
+
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

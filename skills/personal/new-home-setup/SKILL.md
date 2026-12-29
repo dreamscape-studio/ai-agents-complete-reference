@@ -1,6 +1,7 @@
 ---
 name: new-home-setup
 description: "Use when setting up a new home's essentials in the first weeks."
+license: MIT
 ---
 
 # New Home Setup

@@ -1,6 +1,7 @@
 ---
 name: research-notes-organizer
 description: "Use to organise research notes by question, source, and claim."
+license: MIT
 ---
 
 # Research Notes Organizer

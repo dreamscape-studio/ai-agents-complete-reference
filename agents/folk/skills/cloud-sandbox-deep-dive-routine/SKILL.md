@@ -1,6 +1,6 @@
 ---
 name: folk-cloud-sandbox-deep-dive-routine
-description: Private Cloud Sandbox: Deep-dive Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Private Cloud Sandbox: Deep-dive Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Private Cloud Sandbox: Deep-dive Routine

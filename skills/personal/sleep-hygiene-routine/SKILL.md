@@ -1,6 +1,7 @@
 ---
 name: sleep-hygiene-routine
 description: "Use when improving sleep habits with consistent timing, light, and bedroom conditions."
+license: MIT
 ---
 
 # Sleep Hygiene Routine

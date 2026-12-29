@@ -1,6 +1,7 @@
 ---
 name: net-worth-tracker-builder
 description: "Use to build a net worth tracker updated quarterly."
+license: MIT
 ---
 
 # Net Worth Tracker Builder

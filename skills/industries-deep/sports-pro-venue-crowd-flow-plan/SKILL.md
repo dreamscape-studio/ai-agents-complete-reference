@@ -1,6 +1,6 @@
 ---
 name: sports-pro-venue-crowd-flow-plan
-description: Plan venue crowd flow: entry, concourse, concessions, and egress under peak loads.
+description: "Plan venue crowd flow: entry, concourse, concessions, and egress under peak loads."
 license: MIT
 ---
 

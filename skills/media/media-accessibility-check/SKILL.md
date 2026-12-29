@@ -1,6 +1,7 @@
 ---
 name: media-accessibility-check
 description: "Use when reviewing media for captions, audio description, contrast, and motion risks."
+license: MIT
 ---
 
 # Media Accessibility Check

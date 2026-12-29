@@ -18,3 +18,7 @@
 - Edit quality depends heavily on the selected model and can produce incorrect or incomplete changes that require review and testing
 - The primary experience is terminal- and Git-centred rather than a full graphical IDE, despite editor-watching and browser options
 - Official homepage model examples checked on 2026-12-28 still highlighted older model generations, so built-in aliases and examples may lag the newest releases; the pace of future releases is NOT VERIFIED
+
+## Network exposure
+
+Local or self-hosted does not mean unreachable: keep any local API bound to localhost unless you deliberately put it behind authentication and a proxy, treat API keys and model-provider keys as secrets that never go into prompts or shared configs, and assume content the tool reads (web pages, files, tool output) can carry prompt injection aimed at the model.

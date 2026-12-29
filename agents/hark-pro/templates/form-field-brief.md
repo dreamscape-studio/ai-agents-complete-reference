@@ -23,3 +23,16 @@ Forms without blind submission.. Fill every field; an empty field is a decision 
 Declarations need verbatim readback.
 
 [All Hark Pro templates](README.md) | [Overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | form field brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -37,3 +37,7 @@ OpenClaw is a open-source, self-hosted personal-agent platform (mit). Anything y
 - Which subprocessors/model providers receive your data, and in which countries?
 - What happens to your data and open tasks if the company is acquired or shuts down?
 - Is there an independent security audit, or only vendor claims? Where this reference could not verify, it says NOT VERIFIED.
+
+## Network exposure
+
+Local or self-hosted does not mean unreachable: keep any local API bound to localhost unless you deliberately put it behind authentication and a proxy, treat API keys and model-provider keys as secrets that never go into prompts or shared configs, and assume content the tool reads (web pages, files, tool output) can carry prompt injection aimed at the model.

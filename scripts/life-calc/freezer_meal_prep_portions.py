@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     portions=int(a.batch_kg*1000//a.portion_g)
-    return f"full portions: {portions}\nfreezer space litres: {portions*a.container_litres:.2f}\nleftover grams: {a.batch_kg*1000-portions*a.portion_g:.0f}" 
+    return f"full portions: {portions}\nfreezer space litres: {portions*a.container_litres:.2f}\nleftover grams: {a.batch_kg*1000-portions*a.portion_g:.0f}"
 
 
 def main():

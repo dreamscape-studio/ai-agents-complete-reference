@@ -1,6 +1,6 @@
 ---
 name: doti-completion-report-review
-description: Completion Report Review with Doti, the texting AI assistant. Use when: Doti texts that a task is done.
+description: "Completion Report Review with Doti, the texting AI assistant. Use when: Doti texts that a task is done."
 ---
 
 # Completion Report Review (Doti)

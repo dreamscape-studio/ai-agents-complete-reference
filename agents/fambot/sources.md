@@ -15,10 +15,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://fambot.com/>
-- <https://fambot.com/faqs>
-- <https://fambot.com/trust-and-safety>
-- <https://fambot.com/post/is-fambot-free-in-2026-pricing-beta-access-and-what-parents-get-today>
 
 ## Method and honesty notes
 

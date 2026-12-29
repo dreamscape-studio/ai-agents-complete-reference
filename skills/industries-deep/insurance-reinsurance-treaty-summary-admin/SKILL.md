@@ -1,6 +1,6 @@
 ---
 name: insurance-reinsurance-treaty-summary-admin
-description: Summarize a reinsurance treaty administratively: retentions, limits, and reporting duties.
+description: "Summarize a reinsurance treaty administratively: retentions, limits, and reporting duties."
 license: MIT
 ---
 

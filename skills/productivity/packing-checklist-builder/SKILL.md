@@ -1,6 +1,7 @@
 ---
 name: packing-checklist-builder
 description: "Use to build a packing list matched to trip type, weather, and activities."
+license: MIT
 ---
 
 # Packing Checklist Builder

@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     key=sorted(a.word.lower())
     hits=[w for w in a.wordlist.split(",") if sorted(w.lower())==key and w.lower()!=a.word.lower()]
-    return f"anagrams of {a.word}: {hits}" 
+    return f"anagrams of {a.word}: {hits}"
 
 
 def main():

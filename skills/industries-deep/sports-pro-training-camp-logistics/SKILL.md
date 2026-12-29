@@ -1,6 +1,6 @@
 ---
 name: sports-pro-training-camp-logistics
-description: Plan training-camp logistics: travel, facilities, nutrition, and schedule protection.
+description: "Plan training-camp logistics: travel, facilities, nutrition, and schedule protection."
 license: MIT
 ---
 

@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "rabbit-os3",
  "name": "rabbit OS3",
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "licence": "MIT",
  "skills": [
   "approval-gate-design",

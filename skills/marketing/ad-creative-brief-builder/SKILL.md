@@ -1,6 +1,7 @@
 ---
 name: ad-creative-brief-builder
 description: "Use to brief ad creative production with hook, proof, and call to action."
+license: MIT
 ---
 
 # Ad Creative Brief Builder

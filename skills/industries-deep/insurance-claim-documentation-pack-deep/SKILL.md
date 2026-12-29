@@ -1,6 +1,6 @@
 ---
 name: insurance-claim-documentation-pack-deep
-description: Assemble a claim pack: timeline, evidence, valuations, and correspondence log.
+description: "Assemble a claim pack: timeline, evidence, valuations, and correspondence log."
 license: MIT
 ---
 

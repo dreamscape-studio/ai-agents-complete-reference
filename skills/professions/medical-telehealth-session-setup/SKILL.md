@@ -1,6 +1,6 @@
 ---
 name: medical-telehealth-session-setup
-description: Prepare telehealth sessions: links, consent, identity checks, and fallback plans.
+description: "Prepare telehealth sessions: links, consent, identity checks, and fallback plans."
 license: MIT
 ---
 

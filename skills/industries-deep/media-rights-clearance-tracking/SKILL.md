@@ -1,6 +1,6 @@
 ---
 name: media-rights-clearance-tracking
-description: Track media rights clearance: music, footage, talent, territory, and expiry.
+description: "Track media rights clearance: music, footage, talent, territory, and expiry."
 license: MIT
 ---
 

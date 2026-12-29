@@ -1,6 +1,7 @@
 ---
 name: typography-pairing
 description: "Use when choosing and pairing typefaces for headings, body text, and UI labels."
+license: MIT
 ---
 
 # Typography Pairing

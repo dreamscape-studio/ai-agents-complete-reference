@@ -1,6 +1,6 @@
 ---
 name: tax-admin-tax-professional-meeting-prep
-description: Prepare for a tax professional meeting: documents, questions, and decisions needed.
+description: "Prepare for a tax professional meeting: documents, questions, and decisions needed."
 license: MIT
 ---
 

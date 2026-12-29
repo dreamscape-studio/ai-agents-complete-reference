@@ -1,6 +1,7 @@
 ---
 name: editing-checklist-builder
 description: "Use to build an editing checklist for structure, clarity, and correctness."
+license: MIT
 ---
 
 # Editing Checklist Builder

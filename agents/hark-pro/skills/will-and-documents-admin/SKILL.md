@@ -1,6 +1,6 @@
 ---
 name: hark-pro-will-and-documents-admin
-description: Documents admin Project with Hark Pro: organising will, insurance and property documents into an index.
+description: "Documents admin Project with Hark Pro: organising will, insurance and property documents into an index."
 ---
 
 # Documents admin Project — Hark Pro skill

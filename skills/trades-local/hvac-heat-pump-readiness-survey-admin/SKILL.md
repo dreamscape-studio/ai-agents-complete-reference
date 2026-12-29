@@ -1,6 +1,6 @@
 ---
 name: hvac-heat-pump-readiness-survey-admin
-description: Administer heat-pump surveys: heat loss, radiators, grants, and quotes.
+description: "Administer heat-pump surveys: heat loss, radiators, grants, and quotes."
 license: MIT
 ---
 

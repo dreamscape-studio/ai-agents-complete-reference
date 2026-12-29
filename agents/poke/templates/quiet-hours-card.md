@@ -11,10 +11,10 @@ Quiet Hours Card
 Purpose: Quiet hours and breakthrough rules.
 Fields: Window, timezone, breakthrough list, catch-up time
 
-- Timezone named: 
-- Breakthrough list narrow: 
-- Catch-up digest timed: 
-- Readback requested: 
+- Timezone named:
+- Breakthrough list narrow:
+- Catch-up digest timed:
+- Readback requested:
 Guardrail: Emergency defined in writing.
 Result wanted: Quiet nights
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | quiet hours card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

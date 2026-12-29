@@ -1,6 +1,6 @@
 ---
 name: ux-designer-career-path
-description: "Plan entry and progression as a ux designer, covering the entry route, core tools, and research, wireframes, and usability testing."
+description: "Plan entry and progression as an ux designer, covering the entry route, core tools, and research, wireframes, and usability testing."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / design
 
 ## When to use
 
-You are entering, retraining into, or progressing as a UX Designer in design, especially around research, wireframes, and usability testing. Use it to turn the entry route (UX portfolio and research methods training) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an UX Designer in design, especially around research, wireframes, and usability testing. Use it to turn the entry route (UX portfolio and research methods training) into dated milestones with supervised evidence.
 
 ## Inputs
 

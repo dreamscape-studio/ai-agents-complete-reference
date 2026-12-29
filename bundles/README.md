@@ -6,148 +6,148 @@ Ready-made packs by profession and use case. Each bundle has an install/use READ
 
 **Total bundles: 143**
 
-| Bundle | Files |
-|---|---:|
-| [accountant](accountant/README.md) | 12 |
-| [advanced-agent-team](advanced-agent-team/README.md) | 15 |
-| [agent-team](agent-team/README.md) | 13 |
-| [airbnb-host](airbnb-host/README.md) | 16 |
-| [architect](architect/README.md) | 11 |
-| [architect-deep](architect-deep/README.md) | 18 |
-| [auto-mechanic-workshop](auto-mechanic-workshop/README.md) | 11 |
-| [bakery-owner](bakery-owner/README.md) | 16 |
-| [banker](banker/README.md) | 11 |
-| [bed-and-breakfast-host](bed-and-breakfast-host/README.md) | 11 |
-| [bicycle-repair-shop](bicycle-repair-shop/README.md) | 11 |
-| [bookshop-owner](bookshop-owner/README.md) | 16 |
-| [brand-designer](brand-designer/README.md) | 17 |
-| [building-surveyor](building-surveyor/README.md) | 11 |
-| [business-owner](business-owner/README.md) | 24 |
-| [cafe-owner](cafe-owner/README.md) | 16 |
-| [campsite-owner](campsite-owner/README.md) | 11 |
-| [caregiver](caregiver/README.md) | 16 |
-| [carpenter](carpenter/README.md) | 16 |
-| [chimney-sweep](chimney-sweep/README.md) | 11 |
-| [cleaning-service-owner](cleaning-service-owner/README.md) | 16 |
-| [clinic-admin](clinic-admin/README.md) | 11 |
-| [coach](coach/README.md) | 11 |
-| [content-creator](content-creator/README.md) | 29 |
-| [contractor](contractor/README.md) | 11 |
-| [customer-support](customer-support/README.md) | 11 |
-| [cybersecurity-analyst](cybersecurity-analyst/README.md) | 11 |
-| [dance-studio-owner](dance-studio-owner/README.md) | 11 |
-| [data-analyst](data-analyst/README.md) | 16 |
-| [data-scientist](data-scientist/README.md) | 11 |
-| [dentist-admin](dentist-admin/README.md) | 18 |
-| [designer](designer/README.md) | 14 |
-| [developer](developer/README.md) | 45 |
-| [devops-engineer](devops-engineer/README.md) | 11 |
-| [driving-instructor](driving-instructor/README.md) | 11 |
-| [dry-cleaner-laundry](dry-cleaner-laundry/README.md) | 11 |
-| [ecommerce-seller](ecommerce-seller/README.md) | 13 |
-| [electrician](electrician/README.md) | 11 |
-| [etsy-seller](etsy-seller/README.md) | 16 |
-| [ev-charger-installer](ev-charger-installer/README.md) | 11 |
-| [event-organizer](event-organizer/README.md) | 12 |
-| [event-planner-deep](event-planner-deep/README.md) | 12 |
-| [expat-relocation](expat-relocation/README.md) | 17 |
-| [factory-manager](factory-manager/README.md) | 11 |
-| [farmer](farmer/README.md) | 11 |
-| [filmmaker](filmmaker/README.md) | 12 |
-| [first-home-buyer](first-home-buyer/README.md) | 17 |
-| [fitness-trainer](fitness-trainer/README.md) | 12 |
-| [florist](florist/README.md) | 15 |
-| [food-truck-owner](food-truck-owner/README.md) | 15 |
-| [freelancer](freelancer/README.md) | 12 |
-| [funeral-home-admin](funeral-home-admin/README.md) | 11 |
-| [game-developer](game-developer/README.md) | 11 |
-| [hair-salon-owner](hair-salon-owner/README.md) | 16 |
-| [health-and-fitness](health-and-fitness/README.md) | 10 |
-| [home-manager](home-manager/README.md) | 13 |
-| [homeschool-parent](homeschool-parent/README.md) | 16 |
-| [hotel-manager](hotel-manager/README.md) | 11 |
-| [human-resources](human-resources/README.md) | 13 |
-| [hvac-technician](hvac-technician/README.md) | 16 |
-| [illustrator](illustrator/README.md) | 17 |
-| [insurance-agent](insurance-agent/README.md) | 11 |
-| [interior-designer](interior-designer/README.md) | 11 |
-| [job-seeker](job-seeker/README.md) | 12 |
-| [journalist](journalist/README.md) | 11 |
-| [kitchen-fitter](kitchen-fitter/README.md) | 11 |
-| [landlord](landlord/README.md) | 16 |
-| [landscaper-gardener](landscaper-gardener/README.md) | 16 |
-| [lawyer-admin](lawyer-admin/README.md) | 12 |
-| [legal-admin](legal-admin/README.md) | 12 |
-| [librarian](librarian/README.md) | 11 |
-| [locksmith](locksmith/README.md) | 15 |
-| [marina-harbour-admin](marina-harbour-admin/README.md) | 11 |
-| [marketer](marketer/README.md) | 15 |
-| [martial-arts-dojo](martial-arts-dojo/README.md) | 11 |
-| [medical-student](medical-student/README.md) | 17 |
-| [mental-health-practice-admin](mental-health-practice-admin/README.md) | 11 |
-| [midwife-admin](midwife-admin/README.md) | 11 |
-| [mobile-developer](mobile-developer/README.md) | 17 |
-| [mortgage-broker](mortgage-broker/README.md) | 11 |
-| [music-teacher](music-teacher/README.md) | 16 |
-| [musician](musician/README.md) | 11 |
-| [new-parent](new-parent/README.md) | 16 |
-| [nonprofit-director](nonprofit-director/README.md) | 11 |
-| [nonprofit-organizer](nonprofit-organizer/README.md) | 12 |
-| [novelist](novelist/README.md) | 17 |
-| [nursery-manager](nursery-manager/README.md) | 11 |
-| [nutrition-coach-general](nutrition-coach-general/README.md) | 11 |
-| [occupational-therapist-admin](occupational-therapist-admin/README.md) | 11 |
-| [optician-admin](optician-admin/README.md) | 11 |
-| [painter-decorator](painter-decorator/README.md) | 15 |
-| [parent](parent/README.md) | 11 |
-| [payroll-specialist](payroll-specialist/README.md) | 11 |
-| [personal-automation](personal-automation/README.md) | 37 |
-| [pest-control-operator](pest-control-operator/README.md) | 11 |
-| [pet-groomer](pet-groomer/README.md) | 15 |
-| [pharmacist-admin](pharmacist-admin/README.md) | 11 |
-| [photographer](photographer/README.md) | 13 |
-| [physiotherapist-admin](physiotherapist-admin/README.md) | 18 |
-| [plumber](plumber/README.md) | 11 |
-| [podcaster](podcaster/README.md) | 12 |
-| [product-manager](product-manager/README.md) | 14 |
-| [professor](professor/README.md) | 11 |
-| [project-manager](project-manager/README.md) | 13 |
-| [property-inventory-clerk](property-inventory-clerk/README.md) | 11 |
-| [quantity-surveyor](quantity-surveyor/README.md) | 11 |
-| [real-estate](real-estate/README.md) | 12 |
-| [realtor](realtor/README.md) | 11 |
-| [recruitment-agency-owner](recruitment-agency-owner/README.md) | 11 |
-| [remote-worker](remote-worker/README.md) | 17 |
-| [removals-company-owner](removals-company-owner/README.md) | 11 |
-| [researcher](researcher/README.md) | 25 |
-| [restaurant-owner](restaurant-owner/README.md) | 11 |
-| [roofer](roofer/README.md) | 15 |
-| [sales-rep](sales-rep/README.md) | 11 |
-| [security-alarm-installer](security-alarm-installer/README.md) | 11 |
-| [self-storage-operator](self-storage-operator/README.md) | 11 |
-| [shop-owner](shop-owner/README.md) | 11 |
-| [small-team-lead](small-team-lead/README.md) | 13 |
-| [solar-installer](solar-installer/README.md) | 11 |
-| [speech-therapist-admin](speech-therapist-admin/README.md) | 11 |
-| [sports-club-manager](sports-club-manager/README.md) | 16 |
-| [startup-founder](startup-founder/README.md) | 15 |
-| [streamer](streamer/README.md) | 16 |
-| [student](student/README.md) | 15 |
-| [student-abroad](student-abroad/README.md) | 17 |
-| [swimming-coach](swimming-coach/README.md) | 11 |
-| [tattoo-studio-admin](tattoo-studio-admin/README.md) | 11 |
-| [teacher](teacher/README.md) | 15 |
-| [translator-deep](translator-deep/README.md) | 11 |
-| [translator-localizer](translator-localizer/README.md) | 10 |
-| [travel-agent](travel-agent/README.md) | 11 |
-| [travel-planner](travel-planner/README.md) | 10 |
-| [tutoring-centre-owner](tutoring-centre-owner/README.md) | 17 |
-| [university-student](university-student/README.md) | 17 |
-| [used-car-dealer](used-car-dealer/README.md) | 11 |
-| [ux-researcher](ux-researcher/README.md) | 11 |
-| [veterinarian-admin](veterinarian-admin/README.md) | 11 |
-| [video-creator](video-creator/README.md) | 13 |
-| [web-developer](web-developer/README.md) | 19 |
-| [wedding-planner](wedding-planner/README.md) | 11 |
-| [window-cleaner](window-cleaner/README.md) | 11 |
-| [writer](writer/README.md) | 14 |
+| Bundle | Files | Description |
+|---|---:|---|
+| [accountant](accountant/README.md) | 10 | For bookkeepers and accountants who reconcile, invoice, and report. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [advanced-agent-team](advanced-agent-team/README.md) | 13 | For operators running several agents with lanes, reviews, and merge discipline. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [agent-team](agent-team/README.md) | 13 | A ready-made set of skills, templates and scripts from this repository for agent team use. |
+| [airbnb-host](airbnb-host/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for short-let hosting: listing, pricing, guest communication, cleaning turnovers and reviews. |
+| [architect](architect/README.md) | 10 | For architects and architectural designers managing briefs, drawings, consultants, planning submissions, and client communication. Design and admin support; structural and regulatory sign-off stays with qualified professionals. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [architect-deep](architect-deep/README.md) | 18 | A ready-made set of skills, templates and scripts from this repository for a deeper architect set: design briefs, construction admin, estimating, energy retrofit and client presentation. |
+| [auto-mechanic-workshop](auto-mechanic-workshop/README.md) | 10 | For independent garages who book jobs, quote repairs, and manage parts and courtesy cars. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [bakery-owner](bakery-owner/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for bakery production planning, costing, allergen admin, seasonal ranges and local sales. |
+| [banker](banker/README.md) | 10 | For bank branch staff, relationship managers, and lending officers who explain products, prepare credit files, and serve business clients. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [bed-and-breakfast-host](bed-and-breakfast-host/README.md) | 10 | For small B&B hosts who manage rooms, breakfasts, and direct bookings. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [bicycle-repair-shop](bicycle-repair-shop/README.md) | 10 | For bike shops and mechanics who book services, order parts, and run seasonal repair queues. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [bookshop-owner](bookshop-owner/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for bookshop curation and events, stock, displays, community and local marketing. |
+| [brand-designer](brand-designer/README.md) | 17 | A ready-made set of skills, templates and scripts from this repository for brand identity for small businesses: strategy, visual identity, guidelines and launch assets. |
+| [building-surveyor](building-surveyor/README.md) | 10 | For building surveyors who inspect properties, write defect reports, and manage remedial projects. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [business-owner](business-owner/README.md) | 24 | A ready-made set of skills, templates and scripts from this repository for business owner use. |
+| [cafe-owner](cafe-owner/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for cafe menu costing, daily operations, staff rotas, local marketing and cashflow. |
+| [campsite-owner](campsite-owner/README.md) | 10 | For campsite owners who manage pitches, seasonal bookings, and guest facilities. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [caregiver](caregiver/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for caring for an elderly parent or relative: care plans, visit logs, conversations, paperwork and respite planning. |
+| [carpenter](carpenter/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for carpentry quoting, cut lists, kitchen and window installation coordination, and job admin. |
+| [chimney-sweep](chimney-sweep/README.md) | 10 | For chimney sweeps and stove installers who book sweeps, issue certificates, and plan seasonal rounds. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [cleaning-service-owner](cleaning-service-owner/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for running a cleaning service: operations, rotas, pricing, supplies and client retention. |
+| [clinic-admin](clinic-admin/README.md) | 10 | For clinic receptionists, practice managers, and admin staff who run appointments, reminders, rotas, and patient communications. Administration only; no diagnosis or treatment advice. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [coach](coach/README.md) | 10 | For life, business, and performance coaches who run client sessions, goals, accountability check-ins, and their own practice. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [content-creator](content-creator/README.md) | 29 | A ready-made set of skills, templates and scripts from this repository for content creator use. |
+| [contractor](contractor/README.md) | 10 | For building and trades contractors who quote jobs, schedule crews, manage variations, and invoice on milestones. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [customer-support](customer-support/README.md) | 9 | For support teams answering tickets and turning pain into product feedback. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [cybersecurity-analyst](cybersecurity-analyst/README.md) | 10 | For defensive security analysts and IT administrators who harden systems, review access, and prepare incident response. Defensive, authorised work only. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [dance-studio-owner](dance-studio-owner/README.md) | 10 | For dance studios who run class timetables, term fees, exams, and show productions. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [data-analyst](data-analyst/README.md) | 14 | For analysts who clean, explore, and explain datasets for decision-makers. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [data-scientist](data-scientist/README.md) | 10 | For data scientists and ML practitioners who frame questions, clean data, build models, and communicate results honestly. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [dentist-admin](dentist-admin/README.md) | 18 | A ready-made set of skills, templates and scripts from this repository for dental practice administration: appointments, patient experience, billing queries, recalls and clinic operations (admin only, no clinical advice). |
+| [designer](designer/README.md) | 12 | For product, brand, and graphic designers working from brief to handoff. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [developer](developer/README.md) | 45 | A ready-made set of skills, templates and scripts from this repository for developer use. |
+| [devops-engineer](devops-engineer/README.md) | 10 | For DevOps, platform, and SRE engineers running CI/CD, infrastructure, observability, and incident response. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [driving-instructor](driving-instructor/README.md) | 10 | For independent driving instructors who plan lessons, track pupil progress, and manage test bookings. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [dry-cleaner-laundry](dry-cleaner-laundry/README.md) | 10 | For dry cleaners and laundries who track garments, stain treatments, and turnaround promises. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [ecommerce-seller](ecommerce-seller/README.md) | 11 | For sellers running product listings, orders, and customer messages. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [electrician](electrician/README.md) | 10 | For electricians and small electrical firms who quote, schedule, certify, and invoice domestic and commercial work. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [etsy-seller](etsy-seller/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for selling handmade and digital goods on Etsy: listings, SEO, pricing, shipping and shop promotion. |
+| [ev-charger-installer](ev-charger-installer/README.md) | 10 | For electricians installing home and workplace EV chargers, grants, and load assessments. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [event-organizer](event-organizer/README.md) | 10 | For organizers of meetups, conferences, weddings, and community events. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [event-planner-deep](event-planner-deep/README.md) | 11 | For professional event planners running conferences, corporate events, and large celebrations end to end. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [expat-relocation](expat-relocation/README.md) | 17 | A ready-made set of skills, templates and scripts from this repository for moving abroad: visa and immigration admin, housing search, money, language and settling in. |
+| [factory-manager](factory-manager/README.md) | 10 | For factory and workshop managers responsible for production planning, quality, safety, maintenance, and shift teams. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [farmer](farmer/README.md) | 10 | For small and mid-size farmers and growers who plan planting, inputs, livestock routines, sales, and seasonal cash flow. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [filmmaker](filmmaker/README.md) | 11 | For independent filmmakers and video producers planning shoots, crews, budgets, edits, and festival or client delivery. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [first-home-buyer](first-home-buyer/README.md) | 17 | A ready-made set of skills, templates and scripts from this repository for buying a first home: deposit saving, mortgage affordability, viewings, offers and moving in. |
+| [fitness-trainer](fitness-trainer/README.md) | 11 | For personal trainers and group-class instructors planning sessions, tracking client progress, and running their practice. General fitness only; medical conditions need clinician clearance. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [florist](florist/README.md) | 15 | A ready-made set of skills, templates and scripts from this repository for florist seasonal planning, wedding and event flowers, stock, pricing and shop display. |
+| [food-truck-owner](food-truck-owner/README.md) | 15 | A ready-made set of skills, templates and scripts from this repository for food truck operations, menu costing, event trading, permits admin and social promotion. |
+| [freelancer](freelancer/README.md) | 10 | For independent professionals selling services and managing clients. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [funeral-home-admin](funeral-home-admin/README.md) | 10 | For funeral directors and arrangers who coordinate services, documents, and family communication with care. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [game-developer](game-developer/README.md) | 10 | For indie and small-team game developers designing mechanics, narrative, levels, playtests, and releases. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [hair-salon-owner](hair-salon-owner/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for salon bookings and retention, pricing, staff rotas, retail add-ons and local marketing. |
+| [health-and-fitness](health-and-fitness/README.md) | 8 | For people building general fitness, sleep, and nutrition habits. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [home-manager](home-manager/README.md) | 11 | For anyone running a household: bills, maintenance, meals, and paperwork. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [homeschool-parent](homeschool-parent/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for planning home education: curriculum, routines, assessment, records and family balance. |
+| [hotel-manager](hotel-manager/README.md) | 10 | For hotel, guesthouse, and short-stay managers who run reservations, housekeeping, guest communication, and reviews. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [human-resources](human-resources/README.md) | 11 | For HR generalists handling hiring, onboarding, and people operations. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [hvac-technician](hvac-technician/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for HVAC service visits, heat-pump readiness, energy audits and service-record admin. |
+| [illustrator](illustrator/README.md) | 17 | A ready-made set of skills, templates and scripts from this repository for illustration workflow, portfolio, commissions, pricing and licensing-aware client work. |
+| [insurance-agent](insurance-agent/README.md) | 10 | For insurance agents and brokers who explain cover, compare policies, manage renewals, and support claims paperwork. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [interior-designer](interior-designer/README.md) | 10 | For interior designers who develop schemes, source furniture, and coordinate trades and deliveries. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [job-seeker](job-seeker/README.md) | 10 | For candidates targeting roles with tailored applications and interview practice. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [journalist](journalist/README.md) | 10 | For reporters and editors who research stories, interview sources, verify claims, and publish under deadline. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [kitchen-fitter](kitchen-fitter/README.md) | 10 | For kitchen fitters who survey, install, and finish kitchens with multiple trades. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [landlord](landlord/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for letting property responsibly: compliance files, tenancy admin, maintenance, arrears process and statements. |
+| [landscaper-gardener](landscaper-gardener/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for garden design quotes, planting plans, seasonal maintenance and small landscaping business admin. |
+| [lawyer-admin](lawyer-admin/README.md) | 11 | For lawyers, paralegals, and legal assistants who manage matters, deadlines, documents, and client correspondence. Administration and drafting support only; it does not replace a qualified lawyer's judgement. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [legal-admin](legal-admin/README.md) | 10 | For admin staff and founders organising contracts and compliance paperwork. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [librarian](librarian/README.md) | 10 | For public, school, and special librarians managing collections, enquiries, events, and reading programmes. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [locksmith](locksmith/README.md) | 15 | A ready-made set of skills, templates and scripts from this repository for emergency callout process, home-security basics, job logging and local marketing. |
+| [marina-harbour-admin](marina-harbour-admin/README.md) | 10 | For marina managers who allocate berths, bill moorings, and coordinate maintenance and safety checks. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [marketer](marketer/README.md) | 13 | For marketers planning campaigns, content, and search visibility. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [martial-arts-dojo](martial-arts-dojo/README.md) | 10 | For martial arts schools who manage gradings, memberships, and safe class progression. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [medical-student](medical-student/README.md) | 17 | A ready-made set of skills, templates and scripts from this repository for medical study systems: anatomy learning, spaced repetition, exam technique and placement admin (study support only). |
+| [mental-health-practice-admin](mental-health-practice-admin/README.md) | 10 | For therapists and counsellors who run private practices, diaries, and client communication safely. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [midwife-admin](midwife-admin/README.md) | 10 | For independent midwives and birth workers who coordinate appointments, records, and on-call rotas. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [mobile-developer](mobile-developer/README.md) | 15 | For Android and iOS developers who need builds, tests, and store-ready releases. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [mortgage-broker](mortgage-broker/README.md) | 10 | For mortgage brokers who gather documents, compare products, and keep clients updated through completion. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [music-teacher](music-teacher/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for teaching music privately or in a small school: lesson plans, practice routines, bookings and recitals. |
+| [musician](musician/README.md) | 10 | For performing, recording, and teaching musicians managing practice, gigs, releases, and students. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [new-parent](new-parent/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for the first year with a baby: sleep and feeding logs, childcare search, budgeting and family routines. |
+| [nonprofit-director](nonprofit-director/README.md) | 10 | For directors and managers of charities and nonprofits who run programmes, fundraising, boards, and reporting. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [nonprofit-organizer](nonprofit-organizer/README.md) | 10 | For charity and community organizers running programmes on small budgets. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [novelist](novelist/README.md) | 17 | A ready-made set of skills, templates and scripts from this repository for writing a novel end to end: structure, chapters, characters, editing and querying. |
+| [nursery-manager](nursery-manager/README.md) | 10 | For nursery managers who run rotas, ratios, admissions, and parent communication. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [nutrition-coach-general](nutrition-coach-general/README.md) | 10 | For general nutrition and habit coaches supporting meal planning, shopping, and routine-building. General wellness education only; not medical nutrition therapy. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [occupational-therapist-admin](occupational-therapist-admin/README.md) | 10 | For occupational therapists who assess home adaptations, equipment, and daily-living goals. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [optician-admin](optician-admin/README.md) | 10 | For opticians and optical practice staff who manage sight-test bookings, spectacle orders, and recalls. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [painter-decorator](painter-decorator/README.md) | 15 | A ready-made set of skills, templates and scripts from this repository for painting estimates, room preparation, colour choices and job admin. |
+| [parent](parent/README.md) | 10 | For parents and carers juggling school, meals, appointments, household routines, and family time. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [payroll-specialist](payroll-specialist/README.md) | 10 | For payroll bureaus and specialists who run pay cycles, pensions, and statutory deductions accurately. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [personal-automation](personal-automation/README.md) | 37 | A ready-made set of skills, templates and scripts from this repository for personal automation use. |
+| [pest-control-operator](pest-control-operator/README.md) | 10 | For pest control technicians who survey sites, plan treatments, and keep compliance records. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [pet-groomer](pet-groomer/README.md) | 15 | A ready-made set of skills, templates and scripts from this repository for pet grooming business planning, bookings, pet-care routines and client communication. |
+| [pharmacist-admin](pharmacist-admin/README.md) | 10 | For pharmacy owners and dispensary admin staff managing stock, expiry dates, services booking, and patient communications. Administration only; clinical advice stays with the pharmacist. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [photographer](photographer/README.md) | 11 | For photographers managing shoots, selections, and client delivery. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [physiotherapist-admin](physiotherapist-admin/README.md) | 18 | A ready-made set of skills, templates and scripts from this repository for physiotherapy practice administration: bookings, follow-ups, exercise-plan paperwork, billing and patient communication (admin only, no clinical advice). |
+| [plumber](plumber/README.md) | 10 | For plumbers and heating engineers who handle callouts, quotes, maintenance visits, and parts stock. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [podcaster](podcaster/README.md) | 10 | For podcast hosts and producers from outline to published episode. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [product-manager](product-manager/README.md) | 12 | For product managers shaping roadmaps, specs, and stakeholder updates. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [professor](professor/README.md) | 10 | For university lecturers and professors balancing teaching, assessment, supervision, research, and grant applications. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [project-manager](project-manager/README.md) | 11 | For project managers coordinating scope, schedule, risk, and stakeholders. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [property-inventory-clerk](property-inventory-clerk/README.md) | 10 | For inventory clerks who record property condition at check-in, mid-term, and check-out. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [quantity-surveyor](quantity-surveyor/README.md) | 10 | For quantity surveyors who measure works, value variations, and control construction costs. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [real-estate](real-estate/README.md) | 10 | For agents and property managers handling listings, viewings, and paperwork. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [realtor](realtor/README.md) | 10 | For estate agents and realtors who list properties, qualify buyers and tenants, run viewings, and follow up offers. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [recruitment-agency-owner](recruitment-agency-owner/README.md) | 10 | For recruitment consultants who source candidates, manage client briefs, and coordinate interviews. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [remote-worker](remote-worker/README.md) | 17 | A ready-made set of skills, templates and scripts from this repository for working remotely well: home office, routines, async communication, focus and career visibility. |
+| [removals-company-owner](removals-company-owner/README.md) | 10 | For removals firms who survey homes, quote moves, and coordinate crews, vehicles, and packing. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [researcher](researcher/README.md) | 25 | A ready-made set of skills, templates and scripts from this repository for researcher use. |
+| [restaurant-owner](restaurant-owner/README.md) | 10 | For restaurant, cafe, and takeaway owners who run menus, stock, staff rotas, bookings, and local marketing. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [roofer](roofer/README.md) | 15 | A ready-made set of skills, templates and scripts from this repository for roofing inspection and quotes, site safety, scaffolding logs and handover admin. |
+| [sales-rep](sales-rep/README.md) | 9 | For salespeople researching accounts and following up without spamming. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [security-alarm-installer](security-alarm-installer/README.md) | 10 | For alarm and CCTV installers who survey premises, maintain systems, and manage monitoring contracts. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [self-storage-operator](self-storage-operator/README.md) | 10 | For self-storage site managers who handle unit sales, access, arrears, and site security checks. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [shop-owner](shop-owner/README.md) | 10 | For independent retail and convenience shop owners managing stock, pricing, staff, and local customers. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [small-team-lead](small-team-lead/README.md) | 11 | For leads of small teams who plan, delegate, and unblock. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [solar-installer](solar-installer/README.md) | 10 | For solar installers who survey roofs, design systems, and handle grid and certification paperwork. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [speech-therapist-admin](speech-therapist-admin/README.md) | 10 | For speech therapists who manage caseloads, school visits, and therapy programmes. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [sports-club-manager](sports-club-manager/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for running a sports club: membership, fixtures, facilities, safeguarding admin, fundraising and sponsorship. |
+| [startup-founder](startup-founder/README.md) | 13 | For founders validating ideas and running a tiny company with no spare hands. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [streamer](streamer/README.md) | 16 | A ready-made set of skills, templates and scripts from this repository for live streaming setup, channel branding, community events, clips and sponsorship readiness. |
+| [student](student/README.md) | 15 | A ready-made set of skills, templates and scripts from this repository for student use. |
+| [student-abroad](student-abroad/README.md) | 17 | A ready-made set of skills, templates and scripts from this repository for studying in another country: applications, visas, housing, budgeting, language and making friends. |
+| [swimming-coach](swimming-coach/README.md) | 10 | For swim schools and coaches who group learners, plan sessions, and communicate progress to parents. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [tattoo-studio-admin](tattoo-studio-admin/README.md) | 10 | For tattoo studios who manage bookings, deposits, consent forms, and aftercare communication. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [teacher](teacher/README.md) | 13 | For classroom and online teachers who plan lessons, make materials, and give feedback. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [translator-deep](translator-deep/README.md) | 10 | For professional translators and localisers handling documents, technical texts, subtitles, and terminology across languages. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [translator-localizer](translator-localizer/README.md) | 8 | For translators and localization specialists keeping meaning, tone, and format. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [travel-agent](travel-agent/README.md) | 10 | For travel agents and tour organisers who build itineraries, compare options, manage documents, and support clients on trip. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [travel-planner](travel-planner/README.md) | 8 | For travellers planning trips that fit budget, energy, and opening hours. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [tutoring-centre-owner](tutoring-centre-owner/README.md) | 17 | A ready-made set of skills, templates and scripts from this repository for running a tutoring centre: operations, curriculum, assessment, parent communication and marketing. |
+| [university-student](university-student/README.md) | 15 | For undergraduates and postgraduates juggling lectures, assignments, and exams. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [used-car-dealer](used-car-dealer/README.md) | 10 | For independent used-car dealers who source stock, prepare listings, and handle part-exchange and finance paperwork. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [ux-researcher](ux-researcher/README.md) | 10 | For UX and product researchers planning studies, recruiting participants, moderating sessions, and synthesising findings. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [veterinarian-admin](veterinarian-admin/README.md) | 10 | For veterinary practice managers and reception teams running appointments, reminders, stock, and client communication. Administration only; clinical decisions stay with the vet. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [video-creator](video-creator/README.md) | 11 | For creators scripting, shooting, and publishing short and long video. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [web-developer](web-developer/README.md) | 17 | For front-end and full-stack developers shipping sites and web apps. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [wedding-planner](wedding-planner/README.md) | 10 | For wedding planners and coordinators managing venues, vendors, budgets, guest lists, and the day itself. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [window-cleaner](window-cleaner/README.md) | 10 | For window cleaners who manage rounds, access notes, and recurring customer payments. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a workflow. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |
+| [writer](writer/README.md) | 12 | For authors, bloggers, and newsletter writers who draft and revise long-form text. A ready-made set of skills, templates, and scripts from this repository, plus starter prompts and a weekly rhythm. Original community content; availability of any agent capability varies by plan, region, connected accounts, and permissions. |

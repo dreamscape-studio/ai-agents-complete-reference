@@ -1,6 +1,6 @@
 ---
 name: translation-interpreting-assignment-prep
-description: Prepare for interpreting assignments: subject research, terminology, and logistics.
+description: "Prepare for interpreting assignments: subject research, terminology, and logistics."
 license: MIT
 ---
 

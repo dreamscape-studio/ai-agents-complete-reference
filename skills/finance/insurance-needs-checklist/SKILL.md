@@ -1,6 +1,7 @@
 ---
 name: insurance-needs-checklist
 description: "Use to review insurance coverage gaps across life, health, property, and liability."
+license: MIT
 ---
 
 # Insurance Needs Checklist

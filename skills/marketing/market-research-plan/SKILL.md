@@ -1,6 +1,7 @@
 ---
 name: market-research-plan
 description: "Use to plan market research that answers a decision within budget."
+license: MIT
 ---
 
 # Market Research Plan

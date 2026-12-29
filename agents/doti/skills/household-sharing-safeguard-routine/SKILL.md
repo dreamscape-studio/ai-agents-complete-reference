@@ -1,6 +1,6 @@
 ---
 name: doti-household-sharing-safeguard-routine
-description: Household Shared Rules: Safeguard Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Household Shared Rules: Safeguard Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Household Shared Rules: Safeguard Routine

@@ -1,6 +1,7 @@
 ---
 name: reading-habit-plan
 description: "Use when building a daily reading habit with book selection and tracking."
+license: MIT
 ---
 
 # Reading Habit Plan

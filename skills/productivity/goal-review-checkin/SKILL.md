@@ -1,6 +1,7 @@
 ---
 name: goal-review-checkin
 description: "Use to review goal progress and adjust tactics without abandoning the goal."
+license: MIT
 ---
 
 # Goal Review Checkin

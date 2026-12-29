@@ -1,6 +1,6 @@
 ---
 name: doti-appointment-watch-review-routine
-description: Appointment Watching: Review Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Appointment Watching: Review Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Appointment Watching: Review Routine

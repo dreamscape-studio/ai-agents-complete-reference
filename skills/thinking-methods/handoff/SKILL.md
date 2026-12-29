@@ -1,6 +1,7 @@
 ---
 name: handoff
 description: When work passes to another person, agent, or future session, hand over state, decisions, evidence, and next steps so nothing is re-derived or silently lost.
+license: MIT
 ---
 
 # Handoff

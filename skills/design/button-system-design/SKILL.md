@@ -1,6 +1,7 @@
 ---
 name: button-system-design
 description: "Use when defining button hierarchy, sizes, and labels across a product."
+license: MIT
 ---
 
 # Button System Design

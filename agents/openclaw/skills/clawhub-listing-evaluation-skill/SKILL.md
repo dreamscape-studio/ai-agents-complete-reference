@@ -1,6 +1,6 @@
 ---
 name: clawhub-listing-evaluation-skill
-description: Skill: ClawHub listing evaluation for OpenClaw — judging a marketplace listing before downloading anything. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: ClawHub listing evaluation for OpenClaw — judging a marketplace listing before downloading anything. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: ClawHub listing evaluation — OpenClaw

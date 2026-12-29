@@ -19,3 +19,16 @@ Minimal vault, reviewed.. Fill every field; an empty field is a decision Hark wi
 Never record the secret itself here.
 
 [All Hark Pro templates](README.md) | [Overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | vault inventory sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

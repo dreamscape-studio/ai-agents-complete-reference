@@ -1,6 +1,6 @@
 ---
 name: accounting-bookkeeping-cleanup
-description: Clean up messy books: unreconciled accounts, miscodings, and missing documents.
+description: "Clean up messy books: unreconciled accounts, miscodings, and missing documents."
 license: MIT
 ---
 

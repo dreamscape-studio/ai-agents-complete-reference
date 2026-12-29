@@ -25,7 +25,7 @@ means the change cannot merge as-is, however good the rest is.
 
 ### Licence and privacy (blocking)
 
-- [ ] Original work, or collected material under MIT, Apache-2.0, BSD, or
+- [ ] Original work, or collected material under MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, CC-BY-4.0 with attribution, or
       CC0, with source, author, and licence in the file header and in
       `ATTRIBUTION.md`.
 - [ ] No copied protected text, no internal material, no unclear licence.

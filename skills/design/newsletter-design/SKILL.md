@@ -1,6 +1,7 @@
 ---
 name: newsletter-design
 description: "Use when designing a recurring newsletter layout readers can scan quickly."
+license: MIT
 ---
 
 # Newsletter Design

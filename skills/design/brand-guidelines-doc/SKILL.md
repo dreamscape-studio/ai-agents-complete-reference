@@ -1,6 +1,7 @@
 ---
 name: brand-guidelines-doc
 description: "Use when compiling brand rules into a document others can actually follow."
+license: MIT
 ---
 
 # Brand Guidelines Document

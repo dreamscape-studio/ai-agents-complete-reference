@@ -1,6 +1,6 @@
 ---
 name: hark-pro-car-insurance-renewal
-description: Car insurance renewal with Hark Pro: comparing car insurance renewals on cover, excess and mileage.
+description: "Car insurance renewal with Hark Pro: comparing car insurance renewals on cover, excess and mileage."
 ---
 
 # Car insurance renewal — Hark Pro skill

@@ -10,11 +10,11 @@ Register entry, scope, test results.
 
 ## Criteria (0 = absent, 1 = partial, 2 = strong)
 
-- [ ] Purpose named — score 0/1/2, evidence: 
-- [ ] Scope minimal — score 0/1/2, evidence: 
-- [ ] Revocation path known — score 0/1/2, evidence: 
-- [ ] Test task passed — score 0/1/2, evidence: 
-- [ ] Review date set — score 0/1/2, evidence: 
+- [ ] Purpose named — score 0/1/2, evidence:
+- [ ] Scope minimal — score 0/1/2, evidence:
+- [ ] Revocation path known — score 0/1/2, evidence:
+- [ ] Test task passed — score 0/1/2, evidence:
+- [ ] Review date set — score 0/1/2, evidence:
 
 ## Automatic fail
 

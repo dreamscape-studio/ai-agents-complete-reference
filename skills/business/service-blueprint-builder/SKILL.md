@@ -1,6 +1,7 @@
 ---
 name: service-blueprint-builder
 description: "Use to blueprint frontstage and backstage actions behind a service."
+license: MIT
 ---
 
 # Service Blueprint Builder

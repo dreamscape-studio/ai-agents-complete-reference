@@ -1,6 +1,6 @@
 ---
 name: doti-account-connection-audit
-description: Account Connection Audit with Doti, the texting AI assistant. Use when: Several accounts are connected and you have lost track.
+description: "Account Connection Audit with Doti, the texting AI assistant. Use when: Several accounts are connected and you have lost track."
 ---
 
 # Account Connection Audit (Doti)

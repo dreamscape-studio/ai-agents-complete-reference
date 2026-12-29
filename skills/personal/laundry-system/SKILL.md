@@ -1,6 +1,7 @@
 ---
 name: laundry-system
 description: "Use when designing a laundry flow that prevents piles and lost items."
+license: MIT
 ---
 
 # Laundry System

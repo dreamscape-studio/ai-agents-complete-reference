@@ -1,6 +1,6 @@
 ---
 name: retail-customer-queue-flow-design
-description: Design checkout queues: till opening triggers, queue layout, and self-checkout help.
+description: "Design checkout queues: till opening triggers, queue layout, and self-checkout help."
 license: MIT
 ---
 

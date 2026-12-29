@@ -1,6 +1,7 @@
 ---
 name: decision-log-keeper
 description: "Use to keep a decision log that prevents re-litigating settled choices."
+license: MIT
 ---
 
 # Decision Log Keeper

@@ -1,6 +1,7 @@
 ---
 name: stock-valuation-basics
 description: "Use to learn basic valuation ratios and their limits."
+license: MIT
 ---
 
 # Stock Valuation Basics

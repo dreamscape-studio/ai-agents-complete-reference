@@ -1,6 +1,7 @@
 ---
 name: jet-lag-management-plan
 description: "Use when planning sleep, light, and meals around long-haul travel to adjust faster."
+license: MIT
 ---
 
 # Jet Lag Management Plan

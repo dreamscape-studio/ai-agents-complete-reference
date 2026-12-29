@@ -1,6 +1,6 @@
 ---
 name: archivist-career-path
-description: "Plan entry and progression as a archivist, covering the entry route, core tools, and appraisal, cataloguing, and preservation of records."
+description: "Plan entry and progression as an archivist, covering the entry route, core tools, and appraisal, cataloguing, and preservation of records."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / heritage
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Archivist in heritage, especially around appraisal, cataloguing, and preservation of records. Use it to turn the entry route (archives postgraduate qualification) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Archivist in heritage, especially around appraisal, cataloguing, and preservation of records. Use it to turn the entry route (archives postgraduate qualification) into dated milestones with supervised evidence.
 
 ## Inputs
 

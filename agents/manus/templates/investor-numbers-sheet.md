@@ -56,3 +56,16 @@ Done means the numbers sheet exists and has been checked against the source syst
 - [All Manus templates](README.md)
 - [Manus overview](../README.md)
 - [Safety and privacy](../safety-and-privacy.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | investor numbers sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

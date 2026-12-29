@@ -48,3 +48,16 @@ A note of what was given and when. Keep it outside the conversation (your files,
 - [Pricing and limits](../pricing-and-limits.md)
 - [Sources](../sources.md)
 - [Category index](README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | neighbour favour reciprocity template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

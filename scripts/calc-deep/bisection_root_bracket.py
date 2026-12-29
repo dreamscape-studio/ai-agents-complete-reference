@@ -23,7 +23,7 @@ def run(a):
         mid=(lo+hi)/2
         if fn(lo)*fn(mid)<=0: hi=mid
         else: lo=mid
-    return f"root approx: {(lo+hi)/2:.10f}\ninterval width: {hi-lo:.3e}\nf(root): {fn((lo+hi)/2):.3e}" 
+    return f"root approx: {(lo+hi)/2:.10f}\ninterval width: {hi-lo:.3e}\nf(root): {fn((lo+hi)/2):.3e}"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: genspark-product-launch-pack
-description: Use Genspark to produce a launch pack: announcement doc, deck, FAQ and asset checklist, with credit budgeting and source checking built in.
+description: "Use Genspark to produce a launch pack: announcement doc, deck, FAQ and asset checklist, with credit budgeting and source checking built in."
 ---
 
 # Product Launch Pack with Genspark

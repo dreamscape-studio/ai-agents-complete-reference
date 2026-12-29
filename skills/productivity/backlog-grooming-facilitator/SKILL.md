@@ -1,6 +1,7 @@
 ---
 name: backlog-grooming-facilitator
 description: "Use to groom a backlog so the top items are ready to build."
+license: MIT
 ---
 
 # Backlog Grooming Facilitator

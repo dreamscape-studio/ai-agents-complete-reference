@@ -53,25 +53,25 @@ Unofficial community reference, checked against the Lindy pages in this section 
 
 ## Expansion additions (2026-12-25) — 20 new items
 
-- [Proposal from brief](proposal-from-brief.md) — Drafting a proposal from a brief and pricing sheet.
-- [Reference scheduling prompt](reference-scheduling.md) — Scheduling reference calls with consent wording.
-- [Webinar follow-up draft](webinar-followup-draft.md) — Drafting attendee follow-ups by engagement level.
-- [Grant report draft](grant-report-draft.md) — Drafting a grant report from programme records.
-- [Board pack summary](board-pack-summary.md) — Summarising board materials with decisions highlighted.
-- [Churn risk brief prompt](churn-risk-brief.md) — Briefing churn-risk accounts with evidence.
-- [Scorecard summary prompt](scorecard-summary.md) — Summarising interview scorecards without ranking bias.
-- [Vendor quote compare](vendor-quote-compare.md) — Comparing vendor quotes on total cost.
-- [Team travel options](team-travel-options.md) — Presenting team travel options within policy.
-- [Mention escalation prompt](mention-escalation.md) — Escalating brand mentions by severity.
-- [Partner update draft prompt](partner-update-draft.md) — Drafting partner updates from notes.
-- [Survey summary with bases](survey-summary-bases.md) — Summarising survey results with sample bases.
-- [Redline status prompt](redline-status.md) — Reporting contract redline status and blockers.
-- [Press holding line prompt](press-holding-line.md) — Drafting press holding lines for approval.
-- [Investor update draft prompt](investor-update-draft.md) — Drafting investor updates from metrics.
-- [Moderation draft queue prompt](moderation-draft-queue.md) — Drafting community moderation replies.
-- [Credit forecast prompt](credit-forecast-prompt.md) — Forecasting pool burn to month end.
-- [Seat activation report](seat-activation-report.md) — Reporting new seat activations and cost.
-- [Routine health report](routine-health-report.md) — Reporting routine success and failures.
-- [Approval queue triage](approval-queue-triage.md) — Triaging the approval queue by risk and age.
+- [Lindy prompt](proposal-from-brief.md)
+- [Lindy prompt](reference-scheduling.md)
+- [Lindy prompt](webinar-followup-draft.md)
+- [Lindy prompt](grant-report-draft.md)
+- [Lindy prompt](board-pack-summary.md)
+- [Lindy prompt](churn-risk-brief.md)
+- [Lindy prompt](scorecard-summary.md)
+- [Lindy prompt](vendor-quote-compare.md)
+- [Lindy prompt](team-travel-options.md)
+- [Lindy prompt](mention-escalation.md)
+- [Lindy prompt](partner-update-draft.md)
+- [Lindy prompt](survey-summary-bases.md)
+- [Lindy prompt](redline-status.md)
+- [Lindy prompt](press-holding-line.md)
+- [Lindy prompt](investor-update-draft.md)
+- [Lindy prompt](moderation-draft-queue.md)
+- [Lindy prompt](credit-forecast-prompt.md)
+- [Lindy prompt](seat-activation-report.md)
+- [Lindy prompt](routine-health-report.md)
+- [Lindy prompt](approval-queue-triage.md)
 
 [Back to Lindy overview](../README.md)

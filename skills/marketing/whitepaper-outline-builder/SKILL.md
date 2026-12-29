@@ -1,6 +1,7 @@
 ---
 name: whitepaper-outline-builder
 description: "Use to outline a whitepaper that teaches and builds authority."
+license: MIT
 ---
 
 # Whitepaper Outline Builder

@@ -6,16 +6,18 @@
 
 ## Documented capabilities
 
-| Continuous agent loop that acts, observes tool results, checks outcomes and recovers from failures | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Tool execution in isolated workers, including concurrent independent calls | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Progressive context management: relevant tool guidance loaded per task, large outputs kept in artifacts, older exchanges compacted | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Multi-layer, profile-isolated memory: temporary context, persistent facts and preferences, daily summaries, recent discussion | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Native skills with explicit actions and agent skills for flexible tasks, one tool system | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Local or remote models; the owner chooses connected models and services | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Desktop downloads for macOS (Apple silicon), Windows x64 and Linux x64/ARM64; source install with Node.js 24+ and pnpm | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Aurora component library for interactive charts, forms and visual answers | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Vibes ambient scenes following season, time of day and weather | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| In-development introspection/diary and pulse mechanisms for reflection and proactive pending-task review (official Road to 2.0 post) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Capability | Verify |
+|---|---|
+| Continuous agent loop that acts, observes tool results, checks outcomes and recovers from failures | Verify with one low-stakes real task and compare against your own records |
+| Tool execution in isolated workers, including concurrent independent calls | Check the approval gate before anything sends, spends or deletes |
+| Progressive context management: relevant tool guidance loaded per task, large outputs kept in artifacts, older exchanges compacted | Test export and deletion before depending on this |
+| Multi-layer, profile-isolated memory: temporary context, persistent facts and preferences, daily summaries, recent discussion | Confirm current limits on the official page; pricing and caps change quietly |
+| Native skills with explicit actions and agent skills for flexible tasks, one tool system | Keep secrets and other people's private data out of the first test |
+| Local or remote models; the owner chooses connected models and services | Measure time and corrections, not just whether it answered |
+| Desktop downloads for macOS (Apple silicon), Windows x64 and Linux x64/ARM64; source install with Node.js 24+ and pnpm | Re-check after updates; documented behaviour can drift |
+| Aurora component library for interactive charts, forms and visual answers | Name the evidence that proves it worked before you start |
+| Vibes ambient scenes following season, time of day and weather | Try the failure case once: missing input, wrong name, tight deadline |
+| In-development introspection/diary and pulse mechanisms for reflection and proactive pending-task review (official Road to 2.0 post) | Save the output where you will find it again, dated |
 
 ## How to delegate well
 

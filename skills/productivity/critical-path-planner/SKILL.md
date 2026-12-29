@@ -1,6 +1,7 @@
 ---
 name: critical-path-planner
 description: "Use to find the critical path and float in a project schedule."
+license: MIT
 ---
 
 # Critical Path Planner

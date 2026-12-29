@@ -1,6 +1,7 @@
 ---
 name: ocr-document-pipeline
 description: "Use when converting scanned documents into searchable, filed text automatically."
+license: MIT
 ---
 
 # OCR Document Pipeline

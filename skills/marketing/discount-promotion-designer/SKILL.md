@@ -1,6 +1,7 @@
 ---
 name: discount-promotion-designer
 description: "Use to design discounts that lift sales without destroying margin or brand."
+license: MIT
 ---
 
 # Discount Promotion Designer

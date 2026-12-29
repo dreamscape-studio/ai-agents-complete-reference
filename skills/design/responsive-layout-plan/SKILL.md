@@ -1,6 +1,7 @@
 ---
 name: responsive-layout-plan
 description: "Use when planning how a layout adapts across phone, tablet, and desktop widths."
+license: MIT
 ---
 
 # Responsive Layout Plan

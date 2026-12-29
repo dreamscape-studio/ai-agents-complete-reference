@@ -20,7 +20,7 @@ def run(a):
     pts=[tuple(map(float,p.split(":"))) for p in a.points.split(",")]
     area=abs(sum(pts[k][0]*pts[(k+1)%len(pts)][1]-pts[(k+1)%len(pts)][0]*pts[k][1] for k in range(len(pts))))/2
     per=sum(math.dist(pts[k],pts[(k+1)%len(pts)]) for k in range(len(pts)))
-    return f"vertices: {len(pts)}\narea: {area:.6f}\nperimeter: {per:.6f}" 
+    return f"vertices: {len(pts)}\narea: {area:.6f}\nperimeter: {per:.6f}"
 
 
 def main():

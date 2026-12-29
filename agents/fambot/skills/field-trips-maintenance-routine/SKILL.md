@@ -1,6 +1,6 @@
 ---
 name: fambot-field-trips-maintenance-routine
-description: Field Trip Preparation: Maintenance Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Field Trip Preparation: Maintenance Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Field Trip Preparation: Maintenance Routine

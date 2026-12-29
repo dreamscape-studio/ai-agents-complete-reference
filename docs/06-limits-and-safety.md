@@ -18,3 +18,5 @@
 
 ## Ownership and licences
 Use licensed assets (images/models/music) and record their source and licence. Outputs of some external models are restricted by noncommercial licences; check before any commercial use. Do not copy other people's work; build original work and take inspiration from the general idea only.
+
+Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 46 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

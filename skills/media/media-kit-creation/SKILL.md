@@ -1,6 +1,7 @@
 ---
 name: media-kit-creation
 description: "Use when assembling a media kit for press, sponsors, or collaborators."
+license: MIT
 ---
 
 # Media Kit Creation

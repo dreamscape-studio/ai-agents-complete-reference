@@ -1,6 +1,6 @@
 ---
 name: music-dj-set-preparation
-description: Prepare DJ sets: track selection, harmonic mixing, energy arc, equipment checks.
+description: "Prepare DJ sets: track selection, harmonic mixing, energy arc, equipment checks."
 license: MIT
 ---
 

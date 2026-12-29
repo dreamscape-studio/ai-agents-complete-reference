@@ -10,11 +10,11 @@ Digest text.
 
 ## Criteria (0 = absent, 1 = partial, 2 = strong)
 
-- [ ] Decisions first — score 0/1/2, evidence: 
-- [ ] Length within cap — score 0/1/2, evidence: 
-- [ ] Exclusions respected — score 0/1/2, evidence: 
-- [ ] Each item actionable or FYI-labelled — score 0/1/2, evidence: 
-- [ ] Read fully — score 0/1/2, evidence: 
+- [ ] Decisions first — score 0/1/2, evidence:
+- [ ] Length within cap — score 0/1/2, evidence:
+- [ ] Exclusions respected — score 0/1/2, evidence:
+- [ ] Each item actionable or FYI-labelled — score 0/1/2, evidence:
+- [ ] Read fully — score 0/1/2, evidence:
 
 ## Automatic fail
 

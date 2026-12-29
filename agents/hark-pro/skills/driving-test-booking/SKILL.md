@@ -1,6 +1,6 @@
 ---
 name: hark-pro-driving-test-booking
-description: Driving test booking with Hark Pro: watching for driving test slots and preparing documents.
+description: "Driving test booking with Hark Pro: watching for driving test slots and preparing documents."
 ---
 
 # Driving test booking — Hark Pro skill

@@ -1,6 +1,6 @@
 ---
 name: study-abroad-thesis-abroad-planning
-description: Plan a thesis abroad: topic approval, data access, ethics, and supervision rhythm.
+description: "Plan a thesis abroad: topic approval, data access, ethics, and supervision rhythm."
 license: MIT
 ---
 

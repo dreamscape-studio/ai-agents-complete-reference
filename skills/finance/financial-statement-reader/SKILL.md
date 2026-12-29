@@ -1,6 +1,7 @@
 ---
 name: financial-statement-reader
 description: "Use to read a set of financial statements in a sensible order."
+license: MIT
 ---
 
 # Financial Statement Reader

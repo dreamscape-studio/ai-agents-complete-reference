@@ -1,6 +1,7 @@
 ---
 name: financial-goal-roadmap
 description: "Use to sequence financial goals by priority and timeline."
+license: MIT
 ---
 
 # Financial Goal Roadmap

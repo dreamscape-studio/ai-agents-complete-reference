@@ -1,6 +1,7 @@
 ---
 name: photo-restoration-plan
 description: "Use when planning restoration of damaged or faded family photos."
+license: MIT
 ---
 
 # Photo Restoration Plan

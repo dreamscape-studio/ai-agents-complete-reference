@@ -1,6 +1,7 @@
 ---
 name: skill-learning-roadmap
 description: "Use to roadmap learning a new skill from basics to portfolio proof."
+license: MIT
 ---
 
 # Skill Learning Roadmap

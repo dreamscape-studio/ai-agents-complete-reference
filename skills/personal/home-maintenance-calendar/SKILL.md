@@ -1,6 +1,7 @@
 ---
 name: home-maintenance-calendar
 description: "Use when scheduling seasonal home maintenance before small issues become repairs."
+license: MIT
 ---
 
 # Home Maintenance Calendar

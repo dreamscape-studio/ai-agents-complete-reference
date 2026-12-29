@@ -1,6 +1,7 @@
 ---
 name: objection-handling-library
 description: "Use to build honest responses to common sales objections."
+license: MIT
 ---
 
 # Objection Handling Library

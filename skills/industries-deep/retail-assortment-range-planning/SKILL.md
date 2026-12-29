@@ -1,6 +1,6 @@
 ---
 name: retail-assortment-range-planning
-description: Plan a retail range: roles per SKU, space allocation, and delist candidates.
+description: "Plan a retail range: roles per SKU, space allocation, and delist candidates."
 license: MIT
 ---
 

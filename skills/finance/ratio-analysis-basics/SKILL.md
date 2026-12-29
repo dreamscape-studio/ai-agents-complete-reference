@@ -1,6 +1,7 @@
 ---
 name: ratio-analysis-basics
 description: "Use to compute and interpret liquidity, profitability, and leverage ratios."
+license: MIT
 ---
 
 # Ratio Analysis Basics

@@ -16,7 +16,7 @@ goose is a free, open-source AI agent that runs on your own computer as a deskto
 | Official name | goose |
 | Maker | Agentic AI Foundation (Linux Foundation); originally created by Block |
 | Type | Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic |
-| GitHub repository | aaif-goose/goose (Apache-2.0): 58,295 stars, 6,852 forks, measured 2026-12-28 via GitHub API |
+| GitHub repository | aaif-goose/goose (Apache-2.0): 58,336 stars, 6,857 forks, measured 2026-12-29 via GitHub API |
 | Checked | 2026-12-26 |
 
 ## Documented capabilities at a glance
@@ -64,8 +64,8 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, goose-specific material: 713 files in total — 10 overview pages,
-46 category indexes and 657 library items. Illustrative examples and case
+Original, goose-specific material: 757 files in total — 10 overview pages,
+50 category indexes and 697 library items. Illustrative examples and case
 studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
@@ -104,30 +104,22 @@ studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 | [governance](governance/README.md) | 10 |
 | [onboarding](onboarding/README.md) | 10 |
 | [support](support/README.md) | 10 |
-
 | [research-methods](research-methods/README.md) | 10 |
-
 | [quality-assurance](quality-assurance/README.md) | 10 |
-
 | [community](community/README.md) | 10 |
-
 | [lifecycle](lifecycle/README.md) | 10 |
-
 | [memory-design](memory-design/README.md) | 10 |
-
 | [voice-interaction](voice-interaction/README.md) | 10 |
-
 | [privacy-controls](privacy-controls/README.md) | 10 |
-
 | [decision-support](decision-support/README.md) | 10 |
-
 | [tool-use-design](tool-use-design/README.md) | 10 |
-
 | [human-handoff](human-handoff/README.md) | 10 |
-
 | [reliability-engineering](reliability-engineering/README.md) | 10 |
-
 | [knowledge-management](knowledge-management/README.md) | 10 |
+| [context-engineering](context-engineering/README.md) | 10 |
+| [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
+| [personalization-design](personalization-design/README.md) | 10 |
+| [notification-design](notification-design/README.md) | 10 |
 
 Measured counts: recount with `find agents/goose -type f | wc -l` from the
 repository root.

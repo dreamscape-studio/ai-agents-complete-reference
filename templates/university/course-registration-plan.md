@@ -39,38 +39,13 @@ Plan course choices, prerequisites, and timetable clashes before enrolment.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## yes]; Course code
-
-
-## Title
-
-
-## Credits
-
-
-## Day/time
-
-
-## Prerequisite met
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## yes]; Course code
@@ -89,13 +64,38 @@ Plan course choices, prerequisites, and timetable clashes before enrolment.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## yes]; Course code
+
+
+## Title
+
+
+## Credits
+
+
+## Day/time
+
+
+## Prerequisite met
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## yes]

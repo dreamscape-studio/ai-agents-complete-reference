@@ -1,6 +1,6 @@
 ---
 name: media-documentary-research-log
-description: Keep a documentary research log: sources, releases, archive rights, and fact checks.
+description: "Keep a documentary research log: sources, releases, archive rights, and fact checks."
 license: MIT
 ---
 

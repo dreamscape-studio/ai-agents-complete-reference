@@ -1,6 +1,7 @@
 ---
 name: price-monitoring-alerts
 description: "Use when tracking product prices and alerting on drops or stock returns."
+license: MIT
 ---
 
 # Price Monitoring Alerts

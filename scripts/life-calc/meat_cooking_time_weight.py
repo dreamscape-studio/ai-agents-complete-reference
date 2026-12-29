@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     cook=a.weight_kg*a.minutes_per_kg
-    return f"cooking minutes: {cook:.0f} ({cook/60:.2f} h)\nplus rest: {a.rest_minutes} min\ntotal: {cook+a.rest_minutes:.0f} min" 
+    return f"cooking minutes: {cook:.0f} ({cook/60:.2f} h)\nplus rest: {a.rest_minutes} min\ntotal: {cook+a.rest_minutes:.0f} min"
 
 
 def main():

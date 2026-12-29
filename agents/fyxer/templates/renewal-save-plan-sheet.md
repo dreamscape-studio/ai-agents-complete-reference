@@ -50,3 +50,16 @@ A named human reads the exact draft, checks names, numbers, dates, and attachmen
 - Draft quality in your tone is a vendor claim, not a guarantee; tone-matching can make a wrong commitment sound confident.
 - Capability, pricing, and limit statements here reflect sources checked 2026-12-25; where this page and official or in-product sources conflict, the official source wins.
 - Anything about current plan gating, regional availability, or exact allowances that is not stated above should be treated as NOT VERIFIED until checked in-product.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | renewal save plan sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

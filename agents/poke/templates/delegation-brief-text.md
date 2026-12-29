@@ -11,10 +11,10 @@ Delegation Brief (Text Length)
 Purpose: A fill-in brief sized for one message.
 Fields: Goal, window, budget, approval, evidence
 
-- Fill every bracket: 
-- Delete lines that do not apply: 
-- Send as one message: 
-- Keep a copy in your notes: 
+- Fill every bracket:
+- Delete lines that do not apply:
+- Send as one message:
+- Keep a copy in your notes:
 Guardrail: Blank approval line means no approval gate; never send blank.
 Result wanted: A complete brief in one text
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | delegation brief text |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

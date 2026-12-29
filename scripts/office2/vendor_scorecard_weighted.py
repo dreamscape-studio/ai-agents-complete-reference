@@ -21,7 +21,7 @@ def run(a):
     for item in a.scores.split(","):
         name,score,weight=item.split(":"); contrib=float(score)*float(weight)/100; total+=contrib
         rows.append(f"{name}: score {score} weight {weight}% contributes {contrib:.2f}")
-    return "\n".join(rows)+f"\nweighted score /5: {total:.3f} ({total/5*100:.1f}%)" 
+    return "\n".join(rows)+f"\nweighted score /5: {total:.3f} ({total/5*100:.1f}%)"
 
 
 def main():

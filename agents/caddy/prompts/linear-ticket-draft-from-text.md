@@ -21,3 +21,15 @@ Acting on an ambiguous reading of linear ticket draft from text — prompt witho
 ## Next step
 
 If this works twice on low-stakes items, widen the scope one tool or one alert rule at a time; disconnect anything unused.
+
+## Copy-ready prompt
+
+```text
+Help me with linear ticket draft from text.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

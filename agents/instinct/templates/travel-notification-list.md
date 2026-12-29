@@ -40,3 +40,16 @@ Trip planning, flight finding, and reacting to flight delays are documented Inst
 ---
 
 [Back to templates index](../templates/README.md) | [Instinct overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | travel notification list |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

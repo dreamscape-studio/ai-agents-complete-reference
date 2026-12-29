@@ -1,6 +1,6 @@
 ---
 name: cloud-mac-decision-skill
-description: Skill: Cloud Mac decision and trial for Pally — weighing the paid always-on Mac against need. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Cloud Mac decision and trial for Pally — weighing the paid always-on Mac against need. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Cloud Mac decision and trial — Pally

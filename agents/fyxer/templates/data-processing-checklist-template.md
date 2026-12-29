@@ -21,3 +21,16 @@ Record what data Fyxer processes, why, where, and under what contract for your r
 
 ## Done when
 The output is reviewed by a named human, owners and dates are explicit, and anything shared is visible only to the right people.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | data processing checklist template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

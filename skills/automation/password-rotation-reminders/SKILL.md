@@ -1,6 +1,7 @@
 ---
 name: password-rotation-reminders
 description: "Use when reminding teams to rotate shared or service credentials on schedule."
+license: MIT
 ---
 
 # Password Rotation Reminders

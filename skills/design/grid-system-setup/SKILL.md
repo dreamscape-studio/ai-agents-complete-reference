@@ -1,6 +1,7 @@
 ---
 name: grid-system-setup
 description: "Use when establishing columns, gutters, and margins for a site, app, or document."
+license: MIT
 ---
 
 # Grid System Setup

@@ -21,7 +21,7 @@ def run(a):
     for k in range(a.terms):
         total+=((-1)**k)*a.x**(2*k+1)/math.factorial(2*k+1)
         rows.append(f"terms {k+1}: approx={total:.10f} error={abs(total-math.sin(a.x)):.3e}")
-    return "\n".join(rows)+f"\nexact sin: {math.sin(a.x):.10f}" 
+    return "\n".join(rows)+f"\nexact sin: {math.sin(a.x):.10f}"
 
 
 def main():

@@ -40,7 +40,7 @@ List every document in a matter file in order, so anyone can find an item quickl
 ## YYYY-MM-DD
 
 
-## 
+##
 
 
 ## ]; Item no.
@@ -59,7 +59,7 @@ List every document in a matter file in order, so anyone can find an item quickl
 ## YYYY-MM-DD
 
 
-## 
+##
 
 
 ## ]; Item no.
@@ -78,7 +78,7 @@ List every document in a matter file in order, so anyone can find an item quickl
 ## YYYY-MM-DD
 
 
-## 
+##
 
 
 ## ]

@@ -1,6 +1,7 @@
 ---
 name: rent-vs-buy-calculator-guide
 description: "Use to compare renting versus buying over your expected stay."
+license: MIT
 ---
 
 # Rent Vs Buy Calculator Guide

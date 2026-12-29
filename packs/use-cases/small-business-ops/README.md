@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-35 skills selected across agent references by documented skill names. Install with:
+37 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase small-business-ops --target ./agent-skills
@@ -25,6 +25,8 @@ Skills:
 - [customer-message-drafting](../../../agents/hark-pro/skills/customer-message-drafting/SKILL.md) (hark-pro)
 - [small-business-admin-panel](../../../agents/hark-pro/skills/small-business-admin-panel/SKILL.md) (hark-pro)
 - [invoice-payment-brief](../../../agents/instinct/skills/invoice-payment-brief/SKILL.md) (instinct)
+- [small-model-prompt-design](../../../agents/jan/skills/small-model-prompt-design/SKILL.md) (jan)
+- [small-model-prompt-design-review](../../../agents/jan/skills/small-model-prompt-design-review/SKILL.md) (jan)
 - [customer-success-checkins](../../../agents/lindy/skills/customer-success-checkins/SKILL.md) (lindy)
 - [invoice-chasing-cadence](../../../agents/lindy/skills/invoice-chasing-cadence/SKILL.md) (lindy)
 - [customer-feedback-fixes-draft-and-approve](../../../agents/openai-dots/skills/customer-feedback-fixes-draft-and-approve/SKILL.md) (openai-dots)

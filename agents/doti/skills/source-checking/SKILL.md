@@ -1,6 +1,6 @@
 ---
 name: doti-source-checking
-description: Source Checking with Doti, the texting AI assistant. Use when: Doti gave you a claim you intend to rely on.
+description: "Source Checking with Doti, the texting AI assistant. Use when: Doti gave you a claim you intend to rely on."
 ---
 
 # Source Checking (Doti)

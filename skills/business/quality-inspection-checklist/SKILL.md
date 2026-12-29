@@ -1,6 +1,7 @@
 ---
 name: quality-inspection-checklist
 description: "Use to build an inspection checklist with pass/fail criteria and sampling rules."
+license: MIT
 ---
 
 # Quality Inspection Checklist

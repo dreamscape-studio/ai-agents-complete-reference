@@ -1,6 +1,6 @@
 ---
 name: media-interview-booking-briefing
-description: Book and brief interview guests: research pack, questions, logistics, and consent.
+description: "Book and brief interview guests: research pack, questions, logistics, and consent."
 license: MIT
 ---
 

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     net=a.gross/(1+a.vat_rate/100); vat=a.gross-net
-    return f"net: {net:.2f}\nVAT: {vat:.2f}\ncheck gross: {net+vat:.2f}" 
+    return f"net: {net:.2f}\nVAT: {vat:.2f}\ncheck gross: {net+vat:.2f}"
 
 
 def main():

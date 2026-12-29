@@ -1,6 +1,6 @@
 ---
 name: instinct-locksmith-errand
-description: Locksmith errand with Instinct: arranging a locksmith with identity and price agreed first.
+description: "Locksmith errand with Instinct: arranging a locksmith with identity and price agreed first."
 ---
 
 # Locksmith errand — Instinct skill

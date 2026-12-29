@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     rem=a.initial*0.5**(a.elapsed/a.half_life)
     t10=a.half_life*math.log(0.1)/math.log(0.5)
-    return f"remaining: {rem:.4f} ({rem/a.initial*100:.2f}%)\ntime to 10%: {t10:.4f}" 
+    return f"remaining: {rem:.4f} ({rem/a.initial*100:.2f}%)\ntime to 10%: {t10:.4f}"
 
 
 def main():

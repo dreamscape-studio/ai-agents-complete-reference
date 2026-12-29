@@ -1,6 +1,6 @@
 ---
 name: folk-free-tier-limits-handoff-routine
-description: Free Tier and Daily Limits: Handoff Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Free Tier and Daily Limits: Handoff Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Free Tier and Daily Limits: Handoff Routine

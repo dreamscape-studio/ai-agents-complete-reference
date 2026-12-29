@@ -23,7 +23,7 @@ def run(a):
         if abs(denom)<1e-14 or abs(fn(x1))<1e-12: break
         x2=x1-fn(x1)*(x1-x0)/denom; rows.append(f"step {k+1}: x={x2:.10f}")
         x0,x1=x1,x2
-    return "\n".join(rows)+f"\nf(root): {fn(x1):.3e}" 
+    return "\n".join(rows)+f"\nf(root): {fn(x1):.3e}"
 
 
 def main():

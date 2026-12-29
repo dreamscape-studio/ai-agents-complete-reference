@@ -1,6 +1,6 @@
 ---
 name: realestate-service-charge-budget-review
-description: Review a service-charge budget: contracts, reserves, and apportionment fairness.
+description: "Review a service-charge budget: contracts, reserves, and apportionment fairness."
 license: MIT
 ---
 

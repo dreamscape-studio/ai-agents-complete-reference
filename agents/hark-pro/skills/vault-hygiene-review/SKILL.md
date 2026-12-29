@@ -1,6 +1,6 @@
 ---
 name: hark-pro-vault-hygiene-review
-description: Keep the encrypted credential/payment vault minimal: only what Handoff genuinely needs, reviewed on a schedule.
+description: "Keep the encrypted credential/payment vault minimal: only what Handoff genuinely needs, reviewed on a schedule."
 ---
 
 # Vault Hygiene Review (Hark Pro skill)

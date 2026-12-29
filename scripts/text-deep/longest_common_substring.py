@@ -25,7 +25,7 @@ def run(a):
                 cur[j1]=prev[j1-1]+1
                 if cur[j1]>len(best): best=x[i1-cur[j1]:i1]
         prev=cur
-    return f"longest common substring: {best!r}\nlength: {len(best)}" 
+    return f"longest common substring: {best!r}\nlength: {len(best)}"
 
 
 def main():

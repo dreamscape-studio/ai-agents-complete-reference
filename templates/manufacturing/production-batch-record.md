@@ -36,10 +36,10 @@ Record a manufacturing batch from materials to yield and release.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Material
@@ -55,10 +55,10 @@ Record a manufacturing batch from materials to yield and release.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

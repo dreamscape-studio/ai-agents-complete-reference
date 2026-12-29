@@ -1,6 +1,7 @@
 ---
 name: mortgage-affordability-estimator
 description: "Use to estimate a home price and payment that fit a household budget."
+license: MIT
 ---
 
 # Mortgage Affordability Estimator

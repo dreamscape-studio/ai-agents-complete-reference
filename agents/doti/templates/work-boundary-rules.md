@@ -17,3 +17,16 @@ Gate: draft only for external messages
 
 ## Note
 Consumer service, not enterprise. Employer policy wins.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | work boundary rules |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

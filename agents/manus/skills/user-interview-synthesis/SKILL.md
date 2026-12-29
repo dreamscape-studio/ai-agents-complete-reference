@@ -1,6 +1,6 @@
 ---
 name: manus-user-interview-synthesis
-description: User interview synthesis with Manus: synthesising interview transcripts into themes with quotes checked.
+description: "User interview synthesis with Manus: synthesising interview transcripts into themes with quotes checked."
 ---
 
 # User interview synthesis — Manus skill

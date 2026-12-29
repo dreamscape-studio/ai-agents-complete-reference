@@ -1,6 +1,6 @@
 ---
 name: doti-sheet-question-answering
-description: Sheet Question Answering with Doti, the texting AI assistant. Use when: Answers live in a spreadsheet connected through Google.
+description: "Sheet Question Answering with Doti, the texting AI assistant. Use when: Answers live in a spreadsheet connected through Google."
 ---
 
 # Sheet Question Answering (Doti)

@@ -14,3 +14,16 @@ Date | Task | Minutes saved | Errors | Redo needed | Would pay for this
 
 ## Note
 Log same-day; memory inflates savings.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | trial value log |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

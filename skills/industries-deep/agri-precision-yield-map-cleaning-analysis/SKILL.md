@@ -1,6 +1,6 @@
 ---
 name: agri-precision-yield-map-cleaning-analysis
-description: Clean yield-monitor data: calibration, lag, overlaps, and outlier passes.
+description: "Clean yield-monitor data: calibration, lag, overlaps, and outlier passes."
 license: MIT
 ---
 

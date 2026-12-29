@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fambot
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (713 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (757 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,8 +17,8 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (713 files, 80 skills)
-- Pricing snapshot: NOT VERIFIED — none recorded
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (757 files, 80 skills)
+- Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29)
 - Documented limits: NOT VERIFIED
 - GitHub: NOT VERIFIED
 

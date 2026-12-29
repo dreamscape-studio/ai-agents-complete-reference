@@ -36,3 +36,15 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Hosted Cloud does not support custom coded agents or MCP servers, according to the official limitations page
 - Multi-user permissioning, custom roles, white-labeling, and the embeddable widget are Docker-version features rather than desktop features
 - Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with lancedb setup.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

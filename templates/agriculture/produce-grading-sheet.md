@@ -35,10 +35,10 @@ Grade harvested produce by size and quality for packing and sale.
 
 - [1
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Grade
@@ -54,10 +54,10 @@ Grade harvested produce by size and quality for packing and sale.
 
 - [2
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Grade
@@ -73,10 +73,10 @@ Grade harvested produce by size and quality for packing and sale.
 
 - [Reject
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     pv=a.payment*(1-(1+a.rate)**-a.periods)/a.rate
-    return f"annuity present value: {pv:.2f}\nperpetuity value: {a.payment/a.rate:.2f}\ntotal paid: {a.payment*a.periods:.2f}" 
+    return f"annuity present value: {pv:.2f}\nperpetuity value: {a.payment/a.rate:.2f}\ntotal paid: {a.payment*a.periods:.2f}"
 
 
 def main():

@@ -2,7 +2,7 @@
 
 [Repository home](../README.md)
 
-One-command installable skill pack per agent: 43 packs, 3,441 original MIT skills in total, checked 2026-12-28. Install with `python3 tools/agentref.py install <agent> --target ./agent-skills`; the installer never overwrites existing files unless `--force` is given.
+One-command installable skill pack per agent: 46 packs, 3,681 original MIT skills in total, checked 2026-12-29. Install with `python3 tools/agentref.py install <agent> --target ./agent-skills`; the installer never overwrites existing files unless `--force` is given.
 
 | Pack | Skills | Install |
 |---|---:|---|
@@ -49,5 +49,10 @@ One-command installable skill pack per agent: 43 packs, 3,441 original MIT skill
 | [Aider](aider/README.md) | 80 | `python3 tools/agentref.py install aider --target ./agent-skills` |
 | [AnythingLLM](anythingllm/README.md) | 80 | `python3 tools/agentref.py install anythingllm --target ./agent-skills` |
 | [GPT4All](gpt4all/README.md) | 80 | `python3 tools/agentref.py install gpt4all --target ./agent-skills` |
+| [Ollama](ollama/README.md) | 80 | `python3 tools/agentref.py install ollama --target ./agent-skills` |
+| [Open WebUI](open-webui/README.md) | 80 | `python3 tools/agentref.py install open-webui --target ./agent-skills` |
+| [LibreChat](librechat/README.md) | 80 | `python3 tools/agentref.py install librechat --target ./agent-skills` |
 
 Machine-readable index: [data/packs.json](../data/packs.json). Use-case packs: [use-cases](use-cases/README.md).
+
+Note: Ollie shut down effective 2026-11-06; its pack remains for reference and migration, not as a live choice.

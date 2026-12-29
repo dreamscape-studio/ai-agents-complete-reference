@@ -1,6 +1,7 @@
 ---
 name: annual-planning-facilitator
 description: "Use to run annual planning from strategy to resourced initiatives."
+license: MIT
 ---
 
 # Annual Planning Facilitator

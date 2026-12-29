@@ -1,6 +1,6 @@
 ---
 name: household-member-onboarding-skill
-description: Skill: new household member onboarding for OpenClaw — giving a family member bounded access to a shared agent. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: new household member onboarding for OpenClaw — giving a family member bounded access to a shared agent. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: new household member onboarding — OpenClaw

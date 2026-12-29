@@ -1,6 +1,7 @@
 ---
 name: linkedin-content-plan
 description: "Use to plan LinkedIn content for professional credibility and leads."
+license: MIT
 ---
 
 # Linkedin Content Plan

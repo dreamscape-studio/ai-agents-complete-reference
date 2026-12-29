@@ -1,6 +1,7 @@
 ---
 name: contract-renewal-reminders
 description: "Use when tracking contract end dates and notice periods so renewals are deliberate."
+license: MIT
 ---
 
 # Contract Renewal Reminders

@@ -1,6 +1,7 @@
 ---
 name: fundraising-readiness-checklist
 description: "Use to prepare documents and metrics before seeking investment."
+license: MIT
 ---
 
 # Fundraising Readiness Checklist

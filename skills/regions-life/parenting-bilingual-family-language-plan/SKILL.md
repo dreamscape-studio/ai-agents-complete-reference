@@ -1,6 +1,6 @@
 ---
 name: parenting-bilingual-family-language-plan
-description: Plan bilingual family language use: exposure balance, schooling, and community support.
+description: "Plan bilingual family language use: exposure balance, schooling, and community support."
 license: MIT
 ---
 

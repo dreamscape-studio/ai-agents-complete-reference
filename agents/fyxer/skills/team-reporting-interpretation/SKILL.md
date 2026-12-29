@@ -1,6 +1,6 @@
 ---
 name: fyxer-team-reporting-interpretation
-description: Read team reporting without turning it into surveillance: workload signals, not inbox contents. Use with Fyxer via the Fyxer hub, Slack, Teams, or email.
+description: "Read team reporting without turning it into surveillance: workload signals, not inbox contents. Use with Fyxer via the Fyxer hub, Slack, Teams, or email."
 ---
 
 # Team reporting interpretation — Fyxer

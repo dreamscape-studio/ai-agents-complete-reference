@@ -1,6 +1,6 @@
 ---
 name: fambot-free-beta-pricing-planning-routine
-description: Free Beta and Future Pricing: Planning Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Free Beta and Future Pricing: Planning Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Free Beta and Future Pricing: Planning Routine

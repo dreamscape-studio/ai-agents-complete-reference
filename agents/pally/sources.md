@@ -14,9 +14,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://pally.com/ai>
-- <https://pally.com/pricing>
-- <https://pally.com/privacy>
 
 ## Method and honesty notes
 

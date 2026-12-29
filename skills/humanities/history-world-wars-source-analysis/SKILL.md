@@ -1,6 +1,6 @@
 ---
 name: history-world-wars-source-analysis
-description: Analyse First and Second World War sources: letters, photos, official records.
+description: "Analyse First and Second World War sources: letters, photos, official records."
 license: MIT
 ---
 

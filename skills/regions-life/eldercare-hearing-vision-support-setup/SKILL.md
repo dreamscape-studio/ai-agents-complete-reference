@@ -1,6 +1,6 @@
 ---
 name: eldercare-hearing-vision-support-setup
-description: Set up hearing and vision support: aids, lighting, large print, and appointment tracking.
+description: "Set up hearing and vision support: aids, lighting, large print, and appointment tracking."
 license: MIT
 ---
 

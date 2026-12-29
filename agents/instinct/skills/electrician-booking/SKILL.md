@@ -1,6 +1,6 @@
 ---
 name: instinct-electrician-booking
-description: Electrician booking with Instinct: booking an electrician with certification and quote checks.
+description: "Electrician booking with Instinct: booking an electrician with certification and quote checks."
 ---
 
 # Electrician booking — Instinct skill

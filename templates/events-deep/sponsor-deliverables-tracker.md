@@ -38,13 +38,13 @@ Track every sponsor benefit promised and evidence it was delivered.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Sponsor
@@ -63,13 +63,13 @@ Track every sponsor benefit promised and evidence it was delivered.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

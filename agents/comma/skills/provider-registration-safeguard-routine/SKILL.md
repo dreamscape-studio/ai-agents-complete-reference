@@ -1,6 +1,6 @@
 ---
 name: comma-provider-registration-safeguard-routine
-description: Provider App Registration: Safeguard Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Provider App Registration: Safeguard Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Provider App Registration: Safeguard Routine

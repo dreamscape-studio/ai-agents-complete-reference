@@ -1,6 +1,7 @@
 ---
 name: approval-escalation-flow
 description: "Use when escalating stalled approvals through management levels automatically."
+license: MIT
 ---
 
 # Approval Escalation Flow

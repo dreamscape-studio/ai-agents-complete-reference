@@ -1,6 +1,7 @@
 ---
 name: customer-interview-guide
 description: "Use to run customer interviews that reveal behaviour, not politeness."
+license: MIT
 ---
 
 # Customer Interview Guide

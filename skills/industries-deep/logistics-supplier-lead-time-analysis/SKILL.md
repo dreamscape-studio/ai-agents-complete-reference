@@ -1,6 +1,6 @@
 ---
 name: logistics-supplier-lead-time-analysis
-description: Analyse supplier lead times: promised versus actual, variability, and expedite triggers.
+description: "Analyse supplier lead times: promised versus actual, variability, and expedite triggers."
 license: MIT
 ---
 

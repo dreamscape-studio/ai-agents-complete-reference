@@ -33,3 +33,16 @@ Folk is not a therapist; crisis needs human/professional help immediately.
 - Keep approvals explicit for anything that sends, books, buys, or shares.
 - Set quiet hours and a stop/pause rule for every proactive behaviour.
 - Review memory and connected-app permissions after the first week.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | therapy homework template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -1,6 +1,6 @@
 ---
 name: ecologist-career-path
-description: "Plan entry and progression as a ecologist, covering the entry route, core tools, and habitat surveys and protected-species assessment."
+description: "Plan entry and progression as an ecologist, covering the entry route, core tools, and habitat surveys and protected-species assessment."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / land and environment
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Ecologist in land and environment, especially around habitat surveys and protected-species assessment. Use it to turn the entry route (ecology degree and professional membership route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Ecologist in land and environment, especially around habitat surveys and protected-species assessment. Use it to turn the entry route (ecology degree and professional membership route) into dated milestones with supervised evidence.
 
 ## Inputs
 

@@ -1,6 +1,7 @@
 ---
 name: linkedin-profile-optimizer
 description: "Use to optimise a LinkedIn profile for the roles or clients you want."
+license: MIT
 ---
 
 # Linkedin Profile Optimizer

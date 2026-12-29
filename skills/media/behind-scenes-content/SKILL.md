@@ -1,6 +1,7 @@
 ---
 name: behind-scenes-content
 description: "Use when capturing behind-the-scenes media that builds trust without slowing work."
+license: MIT
 ---
 
 # Behind the Scenes Content

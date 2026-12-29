@@ -1,6 +1,7 @@
 ---
 name: image-alt-text-writing
 description: "Use when writing alt text that conveys image content to screen reader users."
+license: MIT
 ---
 
 # Image Alt Text Writing

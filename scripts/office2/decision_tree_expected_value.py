@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     eva=a.a_prob*a.a_gain+(1-a.a_prob)*a.a_loss
     evb=a.b_prob*a.b_gain+(1-a.b_prob)*a.b_loss
-    return f"EV option A: {eva:.2f}\nEV option B: {evb:.2f}\nbetter by EV: {'A' if eva>evb else 'B'}" 
+    return f"EV option A: {eva:.2f}\nEV option B: {evb:.2f}\nbetter by EV: {'A' if eva>evb else 'B'}"
 
 
 def main():

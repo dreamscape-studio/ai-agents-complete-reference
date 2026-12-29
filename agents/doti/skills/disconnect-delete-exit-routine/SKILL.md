@@ -1,6 +1,6 @@
 ---
 name: doti-disconnect-delete-exit-routine
-description: Disconnect and Delete: Exit Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Disconnect and Delete: Exit Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Disconnect and Delete: Exit Routine

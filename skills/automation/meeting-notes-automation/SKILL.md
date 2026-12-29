@@ -1,6 +1,7 @@
 ---
 name: meeting-notes-automation
 description: "Use when turning meeting recordings or notes into summaries and action items automatically."
+license: MIT
 ---
 
 # Meeting Notes Automation

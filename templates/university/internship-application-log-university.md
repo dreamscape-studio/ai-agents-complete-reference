@@ -39,38 +39,13 @@ Track internship applications, interviews, and offer decisions.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Organisation
-
-
-## Role
-
-
-## Applied
-
-
-## Deadline
-
-
-## Status
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Organisation
@@ -89,13 +64,38 @@ Track internship applications, interviews, and offer decisions.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Organisation
+
+
+## Role
+
+
+## Applied
+
+
+## Deadline
+
+
+## Status
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

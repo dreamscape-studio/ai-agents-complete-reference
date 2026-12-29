@@ -42,3 +42,16 @@ Evidence kept: A dated weekly sheet and native alarms for top-harm items
 - Could a second adult run this workflow from this sheet alone, without asking the author?
 - Does any field depend on a service with no export or no shutdown notice commitment?
 - Is children's or health information present here only where the workflow truly needs it?
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | low tech fallbacks |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

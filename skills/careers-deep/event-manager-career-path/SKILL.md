@@ -1,6 +1,6 @@
 ---
 name: event-manager-career-path
-description: "Plan entry and progression as a event manager, covering the entry route, core tools, and event planning, suppliers, and show-day control."
+description: "Plan entry and progression as an event manager, covering the entry route, core tools, and event planning, suppliers, and show-day control."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / events
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Event Manager in events, especially around event planning, suppliers, and show-day control. Use it to turn the entry route (events qualification or production experience) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Event Manager in events, especially around event planning, suppliers, and show-day control. Use it to turn the entry route (events qualification or production experience) into dated milestones with supervised evidence.
 
 ## Inputs
 

@@ -1,6 +1,6 @@
 ---
 name: manus-prototype-usability-test
-description: Prototype usability test plan with Manus: planning usability tests for a Manus-built prototype.
+description: "Prototype usability test plan with Manus: planning usability tests for a Manus-built prototype."
 ---
 
 # Prototype usability test plan — Manus skill

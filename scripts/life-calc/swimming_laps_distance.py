@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     laps=a.target_m/a.pool_m
-    return f"lengths: {laps:.0f} ({laps/2:.1f} laps there-and-back)\nestimated minutes: {a.target_m/100*a.pace_min_100m:.1f}" 
+    return f"lengths: {laps:.0f} ({laps/2:.1f} laps there-and-back)\nestimated minutes: {a.target_m/100*a.pace_min_100m:.1f}"
 
 
 def main():

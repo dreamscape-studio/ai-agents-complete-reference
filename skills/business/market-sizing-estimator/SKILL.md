@@ -1,6 +1,7 @@
 ---
 name: market-sizing-estimator
 description: "Use to estimate TAM, SAM, and SOM with transparent assumptions."
+license: MIT
 ---
 
 # Market Sizing Estimator

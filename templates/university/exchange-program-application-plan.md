@@ -43,10 +43,10 @@ Plan a study-abroad exchange application, courses, and funding.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Host course
@@ -62,10 +62,10 @@ Plan a study-abroad exchange application, courses, and funding.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

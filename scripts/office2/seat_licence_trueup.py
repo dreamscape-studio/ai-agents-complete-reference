@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     extra=max(0,a.actual_seats-a.contracted_seats)
     cost=extra*a.seat_price_year*a.months_remaining/12
-    return f"extra seats: {extra}\ntrue-up cost for remaining term: {cost:.2f}" 
+    return f"extra seats: {extra}\ntrue-up cost for remaining term: {cost:.2f}"
 
 
 def main():

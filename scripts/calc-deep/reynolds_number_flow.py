@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     re=a.density*a.velocity*a.diameter_m/a.viscosity
     regime="laminar" if re<2300 else ("transitional" if re<4000 else "turbulent")
-    return f"Reynolds number: {re:.2f}\nregime: {regime}" 
+    return f"Reynolds number: {re:.2f}\nregime: {regime}"
 
 
 def main():

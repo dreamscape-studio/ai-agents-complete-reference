@@ -1,6 +1,7 @@
 ---
 name: brand-awareness-survey
 description: "Use to measure brand awareness and perception in a target market."
+license: MIT
 ---
 
 # Brand Awareness Survey

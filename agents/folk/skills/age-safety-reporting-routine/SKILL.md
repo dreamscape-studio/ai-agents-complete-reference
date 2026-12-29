@@ -1,6 +1,6 @@
 ---
 name: folk-age-safety-reporting-routine
-description: Age and Content Safety: Reporting Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Age and Content Safety: Reporting Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Age and Content Safety: Reporting Routine

@@ -1,6 +1,6 @@
 ---
 name: cleaning-window-cleaning-round
-description: Build a window cleaning round: pricing, access, water-fed poles, reminders.
+description: "Build a window cleaning round: pricing, access, water-fed poles, reminders."
 license: MIT
 ---
 

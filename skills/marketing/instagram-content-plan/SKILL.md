@@ -1,6 +1,7 @@
 ---
 name: instagram-content-plan
 description: "Use to plan Instagram content across reels, carousels, stories, and profile."
+license: MIT
 ---
 
 # Instagram Content Plan

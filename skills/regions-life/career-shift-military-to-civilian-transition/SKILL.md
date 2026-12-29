@@ -1,6 +1,6 @@
 ---
 name: career-shift-military-to-civilian-transition
-description: Translate military experience to civilian roles: credentials, language, and employer targets.
+description: "Translate military experience to civilian roles: credentials, language, and employer targets."
 license: MIT
 ---
 

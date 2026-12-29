@@ -11,10 +11,10 @@ Reschedule Message Template
 Purpose: Polite reschedule with concrete alternatives.
 Fields: Event, reason line, three slots, timezone
 
-- Slots honourable: 
-- Reason brief, no over-apology: 
-- Timezone stated: 
-- Confirmation requested: 
+- Slots honourable:
+- Reason brief, no over-apology:
+- Timezone stated:
+- Confirmation requested:
 Guardrail: Vague reschedules multiply messages.
 Result wanted: One-exchange rescheduling
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | reschedule message template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

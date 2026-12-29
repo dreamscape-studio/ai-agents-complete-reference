@@ -1,6 +1,7 @@
 ---
 name: accounts-payable-schedule
 description: "Use to schedule supplier payments for cash flow and discounts."
+license: MIT
 ---
 
 # Accounts Payable Schedule

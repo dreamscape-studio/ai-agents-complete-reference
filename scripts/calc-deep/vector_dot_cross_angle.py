@@ -22,7 +22,7 @@ def run(a):
     cross=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]]
     nu=math.sqrt(sum(x*x for x in u)); nv=math.sqrt(sum(x*x for x in v))
     ang=math.degrees(math.acos(max(-1,min(1,dot/(nu*nv)))))
-    return f"dot: {dot:.6g}\ncross: {cross}\n|u|: {nu:.6f} |v|: {nv:.6f}\nangle degrees: {ang:.4f}" 
+    return f"dot: {dot:.6g}\ncross: {cross}\n|u|: {nu:.6f} |v|: {nv:.6f}\nangle degrees: {ang:.4f}"
 
 
 def main():

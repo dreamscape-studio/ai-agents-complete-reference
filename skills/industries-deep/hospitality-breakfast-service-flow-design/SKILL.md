@@ -1,6 +1,6 @@
 ---
 name: hospitality-breakfast-service-flow-design
-description: Design breakfast flow: stations, replenishment, seating turns, and queue points.
+description: "Design breakfast flow: stations, replenishment, seating turns, and queue points."
 license: MIT
 ---
 

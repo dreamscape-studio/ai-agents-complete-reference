@@ -2,8 +2,18 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "travel-desk",
  "title": "Travel desk",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
+  {
+   "agent": "anythingllm",
+   "skill": "desktop-assistant",
+   "path": "agents/anythingllm/skills/desktop-assistant/SKILL.md"
+  },
+  {
+   "agent": "anythingllm",
+   "skill": "desktop-assistant-review",
+   "path": "agents/anythingllm/skills/desktop-assistant-review/SKILL.md"
+  },
   {
    "agent": "ask-proxy",
    "skill": "travel-logistics-family",
@@ -90,6 +100,16 @@
    "path": "agents/genspark/skills/travel-itinerary-document/SKILL.md"
   },
   {
+   "agent": "goose",
+   "skill": "desktop-app-setup",
+   "path": "agents/goose/skills/desktop-app-setup/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "desktop-app-setup-review",
+   "path": "agents/goose/skills/desktop-app-setup-review/SKILL.md"
+  },
+  {
    "agent": "grok-bot",
    "skill": "travel-research-bot",
    "path": "agents/grok-bot/skills/travel-research-bot/SKILL.md"
@@ -150,6 +170,36 @@
    "path": "agents/instinct/skills/trip-planning-brief/SKILL.md"
   },
   {
+   "agent": "khoj",
+   "skill": "desktop-client",
+   "path": "agents/khoj/skills/desktop-client/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "desktop-client-review",
+   "path": "agents/khoj/skills/desktop-client-review/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "leon-desktop-pre-alpha-install",
+   "path": "agents/leon/skills/leon-desktop-pre-alpha-install/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "leon-desktop-pre-alpha-install-review",
+   "path": "agents/leon/skills/leon-desktop-pre-alpha-install-review/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "travel-planning-memory",
+   "path": "agents/leon/skills/travel-planning-memory/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "travel-planning-memory-review",
+   "path": "agents/leon/skills/travel-planning-memory-review/SKILL.md"
+  },
+  {
    "agent": "lindy",
    "skill": "travel-booking-team",
    "path": "agents/lindy/skills/travel-booking-team/SKILL.md"
@@ -175,6 +225,26 @@
    "path": "agents/ohai/skills/trip-checklist-build-skill/SKILL.md"
   },
   {
+   "agent": "open-interpreter",
+   "skill": "desktop-browser-form-filling",
+   "path": "agents/open-interpreter/skills/desktop-browser-form-filling/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "desktop-browser-form-filling-review",
+   "path": "agents/open-interpreter/skills/desktop-browser-form-filling-review/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "desktop-office-document-work",
+   "path": "agents/open-interpreter/skills/desktop-office-document-work/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "desktop-office-document-work-review",
+   "path": "agents/open-interpreter/skills/desktop-office-document-work-review/SKILL.md"
+  },
+  {
    "agent": "openclaw",
    "skill": "travel-mode-operator-skill",
    "path": "agents/openclaw/skills/travel-mode-operator-skill/SKILL.md"
@@ -193,6 +263,16 @@
    "agent": "pally",
    "skill": "travel-booking-research",
    "path": "agents/pally/skills/travel-booking-research/SKILL.md"
+  },
+  {
+   "agent": "pi",
+   "skill": "travel-talk",
+   "path": "agents/pi/skills/travel-talk/SKILL.md"
+  },
+  {
+   "agent": "pi",
+   "skill": "travel-talk-review",
+   "path": "agents/pi/skills/travel-talk-review/SKILL.md"
   },
   {
    "agent": "poke",

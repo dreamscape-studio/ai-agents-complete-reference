@@ -1,6 +1,6 @@
 ---
 name: fambot-carpool-exit-routine
-description: Carpool Change Coordination: Exit Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Carpool Change Coordination: Exit Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Carpool Change Coordination: Exit Routine

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     claims=a.units*a.claim_percent/100
-    return f"expected claims: {claims:.0f}\nreserve needed: {claims*a.claim_cost:.2f}\nper unit sold: {claims*a.claim_cost/a.units:.4f}" 
+    return f"expected claims: {claims:.0f}\nreserve needed: {claims*a.claim_cost:.2f}\nper unit sold: {claims*a.claim_cost/a.units:.4f}"
 
 
 def main():

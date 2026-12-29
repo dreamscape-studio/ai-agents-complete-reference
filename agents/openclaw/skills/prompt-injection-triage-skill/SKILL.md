@@ -1,6 +1,6 @@
 ---
 name: prompt-injection-triage-skill
-description: Skill: prompt injection triage in mail and pages for OpenClaw — handling instructions hidden in email, webpages, and messages. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: prompt injection triage in mail and pages for OpenClaw — handling instructions hidden in email, webpages, and messages. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: prompt injection triage in mail and pages — OpenClaw

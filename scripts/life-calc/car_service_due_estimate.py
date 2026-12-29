@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     due_km=a.last_service_km+a.interval_km; left=due_km-a.current_km
-    return f"due at: {due_km} km\nkm remaining: {left}\nmonths remaining approx: {left/a.km_per_month:.2f}" 
+    return f"due at: {due_km} km\nkm remaining: {left}\nmonths remaining approx: {left/a.km_per_month:.2f}"
 
 
 def main():

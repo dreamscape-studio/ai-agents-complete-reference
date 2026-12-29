@@ -1,6 +1,6 @@
 ---
 name: cloud-mac-website-tasks-skill
-description: Skill: Cloud Mac website tasks for Pally — Apple-ecosystem website work on the Cloud Mac. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Cloud Mac website tasks for Pally — Apple-ecosystem website work on the Cloud Mac. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Cloud Mac website tasks — Pally

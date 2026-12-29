@@ -1,6 +1,6 @@
 ---
 name: local-computer-session-skill
-description: Skill: optional local computer session for OpenAI dots — using local files or local browser only while the desktop app stays open. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: optional local computer session for OpenAI dots — using local files or local browser only while the desktop app stays open. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: optional local computer session — OpenAI dots

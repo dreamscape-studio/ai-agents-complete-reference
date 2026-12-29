@@ -43,3 +43,16 @@ Evidence kept: A lock-in table with a family-owned canonical home per workflow
 - Could a second adult run this workflow from this sheet alone, without asking the author?
 - Does any field depend on a service with no export or no shutdown notice commitment?
 - Is children's or health information present here only where the workflow truly needs it?
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | lock in audit |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -1,6 +1,7 @@
 ---
 name: onboarding-plan-30-60-90
 description: "Use to plan a new hire's first 90 days with milestones and support."
+license: MIT
 ---
 
 # Onboarding Plan 30 60 90

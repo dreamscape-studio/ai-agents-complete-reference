@@ -1,6 +1,6 @@
 ---
 name: event-corporate-conference-plan
-description: Plan a conference: programme, speakers, registration, AV, and sponsors.
+description: "Plan a conference: programme, speakers, registration, AV, and sponsors."
 license: MIT
 ---
 

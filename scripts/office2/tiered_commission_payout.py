@@ -22,7 +22,7 @@ def run(a):
         chunk=min(remaining,width)
         if chunk<=0: break
         total+=chunk*rate; rows.append(f"{chunk:.2f} at {rate*100:.0f}% = {chunk*rate:.2f}"); remaining-=chunk
-    return "\n".join(rows)+f"\ntotal commission: {total:.2f}" 
+    return "\n".join(rows)+f"\ntotal commission: {total:.2f}"
 
 
 def main():

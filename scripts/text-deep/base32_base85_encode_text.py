@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     import base64
     data=a.text.encode(); b32=base64.b32encode(data).decode(); b85=base64.b85encode(data).decode()
-    return f"base32: {b32}\nbase85: {b85}\nround-trip ok: {base64.b32decode(b32)==data and base64.b85decode(b85)==data}" 
+    return f"base32: {b32}\nbase85: {b85}\nround-trip ok: {base64.b32decode(b32)==data and base64.b85decode(b85)==data}"
 
 
 def main():

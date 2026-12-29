@@ -1,6 +1,6 @@
 ---
 name: heritage-site-visitor-guide
-description: Write visitor interpretation for a heritage site: routes, stories, accessibility.
+description: "Write visitor interpretation for a heritage site: routes, stories, accessibility."
 license: MIT
 ---
 

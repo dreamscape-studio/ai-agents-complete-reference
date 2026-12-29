@@ -1,6 +1,7 @@
 ---
 name: reading-list-curator
 description: "Use to curate a reading list matched to goals and available time."
+license: MIT
 ---
 
 # Reading List Curator

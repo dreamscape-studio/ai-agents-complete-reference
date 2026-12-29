@@ -36,3 +36,16 @@ Keep private:
 Review date:
 ```
 Fill every line before sending; blank lines become wrong assumptions.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | notion goal notes |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

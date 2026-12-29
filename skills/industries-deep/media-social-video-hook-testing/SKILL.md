@@ -1,6 +1,6 @@
 ---
 name: media-social-video-hook-testing
-description: Test social-video hooks honestly: variants, watch time, and iteration rules.
+description: "Test social-video hooks honestly: variants, watch time, and iteration rules."
 license: MIT
 ---
 

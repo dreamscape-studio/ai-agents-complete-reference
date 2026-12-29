@@ -1,6 +1,6 @@
 ---
 name: doti-slack-catchup-deep-dive-routine
-description: Slack Catch-Up: Deep-dive Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Slack Catch-Up: Deep-dive Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Slack Catch-Up: Deep-dive Routine

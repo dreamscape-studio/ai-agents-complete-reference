@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ollie
 
 - Maker: Confabulation Corporation
 - Type: Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06
-- Reference: [Ollie reference](../../agents/ollie/README.md) (713 files, 80 skills)
+- Reference: [Ollie reference](../../agents/ollie/README.md) (757 files, 80 skills)
 - Pricing snapshot: No current price: Ollie shut down on 2026-11-06; billing was to be cancelled with refunds for partial/unused months
 - Documented limits: Service is closed; it cannot be adopted as a current product
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: The Interaction Company of California Inc.; acquired by Cognition in July 2026 per Cognition/press reporting
 - Type: Hosted messaging-native personal assistant; no separate app required for the core experience
-- Reference: [Poke reference](../../agents/poke/README.md) (713 files, 80 skills)
+- Reference: [Poke reference](../../agents/poke/README.md) (757 files, 80 skills)
 - Pricing snapshot: Free: $0/month, no credit card; connect apps/email/calendar; small usage allowance, then a lighter mode until refill
 - Documented limits: Free/Pro allowances are not published as exact numeric quotas; after the allowance Poke continues in a lighter/slower mode
 - GitHub: No official public product repository found as of 2026-12-25

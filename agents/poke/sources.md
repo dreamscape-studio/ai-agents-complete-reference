@@ -17,11 +17,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://poke.com/>
-- <https://poke.com/pricing>
-- <https://poke.com/docs/usage-and-resets>
-- <https://poke.com/docs/release-notes>
-- <https://poke.com/privacy>
 
 ## Method and honesty notes
 

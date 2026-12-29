@@ -1,6 +1,7 @@
 ---
 name: value-proposition-canvas
 description: "Use to map customer jobs, pains, and gains against a product's pain relievers and gain creators."
+license: MIT
 ---
 
 # Value Proposition Canvas

@@ -38,3 +38,16 @@ The chain timings, wording, and stop condition.
 
 ---
 Original writing for this unofficial reference under the repository MIT licence. Not affiliated with Rene or its maker; official sources win on conflict. Checked 2026-12-25.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | offline fallback card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

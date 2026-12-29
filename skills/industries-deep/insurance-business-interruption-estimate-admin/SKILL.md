@@ -1,6 +1,6 @@
 ---
 name: insurance-business-interruption-estimate-admin
-description: Organize business-interruption figures: gross profit, indemnity period, and extra costs.
+description: "Organize business-interruption figures: gross profit, indemnity period, and extra costs."
 license: MIT
 ---
 

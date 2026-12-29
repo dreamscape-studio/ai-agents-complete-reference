@@ -21,7 +21,7 @@ def run(a):
     det=(m[0][0]*(m[1][1]*m[2][2]-m[1][2]*m[2][1])-m[0][1]*(m[1][0]*m[2][2]-m[1][2]*m[2][0])
          +m[0][2]*(m[1][0]*m[2][1]-m[1][1]*m[2][0]))
     tr=m[0][0]+m[1][1]+m[2][2]; trans=list(zip(*m))
-    return f"determinant: {det:.6g}\ntrace: {tr:.6g}\ntranspose: {trans}" 
+    return f"determinant: {det:.6g}\ntrace: {tr:.6g}\ntranspose: {trans}"
 
 
 def main():

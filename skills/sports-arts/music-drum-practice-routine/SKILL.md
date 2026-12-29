@@ -1,6 +1,6 @@
 ---
 name: music-drum-practice-routine
-description: Practise drums: rudiments, groove, fills, reading, and kit setup.
+description: "Practise drums: rudiments, groove, fills, reading, and kit setup."
 license: MIT
 ---
 

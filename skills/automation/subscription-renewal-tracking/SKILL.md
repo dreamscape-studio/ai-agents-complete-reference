@@ -1,6 +1,7 @@
 ---
 name: subscription-renewal-tracking
 description: "Use when tracking software and service subscriptions to avoid surprise charges."
+license: MIT
 ---
 
 # Subscription Renewal Tracking

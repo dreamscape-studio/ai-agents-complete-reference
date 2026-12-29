@@ -1,6 +1,6 @@
 ---
 name: coaching-athletics-sprint-technique
-description: Coach sprint mechanics: start, acceleration, maximum speed, and drills.
+description: "Coach sprint mechanics: start, acceleration, maximum speed, and drills."
 license: MIT
 ---
 

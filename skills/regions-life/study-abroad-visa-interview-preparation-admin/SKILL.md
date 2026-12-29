@@ -1,6 +1,6 @@
 ---
 name: study-abroad-visa-interview-preparation-admin
-description: Prepare administratively for a student-visa interview: documents, finances, and study plan.
+description: "Prepare administratively for a student-visa interview: documents, finances, and study plan."
 license: MIT
 ---
 

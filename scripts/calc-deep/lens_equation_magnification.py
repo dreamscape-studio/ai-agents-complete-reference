@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     di=1/(1/a.focal_mm-1/a.object_mm); mag=-di/a.object_mm
     kind="real, inverted" if di>0 else "virtual, upright"
-    return f"image distance mm: {di:.4f}\nmagnification: {mag:.4f}\nimage: {kind}" 
+    return f"image distance mm: {di:.4f}\nmagnification: {mag:.4f}\nimage: {kind}"
 
 
 def main():

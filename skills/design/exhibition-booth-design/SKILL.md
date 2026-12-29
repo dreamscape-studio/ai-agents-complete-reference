@@ -1,6 +1,7 @@
 ---
 name: exhibition-booth-design
 description: "Use when designing a trade show booth backdrop and graphics readable across an aisle."
+license: MIT
 ---
 
 # Exhibition Booth Design

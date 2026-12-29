@@ -1,6 +1,7 @@
 ---
 name: date-night-planning
 description: "Use when planning regular date nights that fit budget, childcare, and energy."
+license: MIT
 ---
 
 # Date Night Planning

@@ -18,3 +18,7 @@
 - macOS requires Apple Silicon; Windows needs AVX2 with 16GB+ RAM recommended; Linux ships as AppImage
 - A model runner/workbench, not a full autonomous agent by itself; untrusted MCP servers can run arbitrary code
 - No built-in cloud fallback in the core app; hosted models, web search and team features need the separate Bionic app and paid tiers
+
+## Network exposure
+
+Local or self-hosted does not mean unreachable: keep any local API bound to localhost unless you deliberately put it behind authentication and a proxy, treat API keys and model-provider keys as secrets that never go into prompts or shared configs, and assume content the tool reads (web pages, files, tool output) can carry prompt injection aimed at the model.

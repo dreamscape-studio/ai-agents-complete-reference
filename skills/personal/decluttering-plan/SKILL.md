@@ -1,6 +1,7 @@
 ---
 name: decluttering-plan
 description: "Use when decluttering a home or room category by category without chaos."
+license: MIT
 ---
 
 # Decluttering Plan

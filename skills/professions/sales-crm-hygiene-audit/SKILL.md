@@ -1,6 +1,6 @@
 ---
 name: sales-crm-hygiene-audit
-description: Audit CRM data quality: duplicates, stale deals, missing next steps.
+description: "Audit CRM data quality: duplicates, stale deals, missing next steps."
 license: MIT
 ---
 

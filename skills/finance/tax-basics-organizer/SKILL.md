@@ -1,6 +1,7 @@
 ---
 name: tax-basics-organizer
 description: "Use to organise tax documents and deadlines without giving tax advice."
+license: MIT
 ---
 
 # Tax Basics Organizer

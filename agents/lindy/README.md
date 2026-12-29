@@ -4,7 +4,7 @@
 
 **Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Lindy or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Lindy or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
 ## What it is
 
@@ -16,7 +16,7 @@ Lindy connects to a team's inbox, calendar, CRM, documents and other tools, then
 | Maker | Crivello Corp, doing business as Lindy (founder/CEO Flo Crivello per Lindy material) |
 | Type | Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools |
 | GitHub repository | No official public product repository found as of 2026-12-25 |
-| Checked | 2026-12-25 |
+| Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
 
@@ -85,30 +85,22 @@ Original, Lindy-specific material expanding the ten overview pages above: Slack/
 | **New library items** | **497** |
 | Category indexes | 30 |
 | Overview pages (pre-existing) | 10 |
-
 | [research-methods](research-methods/README.md) | 10 |
-
 | [quality-assurance](quality-assurance/README.md) | 10 |
-
 | [community](community/README.md) | 10 |
-
 | [lifecycle](lifecycle/README.md) | 10 |
-
 | [memory-design](memory-design/README.md) | 10 |
-
 | [voice-interaction](voice-interaction/README.md) | 10 |
-
 | [privacy-controls](privacy-controls/README.md) | 10 |
-
 | [decision-support](decision-support/README.md) | 10 |
-
 | [tool-use-design](tool-use-design/README.md) | 10 |
-
 | [human-handoff](human-handoff/README.md) | 10 |
-
 | [reliability-engineering](reliability-engineering/README.md) | 10 |
-
 | [knowledge-management](knowledge-management/README.md) | 10 |
+| [context-engineering](context-engineering/README.md) | 10 |
+| [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
+| [personalization-design](personalization-design/README.md) | 10 |
+| [notification-design](notification-design/README.md) | 10 |
 
 Measured counts: each category index lists its items; recount with `find agents/lindy/<category> -type f | wc -l` from the repository root (skills and bundles contain one directory per item; scripts are `.py` files plus their index).
 

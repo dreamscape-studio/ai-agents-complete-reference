@@ -1,6 +1,7 @@
 ---
 name: project-status-report-writer
 description: "Use to write a status report that surfaces problems early."
+license: MIT
 ---
 
 # Project Status Report Writer

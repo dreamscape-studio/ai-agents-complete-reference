@@ -10,3 +10,5 @@
 **How it works:** A tracking item opens when the commitment becomes concrete, its updates are logged, and it closes when the outcome resolves (delivery received, booking cancelled).
 **Limits:** Quality depends on the information it receives; confirm closure when in doubt.
 **General activation status:** Inside the app; also works directly from chat.
+
+Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 46 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

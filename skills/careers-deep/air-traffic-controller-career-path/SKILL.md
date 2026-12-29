@@ -1,6 +1,6 @@
 ---
 name: air-traffic-controller-career-path
-description: "Plan entry and progression as a air traffic controller, covering the entry route, core tools, and separation of aircraft and aerodrome control."
+description: "Plan entry and progression as an air traffic controller, covering the entry route, core tools, and separation of aircraft and aerodrome control."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / aviation
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Air Traffic Controller in aviation, especially around separation of aircraft and aerodrome control. Use it to turn the entry route (air traffic training college and licence validations) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Air Traffic Controller in aviation, especially around separation of aircraft and aerodrome control. Use it to turn the entry route (air traffic training college and licence validations) into dated milestones with supervised evidence.
 
 ## Inputs
 

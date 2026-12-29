@@ -11,10 +11,10 @@ Integration Scope Sheet
 Purpose: Scope a Kitchen/MCP integration safely.
 Fields: Service, fields needed, read/write, kill switch
 
-- Read-only first: 
-- Fields named exactly: 
-- Write actions listed or banned: 
-- Revocation steps written: 
+- Read-only first:
+- Fields named exactly:
+- Write actions listed or banned:
+- Revocation steps written:
 Guardrail: Custom integration detail NOT VERIFIED.
 Result wanted: Least-privilege integrations
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | integration scope sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

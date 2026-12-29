@@ -1,6 +1,6 @@
 ---
 name: folk-folk-plus-quality-gate-routine
-description: folk+ Add-On Value: Quality Gate Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "folk+ Add-On Value: Quality Gate Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # folk+ Add-On Value: Quality Gate Routine

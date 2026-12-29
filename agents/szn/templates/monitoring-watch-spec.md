@@ -34,3 +34,16 @@ Monitoring reliability in preview is NOT VERIFIED.
 ## Record it
 
 Log the outcome, cost or credits, evidence checked and any rule you changed. During early preview, your own dated log is more reliable than memory, secondary reporting, or an undocumented behaviour change. Where a fact above could not be confirmed from official sources checked 2026-12-25, it is marked NOT VERIFIED and should limit how much authority you grant.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | monitoring watch spec |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

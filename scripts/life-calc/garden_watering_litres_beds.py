@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     litres=a.bed_area_m2*a.depth_mm
-    return f"litres per watering: {litres:.1f}\nlitres per week: {litres*a.times_per_week:.1f}" 
+    return f"litres per watering: {litres:.1f}\nlitres per week: {litres*a.times_per_week:.1f}"
 
 
 def main():

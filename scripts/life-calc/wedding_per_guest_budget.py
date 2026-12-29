@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     food=a.food_per_guest*a.guests; total=a.venue+food+a.extras
-    return f"food total: {food:.2f}\ngrand total: {total:.2f}\nper guest: {total/a.guests:.2f}" 
+    return f"food total: {food:.2f}\ngrand total: {total:.2f}\nper guest: {total/a.guests:.2f}"
 
 
 def main():

@@ -15,9 +15,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://www.town.com/docs/getting-started>
-- <https://www.town.com/pricing>
-- <https://www.town.com/docs/billing/plans>
 - <https://www.town.com/docs/billing/credits>
 
 ## Method and honesty notes

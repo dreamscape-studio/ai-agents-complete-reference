@@ -1,6 +1,6 @@
 ---
 name: literature-gothic-literature-study
-description: Analyse Gothic fiction: setting, doubles, transgression, and the uncanny.
+description: "Analyse Gothic fiction: setting, doubles, transgression, and the uncanny."
 license: MIT
 ---
 

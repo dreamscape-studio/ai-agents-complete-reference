@@ -24,3 +24,16 @@ What Hark must show before you say yes.. Fill every field; an empty field is a d
 Missing fees are the classic gap.
 
 [All Hark Pro templates](README.md) | [Overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | approval request card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -8,10 +8,10 @@ Evidence for tier decisions.
 ## Worksheet fields
 Keep completed worksheets outside Hark.
 
-- Date 
--  Task type 
--  Limit hit? 
--  Time lost 
+- Date
+-  Task type
+-  Limit hit?
+-  Time lost
 -  Bottleneck note
 
 ## Hark Pro grounding

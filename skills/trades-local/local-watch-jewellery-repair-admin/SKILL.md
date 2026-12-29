@@ -1,6 +1,6 @@
 ---
 name: local-watch-jewellery-repair-admin
-description: Administer watch and jewellery repairs: valuation, security, estimates.
+description: "Administer watch and jewellery repairs: valuation, security, estimates."
 license: MIT
 ---
 

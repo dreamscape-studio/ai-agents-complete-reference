@@ -21,3 +21,16 @@ Record complaint, verified facts, response sent, fix, and follow-up date.
 
 ## Done when
 The output is reviewed by a named human, owners and dates are explicit, and anything shared is visible only to the right people.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | complaint handling record |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

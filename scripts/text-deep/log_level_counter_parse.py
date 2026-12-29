@@ -23,7 +23,7 @@ def run(a):
         m=re.match(r"(DEBUG|INFO|WARN|WARNING|ERROR|CRITICAL)\b",line)
         cnt[m.group(1) if m else "OTHER"]+=1
     first=next((l for l in lines if l.startswith("ERROR")),"none")
-    return f"levels: {dict(cnt)}\nfirst error: {first}" 
+    return f"levels: {dict(cnt)}\nfirst error: {first}"
 
 
 def main():

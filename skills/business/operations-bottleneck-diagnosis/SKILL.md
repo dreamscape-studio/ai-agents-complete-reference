@@ -1,6 +1,7 @@
 ---
 name: operations-bottleneck-diagnosis
 description: "Use to find the constraint limiting throughput in an operation."
+license: MIT
 ---
 
 # Operations Bottleneck Diagnosis

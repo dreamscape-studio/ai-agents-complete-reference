@@ -1,6 +1,7 @@
 ---
 name: media-performance-review
 description: "Use when reviewing content performance to decide what to make more of."
+license: MIT
 ---
 
 # Media Performance Review

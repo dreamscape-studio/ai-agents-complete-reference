@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     h=sum(1/k for k in range(1,a.n+1)); approx=math.log(a.n)+0.5772156649+1/(2*a.n)
-    return f"H({a.n}): {h:.10f}\nln(n)+gamma+1/(2n): {approx:.10f}\ndifference: {h-approx:.3e}" 
+    return f"H({a.n}): {h:.10f}\nln(n)+gamma+1/(2n): {approx:.10f}\ndifference: {h-approx:.3e}"
 
 
 def main():

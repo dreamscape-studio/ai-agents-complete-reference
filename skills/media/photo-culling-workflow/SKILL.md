@@ -1,6 +1,7 @@
 ---
 name: photo-culling-workflow
 description: "Use when selecting the best frames from a large photo shoot quickly and consistently."
+license: MIT
 ---
 
 # Photo Culling Workflow

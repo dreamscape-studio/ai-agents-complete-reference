@@ -19,3 +19,16 @@ Cover before premium.. Fill every field; an empty field is a decision Hark will 
 Exclusions hide in detail.
 
 [All Hark Pro templates](README.md) | [Overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | insurance comparison sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

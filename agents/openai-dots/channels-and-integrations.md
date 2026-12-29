@@ -1,10 +1,11 @@
+# OpenAI dots — channels and integrations
+
 [All agents](../README.md) | [Repository home](../../README.md)
 
 [Overview](README.md) | [Capabilities](capabilities.md) | **Channels and integrations** | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with OpenAI. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. OpenAI writes the product name in lowercase: dots; one agent is a dot.
 
-# OpenAI dots — channels and integrations
 
 Checked 2026-12-25. Availability varies by plan, workspace, region, and
 rollout stage; anything not confirmed below is marked NOT VERIFIED.

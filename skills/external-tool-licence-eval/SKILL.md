@@ -1,6 +1,7 @@
 ---
 name: external-tool-licence-eval
 description: Evaluate any external tool, model, library, or asset before adopting it — licence first, then capability, cost, and a staging test. Use whenever someone sends a link or you find a promising resource.
+license: MIT
 ---
 
 # External Tool & Licence Evaluation

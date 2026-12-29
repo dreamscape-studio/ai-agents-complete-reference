@@ -56,3 +56,16 @@ Done means the completed brief card exists and has been checked against the sour
 - [All Instinct templates](README.md)
 - [Instinct overview](../README.md)
 - [Safety and privacy](../safety-and-privacy.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | errand brief card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

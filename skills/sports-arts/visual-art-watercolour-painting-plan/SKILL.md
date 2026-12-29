@@ -1,6 +1,6 @@
 ---
 name: visual-art-watercolour-painting-plan
-description: Plan watercolour paintings: washes, layering, colour mixing, paper choice.
+description: "Plan watercolour paintings: washes, layering, colour mixing, paper choice."
 license: MIT
 ---
 

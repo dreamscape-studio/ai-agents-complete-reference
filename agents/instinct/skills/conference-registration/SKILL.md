@@ -1,6 +1,6 @@
 ---
 name: instinct-conference-registration
-description: Conference registration with Instinct: registering for a conference with sessions, travel and receipts.
+description: "Conference registration with Instinct: registering for a conference with sessions, travel and receipts."
 ---
 
 # Conference registration — Instinct skill

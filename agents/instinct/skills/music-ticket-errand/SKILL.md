@@ -1,6 +1,6 @@
 ---
 name: instinct-music-ticket-errand
-description: Music ticket errand with Instinct: booking concert tickets with entry, age and resale rules.
+description: "Music ticket errand with Instinct: booking concert tickets with entry, age and resale rules."
 ---
 
 # Music ticket errand — Instinct skill

@@ -1,6 +1,7 @@
 ---
 name: demo-script-builder
 description: "Use to script a product demo around the buyer's pains, not feature tours."
+license: MIT
 ---
 
 # Demo Script Builder

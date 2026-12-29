@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-40 skills selected across agent references by documented skill names. Install with:
+65 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase research-desk --target ./agent-skills
@@ -10,11 +10,16 @@ python3 tools/agentref.py install-usecase research-desk --target ./agent-skills
 
 Skills:
 
+- [desktop-assistant](../../../agents/anythingllm/skills/desktop-assistant/SKILL.md) (anythingllm)
+- [desktop-assistant-review](../../../agents/anythingllm/skills/desktop-assistant-review/SKILL.md) (anythingllm)
 - [university-research-partner](../../../agents/boardy/skills/university-research-partner/SKILL.md) (boardy)
 - [expense-report-month-end](../../../agents/caddy/skills/expense-report-month-end/SKILL.md) (caddy)
 - [gift-research-with-a-budget](../../../agents/caddy/skills/gift-research-with-a-budget/SKILL.md) (caddy)
 - [lightweight-research-inside-a-group](../../../agents/caddy/skills/lightweight-research-inside-a-group/SKILL.md) (caddy)
 - [meeting-to-board-reporting-routine](../../../agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md) (comma)
+- [audience-question-mining](../../../agents/delphi/skills/audience-question-mining/SKILL.md) (delphi)
+- [citation-quality-review](../../../agents/delphi/skills/citation-quality-review/SKILL.md) (delphi)
+- [digital-mind-source-audit](../../../agents/delphi/skills/digital-mind-source-audit/SKILL.md) (delphi)
 - [completion-report-review](../../../agents/doti/skills/completion-report-review/SKILL.md) (doti)
 - [gift-research](../../../agents/doti/skills/gift-research/SKILL.md) (doti)
 - [local-services-research](../../../agents/doti/skills/local-services-research/SKILL.md) (doti)
@@ -40,13 +45,33 @@ Skills:
 - [browser-research-trail-keeper](../../../agents/genspark/skills/browser-research-trail-keeper/SKILL.md) (genspark)
 - [deep-research-brief](../../../agents/genspark/skills/deep-research-brief/SKILL.md) (genspark)
 - [super-agent-research-report](../../../agents/genspark/skills/super-agent-research-report/SKILL.md) (genspark)
+- [desktop-app-setup](../../../agents/goose/skills/desktop-app-setup/SKILL.md) (goose)
+- [desktop-app-setup-review](../../../agents/goose/skills/desktop-app-setup-review/SKILL.md) (goose)
+- [research-tasks](../../../agents/goose/skills/research-tasks/SKILL.md) (goose)
+- [research-tasks-review](../../../agents/goose/skills/research-tasks-review/SKILL.md) (goose)
 - [report-writing-bot](../../../agents/grok-bot/skills/report-writing-bot/SKILL.md) (grok-bot)
 - [research-bot-evidence](../../../agents/grok-bot/skills/research-bot-evidence/SKILL.md) (grok-bot)
 - [sales-lead-research](../../../agents/grok-bot/skills/sales-lead-research/SKILL.md) (grok-bot)
 - [travel-research-bot](../../../agents/grok-bot/skills/travel-research-bot/SKILL.md) (grok-bot)
 - [research-brief-with-sources](../../../agents/hark-pro/skills/research-brief-with-sources/SKILL.md) (hark-pro)
+- [jan-nano-research-workflow](../../../agents/jan/skills/jan-nano-research-workflow/SKILL.md) (jan)
+- [jan-nano-research-workflow-review](../../../agents/jan/skills/jan-nano-research-workflow-review/SKILL.md) (jan)
+- [deep-research](../../../agents/khoj/skills/deep-research/SKILL.md) (khoj)
+- [deep-research-review](../../../agents/khoj/skills/deep-research-review/SKILL.md) (khoj)
+- [desktop-client](../../../agents/khoj/skills/desktop-client/SKILL.md) (khoj)
+- [desktop-client-review](../../../agents/khoj/skills/desktop-client-review/SKILL.md) (khoj)
+- [research-library](../../../agents/khoj/skills/research-library/SKILL.md) (khoj)
+- [research-library-review](../../../agents/khoj/skills/research-library-review/SKILL.md) (khoj)
+- [leon-desktop-pre-alpha-install](../../../agents/leon/skills/leon-desktop-pre-alpha-install/SKILL.md) (leon)
+- [leon-desktop-pre-alpha-install-review](../../../agents/leon/skills/leon-desktop-pre-alpha-install-review/SKILL.md) (leon)
+- [research-session-memory](../../../agents/leon/skills/research-session-memory/SKILL.md) (leon)
+- [research-session-memory-review](../../../agents/leon/skills/research-session-memory-review/SKILL.md) (leon)
 - [client-report-assembly](../../../agents/lindy/skills/client-report-assembly/SKILL.md) (lindy)
 - [grant-report-assembly](../../../agents/lindy/skills/grant-report-assembly/SKILL.md) (lindy)
 - [prospect-research-before-outreach](../../../agents/lindy/skills/prospect-research-before-outreach/SKILL.md) (lindy)
 - [report-structure-editing](../../../agents/manus/skills/report-structure-editing/SKILL.md) (manus)
 - [research-brief-writing](../../../agents/manus/skills/research-brief-writing/SKILL.md) (manus)
+- [desktop-browser-form-filling](../../../agents/open-interpreter/skills/desktop-browser-form-filling/SKILL.md) (open-interpreter)
+- [desktop-browser-form-filling-review](../../../agents/open-interpreter/skills/desktop-browser-form-filling-review/SKILL.md) (open-interpreter)
+- [desktop-office-document-work](../../../agents/open-interpreter/skills/desktop-office-document-work/SKILL.md) (open-interpreter)
+- [desktop-office-document-work-review](../../../agents/open-interpreter/skills/desktop-office-document-work-review/SKILL.md) (open-interpreter)

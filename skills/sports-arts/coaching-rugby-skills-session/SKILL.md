@@ -1,6 +1,6 @@
 ---
 name: coaching-rugby-skills-session
-description: Plan rugby sessions: handling, evasion, tackle technique, and unit skills.
+description: "Plan rugby sessions: handling, evasion, tackle technique, and unit skills."
 license: MIT
 ---
 

@@ -55,3 +55,5 @@ This is general information, not medical advice. Build up gradually and seek pro
 | Space and noise |  |  |  |  |
 
 Score each option 1-5 per criterion, multiply by your weights, and treat the total as a discussion aid, not an oracle: if the winner feels wrong, your weights are telling you something.
+
+Guide checked 2026-12-29. General information from dated snapshots in this reference; verify prices and limits on official sites before deciding, NOT VERIFIED where unconfirmed.

@@ -1,6 +1,7 @@
 ---
 name: lighting-schedule-automation
 description: "Use when scheduling lights for comfort, security, and energy saving."
+license: MIT
 ---
 
 # Lighting Schedule Automation

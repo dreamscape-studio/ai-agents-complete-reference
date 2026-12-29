@@ -23,3 +23,16 @@ Fill the template first, then paste it to Bit in app chat or text, or keep it as
 - Assistant: Bit, reached in the Orbits app, by direct text from a registered number, or in a family group chat.
 - Shared items live in Home; private items live in You. Confirm visibility before approving proposals.
 - Keep approval gates for spending, bookings, outward messages and other members' commitments. Scope beyond documented capabilities is NOT VERIFIED.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | pickup rota |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

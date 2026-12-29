@@ -1,6 +1,6 @@
 ---
 name: painting-exterior-house-painting-estimate
-description: Estimate exterior painting: preparation, access, coatings, weather windows.
+description: "Estimate exterior painting: preparation, access, coatings, weather windows."
 license: MIT
 ---
 

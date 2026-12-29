@@ -1,6 +1,7 @@
 ---
 name: podcast-launch-plan
 description: "Use to launch a podcast with positioning, episodes banked, and promotion."
+license: MIT
 ---
 
 # Podcast Launch Plan

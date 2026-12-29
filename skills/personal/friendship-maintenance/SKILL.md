@@ -1,6 +1,7 @@
 ---
 name: friendship-maintenance
 description: "Use when keeping friendships alive across busy schedules and distance."
+license: MIT
 ---
 
 # Friendship Maintenance

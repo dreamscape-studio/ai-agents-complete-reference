@@ -23,7 +23,7 @@ def run(a):
         if fn(c)<fn(d): hi,d=d,c; c=hi-gr*(hi-lo)
         else: lo,c=c,d; d=lo+gr*(hi-lo)
     x=(lo+hi)/2
-    return f"minimum x approx: {x:.10f}\nf(x): {fn(x):.10f}\ninterval width: {hi-lo:.3e}" 
+    return f"minimum x approx: {x:.10f}\nf(x): {fn(x):.10f}\ninterval width: {hi-lo:.3e}"
 
 
 def main():

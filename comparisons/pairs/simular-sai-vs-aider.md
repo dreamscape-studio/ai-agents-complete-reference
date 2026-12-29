@@ -2,14 +2,14 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Simular Sai
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (713 files, 80 skills)
-- Pricing snapshot: NOT VERIFIED — none recorded
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (757 files, 80 skills)
+- Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29)
 - Documented limits: NOT VERIFIED
 - GitHub: NOT VERIFIED
 
@@ -17,10 +17,10 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: Aider-AI (created by Paul Gauthier)
 - Type: Open-source terminal AI pair-programming tool that edits code in a local Git repository using a chosen LLM
-- Reference: [Aider reference](../../agents/aider/README.md) (713 files, 80 skills)
+- Reference: [Aider reference](../../agents/aider/README.md) (757 files, 80 skills)
 - Pricing snapshot: Snapshot checked 2026-12-28: Aider itself is free open-source software under Apache-2.0, with no Aider subscription or seat price found on its official site
 - Documented limits: A capable model is still required: hosted APIs need an account and key, while local models need suitable hardware and context settings
-- GitHub: Aider-AI/aider on GitHub: 50,628 stars and 5,213 forks, Apache License 2.0, measured 2026-12-28
+- GitHub: Aider-AI/aider on GitHub: 50,645 stars and 5,221 forks, Apache License 2.0, measured 2026-12-29
 
 ## Cost note
 

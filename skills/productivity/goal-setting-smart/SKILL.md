@@ -1,6 +1,7 @@
 ---
 name: goal-setting-smart
 description: "Use to turn a vague ambition into a specific, measurable, time-bound goal."
+license: MIT
 ---
 
 # Goal Setting Smart

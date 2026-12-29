@@ -1,6 +1,7 @@
 ---
 name: plant-care-schedule
 description: "Use when scheduling watering, feeding, and repotting for houseplants or a garden."
+license: MIT
 ---
 
 # Plant Care Schedule

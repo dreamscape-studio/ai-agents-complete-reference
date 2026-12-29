@@ -1,6 +1,6 @@
 ---
 name: fambot-shared-parents-deep-dive-routine
-description: Shared Both-Parent Plan: Deep-dive Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Shared Both-Parent Plan: Deep-dive Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Shared Both-Parent Plan: Deep-dive Routine

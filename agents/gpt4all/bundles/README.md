@@ -4,13 +4,13 @@
 
 10 items, added in v17.0.0 (2026-12-28).
 
-- [installing-gpt4all-on-windows-bundle](installing-gpt4all-on-windows-bundle/README.md)
-- [installing-gpt4all-on-macos-bundle](installing-gpt4all-on-macos-bundle/README.md)
-- [installing-gpt4all-on-ubuntu-bundle](installing-gpt4all-on-ubuntu-bundle/README.md)
-- [choosing-a-first-gguf-model-bundle](choosing-a-first-gguf-model-bundle/README.md)
-- [model-gallery-and-downloads-bundle](model-gallery-and-downloads-bundle/README.md)
-- [ram-sizing-for-local-models-bundle](ram-sizing-for-local-models-bundle/README.md)
-- [cpu-threads-and-inference-speed-bundle](cpu-threads-and-inference-speed-bundle/README.md)
-- [gpu-and-metal-device-selection-bundle](gpu-and-metal-device-selection-bundle/README.md)
-- [offline-chat-workflows-bundle](offline-chat-workflows-bundle/README.md)
-- [chat-history-management-bundle](chat-history-management-bundle/README.md)
+- [Installing GPT4All On Windows (bundle)](installing-gpt4all-on-windows-bundle/README.md)
+- [Installing GPT4All On macOS (bundle)](installing-gpt4all-on-macos-bundle/README.md)
+- [Installing GPT4All On Ubuntu (bundle)](installing-gpt4all-on-ubuntu-bundle/README.md)
+- [Choosing A First GGUF Model (bundle)](choosing-a-first-gguf-model-bundle/README.md)
+- [Model Gallery And Downloads (bundle)](model-gallery-and-downloads-bundle/README.md)
+- [RAM Sizing For Local Models (bundle)](ram-sizing-for-local-models-bundle/README.md)
+- [CPU Threads And Inference Speed (bundle)](cpu-threads-and-inference-speed-bundle/README.md)
+- [GPU And Metal Device Selection (bundle)](gpu-and-metal-device-selection-bundle/README.md)
+- [Offline Chat Workflows (bundle)](offline-chat-workflows-bundle/README.md)
+- [Chat History Management (bundle)](chat-history-management-bundle/README.md)

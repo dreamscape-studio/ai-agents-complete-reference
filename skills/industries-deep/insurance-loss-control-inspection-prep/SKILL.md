@@ -1,6 +1,6 @@
 ---
 name: insurance-loss-control-inspection-prep
-description: Prepare for an insurer loss-control inspection: evidence, housekeeping, and prior actions.
+description: "Prepare for an insurer loss-control inspection: evidence, housekeeping, and prior actions."
 license: MIT
 ---
 

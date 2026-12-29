@@ -1,6 +1,7 @@
 ---
 name: order-fulfillment-workflow
 description: "Use when automating order steps from payment to shipping notification."
+license: MIT
 ---
 
 # Order Fulfillment Workflow

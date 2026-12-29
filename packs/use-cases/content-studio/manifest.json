@@ -2,8 +2,48 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "content-studio",
  "title": "Content studio",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
+  {
+   "agent": "aider",
+   "skill": "running-aider-with-lm-studio",
+   "path": "agents/aider/skills/running-aider-with-lm-studio/SKILL.md"
+  },
+  {
+   "agent": "aider",
+   "skill": "running-aider-with-lm-studio-review",
+   "path": "agents/aider/skills/running-aider-with-lm-studio-review/SKILL.md"
+  },
+  {
+   "agent": "anythingllm",
+   "skill": "lm-studio-connection",
+   "path": "agents/anythingllm/skills/lm-studio-connection/SKILL.md"
+  },
+  {
+   "agent": "anythingllm",
+   "skill": "lm-studio-connection-review",
+   "path": "agents/anythingllm/skills/lm-studio-connection-review/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "audience-question-mining",
+   "path": "agents/delphi/skills/audience-question-mining/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "book-chapter-structuring",
+   "path": "agents/delphi/skills/book-chapter-structuring/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "broadcast-campaign-planning",
+   "path": "agents/delphi/skills/broadcast-campaign-planning/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "creator-correction-workflow",
+   "path": "agents/delphi/skills/creator-correction-workflow/SKILL.md"
+  },
   {
    "agent": "gemini-spark",
    "skill": "content-calendar-planner",
@@ -35,6 +75,16 @@
    "path": "agents/genspark/skills/video-storyboard/SKILL.md"
   },
   {
+   "agent": "gpt4all",
+   "skill": "comparing-gpt4all-with-lm-studio",
+   "path": "agents/gpt4all/skills/comparing-gpt4all-with-lm-studio/SKILL.md"
+  },
+  {
+   "agent": "gpt4all",
+   "skill": "comparing-gpt4all-with-lm-studio-review",
+   "path": "agents/gpt4all/skills/comparing-gpt4all-with-lm-studio-review/SKILL.md"
+  },
+  {
    "agent": "grok-bot",
    "skill": "social-post-drafting",
    "path": "agents/grok-bot/skills/social-post-drafting/SKILL.md"
@@ -55,6 +105,26 @@
    "path": "agents/lindy/skills/social-post-drafting-queue/SKILL.md"
   },
   {
+   "agent": "lm-studio",
+   "skill": "installing-lm-studio-on-macos-windows-and-linux",
+   "path": "agents/lm-studio/skills/installing-lm-studio-on-macos-windows-and-linux/SKILL.md"
+  },
+  {
+   "agent": "lm-studio",
+   "skill": "installing-lm-studio-on-macos-windows-and-linux-review",
+   "path": "agents/lm-studio/skills/installing-lm-studio-on-macos-windows-and-linux-review/SKILL.md"
+  },
+  {
+   "agent": "lm-studio",
+   "skill": "running-lm-studio-as-a-login-service",
+   "path": "agents/lm-studio/skills/running-lm-studio-as-a-login-service/SKILL.md"
+  },
+  {
+   "agent": "lm-studio",
+   "skill": "running-lm-studio-as-a-login-service-review",
+   "path": "agents/lm-studio/skills/running-lm-studio-as-a-login-service-review/SKILL.md"
+  },
+  {
    "agent": "manus",
    "skill": "seo-content-audit",
    "path": "agents/manus/skills/seo-content-audit/SKILL.md"
@@ -68,6 +138,16 @@
    "agent": "manus",
    "skill": "website-content-build",
    "path": "agents/manus/skills/website-content-build/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "lm-studio-local-model-setup",
+   "path": "agents/open-interpreter/skills/lm-studio-local-model-setup/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "lm-studio-local-model-setup-review",
+   "path": "agents/open-interpreter/skills/lm-studio-local-model-setup-review/SKILL.md"
   },
   {
    "agent": "openai-dots",

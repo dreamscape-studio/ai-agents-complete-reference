@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Rene
 
 - Maker: Rene Labs LLC per current official Terms/Privacy (earlier store material names other entities; relationship NOT VERIFIED)
 - Type: Hosted messaging personal agent, currently positioned as a personal health/life-planning agent
-- Reference: [Rene reference](../../agents/rene/README.md) (713 files, 80 skills)
+- Reference: [Rene reference](../../agents/rene/README.md) (757 files, 80 skills)
 - Pricing snapshot: Free to start, no credit card required (homepage)
 - Documented limits: Paid pricing, free limits, credits and entitlements are not clearly published on the official website
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,10 +17,10 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (713 files, 80 skills)
+- Reference: [goose reference](../../agents/goose/README.md) (757 files, 80 skills)
 - Pricing snapshot: goose software: $0 under Apache-2.0
 - Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
-- GitHub: aaif-goose/goose (Apache-2.0): 58,295 stars, 6,852 forks, measured 2026-12-28 via GitHub API
+- GitHub: aaif-goose/goose (Apache-2.0): 58,336 stars, 6,857 forks, measured 2026-12-29 via GitHub API
 
 ## Cost note
 

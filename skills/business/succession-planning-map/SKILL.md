@@ -1,6 +1,7 @@
 ---
 name: succession-planning-map
 description: "Use to map successors for critical roles and close readiness gaps."
+license: MIT
 ---
 
 # Succession Planning Map

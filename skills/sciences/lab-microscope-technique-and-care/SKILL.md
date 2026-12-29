@@ -1,6 +1,6 @@
 ---
 name: lab-microscope-technique-and-care
-description: Use and maintain light microscopes: focusing, calibration, and cleaning.
+description: "Use and maintain light microscopes: focusing, calibration, and cleaning."
 license: MIT
 ---
 

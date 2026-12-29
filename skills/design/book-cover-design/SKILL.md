@@ -1,6 +1,7 @@
 ---
 name: book-cover-design
 description: "Use when designing a book cover that signals genre and stays readable as a thumbnail."
+license: MIT
 ---
 
 # Book Cover Design

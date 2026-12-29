@@ -1,6 +1,6 @@
 ---
 name: carpentry-fence-gate-installation-estimate
-description: Estimate fencing and gates: posts, panels, boundaries, and access.
+description: "Estimate fencing and gates: posts, panels, boundaries, and access."
 license: MIT
 ---
 

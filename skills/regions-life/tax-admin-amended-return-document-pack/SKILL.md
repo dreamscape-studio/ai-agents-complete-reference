@@ -1,6 +1,6 @@
 ---
 name: tax-admin-amended-return-document-pack
-description: Assemble an amended-return pack: original return, correction evidence, and explanation.
+description: "Assemble an amended-return pack: original return, correction evidence, and explanation."
 license: MIT
 ---
 

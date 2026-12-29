@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     days=a.bag_kg*1000/a.daily_g
-    return f"days of supply: {days:.1f}\ncost per day: {a.price/days:.3f}\nbags per year: {365/days:.2f}" 
+    return f"days of supply: {days:.1f}\ncost per day: {a.price/days:.3f}\nbags per year: {365/days:.2f}"
 
 
 def main():

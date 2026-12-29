@@ -1,6 +1,7 @@
 ---
 name: personal-knowledge-audit
 description: "Use to audit what you know, where it is stored, and what is missing."
+license: MIT
 ---
 
 # Personal Knowledge Audit

@@ -1,6 +1,6 @@
 ---
 name: tax-admin-home-office-expense-records
-description: Keep home-office expense records: space share, utilities, and employer reimbursements.
+description: "Keep home-office expense records: space share, utilities, and employer reimbursements."
 license: MIT
 ---
 

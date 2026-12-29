@@ -1,6 +1,6 @@
 ---
 name: career-shift-retirement-transition-planning
-description: Plan retirement transition: income timing, identity, health cover, and phased options.
+description: "Plan retirement transition: income timing, identity, health cover, and phased options."
 license: MIT
 ---
 

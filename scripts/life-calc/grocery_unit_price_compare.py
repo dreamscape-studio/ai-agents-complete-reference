@@ -22,7 +22,7 @@ def run(a):
         name,grams,price=p.split(":"); per100=float(price)/float(grams)*100
         rows.append((per100,f"{name}: {per100:.3f} per 100g"))
     rows.sort()
-    return "\n".join(r for _,r in rows)+f"\ncheapest: {rows[0][1].split(':')[0]}" 
+    return "\n".join(r for _,r in rows)+f"\ncheapest: {rows[0][1].split(':')[0]}"
 
 
 def main():

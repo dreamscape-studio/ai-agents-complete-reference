@@ -1,6 +1,6 @@
 ---
 name: career-shift-semi-retirement-work-design
-description: Design semi-retirement work: hours, income mix, and roles that fit energy and skills.
+description: "Design semi-retirement work: hours, income mix, and roles that fit energy and skills."
 license: MIT
 ---
 

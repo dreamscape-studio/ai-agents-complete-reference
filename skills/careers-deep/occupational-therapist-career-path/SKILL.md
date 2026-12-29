@@ -1,6 +1,6 @@
 ---
 name: occupational-therapist-career-path
-description: "Plan entry and progression as a occupational therapist, covering the entry route, core tools, and home and work activity adaptation after illness."
+description: "Plan entry and progression as an occupational therapist, covering the entry route, core tools, and home and work activity adaptation after illness."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / healthcare
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Occupational Therapist in healthcare, especially around home and work activity adaptation after illness. Use it to turn the entry route (occupational therapy degree and registration) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Occupational Therapist in healthcare, especially around home and work activity adaptation after illness. Use it to turn the entry route (occupational therapy degree and registration) into dated milestones with supervised evidence.
 
 ## Inputs
 

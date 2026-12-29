@@ -1,6 +1,6 @@
 ---
 name: visual-art-art-exhibition-curation
-description: Curate art exhibitions: selection, hang, labels, lighting, opening, sales.
+description: "Curate art exhibitions: selection, hang, labels, lighting, opening, sales."
 license: MIT
 ---
 

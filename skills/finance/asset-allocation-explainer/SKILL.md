@@ -1,6 +1,7 @@
 ---
 name: asset-allocation-explainer
 description: "Use to explain how splitting money across asset classes affects risk."
+license: MIT
 ---
 
 # Asset Allocation Explainer

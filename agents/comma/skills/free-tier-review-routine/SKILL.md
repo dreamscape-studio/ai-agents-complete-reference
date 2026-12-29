@@ -1,6 +1,6 @@
 ---
 name: comma-free-tier-review-routine
-description: Free Tier Evaluation: Review Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Free Tier Evaluation: Review Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Free Tier Evaluation: Review Routine

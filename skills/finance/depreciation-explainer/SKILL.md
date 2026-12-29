@@ -1,6 +1,7 @@
 ---
 name: depreciation-explainer
 description: "Use to explain depreciation methods and book value."
+license: MIT
 ---
 
 # Depreciation Explainer

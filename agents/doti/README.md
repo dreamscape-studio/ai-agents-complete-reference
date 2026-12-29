@@ -4,7 +4,7 @@
 
 **Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Doti, HeyDoti, or Wordbricks, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Doti, HeyDoti, or Wordbricks, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
 ## What it is
 
@@ -24,7 +24,7 @@ it is not OpenAI's Dots.
 | Primary channels | iMessage (iPhone), RCS (iPhone and Android); LINE and an optional iOS app also documented |
 | Price snapshot | 7-day free trial, then plans start at $200/month plus tax (2026-12-25) |
 | GitHub repository | No official public product repository found as of 2026-12-25 |
-| Checked | 2026-12-25 |
+| Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
 
@@ -91,7 +91,7 @@ Beyond the ten base pages, this folder contains an original Doti-specific librar
 
 ## Expansion categories (added 2026-12-25)
 
-This section now holds 625 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
+After that expansion this section held 625 files; it has since grown to 757 files (measured 2026-12-29). Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
 
 - [Workflows](workflows/README.md) - 15 files plus index
 - [Integrations](integrations/README.md) - 12 files plus index
@@ -128,3 +128,5 @@ Expanded existing categories (new totals):
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Doti's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

@@ -18,3 +18,16 @@ Gate: propose slots, send invites only after approval
 
 ## Note
 Buffers prevent back-to-back collapse.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | calendar rules |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

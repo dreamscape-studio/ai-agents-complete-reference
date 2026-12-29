@@ -41,3 +41,16 @@ Known limits the receiver must be told:
 ## Template note
 
 Speakly allowances differ by plan in the checked snapshot; long dictation may hit caps. A filled template is also your audit trail when a deliverable is challenged weeks later.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | voice dictation cleanup brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -1,6 +1,7 @@
 ---
 name: testimonial-collection-system
 description: "Use to collect testimonials systematically at moments of success."
+license: MIT
 ---
 
 # Testimonial Collection System

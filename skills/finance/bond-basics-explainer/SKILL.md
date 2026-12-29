@@ -1,6 +1,7 @@
 ---
 name: bond-basics-explainer
 description: "Use to explain bonds, yields, and interest-rate risk in plain language."
+license: MIT
 ---
 
 # Bond Basics Explainer

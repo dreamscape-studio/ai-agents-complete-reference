@@ -1,6 +1,7 @@
 ---
 name: fridge-organization
 description: "Use when organising fridge shelves for food safety, visibility, and less waste."
+license: MIT
 ---
 
 # Fridge Organization

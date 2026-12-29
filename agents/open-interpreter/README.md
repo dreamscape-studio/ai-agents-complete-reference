@@ -13,7 +13,7 @@ Open Interpreter began in 2023 as a local natural-language code-execution agent;
 | Official name | Open Interpreter |
 | Maker | Open Interpreter project, created by Killian Lucas |
 | Type | Open-source terminal coding/computer agent (Apache-2.0 Rust version), provider-agnostic and optimised for low-cost and open-weight models, plus a related desktop workstation app |
-| GitHub repository | Official repository openinterpreter/openinterpreter: 69,134 stars, 5,958 forks, measured 2026-12-28 via GitHub |
+| GitHub repository | Official repository openinterpreter/openinterpreter: 69,142 stars, 5,959 forks, measured 2026-12-29 via GitHub |
 | Checked | 2026-12-27 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Open Interpreter-specific material: 713 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Open Interpreter-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -104,22 +104,18 @@ Original, Open Interpreter-specific material: 713 files in total — 10 overview
 | [quality-assurance](quality-assurance/README.md) | 10 |
 | [community](community/README.md) | 10 |
 | [lifecycle](lifecycle/README.md) | 10 |
-
 | [memory-design](memory-design/README.md) | 10 |
-
 | [voice-interaction](voice-interaction/README.md) | 10 |
-
 | [privacy-controls](privacy-controls/README.md) | 10 |
-
 | [decision-support](decision-support/README.md) | 10 |
-
 | [tool-use-design](tool-use-design/README.md) | 10 |
-
 | [human-handoff](human-handoff/README.md) | 10 |
-
 | [reliability-engineering](reliability-engineering/README.md) | 10 |
-
 | [knowledge-management](knowledge-management/README.md) | 10 |
+| [context-engineering](context-engineering/README.md) | 10 |
+| [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
+| [personalization-design](personalization-design/README.md) | 10 |
+| [notification-design](notification-design/README.md) | 10 |
 
 Measured counts: recount with `find agents/open-interpreter -type f | wc -l` from the repository root.
 

@@ -1,6 +1,7 @@
 ---
 name: social-media-strategy-planner
 description: "Use to choose social platforms and content roles based on audience and resources."
+license: MIT
 ---
 
 # Social Media Strategy Planner

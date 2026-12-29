@@ -1,6 +1,6 @@
 ---
 name: doti-trial-week-maintenance-routine
-description: Seven-Day Trial Evaluation: Maintenance Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Seven-Day Trial Evaluation: Maintenance Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Seven-Day Trial Evaluation: Maintenance Routine

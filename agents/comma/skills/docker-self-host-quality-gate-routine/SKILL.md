@@ -1,6 +1,6 @@
 ---
 name: comma-docker-self-host-quality-gate-routine
-description: Docker Compose Self-Hosting: Quality Gate Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Docker Compose Self-Hosting: Quality Gate Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Docker Compose Self-Hosting: Quality Gate Routine

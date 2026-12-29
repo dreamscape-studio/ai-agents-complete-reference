@@ -1,6 +1,7 @@
 ---
 name: brainstorming
 description: For any new feature or change, explore intent, generate real alternatives, and get an approved design before writing production code.
+license: MIT
 ---
 
 # Brainstorming — Design Before Building

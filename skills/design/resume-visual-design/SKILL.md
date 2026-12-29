@@ -1,6 +1,7 @@
 ---
 name: resume-visual-design
 description: "Use when formatting a resume or CV for readability by humans and applicant tracking systems."
+license: MIT
 ---
 
 # Resume Visual Design

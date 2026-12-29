@@ -1,6 +1,7 @@
 ---
 name: changelog-generation
 description: "Use when maintaining a structured changelog from version history automatically."
+license: MIT
 ---
 
 # Changelog Generation

@@ -45,19 +45,19 @@ Cue lighting, sound, video, and presenters through a staged event.
 
 - [1
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Cue no.
@@ -82,19 +82,19 @@ Cue lighting, sound, video, and presenters through a staged event.
 
 - [2
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Cue no.
@@ -119,19 +119,19 @@ Cue lighting, sound, video, and presenters through a staged event.
 
 - [3
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

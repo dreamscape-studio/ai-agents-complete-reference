@@ -4,10 +4,10 @@
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | **Pricing and limits** | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Maverick or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Maverick or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
 
-## Snapshot checked 2026-12-25
+## Snapshot checked 2026-12-29
 
 No official pricing page was located during this check, so prices below are as reported by TechCrunch and consistent secondary sources in November–December 2026. Confirm the live price, currency and terms at checkout before paying; beta pricing can change without notice.
 
@@ -30,3 +30,11 @@ No official pricing page was located during this check, so prices below are as r
 ## Is Pro worth it?
 
 Pro makes sense if you will actually use scheduled tasks, memory and up to 20 connected apps, and if 500 tasks a month matches your real delegation volume (roughly 16 tasks a day). Track one free-beta week first: count tasks, note which apps you wished were connected, and only then decide. The worksheets in this folder include a task-budget and cost-per-task calculator for exactly this.
+
+## Pricing snapshot (data file)
+
+Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm on the official pricing page before paying.
+
+- No specific public price is published on the official homepage or terms (checked 2026-12-29); terms say fees and billing terms are shown at checkout and vary by region, bundle, and duration
+- Terms say some limited features may be free, but full access requires a paid subscription; that is not a documented free tier
+- Earlier reports of a free iMessage beta and Pro at EUR 27/month with 500 tasks are NOT VERIFIED on the current official site

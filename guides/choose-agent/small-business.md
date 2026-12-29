@@ -2,22 +2,22 @@
 
 [All use-case guides](README.md) · [Repository home](../../README.md)
 
-Checked 2026-12-28 against the dated snapshots in [data/agents.json](../../data/agents.json),
-covering all 43 agent references. Ranking method, stated plainly: keyword match between this use case and each
+Checked 2026-12-29 against the dated snapshots in [data/agents.json](../../data/agents.json),
+covering 45 active agent references (shut-down agents excluded from ranking). Ranking method, stated plainly: keyword match between this use case and each
 agent's documented type, skill names and pricing snapshot in this reference.
 It is a shortlist generator, not a benchmark. Confirm pricing and limits on
 the official site before paying; anything unconfirmed is marked NOT VERIFIED.
 
 | Rank | Agent | Documented type | Pricing snapshot (first line) | First documented limit |
 |---:|---|---|---|---|
-| 1 | [OpenAI dots](../../agents/openai-dots/README.md) | Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
-| 2 | [Boardy](../../agents/boardy/README.md) | Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement — no official API/SDK page was found on 2026-12-25) | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
-| 3 | [Genspark](../../agents/genspark/README.md) | General-purpose AI workspace / multi-agent productivity platform | Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week | Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply |
-| 4 | [Grok Bot](../../agents/grok-bot/README.md) | Closed cloud agent product: named Bots on a persistent shared cloud computer | No standalone price; bundled into The X Subscription | No free or Plus access to Grok Bot |
-| 5 | [Simular Sai](../../agents/simular-sai/README.md) | Hosted computer-use agent / autonomous computer, plus Sai API for developers | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
-| 6 | [Caddy](../../agents/caddy/README.md) | Hosted messaging assistant; optional iOS/Android management apps | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
-| 7 | [Lindy](../../agents/lindy/README.md) | Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools | Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase | Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat |
-| 8 | [Town](../../agents/town/README.md) | Hosted work-focused personal assistant/agent, one per user, with team plans | Free: $0 forever, no card; 30 chat messages/month, weekly morning briefing, 7-day Pro trial on signup | Credit metering makes real monthly cost hard to predict; per-task credit cost is not published in sources checked |
+| 1 | [Lindy](../../agents/lindy/README.md) | Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools | Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase | Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat |
+| 2 | [Town](../../agents/town/README.md) | Hosted work-focused personal assistant/agent, one per user, with team plans | Free: $0 forever, no card; 30 chat messages/month, weekly morning briefing, 7-day Pro trial on signup | Credit metering makes real monthly cost hard to predict; per-task credit cost is not published in sources checked |
+| 3 | [OpenAI dots](../../agents/openai-dots/README.md) | Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser | Dots are not sold standalone; one dot is included with ChatGPT Plus at $20/month billed monthly, 18+ in supported regions, rollout may not have reached every eligible account (checked 2026-12-29) | NOT VERIFIED |
+| 4 | [Fyxer](../../agents/fyxer/README.md) | Hosted AI assistant across email, chat, calendar, and meetings; works inside Gmail/Outlook rather than replacing them | Free: $0, 400 credits/month, 3 personal Spaces; metered actions pause when credits run out (checked 2026-12-29) | NOT VERIFIED |
+| 5 | [Grok Bot](../../agents/grok-bot/README.md) | Closed cloud agent product: named Bots on a persistent shared cloud computer | No standalone price; bundled into The X Subscription | No free or Plus access to Grok Bot |
+| 6 | [Boardy](../../agents/boardy/README.md) | Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement — no official API/SDK page was found on 2026-12-25) | Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29) | NOT VERIFIED |
+| 7 | [Genspark](../../agents/genspark/README.md) | General-purpose AI workspace / multi-agent productivity platform | Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week | Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply |
+| 8 | [Comma](../../agents/comma/README.md) | Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks | Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models | Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan |
 
 ## One-week trial plan
 

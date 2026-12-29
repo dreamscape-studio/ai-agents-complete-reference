@@ -1,6 +1,6 @@
 ---
 name: lindy-procurement-comparison
-description: Procurement comparison with Lindy: comparing vendor quotes on total cost and terms.
+description: "Procurement comparison with Lindy: comparing vendor quotes on total cost and terms."
 ---
 
 # Procurement comparison — Lindy skill

@@ -1,6 +1,7 @@
 ---
 name: income-statement-explainer
 description: "Use to explain revenue, costs, and profit lines in order."
+license: MIT
 ---
 
 # Income Statement Explainer

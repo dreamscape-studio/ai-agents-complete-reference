@@ -1,6 +1,7 @@
 ---
 name: website-uptime-monitoring
 description: "Use when monitoring sites for downtime, slow responses, and certificate expiry."
+license: MIT
 ---
 
 # Website Uptime Monitoring

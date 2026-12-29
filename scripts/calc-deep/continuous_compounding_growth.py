@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     amt=a.principal*math.exp(a.rate*a.years)
-    return f"amount: {amt:.2f}\ngrowth: {amt-a.principal:.2f}\ndoubling time years: {math.log(2)/a.rate:.4f}" 
+    return f"amount: {amt:.2f}\ngrowth: {amt-a.principal:.2f}\ndoubling time years: {math.log(2)/a.rate:.4f}"
 
 
 def main():

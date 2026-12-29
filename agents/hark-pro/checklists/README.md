@@ -13,7 +13,7 @@ Original checklists for before, during and after delegating to Hark Pro.
 - [Project Kickoff](project-kickoff.md) — Frame larger undertakings.
 - [Weekly Review (10 Minutes)](weekly-review.md) — Value, cost, errors.
 - [Monthly Money Review](monthly-money-review.md) — Ceilings, tiers, subscriptions.
-- [Memory Audit](memory-audit-checklist.md) — Correct persistent memory.
+- [Memory audit checklist](memory-audit-checklist.md) — Correct persistent memory.
 - [Vault Review](vault-review.md) — Minimal credentials.
 - [Suggestion Audit](suggestion-audit.md) — Action Buttons earning attention.
 - [Incident First Hour](incident-first-hour.md) — When something goes wrong.
@@ -25,15 +25,15 @@ Original checklists for before, during and after delegating to Hark Pro.
 
 ## Expansion additions (2026-12-25) — 10 new items
 
-- [Before a warranty claim](before-warranty-claim.md) — Preparing proof, fault evidence and remedy preference.
-- [Before a tariff switch](before-tariff-switch.md) — Checking annualised cost, exit fees and meter details.
-- [Before sharing a Project](before-sharing-project.md) — Checking audience, contents and payment visibility.
-- [Panel trust check](panel-trust-check.md) — Verifying Panel freshness, source and headline number.
-- [Before approving fees](before-approving-fees.md) — Checking the full fee breakdown and true total.
-- [Memory health check](memory-health-check.md) — Reviewing memory for contradictions and sensitive facts.
-- [Suggestion health check](suggestion-health-check.md) — Reviewing suggestion volume, relevance and dismiss reasons.
-- [Before a tier change](before-tier-change.md) — Checking usage diary against tier multiples and prices.
-- [Before publishing a Hark-built site](before-publishing-site.md) — Fact-checking claims, links, contrast and mobile layout.
-- [Before closing the account](before-closing-account.md) — Verifying exit pack, revocations and records.
+- [Before a warranty claim — Hark Pro checklist](before-warranty-claim.md) — Preparing proof, fault evidence and remedy preference.
+- [Before a tariff switch — Hark Pro checklist](before-tariff-switch.md) — Checking annualised cost, exit fees and meter details.
+- [Before sharing a Project — Hark Pro checklist](before-sharing-project.md) — Checking audience, contents and payment visibility.
+- [Panel trust check — Hark Pro checklist](panel-trust-check.md) — Verifying Panel freshness, source and headline number.
+- [Before approving fees — Hark Pro checklist](before-approving-fees.md) — Checking the full fee breakdown and true total.
+- [Memory health check — Hark Pro checklist](memory-health-check.md) — Reviewing memory for contradictions and sensitive facts.
+- [Suggestion health check — Hark Pro checklist](suggestion-health-check.md) — Reviewing suggestion volume, relevance and dismiss reasons.
+- [Before a tier change — Hark Pro checklist](before-tier-change.md) — Checking usage diary against tier multiples and prices.
+- [Before publishing a Hark-built site — Hark Pro checklist](before-publishing-site.md) — Fact-checking claims, links, contrast and mobile layout.
+- [Before closing the account — Hark Pro checklist](before-closing-account.md) — Verifying exit pack, revocations and records.
 
 [Back to Hark Pro overview](../README.md)

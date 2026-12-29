@@ -1,6 +1,7 @@
 ---
 name: souvenir-shopping-plan
 description: "Use when planning souvenir and gift purchases within budget and luggage space."
+license: MIT
 ---
 
 # Souvenir Shopping Plan

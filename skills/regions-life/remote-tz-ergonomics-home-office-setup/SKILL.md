@@ -1,6 +1,6 @@
 ---
 name: remote-tz-ergonomics-home-office-setup
-description: Set up a home office ergonomically on a budget: chair, screen, light, and movement.
+description: "Set up a home office ergonomically on a budget: chair, screen, light, and movement."
 license: MIT
 ---
 

@@ -36,3 +36,15 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Hosted-model token costs vary with repository context, added files, chat history, and model choice, so monthly spend is not fixed
 - Edit quality depends heavily on the selected model and can produce incorrect or incomplete changes that require review and testing
 - Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with debugging complex code changes.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

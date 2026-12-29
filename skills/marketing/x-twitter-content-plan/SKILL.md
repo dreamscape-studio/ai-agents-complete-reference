@@ -1,6 +1,7 @@
 ---
 name: x-twitter-content-plan
 description: "Use to plan posting on X for reach, conversation, and traffic."
+license: MIT
 ---
 
 # X Twitter Content Plan

@@ -1,6 +1,6 @@
 ---
 name: auto-electrician-career-path
-description: "Plan entry and progression as a auto electrician, covering the entry route, core tools, and wiring faults, charging systems, and ADAS calibration."
+description: "Plan entry and progression as an auto electrician, covering the entry route, core tools, and wiring faults, charging systems, and ADAS calibration."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / automotive
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Auto Electrician in automotive, especially around wiring faults, charging systems, and ADAS calibration. Use it to turn the entry route (automotive electrical qualification) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Auto Electrician in automotive, especially around wiring faults, charging systems, and ADAS calibration. Use it to turn the entry route (automotive electrical qualification) into dated milestones with supervised evidence.
 
 ## Inputs
 

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     done=[float(x) for x in a.weekly_done.split(",")]; rate=statistics.mean(done)
-    return f"average throughput/week: {rate:.2f}\nweeks to clear: {a.backlog_items/rate:.2f}\nrange at min/max pace: {a.backlog_items/max(done):.1f}-{a.backlog_items/min(done):.1f} weeks" 
+    return f"average throughput/week: {rate:.2f}\nweeks to clear: {a.backlog_items/rate:.2f}\nrange at min/max pace: {a.backlog_items/max(done):.1f}-{a.backlog_items/min(done):.1f} weeks"
 
 
 def main():

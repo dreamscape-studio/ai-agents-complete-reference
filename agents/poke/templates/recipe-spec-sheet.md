@@ -11,10 +11,10 @@ Recipe Spec Sheet
 Purpose: Specify a Recipe before creating it.
 Fields: Job, inputs, trigger, output, cooldown, expiry
 
-- One job only: 
-- Threshold in numbers: 
-- Cooldown and expiry set: 
-- Failure behaviour written: 
+- One job only:
+- Threshold in numbers:
+- Cooldown and expiry set:
+- Failure behaviour written:
 Guardrail: No expiry, no Recipe.
 Result wanted: Safe automations by design
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | recipe spec sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

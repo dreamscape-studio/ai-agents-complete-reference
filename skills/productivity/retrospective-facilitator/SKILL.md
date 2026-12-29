@@ -1,6 +1,7 @@
 ---
 name: retrospective-facilitator
 description: "Use to run a retrospective that produces one or two real improvements."
+license: MIT
 ---
 
 # Retrospective Facilitator

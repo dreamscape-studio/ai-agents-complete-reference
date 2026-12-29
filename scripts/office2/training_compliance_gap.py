@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     done=round(a.staff*a.completed_percent/100); left=a.staff-done
-    return f"completed: {done}\nstill to train: {left}\ntraining hours remaining: {left*a.hours_each:.1f}" 
+    return f"completed: {done}\nstill to train: {left}\ntraining hours remaining: {left*a.hours_each:.1f}"
 
 
 def main():

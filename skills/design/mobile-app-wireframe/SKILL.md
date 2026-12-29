@@ -1,6 +1,7 @@
 ---
 name: mobile-app-wireframe
 description: "Use when wireframing app screens and flows at phone size."
+license: MIT
 ---
 
 # Mobile App Wireframe

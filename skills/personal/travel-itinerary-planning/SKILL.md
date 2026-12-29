@@ -1,6 +1,7 @@
 ---
 name: travel-itinerary-planning
 description: "Use when building a day-by-day travel itinerary balancing sights, rest, and logistics."
+license: MIT
 ---
 
 # Travel Itinerary Planning

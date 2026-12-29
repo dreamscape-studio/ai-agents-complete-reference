@@ -1,6 +1,7 @@
 ---
 name: competitor-profile-builder
 description: "Use to build an evidence-based profile of one competitor."
+license: MIT
 ---
 
 # Competitor Profile Builder

@@ -1,6 +1,7 @@
 ---
 name: relocation-checklist
 description: "Use to plan a home move with timelines for utilities, address changes, and packing."
+license: MIT
 ---
 
 # Relocation Checklist

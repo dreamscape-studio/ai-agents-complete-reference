@@ -33,7 +33,7 @@ Staff a registration desk across peak arrival times with roles.
 
 - [
 
-## 
+##
 
 
 ## ]; Shift time
@@ -46,7 +46,7 @@ Staff a registration desk across peak arrival times with roles.
 
 - [
 
-## 
+##
 
 
 ## ]; Shift time
@@ -59,7 +59,7 @@ Staff a registration desk across peak arrival times with roles.
 
 - [
 
-## 
+##
 
 
 ## ]

@@ -1,6 +1,6 @@
 ---
 name: energy-microgrid-feasibility-screen
-description: Screen a microgrid idea: loads, generation, storage, islanding need, and rough economics.
+description: "Screen a microgrid idea: loads, generation, storage, islanding need, and rough economics."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: career-shift-employment-to-freelance-plan
-description: Move from employment to freelance: runway, first clients, pricing, and legal setup.
+description: "Move from employment to freelance: runway, first clients, pricing, and legal setup."
 license: MIT
 ---
 

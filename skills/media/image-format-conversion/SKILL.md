@@ -1,6 +1,7 @@
 ---
 name: image-format-conversion
 description: "Use when converting images between formats for compatibility, print, or web."
+license: MIT
 ---
 
 # Image Format Conversion

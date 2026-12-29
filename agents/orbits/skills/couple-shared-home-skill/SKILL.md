@@ -1,6 +1,6 @@
 ---
 name: couple-shared-home-skill
-description: Skill: couple shared Home setup for Orbits — two adults, one Home, private You spaces intact. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: couple shared Home setup for Orbits — two adults, one Home, private You spaces intact. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: couple shared Home setup — Orbits

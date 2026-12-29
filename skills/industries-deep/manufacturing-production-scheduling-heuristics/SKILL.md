@@ -1,6 +1,6 @@
 ---
 name: manufacturing-production-scheduling-heuristics
-description: Choose scheduling rules for mixed orders: due dates, setups, and bottleneck protection.
+description: "Choose scheduling rules for mixed orders: due dates, setups, and bottleneck protection."
 license: MIT
 ---
 

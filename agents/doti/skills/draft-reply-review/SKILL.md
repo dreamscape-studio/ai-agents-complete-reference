@@ -1,6 +1,6 @@
 ---
 name: doti-draft-reply-review
-description: Draft Reply Review with Doti, the texting AI assistant. Use when: Doti drafted replies in your drafts folder.
+description: "Draft Reply Review with Doti, the texting AI assistant. Use when: Doti drafted replies in your drafts folder."
 ---
 
 # Draft Reply Review (Doti)

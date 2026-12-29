@@ -1,6 +1,7 @@
 ---
 name: audio-transcription-pipeline
 description: "Use when transcribing recordings automatically with speaker labels and review steps."
+license: MIT
 ---
 
 # Audio Transcription Pipeline

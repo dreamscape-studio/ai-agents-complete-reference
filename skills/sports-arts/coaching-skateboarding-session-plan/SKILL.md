@@ -1,6 +1,6 @@
 ---
 name: coaching-skateboarding-session-plan
-description: Plan skateboarding practice: fundamentals, tricks progression, park etiquette.
+description: "Plan skateboarding practice: fundamentals, tricks progression, park etiquette."
 license: MIT
 ---
 

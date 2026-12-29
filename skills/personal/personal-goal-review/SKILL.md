@@ -1,6 +1,7 @@
 ---
 name: personal-goal-review
 description: "Use when reviewing personal goals quarterly and adjusting plans honestly."
+license: MIT
 ---
 
 # Personal Goal Review

@@ -10,11 +10,11 @@ Review log.
 
 ## Criteria (0 = absent, 1 = partial, 2 = strong)
 
-- [ ] Costs checked — score 0/1/2, evidence: 
-- [ ] Sends reviewed — score 0/1/2, evidence: 
-- [ ] Errors noted — score 0/1/2, evidence: 
-- [ ] One rule improved — score 0/1/2, evidence: 
-- [ ] Access pruned — score 0/1/2, evidence: 
+- [ ] Costs checked — score 0/1/2, evidence:
+- [ ] Sends reviewed — score 0/1/2, evidence:
+- [ ] Errors noted — score 0/1/2, evidence:
+- [ ] One rule improved — score 0/1/2, evidence:
+- [ ] Access pruned — score 0/1/2, evidence:
 
 ## Automatic fail
 

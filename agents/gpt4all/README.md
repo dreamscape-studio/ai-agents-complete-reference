@@ -13,7 +13,7 @@ GPT4All lets a user download quantized open-weight language models and chat with
 | Official name | GPT4All |
 | Maker | Nomic AI |
 | Type | Free MIT-licensed desktop app, Python SDK and local inference ecosystem for running open-weight LLMs on consumer hardware |
-| GitHub repository | nomic-ai/gpt4all measured 2026-12-28 on GitHub: 77,338 stars, 8,240 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27 |
+| GitHub repository | nomic-ai/gpt4all measured 2026-12-29 on GitHub: 77,336 stars, 8,239 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27 |
 | Checked | 2026-12-28 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, GPT4All-specific material: 713 files in total — 10 overview pages, 42 category indexes and 617 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, GPT4All-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -108,14 +108,14 @@ Original, GPT4All-specific material: 713 files in total — 10 overview pages, 4
 | [voice-interaction](voice-interaction/README.md) | 10 |
 | [privacy-controls](privacy-controls/README.md) | 10 |
 | [decision-support](decision-support/README.md) | 10 |
-
 | [tool-use-design](tool-use-design/README.md) | 10 |
-
 | [human-handoff](human-handoff/README.md) | 10 |
-
 | [reliability-engineering](reliability-engineering/README.md) | 10 |
-
 | [knowledge-management](knowledge-management/README.md) | 10 |
+| [context-engineering](context-engineering/README.md) | 10 |
+| [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
+| [personalization-design](personalization-design/README.md) | 10 |
+| [notification-design](notification-design/README.md) | 10 |
 
 Measured counts: recount with `find agents/gpt4all -type f | wc -l` from the repository root.
 

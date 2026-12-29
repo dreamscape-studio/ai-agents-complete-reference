@@ -1,6 +1,6 @@
 ---
 name: least-privilege-tools-skill
-description: Skill: least-privilege tool grants for OpenClaw — granting each agent only the tools its role needs. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: least-privilege tool grants for OpenClaw — granting each agent only the tools its role needs. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: least-privilege tool grants — OpenClaw

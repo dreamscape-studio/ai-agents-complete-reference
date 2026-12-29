@@ -1,6 +1,6 @@
 ---
 name: parenting-online-safety-family-plan
-description: Build online safety: privacy settings, contact rules, reporting routes, and trust.
+description: "Build online safety: privacy settings, contact rules, reporting routes, and trust."
 license: MIT
 ---
 

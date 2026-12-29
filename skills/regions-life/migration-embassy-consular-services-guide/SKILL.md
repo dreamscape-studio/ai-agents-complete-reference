@@ -1,6 +1,6 @@
 ---
 name: migration-embassy-consular-services-guide
-description: Guide consular service use: registrations, document services, and emergency limits.
+description: "Guide consular service use: registrations, document services, and emergency limits."
 license: MIT
 ---
 

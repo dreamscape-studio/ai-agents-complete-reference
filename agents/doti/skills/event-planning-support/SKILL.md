@@ -1,6 +1,6 @@
 ---
 name: doti-event-planning-support
-description: Event Planning Support with Doti, the texting AI assistant. Use when: An event needs vendors, invites, and a run sheet.
+description: "Event Planning Support with Doti, the texting AI assistant. Use when: An event needs vendors, invites, and a run sheet."
 ---
 
 # Event Planning Support (Doti)

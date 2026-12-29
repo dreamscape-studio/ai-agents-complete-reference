@@ -35,29 +35,10 @@ Cost a dish ingredient by ingredient to set a profitable menu price.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Ingredient
-
-
-## Quantity
-
-
-## Unit cost
-
-
-## Line cost
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Ingredient
@@ -73,10 +54,29 @@ Cost a dish ingredient by ingredient to set a profitable menu price.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Ingredient
+
+
+## Quantity
+
+
+## Unit cost
+
+
+## Line cost
+
+- [
+
+##
+
+
+##
 
 
 ## ]

@@ -21,7 +21,7 @@ def run(a):
     neg={"slow","buggy","bad","terrible","hate","worst","hard","broken"}
     w=re.findall(r"[a-z']+",a.text.lower()); p=[x for x in w if x in pos]; n=[x for x in w if x in neg]
     score=(len(p)-len(n))/max(1,len(p)+len(n))
-    return f"positive: {p}\nnegative: {n}\nscore -1..1: {score:.4f}" 
+    return f"positive: {p}\nnegative: {n}\nscore -1..1: {score:.4f}"
 
 
 def main():

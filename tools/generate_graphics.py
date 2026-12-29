@@ -42,14 +42,15 @@ def stars(w, h, n=90, seed=17):
 
 
 def orbit(cx, cy, scale=1.0):
-    """43 agent nodes on three tilted rings around a crescent core."""
+    """One orbiting node per agent reference on three tilted rings around a crescent core."""
     parts = []
     for rx, ry, rot, op in [(250, 92, -18, .55), (196, 72, -18, .4), (140, 52, -18, .3)]:
         parts.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx*scale:.0f}" ry="{ry*scale:.0f}" '
                      f'transform="rotate({rot} {cx} {cy})" fill="none" stroke="{GOLD}" '
                      f'stroke-width="1.4" opacity="{op}"/>')
-    r = random.Random(43)
-    rings = [(250, 92, 19), (196, 72, 14), (140, 52, 10)]
+    r = random.Random(N_AGENTS)
+    outer = round(N_AGENTS * 0.44); mid = round(N_AGENTS * 0.33)
+    rings = [(250, 92, outer), (196, 72, mid), (140, 52, N_AGENTS - outer - mid)]
     placed = 0
     for rx, ry, count in rings:
         for i in range(count):
@@ -149,14 +150,15 @@ def skills_chart():
 
 
 def structure():
-    cards = [("43 AGENTS", "713+ files each", GOLD, 92, 128), ("4,216 SKILLS", "43 packs + 16 use-case", TEAL, 92, 330),
-             ("903 COMPARISONS", "every agent pair", BRIGHT, 884, 128), ("DATA API", "catalog · pricing · RSS", CORAL, 884, 330)]
+    min_files = min(a.get("reference_files", 0) for a in agents)
+    cards = [(f"{N_AGENTS} AGENTS", f"{min_files}+ files each", GOLD, 92, 128), (f"{N_SKILLS:,} SKILLS", f"{N_AGENTS} packs + 16 use-case", TEAL, 92, 330),
+             (f"{N_COMPARE:,} COMPARISONS", "every agent pair", BRIGHT, 884, 128), ("DATA API", "catalog · pricing · RSS", CORAL, 884, 330)]
     lines, boxes = "", ""
     for title, sub, col, x, y in cards:
         lines += f'<path d="M 600 300 C {x+112} 300, {x+112} {y+52}, {x+112} {y+52}" fill="none" stroke="{col}" stroke-width="1.6" opacity=".55"/>'
         boxes += (f'<rect x="{x}" y="{y}" width="224" height="104" rx="16" fill="{SURF}" stroke="{LINE}"/>'
                   f'<circle cx="{x+28}" cy="{y+34}" r="7" fill="{col}"/>'
-                  f'<text x="{x+48}" y="{y+42}" fill="{TEXT}" font-size="19" font-weight="bold" font-family="{MONO}">{title}</text>'
+                  f'<text x="{x+48}" y="{y+42}" fill="{TEXT}" font-size="{19 if len(title) <= 12 else 15}" font-weight="bold" font-family="{MONO}">{title}</text>'
                   f'<text x="{x+28}" y="{y+76}" fill="{MUTED}" font-size="16" font-family="{SANS}">{sub}</text>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Repository structure map">
 <rect width="1200" height="620" fill="{NAVY}"/>{stars(1200,620,65,11)}
@@ -175,7 +177,7 @@ def structure():
 
 def growth():
     data = [("v1", 244), ("v5", 8971), ("v7", 18622), ("v8", 25661), ("v11", 26291),
-            ("v13", 26395), ("v14", 29609), ("v15", 33116), ("v16", 36876), (f"v{MAJOR}", N_FILES)]
+            ("v13", 26395), ("v14", 29609), ("v15", 33116), ("v16", 36876), ("v17", 40914), (f"v{MAJOR}", N_FILES)]
     x0, x1, y0, y1 = 90, 1110, 470, 120
     pts = [(x0 + (x1 - x0) * i / (len(data) - 1), y0 - (y0 - y1) * n / N_FILES) for i, (_, n) in enumerate(data)]
     path = f"M {pts[0][0]:.0f} {pts[0][1]:.0f} " + " ".join(
@@ -191,7 +193,7 @@ def growth():
 <rect width="1200" height="560" fill="{NAVY}"/>{stars(1200,560,60,23)}
 <rect width="1200" height="5" fill="{GOLD}"/>
 <text x="64" y="70" fill="{TEXT}" font-size="42" font-weight="bold" font-family="{SERIF}">Files by release</text>
-<text x="64" y="106" fill="{MUTED}" font-size="19" font-family="{SANS}">From 244 files to a {N_FILES:,}-file atlas — measured at every release.</text>
+<text x="64" y="106" fill="{MUTED}" font-size="19" font-family="{SANS}">From 244 files to a {N_FILES:,}-file atlas — measured at each plotted release.</text>
 <path d="{path} L {x1} {y0} L {x0} {y0} Z" fill="{GOLD}" opacity=".13"/>
 <path d="{path}" fill="none" stroke="{GOLD}" stroke-width="3.5" stroke-linecap="round"/>
 <line x1="{x0}" y1="{y0}" x2="{x1}" y2="{y0}" stroke="{LINE}"/>

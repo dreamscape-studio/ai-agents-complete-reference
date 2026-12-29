@@ -38,13 +38,13 @@ Schedule planned maintenance tasks by machine and frequency.
 
 - [
 
-## 
+##
 
 
 ## weekly
 
 
-## 
+##
 
 
 ## ]; Machine
@@ -63,13 +63,13 @@ Schedule planned maintenance tasks by machine and frequency.
 
 - [
 
-## 
+##
 
 
 ## monthly
 
 
-## 
+##
 
 
 ## ]; Machine
@@ -88,13 +88,13 @@ Schedule planned maintenance tasks by machine and frequency.
 
 - [
 
-## 
+##
 
 
 ## quarterly
 
 
-## 
+##
 
 
 ## ]

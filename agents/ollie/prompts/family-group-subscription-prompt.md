@@ -57,3 +57,15 @@ Stop and get an explicit human yes before reconnecting any account, paying any s
 - [Pricing and limits](../pricing-and-limits.md)
 - [Safety and privacy](../safety-and-privacy.md)
 - [Sources](../sources.md)
+
+## Copy-ready prompt
+
+```text
+Help me with family group subscription prompt.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

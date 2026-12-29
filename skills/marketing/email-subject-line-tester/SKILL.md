@@ -1,6 +1,7 @@
 ---
 name: email-subject-line-tester
 description: "Use to generate and test subject lines systematically."
+license: MIT
 ---
 
 # Email Subject Line Tester

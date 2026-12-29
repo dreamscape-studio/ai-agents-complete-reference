@@ -1,6 +1,6 @@
 ---
 name: real-estate-short-let-operations
-description: Run short-term rental operations: calendar, cleaning, guest communication, and compliance.
+description: "Run short-term rental operations: calendar, cleaning, guest communication, and compliance."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: archaeology-field-survey-administration
-description: Administer archaeological field survey: permissions, transects, finds recording.
+description: "Administer archaeological field survey: permissions, transects, finds recording."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: negotiation-prep-sheet
 description: "Use to prepare interests, alternatives, and concessions before a negotiation."
+license: MIT
 ---
 
 # Negotiation Prep Sheet

@@ -1,6 +1,7 @@
 ---
 name: inversion
 description: Instead of asking how to succeed, ask how to guarantee failure, list those causes, and then systematically avoid or remove each one.
+license: MIT
 ---
 
 # Inversion

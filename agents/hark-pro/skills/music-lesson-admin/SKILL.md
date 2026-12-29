@@ -1,6 +1,6 @@
 ---
 name: hark-pro-music-lesson-admin
-description: Music lesson admin with Hark Pro: coordinating music lessons, practice reminders and exam entries.
+description: "Music lesson admin with Hark Pro: coordinating music lessons, practice reminders and exam entries."
 ---
 
 # Music lesson admin — Hark Pro skill

@@ -22,7 +22,7 @@ def run(a):
         name,rate,fee=offer.split(":"); got=(a.amount-float(fee))*float(rate)
         rows.append((got,f"{name}: receives {got:.2f}"))
     rows.sort(reverse=True)
-    return "\n".join(r for _,r in rows)+f"\nbest: {rows[0][1].split(':')[0]}" 
+    return "\n".join(r for _,r in rows)+f"\nbest: {rows[0][1].split(':')[0]}"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: doti-training-opt-out-coordination-routine
-description: Training Opt-Out: Coordination Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Training Opt-Out: Coordination Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Training Opt-Out: Coordination Routine

@@ -1,6 +1,6 @@
 ---
 name: insurance-underwriter-career-path
-description: "Plan entry and progression as a insurance underwriter, covering the entry route, core tools, and risk selection, pricing, and policy wording."
+description: "Plan entry and progression as an insurance underwriter, covering the entry route, core tools, and risk selection, pricing, and policy wording."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / insurance
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Insurance Underwriter in insurance, especially around risk selection, pricing, and policy wording. Use it to turn the entry route (insurance qualification route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Insurance Underwriter in insurance, especially around risk selection, pricing, and policy wording. Use it to turn the entry route (insurance qualification route) into dated milestones with supervised evidence.
 
 ## Inputs
 

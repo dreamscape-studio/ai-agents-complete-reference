@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Genspark
 
 - Maker: MainFunc Inc. / Genspark (co-founders reported as Eric Jing and Kay Zhu, 2023); core agent: Super Agent
 - Type: General-purpose AI workspace / multi-agent productivity platform
-- Reference: [Genspark reference](../../agents/genspark/README.md) (713 files, 80 skills)
+- Reference: [Genspark reference](../../agents/genspark/README.md) (757 files, 80 skills)
 - Pricing snapshot: Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week
 - Documented limits: Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: Butterfly Effect (Singapore-headquartered; founded by Xiao Hong, Ji Yichao and Zhang Tao). Meta agreed to acquire it in Dec 2025; China's regulator blocked the deal in Apr 2026 and Manus reported resuming independent operation on 2026-09-01
 - Type: Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API
-- Reference: [Manus reference](../../agents/manus/README.md) (713 files, 80 skills)
+- Reference: [Manus reference](../../agents/manus/README.md) (757 files, 80 skills)
 - Pricing snapshot: Free: $0/month; 300 credits/day, Manus 2.0 Lite, 3 tasks at once, 2 automations
 - Documented limits: Credit system with no fixed published per-task price; cost predictability is weak
 - GitHub: No official public product repository found as of 2026-12-25

@@ -15,7 +15,7 @@ Comma keeps one continuing agent, memory and task list across devices instead of
 | Official name | Comma |
 | Maker | AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED) |
 | Type | Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks |
-| GitHub repository | [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 863 stars, 77 forks, AGPL-3.0, measured 2026-12-28 via GitHub API |
+| GitHub repository | [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 866 stars, 77 forks, AGPL-3.0, measured 2026-12-29 via GitHub API |
 | Checked | 2026-12-25 |
 
 ## Documented capabilities at a glance
@@ -84,7 +84,7 @@ Measured after the 2026-12-25 expansion: 497 content files plus 30 category inde
 
 ## Expansion categories (added 2026-12-25)
 
-This section now holds 625 files in total. Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
+After that expansion this section held 625 files; it has since grown to 757 files (measured 2026-12-29). Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
 
 - [Workflows](workflows/README.md) - 15 files plus index
 - [Integrations](integrations/README.md) - 12 files plus index
@@ -123,3 +123,5 @@ Expanded existing categories (new totals):
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Comma's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

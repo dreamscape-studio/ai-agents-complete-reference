@@ -1,6 +1,7 @@
 ---
 name: avatar-profile-design
 description: "Use when designing user avatars, initials fallbacks, and profile headers."
+license: MIT
 ---
 
 # Avatar and Profile Design

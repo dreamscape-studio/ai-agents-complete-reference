@@ -1,6 +1,7 @@
 ---
 name: pitch-deck-storyliner
 description: "Use to outline a pitch deck narrative before designing slides."
+license: MIT
 ---
 
 # Pitch Deck Storyliner

@@ -1,6 +1,7 @@
 ---
 name: self-care-day-plan
 description: "Use when planning a restorative day off that actually recharges rather than fills with chores."
+license: MIT
 ---
 
 # Self-Care Day Plan

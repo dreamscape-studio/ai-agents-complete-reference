@@ -1,6 +1,7 @@
 ---
 name: task-reminder-system
 description: "Use when building reminders that surface the right task at the right time."
+license: MIT
 ---
 
 # Task Reminder System

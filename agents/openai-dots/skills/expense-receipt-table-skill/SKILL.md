@@ -1,6 +1,6 @@
 ---
 name: expense-receipt-table-skill
-description: Skill: expense receipt monthly table for OpenAI dots — collecting receipts from email into a categorised monthly table. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: expense receipt monthly table for OpenAI dots — collecting receipts from email into a categorised monthly table. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: expense receipt monthly table — OpenAI dots

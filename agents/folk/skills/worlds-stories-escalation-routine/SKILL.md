@@ -1,6 +1,6 @@
 ---
 name: folk-worlds-stories-escalation-routine
-description: Worlds and Story Plots: Escalation Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Worlds and Story Plots: Escalation Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Worlds and Story Plots: Escalation Routine

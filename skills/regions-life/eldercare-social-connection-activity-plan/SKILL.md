@@ -1,6 +1,6 @@
 ---
 name: eldercare-social-connection-activity-plan
-description: Build social connection into the week: groups, visits, calls, and transport to reach them.
+description: "Build social connection into the week: groups, visits, calls, and transport to reach them."
 license: MIT
 ---
 

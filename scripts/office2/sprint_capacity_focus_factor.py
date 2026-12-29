@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     capacity=a.developers*a.days*a.focus_percent/100*a.points_per_day
-    return f"developer-days: {a.developers*a.days}\nfocused days: {a.developers*a.days*a.focus_percent/100:.1f}\ncapacity points: {capacity:.1f}" 
+    return f"developer-days: {a.developers*a.days}\nfocused days: {a.developers*a.days*a.focus_percent/100:.1f}\ncapacity points: {capacity:.1f}"
 
 
 def main():

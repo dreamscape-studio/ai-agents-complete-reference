@@ -1,6 +1,7 @@
 ---
 name: checkout-flow-design
 description: "Use when designing an e-commerce checkout that minimises abandonment and errors."
+license: MIT
 ---
 
 # Checkout Flow Design

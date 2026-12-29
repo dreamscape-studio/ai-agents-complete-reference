@@ -1,6 +1,7 @@
 ---
 name: file-naming-system-designer
 description: "Use to design file names that sort and search well."
+license: MIT
 ---
 
 # File Naming System Designer

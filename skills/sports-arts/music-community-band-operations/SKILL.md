@@ -1,6 +1,6 @@
 ---
 name: music-community-band-operations
-description: Run community bands: rehearsals, repertoire, gigs, finances, inclusion.
+description: "Run community bands: rehearsals, repertoire, gigs, finances, inclusion."
 license: MIT
 ---
 

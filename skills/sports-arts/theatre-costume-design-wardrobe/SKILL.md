@@ -1,6 +1,6 @@
 ---
 name: theatre-costume-design-wardrobe
-description: Design and manage costumes: research, fittings, quick changes, laundry.
+description: "Design and manage costumes: research, fittings, quick changes, laundry."
 license: MIT
 ---
 

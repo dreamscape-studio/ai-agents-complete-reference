@@ -1,6 +1,6 @@
 ---
 name: visual-art-drawing-observational-skills
-description: Develop observational drawing: proportion, gesture, tone, perspective.
+description: "Develop observational drawing: proportion, gesture, tone, perspective."
 license: MIT
 ---
 

@@ -33,3 +33,16 @@ Cancellation confirmation:
 - Every amount has a currency and a date.
 - Claimed, promised and realised savings are in separate fields, never merged.
 - The next check date is written down before the errand is called done.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | subscription register |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

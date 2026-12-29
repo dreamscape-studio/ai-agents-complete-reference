@@ -1,6 +1,7 @@
 ---
 name: calendar-audit
 description: "Use to audit a calendar for meeting load, fragmentation, and misalignment."
+license: MIT
 ---
 
 # Calendar Audit

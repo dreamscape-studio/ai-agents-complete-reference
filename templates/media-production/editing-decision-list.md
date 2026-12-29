@@ -36,10 +36,10 @@ Record edit decisions, selects, and versions through post-production.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Scene
@@ -55,10 +55,10 @@ Record edit decisions, selects, and versions through post-production.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

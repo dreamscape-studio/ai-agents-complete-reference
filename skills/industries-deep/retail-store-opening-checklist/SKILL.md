@@ -1,6 +1,6 @@
 ---
 name: retail-store-opening-checklist
-description: Open a store on time: fit-out, stock, staff, systems, and local marketing gates.
+description: "Open a store on time: fit-out, stock, staff, systems, and local marketing gates."
 license: MIT
 ---
 

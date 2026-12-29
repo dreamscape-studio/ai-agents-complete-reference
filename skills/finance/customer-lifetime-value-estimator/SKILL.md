@@ -1,6 +1,7 @@
 ---
 name: customer-lifetime-value-estimator
 description: "Use to estimate customer lifetime value from retention and margin."
+license: MIT
 ---
 
 # Customer Lifetime Value Estimator

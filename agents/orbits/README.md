@@ -4,7 +4,7 @@
 
 **Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Orbits, Bit, or Nemus AI, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. Original wording under the repository MIT licence; no vendor text is copied.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Orbits, Bit, or Nemus AI, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. Original wording under the repository MIT licence; no vendor text is copied.
 
 ## What it is
 
@@ -17,10 +17,10 @@ Beyond the household, official material describes Bit coordinating with people o
 | Official name | Orbits; assistant named Bit |
 | Maker | Nemus AI, Inc.; founded by Nomaan Ahmed (CEO) and Erik Tillberg (CTO); Toronto and San Francisco per the company announcement |
 | Type | Managed household app plus text/group-chat agent; shared Home and private You spaces |
-| Platforms | iOS and Android; App Store listing checked 2026-12-25 showed version 1.0.95, English, iOS 16.4 or later |
+| Platforms | iOS and Android; App Store listing checked 2026-12-29 showed version 1.0.95, English, iOS 16.4 or later |
 | Funding | Nearly $2 million USD (about $2.6 million CAD) pre-seed announced 2026-09-16 (a16z Speedrun, N49P, Garage Capital and angels) |
 | GitHub repository | No official public product repository found as of 2026-12-25; no star count is claimed |
-| Checked | 2026-12-25 |
+| Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
 
@@ -119,3 +119,5 @@ Full list with delegation patterns: [capabilities.md](capabilities.md).
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Orbits's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

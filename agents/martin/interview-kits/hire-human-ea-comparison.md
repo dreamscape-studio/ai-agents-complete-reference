@@ -9,20 +9,20 @@ Comparing Martin with hiring a human assistant. Record answers with evidence, no
 
 ## Questions
 1. Which tasks need judgement Martin should not exercise?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 2. What hours and channels must be covered?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 3. What does an hour of your time cost against plan prices?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 4. Who reviews sends in your name either way?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 5. What confidentiality terms apply?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 
 ## Scoring the session
 - Answers with dates, counts or artefacts outrank confident generalities.

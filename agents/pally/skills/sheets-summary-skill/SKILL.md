@@ -1,6 +1,6 @@
 ---
 name: sheets-summary-skill
-description: Skill: Sheets summary with formula checks for Pally — answering from a spreadsheet with totals recomputed. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Sheets summary with formula checks for Pally — answering from a spreadsheet with totals recomputed. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Sheets summary with formula checks — Pally

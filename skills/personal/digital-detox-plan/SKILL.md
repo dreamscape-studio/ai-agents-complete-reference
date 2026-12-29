@@ -1,6 +1,7 @@
 ---
 name: digital-detox-plan
 description: "Use when reducing device use for a set period without missing essentials."
+license: MIT
 ---
 
 # Digital Detox Plan

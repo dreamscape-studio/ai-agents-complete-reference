@@ -21,7 +21,7 @@ def run(a):
     for pair in a.rooms.split(","):
         room,vol=pair.split(":"); boxes=math.ceil(float(vol)/a.box_m3); total+=boxes
         rows.append(f"{room}: {boxes} boxes")
-    return "\n".join(rows)+f"\ntotal boxes: {total}" 
+    return "\n".join(rows)+f"\ntotal boxes: {total}"
 
 
 def main():

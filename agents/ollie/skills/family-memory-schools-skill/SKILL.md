@@ -1,6 +1,6 @@
 ---
 name: ollie-family-memory-schools-skill
-description: Family memory: schools and routines discipline with Ollie. Use when the deliverable is school names, routines and household context Ollie remembered and the approval gate must stay human.
+description: "Family memory: schools and routines discipline with Ollie. Use when the deliverable is school names, routines and household context Ollie remembered and the approval gate must stay human."
 ---
 
 # Family memory: schools and routines discipline (Ollie)

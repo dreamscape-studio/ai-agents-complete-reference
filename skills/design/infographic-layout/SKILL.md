@@ -1,6 +1,7 @@
 ---
 name: infographic-layout
 description: "Use when turning numbers and a process into a single visual explanation."
+license: MIT
 ---
 
 # Infographic Layout

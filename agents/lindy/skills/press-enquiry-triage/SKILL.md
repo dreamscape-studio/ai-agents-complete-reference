@@ -1,6 +1,6 @@
 ---
 name: lindy-press-enquiry-triage
-description: Press enquiry triage with Lindy: triaging press enquiries with approved holding lines.
+description: "Press enquiry triage with Lindy: triaging press enquiries with approved holding lines."
 ---
 
 # Press enquiry triage — Lindy skill

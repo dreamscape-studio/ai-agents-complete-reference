@@ -1,6 +1,7 @@
 ---
 name: file-rename-batch
 description: "Use when renaming many files to a consistent, sortable pattern safely."
+license: MIT
 ---
 
 # Batch File Renaming

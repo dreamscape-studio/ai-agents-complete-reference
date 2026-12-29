@@ -1,6 +1,6 @@
 ---
 name: coaching-referee-officiating-development
-description: Develop referees and umpires: positioning, law knowledge, match management.
+description: "Develop referees and umpires: positioning, law knowledge, match management."
 license: MIT
 ---
 

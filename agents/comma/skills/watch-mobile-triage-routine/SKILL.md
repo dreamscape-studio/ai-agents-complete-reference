@@ -1,6 +1,6 @@
 ---
 name: comma-watch-mobile-triage-routine
-description: Watch and Mobile Review: Triage Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Watch and Mobile Review: Triage Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Watch and Mobile Review: Triage Routine

@@ -2,8 +2,28 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "automation-builder",
  "title": "Automation builder",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
+  {
+   "agent": "aider",
+   "skill": "lint-after-edit-automation",
+   "path": "agents/aider/skills/lint-after-edit-automation/SKILL.md"
+  },
+  {
+   "agent": "aider",
+   "skill": "lint-after-edit-automation-review",
+   "path": "agents/aider/skills/lint-after-edit-automation-review/SKILL.md"
+  },
+  {
+   "agent": "aider",
+   "skill": "test-after-edit-automation",
+   "path": "agents/aider/skills/test-after-edit-automation/SKILL.md"
+  },
+  {
+   "agent": "aider",
+   "skill": "test-after-edit-automation-review",
+   "path": "agents/aider/skills/test-after-edit-automation-review/SKILL.md"
+  },
   {
    "agent": "ask-proxy",
    "skill": "homework-routine-reset",
@@ -115,6 +135,21 @@
    "path": "agents/comma/skills/workspace-separation-continuity-routine/SKILL.md"
   },
   {
+   "agent": "delphi",
+   "skill": "alert-threshold-design",
+   "path": "agents/delphi/skills/alert-threshold-design/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "api-rate-budget-planner",
+   "path": "agents/delphi/skills/api-rate-budget-planner/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "creator-correction-workflow",
+   "path": "agents/delphi/skills/creator-correction-workflow/SKILL.md"
+  },
+  {
    "agent": "doti",
    "skill": "appointment-watch-review-routine",
    "path": "agents/doti/skills/appointment-watch-review-routine/SKILL.md"
@@ -203,6 +238,86 @@
    "agent": "doti",
    "skill": "slack-catchup-deep-dive-routine",
    "path": "agents/doti/skills/slack-catchup-deep-dive-routine/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "automation-scripts",
+   "path": "agents/goose/skills/automation-scripts/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "automation-scripts-review",
+   "path": "agents/goose/skills/automation-scripts-review/SKILL.md"
+  },
+  {
+   "agent": "jan",
+   "skill": "browser-automation-safety",
+   "path": "agents/jan/skills/browser-automation-safety/SKILL.md"
+  },
+  {
+   "agent": "jan",
+   "skill": "browser-automation-safety-review",
+   "path": "agents/jan/skills/browser-automation-safety-review/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "scheduled-automations",
+   "path": "agents/khoj/skills/scheduled-automations/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "scheduled-automations-review",
+   "path": "agents/khoj/skills/scheduled-automations-review/SKILL.md"
+  },
+  {
+   "agent": "librechat",
+   "skill": "agent-builder-basics",
+   "path": "agents/librechat/skills/agent-builder-basics/SKILL.md"
+  },
+  {
+   "agent": "librechat",
+   "skill": "agent-builder-basics-review",
+   "path": "agents/librechat/skills/agent-builder-basics-review/SKILL.md"
+  },
+  {
+   "agent": "ollama",
+   "skill": "daily-digest-automation-backend",
+   "path": "agents/ollama/skills/daily-digest-automation-backend/SKILL.md"
+  },
+  {
+   "agent": "ollama",
+   "skill": "daily-digest-automation-backend-review",
+   "path": "agents/ollama/skills/daily-digest-automation-backend-review/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "lifecycle-hooks-automation",
+   "path": "agents/open-interpreter/skills/lifecycle-hooks-automation/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "lifecycle-hooks-automation-review",
+   "path": "agents/open-interpreter/skills/lifecycle-hooks-automation-review/SKILL.md"
+  },
+  {
+   "agent": "open-webui",
+   "skill": "timers-and-automations",
+   "path": "agents/open-webui/skills/timers-and-automations/SKILL.md"
+  },
+  {
+   "agent": "open-webui",
+   "skill": "timers-and-automations-review",
+   "path": "agents/open-webui/skills/timers-and-automations-review/SKILL.md"
+  },
+  {
+   "agent": "personal-ai",
+   "skill": "zapier-memory-automation",
+   "path": "agents/personal-ai/skills/zapier-memory-automation/SKILL.md"
+  },
+  {
+   "agent": "personal-ai",
+   "skill": "zapier-memory-automation-review",
+   "path": "agents/personal-ai/skills/zapier-memory-automation-review/SKILL.md"
   }
  ]
 }

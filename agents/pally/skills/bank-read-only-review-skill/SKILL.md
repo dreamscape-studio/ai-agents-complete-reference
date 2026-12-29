@@ -1,6 +1,6 @@
 ---
 name: bank-read-only-review-skill
-description: Skill: bank read-only review boundaries for Pally — read-only account review with no payment authority. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: bank read-only review boundaries for Pally — read-only account review with no payment authority. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: bank read-only review boundaries — Pally

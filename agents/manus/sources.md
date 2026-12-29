@@ -15,9 +15,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://manus.im/features>
-- <https://manus.im/pricing>
-- <https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus>
 
 ## Method and honesty notes
 

@@ -36,3 +36,16 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Hosted Cloud does not support custom coded agents or MCP servers, according to the official limitations page
 - Multi-user permissioning, custom roles, white-labeling, and the embeddable widget are Docker-version features rather than desktop features
 - Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | OpenAI Provider Setup |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

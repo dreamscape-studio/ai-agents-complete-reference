@@ -1,6 +1,6 @@
 ---
 name: event-exhibition-curation-admin
-description: Administer an art or museum exhibition: loans, condition reports, and installation.
+description: "Administer an art or museum exhibition: loans, condition reports, and installation."
 license: MIT
 ---
 

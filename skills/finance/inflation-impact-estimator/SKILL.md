@@ -1,6 +1,7 @@
 ---
 name: inflation-impact-estimator
 description: "Use to estimate how inflation erodes savings and future costs."
+license: MIT
 ---
 
 # Inflation Impact Estimator

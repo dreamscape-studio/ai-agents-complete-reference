@@ -19,3 +19,16 @@ Gate: research only, buy nothing
 
 ## Note
 Criteria ranked in advance prevent post-hoc rationalization.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | research brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

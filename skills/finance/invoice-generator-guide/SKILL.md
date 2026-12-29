@@ -1,6 +1,7 @@
 ---
 name: invoice-generator-guide
 description: "Use to create professional invoices with all required fields."
+license: MIT
 ---
 
 # Invoice Generator Guide

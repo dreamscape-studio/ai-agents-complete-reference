@@ -1,6 +1,6 @@
 ---
 name: remote-tz-async-decision-log-system
-description: Run an async decision log: proposals, comment windows, and recorded outcomes.
+description: "Run an async decision log: proposals, comment windows, and recorded outcomes."
 license: MIT
 ---
 

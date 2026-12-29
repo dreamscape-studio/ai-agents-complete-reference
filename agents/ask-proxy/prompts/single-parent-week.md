@@ -33,3 +33,15 @@ Advice is not execution: booking, buying, sending messages to other people and c
 > Solo with two kids this week, shifts Tuesday and Thursday. Where are my pinch points and what can I prep Sunday?
 
 Replace names, dates and budgets with yours. Add the lead time you want for any proactive follow-up.
+
+## Copy-ready prompt
+
+```text
+Help me with single parent week.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

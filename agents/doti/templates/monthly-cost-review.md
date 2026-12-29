@@ -18,3 +18,16 @@ Verdict: keep, cut scope, or leave
 
 ## Note
 Only recurring saved time counts.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | monthly cost review |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -1,6 +1,7 @@
 ---
 name: audience-persona-builder
 description: "Use to build an evidence-based marketing persona for a segment."
+license: MIT
 ---
 
 # Audience Persona Builder

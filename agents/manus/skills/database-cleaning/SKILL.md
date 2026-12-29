@@ -1,6 +1,6 @@
 ---
 name: manus-database-cleaning
-description: Database cleaning delegation with Manus: cleaning a database extract with deduplication rules.
+description: "Database cleaning delegation with Manus: cleaning a database extract with deduplication rules."
 ---
 
 # Database cleaning delegation — Manus skill

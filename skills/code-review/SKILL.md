@@ -1,6 +1,7 @@
 ---
 name: code-review
 description: Review code or a patch for correctness, security, and maintainability with numbered, checkable findings. Use before merging or shipping code you did not write, or your own earlier code.
+license: MIT
 ---
 
 # Code Review

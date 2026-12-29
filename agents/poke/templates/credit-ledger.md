@@ -11,10 +11,10 @@ Ultra Credit Ledger
 Purpose: Track credit burn against the monthly reset.
 Fields: Date, category, credits, running total, projection
 
-- Log per errand/automation: 
-- Project month-end weekly: 
-- Reserve for emergencies: 
-- Top-ups logged as spend: 
+- Log per errand/automation:
+- Project month-end weekly:
+- Reserve for emergencies:
+- Top-ups logged as spend:
 Guardrail: Credit terms from dated snapshot; verify current.
 Result wanted: Credits under control
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | credit ledger |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

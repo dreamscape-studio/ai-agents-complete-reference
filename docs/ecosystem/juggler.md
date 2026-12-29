@@ -1,6 +1,6 @@
 # Juggler GUI coding agent — ecosystem reference
 
-Checked 2026-12-26. Licence/source verification: root LICENSE file read directly (GNU Affero General Public License v3.0); star count NOT VERIFIED (GitHub API rate limit).
+Checked 2026-12-29. Licence/source verification: root LICENSE file read directly (GNU Affero General Public License v3.0); 1,105 stars measured 2026-12-29 via GitHub API.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

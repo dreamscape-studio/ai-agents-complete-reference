@@ -1,6 +1,6 @@
 ---
 name: aquaculturist-career-path
-description: "Plan entry and progression as a aquaculturist, covering the entry route, core tools, and fish farming, water quality, and stock health."
+description: "Plan entry and progression as an aquaculturist, covering the entry route, core tools, and fish farming, water quality, and stock health."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / land and environment
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Aquaculturist in land and environment, especially around fish farming, water quality, and stock health. Use it to turn the entry route (aquaculture qualification route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Aquaculturist in land and environment, especially around fish farming, water quality, and stock health. Use it to turn the entry route (aquaculture qualification route) into dated milestones with supervised evidence.
 
 ## Inputs
 

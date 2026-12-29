@@ -20,7 +20,7 @@ def run(a):
     dist={int(k):int(v) for k,v in (x.split(":") for x in a.counts.split(","))}
     total=sum(dist.values()); mean=sum(k*v for k,v in dist.items())/total
     top2=(dist.get(5,0)+dist.get(4,0))/total*100
-    return f"responses: {total}\nmean rating: {mean:.3f}\ntop-two-box (4-5): {top2:.1f}%" 
+    return f"responses: {total}\nmean rating: {mean:.3f}\ntop-two-box (4-5): {top2:.1f}%"
 
 
 def main():

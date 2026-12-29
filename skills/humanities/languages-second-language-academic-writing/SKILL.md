@@ -1,6 +1,6 @@
 ---
 name: languages-second-language-academic-writing
-description: Support academic writing in an additional language: structure, hedging, citation.
+description: "Support academic writing in an additional language: structure, hedging, citation."
 license: MIT
 ---
 

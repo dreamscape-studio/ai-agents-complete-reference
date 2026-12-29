@@ -1,6 +1,6 @@
 ---
 name: api-usage-review-skill
-description: Skill: API usage and cost anomaly review for OpenClaw — finding the task or schedule behind a cost spike. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: API usage and cost anomaly review for OpenClaw — finding the task or schedule behind a cost spike. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: API usage and cost anomaly review — OpenClaw

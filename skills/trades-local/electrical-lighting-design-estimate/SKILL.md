@@ -1,6 +1,6 @@
 ---
 name: electrical-lighting-design-estimate
-description: Estimate lighting layouts: fittings, switching, controls, and energy use.
+description: "Estimate lighting layouts: fittings, switching, controls, and energy use."
 license: MIT
 ---
 

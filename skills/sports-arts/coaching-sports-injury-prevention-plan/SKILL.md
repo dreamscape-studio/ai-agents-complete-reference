@@ -1,6 +1,6 @@
 ---
 name: coaching-sports-injury-prevention-plan
-description: Build injury-prevention routines: warm-ups, load management, screening.
+description: "Build injury-prevention routines: warm-ups, load management, screening."
 license: MIT
 ---
 

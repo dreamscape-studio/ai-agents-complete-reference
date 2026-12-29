@@ -1,6 +1,7 @@
 ---
 name: support-ticket-triage
 description: "Use when classifying and prioritising support tickets automatically with human oversight."
+license: MIT
 ---
 
 # Support Ticket Triage Automation

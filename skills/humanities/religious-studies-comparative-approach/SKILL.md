@@ -1,6 +1,6 @@
 ---
 name: religious-studies-comparative-approach
-description: Compare religious traditions descriptively: beliefs, practices, texts, community.
+description: "Compare religious traditions descriptively: beliefs, practices, texts, community."
 license: MIT
 ---
 

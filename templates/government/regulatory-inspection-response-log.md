@@ -36,29 +36,10 @@ Log regulator findings, corrective actions, and evidence of completion.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Finding
-
-
-## Severity
-
-
-## Required action
-
-
-## Deadline
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Finding
@@ -74,10 +55,29 @@ Log regulator findings, corrective actions, and evidence of completion.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Finding
+
+
+## Severity
+
+
+## Required action
+
+
+## Deadline
+
+- [
+
+##
+
+
+##
 
 
 ## ]

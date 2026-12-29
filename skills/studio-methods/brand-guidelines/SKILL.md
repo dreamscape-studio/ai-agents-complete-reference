@@ -1,6 +1,7 @@
 ---
+license: Apache-2.0
 name: brand-guidelines
-description: Brand identity as applicable rules: logo, colours, type, tone, right and wrong examples, and a check before publishing.
+description: "Brand identity as applicable rules: logo, colours, type, tone, right and wrong examples, and a check before publishing."
 ---
 
 # Brand Guidelines

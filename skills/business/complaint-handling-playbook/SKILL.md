@@ -1,6 +1,7 @@
 ---
 name: complaint-handling-playbook
 description: "Use to standardise complaint intake, resolution, and learning."
+license: MIT
 ---
 
 # Complaint Handling Playbook

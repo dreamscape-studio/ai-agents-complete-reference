@@ -6,16 +6,18 @@
 
 ## Documented capabilities
 
-| Download and run local LLMs such as Llama, Gemma, Qwen and GPT-oss from Hugging Face | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Browse the Hub with hardware-fit indicators before downloading a model | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Mix local models with cloud providers including OpenAI, Anthropic, Google, Mistral, Groq and MiniMax | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Connect custom OpenAI- or Anthropic-compatible endpoints | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Create custom Assistants for specialised tasks | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Organise work with Projects and run autonomous Agents | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Extend through Model Context Protocol (MCP) servers | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Built-in web search and fetch tools, or another search provider through MCP | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Serve models through a local OpenAI-compatible API at localhost:1337 | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Jan's own small models, including Jan-Code-4B for local coding and Jan-v2-VL for vision/agentic tasks, subject to hardware | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Capability | Verify |
+|---|---|
+| Download and run local LLMs such as Llama, Gemma, Qwen and GPT-oss from Hugging Face | Verify with one low-stakes real task and compare against your own records |
+| Browse the Hub with hardware-fit indicators before downloading a model | Check the approval gate before anything sends, spends or deletes |
+| Mix local models with cloud providers including OpenAI, Anthropic, Google, Mistral, Groq and MiniMax | Test export and deletion before depending on this |
+| Connect custom OpenAI- or Anthropic-compatible endpoints | Confirm current limits on the official page; pricing and caps change quietly |
+| Create custom Assistants for specialised tasks | Keep secrets and other people's private data out of the first test |
+| Organise work with Projects and run autonomous Agents | Measure time and corrections, not just whether it answered |
+| Extend through Model Context Protocol (MCP) servers | Re-check after updates; documented behaviour can drift |
+| Built-in web search and fetch tools, or another search provider through MCP | Name the evidence that proves it worked before you start |
+| Serve models through a local OpenAI-compatible API at localhost:1337 | Try the failure case once: missing input, wrong name, tight deadline |
+| Jan's own small models, including Jan-Code-4B for local coding and Jan-v2-VL for vision/agentic tasks, subject to hardware | Save the output where you will find it again, dated |
 
 ## How to delegate well
 

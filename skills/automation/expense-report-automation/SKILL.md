@@ -1,6 +1,7 @@
 ---
 name: expense-report-automation
 description: "Use when assembling expense reports from receipts and card transactions automatically."
+license: MIT
 ---
 
 # Expense Report Automation

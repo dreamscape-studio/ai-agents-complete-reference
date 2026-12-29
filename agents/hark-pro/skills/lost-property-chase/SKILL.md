@@ -1,6 +1,6 @@
 ---
 name: hark-pro-lost-property-chase
-description: Lost property chase with Hark Pro: chasing lost property with transport operators and venues.
+description: "Lost property chase with Hark Pro: chasing lost property with transport operators and venues."
 ---
 
 # Lost property chase — Hark Pro skill

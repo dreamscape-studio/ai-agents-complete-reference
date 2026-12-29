@@ -1,6 +1,6 @@
 ---
 name: github-digest-skill
-description: Skill: GitHub digest of reviews and failures for Pally — pull requests, reviews, and CI failures summarised. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: GitHub digest of reviews and failures for Pally — pull requests, reviews, and CI failures summarised. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: GitHub digest of reviews and failures — Pally

@@ -18,3 +18,7 @@
 - The Windows installer is currently unsigned and may trigger warnings
 - Running from source needs technical setup: Node.js 24+, pnpm and local troubleshooting
 - Remote-model API and hosting costs are the owner's; project benchmark claims are selected-task comparisons, not independent proof
+
+## Network exposure
+
+Local or self-hosted does not mean unreachable: keep any local API bound to localhost unless you deliberately put it behind authentication and a proxy, treat API keys and model-provider keys as secrets that never go into prompts or shared configs, and assume content the tool reads (web pages, files, tool output) can carry prompt injection aimed at the model.

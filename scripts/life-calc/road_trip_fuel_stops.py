@@ -20,7 +20,7 @@ def run(a):
     usable=a.tank_litres*(1-a.reserve_percent/100)
     range_km=usable/a.consumption_l_100km*100
     legs=math.ceil(a.distance_km/range_km)
-    return f"usable range km: {range_km:.0f}\nlegs: {legs}\nfuel stops en route: {legs-1}" 
+    return f"usable range km: {range_km:.0f}\nlegs: {legs}\nfuel stops en route: {legs-1}"
 
 
 def main():

@@ -20,12 +20,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://tryorbits.com/>
-- <https://tryorbits.com/llms.txt>
-- <https://tryorbits.com/privacy>
-- <https://tryorbits.com/tos>
-- <https://tryorbits.com/press/orbits-raises-pre-seed-round-ai-home-manager>
-- <https://apps.apple.com/us/app/orbits-your-home-handled/id6751995632>
 - <https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/> (secondary reporting: app plus text messaging, calendars, lists, web search, purchases, restaurant booking, appointment changes, service quotes, chore reminders and coordination beyond the household)
 
 ## Method and honesty notes

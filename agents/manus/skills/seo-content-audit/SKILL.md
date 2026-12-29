@@ -1,6 +1,6 @@
 ---
 name: manus-seo-content-audit
-description: SEO content audit with Manus: auditing website content for search and accuracy issues.
+description: "SEO content audit with Manus: auditing website content for search and accuracy issues."
 ---
 
 # SEO content audit — Manus skill

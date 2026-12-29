@@ -1,6 +1,7 @@
 ---
 name: debt-snowball-vs-avalanche
 description: "Use to compare smallest-balance-first versus highest-rate-first payoff orders."
+license: MIT
 ---
 
 # Debt Snowball Vs Avalanche

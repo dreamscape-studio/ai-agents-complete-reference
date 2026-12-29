@@ -1,6 +1,7 @@
 ---
 name: social-ads-campaign-planner
 description: "Use to plan paid social campaigns with audiences, creative, and funnel stages."
+license: MIT
 ---
 
 # Social Ads Campaign Planner

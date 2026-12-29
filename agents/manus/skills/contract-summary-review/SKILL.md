@@ -1,6 +1,6 @@
 ---
 name: manus-contract-summary-review
-description: Contract summary review with Manus: summarising contracts with clause-level references.
+description: "Contract summary review with Manus: summarising contracts with clause-level references."
 ---
 
 # Contract summary review — Manus skill

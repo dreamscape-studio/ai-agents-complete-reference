@@ -1,6 +1,6 @@
 ---
 name: dance-ballroom-latin-lessons
-description: Teach ballroom and Latin dances: steps, hold, timing, social dancing.
+description: "Teach ballroom and Latin dances: steps, hold, timing, social dancing."
 license: MIT
 ---
 

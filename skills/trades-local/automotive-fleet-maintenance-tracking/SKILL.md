@@ -1,6 +1,6 @@
 ---
 name: automotive-fleet-maintenance-tracking
-description: Track vans and cars: servicing, defects, driver checks, and costs.
+description: "Track vans and cars: servicing, defects, driver checks, and costs."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: issue-triage
-description: Disciplined triage: reproduction, classification, evidence priority, one owner or reasoned close.
+description: "Disciplined triage: reproduction, classification, evidence priority, one owner or reasoned close."
 ---
 
 # Issue Triage

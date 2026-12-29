@@ -4,6 +4,10 @@
 <link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html</link>
 <description>Weekly verified changes: new agents, price and limit movement, releases. NOT VERIFIED where unconfirmed.</description>
 <language>en</language>
+<item><title>v18.0.0: 46 agents (Ollama, Open WebUI, LibreChat added), 1,035 comparisons, catalog of 44,731 items</title>
+<link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#v18.0.0</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/releases/tag/v18.0.0</guid>
+<pubDate>Tue, 29 Dec 2026 08:11:00 GMT</pubDate>
+<description>46 agent references beside Muse, 1035 pairwise comparisons, catalog of 44,731 items, file count 45,221.</description></item>
 <item><title>v17.0.5: graphics regenerate with every release, gate derives major from VERSION</title>
 <link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#v17.0.5</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/releases/tag/v17.0.5</guid>
 <pubDate>Mon, 28 Dec 2026 08:52:00 GMT</pubDate>
@@ -23,7 +27,7 @@
 <item><title>v17.0.0: 43 agents (Aider, AnythingLLM, GPT4All added), 903 comparisons, catalog of 40,432 items</title>
 <link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#v17.0.0</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/releases/tag/v17.0.0</guid>
 <pubDate>Mon, 28 Dec 2026 08:11:00 GMT</pubDate>
-<description>43 agent references beside Muse, 903 pairwise comparisons, catalog of 40,432 items, file count 40,912.</description></item>
+<description>43 agent references beside Muse, 903 pairwise comparisons, catalog of 40,432 items, file count 40,914.</description></item>
 <item><title>v16.0.0: 40 agents (Personal.ai, Open Interpreter, LM Studio added), 780 comparisons, catalog of 36,407 items</title>
 <link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#v16.0.0</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/releases/tag/v16.0.0</guid>
 <pubDate>Sun, 27 Dec 2026 20:11:00 GMT</pubDate>
@@ -38,6 +42,6 @@
 <description>34 agent references beside Muse, 581-582 files each, 561 pairwise comparisons, catalog of 29,159 items, file count 29,609.</description></item>
 <item><title>Weekly update 2026-W52: 31 agents, 465 comparisons, price watch live</title>
 <link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html</link><guid>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#2026-W52</guid>
-<pubDate>Thu, 25 Dec 2026 18:00:00 GMT</pubDate>
+<pubDate>Fri, 25 Dec 2026 18:00:00 GMT</pubDate>
 <description>31 agent references, 25,952 catalog items, installable packs, skill-quality CI gate, weekly price-change detection.</description></item>
 </channel></rss>

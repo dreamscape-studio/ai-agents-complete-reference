@@ -1,6 +1,7 @@
 ---
 name: restaurant-finding-travel
 description: "Use when choosing restaurants abroad by local signals, reviews, and dietary needs."
+license: MIT
 ---
 
 # Finding Restaurants While Travelling

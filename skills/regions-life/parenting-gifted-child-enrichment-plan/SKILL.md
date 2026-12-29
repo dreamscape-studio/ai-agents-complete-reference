@@ -1,6 +1,6 @@
 ---
 name: parenting-gifted-child-enrichment-plan
-description: Plan enrichment for a gifted child: depth, peers, boredom, and emotional needs.
+description: "Plan enrichment for a gifted child: depth, peers, boredom, and emotional needs."
 license: MIT
 ---
 

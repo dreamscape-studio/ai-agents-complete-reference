@@ -1,6 +1,6 @@
 ---
 name: realestate-home-staging-plan
-description: Stage a home for sale or rent: declutter, light, repairs, and photo order.
+description: "Stage a home for sale or rent: declutter, light, repairs, and photo order."
 license: MIT
 ---
 

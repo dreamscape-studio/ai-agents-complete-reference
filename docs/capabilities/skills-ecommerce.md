@@ -36,3 +36,5 @@ E-commerce skills run the seller's loop: listings from specifications, supplier 
 ---
 
 [Back to the capabilities index](README.md)
+
+Page checked 2026-12-29. Unofficial community reference; availability varies by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page.

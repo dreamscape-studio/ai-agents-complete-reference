@@ -56,3 +56,16 @@ Done means the sharing matrix with changes exists and has been checked against t
 - [All Hark Pro templates](README.md)
 - [Hark Pro overview](../README.md)
 - [Safety and privacy](../safety-and-privacy.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | sharing matrix |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

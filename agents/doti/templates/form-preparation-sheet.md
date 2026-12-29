@@ -18,3 +18,16 @@ After: confirmation number required
 
 ## Note
 Blank fields become guesses unless you mark them intentional.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | form preparation sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

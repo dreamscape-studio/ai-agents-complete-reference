@@ -4,9 +4,9 @@
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Tomo or Mapo Labs, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Tomo or Mapo Labs, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
-## Published prices (checked 2026-12-25)
+## Published prices (checked 2026-12-29)
 | Item | Price | Source |
 |---|---|---|
 | Base plan | Starts at $19.99/month; other plans offer more expansive messaging limits; pricing may vary by user/promotion | Official about-page FAQ as reported consistently by multiple secondary sources; confirm at signup |
@@ -27,3 +27,12 @@
 - Regional availability and currency pricing beyond the US App Store listing: NOT VERIFIED.
 - Age: 13+; ages 13-18 only with parent/guardian supervision and consent, including group participants.
 - Not medical, psychiatric, psychological, or therapeutic care; emergency help is 911 (or local number), US crisis line 988, per terms.
+
+## Pricing snapshot (data file)
+
+Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm on the official pricing page before paying.
+
+- iOS app is a free download with in-app purchases; free download is not a documented free tier (checked 2026-12-29)
+- US App Store lists Tomo Pro in-app purchases at $19.99 and $119.99; billing periods are not stated in the listing text, so monthly/annual labels are NOT VERIFIED from official text
+- The official about page contains no pricing statement; terms say some features require payment and subscriptions auto-renew
+- A documented free tier and free-tier message caps are NOT VERIFIED; secondary sources conflict

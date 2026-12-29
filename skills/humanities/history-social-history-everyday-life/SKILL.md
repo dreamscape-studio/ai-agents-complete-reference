@@ -1,6 +1,6 @@
 ---
 name: history-social-history-everyday-life
-description: Reconstruct daily life: food, housing, work, leisure, and family in a past society.
+description: "Reconstruct daily life: food, housing, work, leisure, and family in a past society."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: training-needs-analysis
 description: "Use to find skill gaps and choose training that closes them."
+license: MIT
 ---
 
 # Training Needs Analysis

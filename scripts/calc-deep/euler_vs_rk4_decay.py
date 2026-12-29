@@ -23,7 +23,7 @@ def run(a):
         k1=-yr; k2=-(yr+h*k1/2); k3=-(yr+h*k2/2); k4=-(yr+h*k3)
         yr+=h*(k1+2*k2+2*k3+k4)/6
     exact=math.exp(-h*a.steps)
-    return f"t: {h*a.steps}\nEuler: {ye:.8f} error {abs(ye-exact):.3e}\nRK4: {yr:.8f} error {abs(yr-exact):.3e}\nexact: {exact:.8f}" 
+    return f"t: {h*a.steps}\nEuler: {ye:.8f} error {abs(ye-exact):.3e}\nRK4: {yr:.8f} error {abs(yr-exact):.3e}\nexact: {exact:.8f}"
 
 
 def main():

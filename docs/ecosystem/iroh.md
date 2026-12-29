@@ -1,6 +1,6 @@
 # iroh peer-to-peer networking (n0) — ecosystem reference
 
-Checked 2026-12-26. Licence/source verification: LICENSE-MIT and LICENSE-APACHE files read directly (dual licence); star count NOT VERIFIED (GitHub API rate limit).
+Checked 2026-12-29. Licence/source verification: LICENSE-MIT and LICENSE-APACHE files read directly (dual licence); 13,493 stars measured 2026-12-29 via GitHub API.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     rx=re.compile("^"+re.escape(a.pattern).replace(r"\?",".")+"$",re.I)
     hits=[w for w in a.wordlist.split(",") if rx.match(w)]
-    return f"pattern: {a.pattern}\nmatches: {hits}" 
+    return f"pattern: {a.pattern}\nmatches: {hits}"
 
 
 def main():

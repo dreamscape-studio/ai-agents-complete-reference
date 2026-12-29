@@ -1,6 +1,6 @@
 ---
 name: career-shift-promotion-readiness-plan
-description: Build promotion readiness: scope evidence, sponsors, and gap-closing assignments.
+description: "Build promotion readiness: scope evidence, sponsors, and gap-closing assignments."
 license: MIT
 ---
 

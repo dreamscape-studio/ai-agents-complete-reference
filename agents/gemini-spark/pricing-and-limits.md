@@ -1,10 +1,11 @@
+# Gemini Spark — pricing and limits
+
 [All agents](../README.md) | [Repository home](../../README.md)
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | **Pricing and limits** | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Google. Gemini Spark was renamed Task / Tasks in Gemini according to Google's help page; this folder keeps the launch name for findability. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Google. Gemini Spark was renamed Task / Tasks in Gemini according to Google's help page; this folder keeps the launch name for findability. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
-# Gemini Spark — pricing and limits
 
 Prices are a dated snapshot from official Google posts. Confirm current pricing in your account before paying; do not treat this page as a price list.
 
@@ -31,3 +32,12 @@ Prices are a dated snapshot from official Google posts. Confirm current pricing 
 ## Buying advice grounded in the above
 
 If Task is free for your account, learn on the free tier with supervised, read-only jobs first. Pay for a higher tier only when compute limits, not curiosity, are the binding constraint, and re-check the official plan page at checkout because 2026 pricing changed repeatedly.
+
+## Pricing snapshot (data file)
+
+Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm on the official pricing page before paying.
+
+- Tasks in Gemini (successor to Gemini Spark) is free of charge; Google stated on 2026-12-14 that everyday tasks were already free in 190+ countries (checked 2026-12-29)
+- Available everywhere Gemini Apps are supported except the EEA, Nigeria, Switzerland, and the UK; 18+, personal Google Account, History on; work/school accounts not supported
+- Optional US Google AI subscriptions raise Tasks access: AI Plus $4.99/month, AI Pro $19.99/month, AI Ultra 5x $99.99/month, AI Ultra 20x $199.99/month
+- No standalone price for Tasks in Gemini is published

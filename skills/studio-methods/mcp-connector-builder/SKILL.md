@@ -1,6 +1,7 @@
 ---
+license: Apache-2.0
 name: mcp-connector-builder
-description: Build an MCP server or agent connector: few clear tools, strict input schemas, understandable errors, and tests proving each tool before wiring it in.
+description: "Build an MCP server or agent connector: few clear tools, strict input schemas, understandable errors, and tests proving each tool before wiring it in."
 ---
 
 # MCP Connector Builder

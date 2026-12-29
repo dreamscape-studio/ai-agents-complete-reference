@@ -20,7 +20,7 @@ def run(a):
     y=[float(v) for v in a.values.split(",") if v.strip()]
     if len(y)<3 or len(y)%2==0: return "need an odd number of points (>=3)"
     total=y[0]+y[-1]+4*sum(y[1:-1:2])+2*sum(y[2:-1:2])
-    return f"points: {len(y)}\nSimpson integral: {a.dx*total/3:.6f}" 
+    return f"points: {len(y)}\nSimpson integral: {a.dx*total/3:.6f}"
 
 
 def main():

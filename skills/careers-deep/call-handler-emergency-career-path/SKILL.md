@@ -1,6 +1,6 @@
 ---
 name: call-handler-emergency-career-path
-description: "Plan entry and progression as a emergency call handler, covering the entry route, core tools, and 999 call triage and dispatch support."
+description: "Plan entry and progression as an emergency call handler, covering the entry route, core tools, and 999 call triage and dispatch support."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / emergency services
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Emergency Call Handler in emergency services, especially around 999 call triage and dispatch support. Use it to turn the entry route (emergency service control-room training) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Emergency Call Handler in emergency services, especially around 999 call triage and dispatch support. Use it to turn the entry route (emergency service control-room training) into dated milestones with supervised evidence.
 
 ## Inputs
 

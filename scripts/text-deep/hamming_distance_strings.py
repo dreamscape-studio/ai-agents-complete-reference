@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     if len(a.first)!=len(a.second): return "strings must have equal length"
     pos=[k for k,(x,y) in enumerate(zip(a.first,a.second)) if x!=y]
-    return f"hamming distance: {len(pos)}\nmismatch positions (0-based): {pos}\nmatch ratio: {1-len(pos)/len(a.first):.4f}" 
+    return f"hamming distance: {len(pos)}\nmismatch positions (0-based): {pos}\nmatch ratio: {1-len(pos)/len(a.first):.4f}"
 
 
 def main():

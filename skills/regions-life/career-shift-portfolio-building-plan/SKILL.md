@@ -1,6 +1,6 @@
 ---
 name: career-shift-portfolio-building-plan
-description: Build a portfolio proving new-field ability: projects, case studies, and presentation.
+description: "Build a portfolio proving new-field ability: projects, case studies, and presentation."
 license: MIT
 ---
 

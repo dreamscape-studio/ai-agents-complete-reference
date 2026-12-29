@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     x=set(re.findall(r"[a-z0-9]+",a.first.lower())); y=set(re.findall(r"[a-z0-9]+",a.second.lower()))
-    return f"shared: {sorted(x&y)}\nonly first: {sorted(x-y)}\nonly second: {sorted(y-x)}\njaccard: {len(x&y)/len(x|y):.4f}" 
+    return f"shared: {sorted(x&y)}\nonly first: {sorted(x-y)}\nonly second: {sorted(y-x)}\njaccard: {len(x&y)/len(x|y):.4f}"
 
 
 def main():

@@ -1,6 +1,7 @@
 ---
+license: CC-BY-4.0
 name: web-accessibility-audit
-description: Interface accessibility: keyboard, screen reader, contrast, focus — automated and manual together.
+description: "Interface accessibility: keyboard, screen reader, contrast, focus — automated and manual together."
 ---
 
 # Web Accessibility Audit

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     obs=a.frequency*(a.wave_speed+a.observer_speed)/(a.wave_speed-a.source_speed)
-    return f"observed Hz: {obs:.4f}\nshift Hz: {obs-a.frequency:.4f}\nratio: {obs/a.frequency:.6f}" 
+    return f"observed Hz: {obs:.4f}\nshift Hz: {obs-a.frequency:.4f}\nratio: {obs/a.frequency:.6f}"
 
 
 def main():

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     gmroi=a.gross_margin/a.avg_inventory_cost
-    return f"GMROI: {gmroi:.4f} (every 1.00 in stock returns {gmroi:.2f} margin)" 
+    return f"GMROI: {gmroi:.4f} (every 1.00 in stock returns {gmroi:.2f} margin)"
 
 
 def main():

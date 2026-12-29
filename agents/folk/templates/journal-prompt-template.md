@@ -33,3 +33,16 @@ Journal entries feed memory; erase entries you do not want resurfaced.
 - Keep approvals explicit for anything that sends, books, buys, or shares.
 - Set quiet hours and a stop/pause rule for every proactive behaviour.
 - Review memory and connected-app permissions after the first week.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | journal prompt template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

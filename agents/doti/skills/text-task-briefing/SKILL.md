@@ -1,6 +1,6 @@
 ---
 name: doti-text-task-briefing
-description: Text Task Briefing with Doti, the texting AI assistant. Use when: You are about to text Doti a task bigger than a quick question.
+description: "Text Task Briefing with Doti, the texting AI assistant. Use when: You are about to text Doti a task bigger than a quick question."
 ---
 
 # Text Task Briefing (Doti)

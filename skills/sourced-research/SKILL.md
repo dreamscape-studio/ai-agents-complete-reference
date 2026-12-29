@@ -1,6 +1,7 @@
 ---
 name: sourced-research
 description: Answer a factual question or research a topic from checked sources with dates and links, separating verified fact from claim. Use for any question whose answer can change or must be relied on.
+license: MIT
 ---
 
 # Sourced Research

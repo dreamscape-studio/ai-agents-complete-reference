@@ -1,6 +1,6 @@
 ---
 name: earth-meteorology-forecast-reading
-description: Read synoptic charts and forecasts: fronts, pressure systems, and uncertainty.
+description: "Read synoptic charts and forecasts: fronts, pressure systems, and uncertainty."
 license: MIT
 ---
 

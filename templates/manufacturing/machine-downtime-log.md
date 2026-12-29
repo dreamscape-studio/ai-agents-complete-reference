@@ -38,10 +38,10 @@ Log machine stoppages, causes, and restart times for reliability review.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## breakdown
@@ -63,10 +63,10 @@ Log machine stoppages, causes, and restart times for reliability review.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## changeover
@@ -88,10 +88,10 @@ Log machine stoppages, causes, and restart times for reliability review.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## waiting material

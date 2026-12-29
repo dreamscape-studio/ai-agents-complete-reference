@@ -25,3 +25,16 @@ Keep the filled copy with your own records, not only on the shared cloud compute
 
 - [Category index](README.md)
 - [Grok Bot overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | usage pool week plan |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

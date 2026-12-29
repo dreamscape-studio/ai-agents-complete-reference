@@ -25,7 +25,7 @@ def run(a):
     divs=1
     for e in factors.values(): divs*=e+1
     expr=" * ".join(f"{p}^{e}" for p,e in factors.items())
-    return f"{a.number} = {expr}\ndistinct primes: {len(factors)}\ndivisor count: {divs}" 
+    return f"{a.number} = {expr}\ndistinct primes: {len(factors)}\ndivisor count: {divs}"
 
 
 def main():

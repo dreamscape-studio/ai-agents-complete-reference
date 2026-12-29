@@ -1,6 +1,7 @@
 ---
 name: illustration-style-guide
 description: "Use when defining a repeatable illustration style for a product, book, or campaign."
+license: MIT
 ---
 
 # Illustration Style Guide

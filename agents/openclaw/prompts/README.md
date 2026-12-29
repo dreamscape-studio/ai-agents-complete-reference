@@ -51,23 +51,23 @@ Ready-to-copy prompts for operating, auditing and bounding a self-hosted OpenCla
 
 Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
 
-- [Prompt: schedule overlap and quiet-hours audit](prompts-schedule-overlap-audit.md) — Finding colliding jobs and night-time noise.
-- [Prompt: skill update review before accepting](prompts-skill-update-review.md) — Diffing a skill update before it runs with old permissions.
-- [Prompt: ClawHub listing evaluation](prompts-clawhub-listing-evaluation.md) — Judging a marketplace listing before downloading anything.
-- [Prompt: incident response first hour](prompts-incident-first-hour.md) — Containing a compromised or misbehaving agent.
-- [Prompt: host replacement migration](prompts-host-replacement-migration.md) — Moving the gateway to new hardware without losing state.
-- [Prompt: travel mode operator settings](prompts-travel-mode-operator.md) — Running the gateway unattended while you travel.
-- [Prompt: new household member onboarding](prompts-household-member-onboarding.md) — Giving a family member bounded access to a shared agent.
-- [Prompt: decommissioning a Gateway cleanly](prompts-decommission-cleanly.md) — Revoking tokens, exporting state, and wiping the host.
-- [Prompt: Gateway host placement](prompts-gateway-host-placement.md) — Choosing where the self-hosted gateway runs and who can reach it.
-- [Prompt: Web Control UI access control](prompts-control-ui-access.md) — Reaching the dashboard without exposing it beyond a trusted network.
-- [Prompt: terminal operator session discipline](prompts-terminal-operator-session.md) — Using the terminal interface for operator work with a paper trail.
-- [Prompt: multi-agent role separation](prompts-multi-agent-roles.md) — Splitting work across agents with distinct tools and workspaces.
-- [Prompt: browser profile isolation per agent](prompts-browser-profile-isolation.md) — Keeping browser sessions and cookies separate by agent purpose.
-- [Prompt: shell execution guardrails](prompts-shell-command-guardrails.md) — Deciding which commands run freely, ask first, or never run.
-- [Prompt: web search source rules](prompts-web-search-source-rules.md) — Ranking sources the agent may trust for operator decisions.
-- [Prompt: third-party skill vetting before install](prompts-skill-install-vetting.md) — Reading a skill's code and permissions before it runs on your host.
-- [Prompt: plugin permission review](prompts-plugin-permission-review.md) — Checking what a plugin can read, write, and send.
-- [Prompt: workspace memory file curation](prompts-workspace-memory-curation.md) — Keeping memory files accurate, deduplicated, and reviewable.
-- [Prompt: scheduled background operation](prompts-scheduled-background-jobs.md) — Recurring checks that run through the gateway while you are away.
-- [Prompt: iPhone or iPad pairing scope](prompts-iphone-pairing.md) — Pairing a device for notifications or control with narrow scope.
+- [OpenClaw](prompts-schedule-overlap-audit.md)
+- [OpenClaw](prompts-skill-update-review.md)
+- [OpenClaw](prompts-clawhub-listing-evaluation.md)
+- [OpenClaw](prompts-incident-first-hour.md)
+- [OpenClaw](prompts-host-replacement-migration.md)
+- [OpenClaw](prompts-travel-mode-operator.md)
+- [OpenClaw](prompts-household-member-onboarding.md)
+- [OpenClaw](prompts-decommission-cleanly.md)
+- [OpenClaw](prompts-gateway-host-placement.md)
+- [OpenClaw](prompts-control-ui-access.md)
+- [OpenClaw](prompts-terminal-operator-session.md)
+- [OpenClaw](prompts-multi-agent-roles.md)
+- [OpenClaw](prompts-browser-profile-isolation.md)
+- [OpenClaw](prompts-shell-command-guardrails.md)
+- [OpenClaw](prompts-web-search-source-rules.md)
+- [OpenClaw](prompts-skill-install-vetting.md)
+- [OpenClaw](prompts-plugin-permission-review.md)
+- [OpenClaw](prompts-workspace-memory-curation.md)
+- [OpenClaw](prompts-scheduled-background-jobs.md)
+- [OpenClaw](prompts-iphone-pairing.md)

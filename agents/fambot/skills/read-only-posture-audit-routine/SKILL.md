@@ -1,6 +1,6 @@
 ---
 name: fambot-read-only-posture-audit-routine
-description: Read-Only Posture: Audit Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Read-Only Posture: Audit Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Read-Only Posture: Audit Routine

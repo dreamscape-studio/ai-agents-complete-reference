@@ -1,6 +1,6 @@
 ---
 name: folk-reminders-planning-routine
-description: Reminders and Routines: Planning Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Reminders and Routines: Planning Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Reminders and Routines: Planning Routine

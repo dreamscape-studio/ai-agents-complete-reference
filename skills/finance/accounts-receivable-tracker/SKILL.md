@@ -1,6 +1,7 @@
 ---
 name: accounts-receivable-tracker
 description: "Use to track who owes the business money and chase systematically."
+license: MIT
 ---
 
 # Accounts Receivable Tracker

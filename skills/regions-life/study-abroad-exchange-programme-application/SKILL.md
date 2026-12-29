@@ -1,6 +1,6 @@
 ---
 name: study-abroad-exchange-programme-application
-description: Apply to an exchange programme: eligibility, course match, and home approval.
+description: "Apply to an exchange programme: eligibility, course match, and home approval."
 license: MIT
 ---
 

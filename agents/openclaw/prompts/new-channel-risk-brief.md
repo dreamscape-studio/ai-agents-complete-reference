@@ -24,3 +24,15 @@ Channel completeness varies by release; verify live.
 Keep the gate explicit: sending in your name, spending, changing accounts or
 widening access waits for your yes, and evidence you can check independently
 closes the task.
+
+## Copy-ready prompt
+
+```text
+Help me with new channel risk brief.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

@@ -1,6 +1,6 @@
 ---
 name: genspark-event-plan-pack
-description: Use Genspark to produce an event plan pack: run sheet, budget sheet, vendor list and risk notes, with credit budgeting and source checking built in.
+description: "Use Genspark to produce an event plan pack: run sheet, budget sheet, vendor list and risk notes, with credit budgeting and source checking built in."
 ---
 
 # Event Plan Pack with Genspark

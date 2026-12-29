@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     hours=a.order_lines/a.lines_per_hour; pickers=math.ceil(hours/a.window_hours)
-    return f"picker-hours needed: {hours:.2f}\npickers for {a.window_hours}h window: {pickers}" 
+    return f"picker-hours needed: {hours:.2f}\npickers for {a.window_hours}h window: {pickers}"
 
 
 def main():

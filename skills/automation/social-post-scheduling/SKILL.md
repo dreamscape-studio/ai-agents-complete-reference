@@ -1,6 +1,7 @@
 ---
 name: social-post-scheduling
 description: "Use when scheduling social media posts in batches with approval and timing rules."
+license: MIT
 ---
 
 # Social Post Scheduling

@@ -1,6 +1,6 @@
 ---
 name: doti-app-versus-text-choice
-description: App Versus Text Choice with Doti, the texting AI assistant. Use when: You have an iPhone and wonder whether to install the optional app.
+description: "App Versus Text Choice with Doti, the texting AI assistant. Use when: You have an iPhone and wonder whether to install the optional app."
 ---
 
 # App Versus Text Choice (Doti)

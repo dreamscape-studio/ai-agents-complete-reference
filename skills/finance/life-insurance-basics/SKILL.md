@@ -1,6 +1,7 @@
 ---
 name: life-insurance-basics
 description: "Use to explain term versus permanent life insurance concepts."
+license: MIT
 ---
 
 # Life Insurance Basics

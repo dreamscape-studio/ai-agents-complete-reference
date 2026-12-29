@@ -35,29 +35,10 @@ Record minibar consumption and restocking by room for billing accuracy.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Item
-
-
-## Par level
-
-
-## Found
-
-
-## Consumed
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Item
@@ -73,10 +54,29 @@ Record minibar consumption and restocking by room for billing accuracy.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Item
+
+
+## Par level
+
+
+## Found
+
+
+## Consumed
+
+- [
+
+##
+
+
+##
 
 
 ## ]

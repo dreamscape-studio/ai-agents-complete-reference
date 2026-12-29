@@ -1,6 +1,7 @@
 ---
 name: portrait-lighting-setup
 description: "Use when planning portrait lighting with window light, one flash, or a small studio kit."
+license: MIT
 ---
 
 # Portrait Lighting Setup

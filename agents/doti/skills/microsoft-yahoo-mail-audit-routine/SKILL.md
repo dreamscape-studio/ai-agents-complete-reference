@@ -1,6 +1,6 @@
 ---
 name: doti-microsoft-yahoo-mail-audit-routine
-description: Microsoft and Yahoo Mail: Audit Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Microsoft and Yahoo Mail: Audit Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Microsoft and Yahoo Mail: Audit Routine

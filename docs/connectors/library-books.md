@@ -11,7 +11,7 @@
 
 ## What connecting enables
 
-Connecting Libraries and ebooks generally lets an agent catalogue search, holds, reading lists and summaries of books you provide, using your real
+Connecting Libraries and ebooks generally lets an agent work with catalogue search, holds, reading lists and summaries of books you provide, using your real
 account data instead of guesses. Reading and summarising are the safest
 starting point; actions that change data, notify people, publish content or
 move money should stay behind explicit approval until you trust the setup.
@@ -62,3 +62,5 @@ move money should stay behind explicit approval until you trust the setup.
 See also: [Connectors overview](../04-connectors.md) ·
 [Limits and safety](../06-limits-and-safety.md) ·
 [All connector guides](README.md)
+
+Guide checked 2026-12-29 against the general documented shape of this service category. Availability of an official agent connector for this specific service is NOT VERIFIED unless the page says otherwise; product names belong to their makers, no affiliation is implied, and this guide is MIT-licensed original text.

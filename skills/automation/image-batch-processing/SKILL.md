@@ -1,6 +1,7 @@
 ---
 name: image-batch-processing
 description: "Use when resizing, converting, or watermarking many images in one automated pass."
+license: MIT
 ---
 
 # Image Batch Processing

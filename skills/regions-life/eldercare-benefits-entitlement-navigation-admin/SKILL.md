@@ -1,6 +1,6 @@
 ---
 name: eldercare-benefits-entitlement-navigation-admin
-description: Navigate benefits and entitlements administratively: eligibility, evidence, and renewals.
+description: "Navigate benefits and entitlements administratively: eligibility, evidence, and renewals."
 license: MIT
 ---
 

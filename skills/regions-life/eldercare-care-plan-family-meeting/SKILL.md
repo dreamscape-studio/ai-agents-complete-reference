@@ -1,6 +1,6 @@
 ---
 name: eldercare-care-plan-family-meeting
-description: Run a family care-plan meeting: needs, roles, costs, and review dates agreed in writing.
+description: "Run a family care-plan meeting: needs, roles, costs, and review dates agreed in writing."
 license: MIT
 ---
 

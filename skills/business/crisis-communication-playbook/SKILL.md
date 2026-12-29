@@ -1,6 +1,7 @@
 ---
 name: crisis-communication-playbook
 description: "Use to prepare holding statements and roles before a crisis hits."
+license: MIT
 ---
 
 # Crisis Communication Playbook

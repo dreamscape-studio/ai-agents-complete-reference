@@ -1,6 +1,7 @@
 ---
 name: seo-keyword-research-plan
 description: "Use to research keywords by intent, volume, and difficulty for a site."
+license: MIT
 ---
 
 # SEO Keyword Research Plan

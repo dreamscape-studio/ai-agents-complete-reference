@@ -1,6 +1,6 @@
 ---
 name: parenting-bullying-response-support-plan
-description: Support a child facing bullying: evidence, school escalation, and emotional backing.
+description: "Support a child facing bullying: evidence, school escalation, and emotional backing."
 license: MIT
 ---
 

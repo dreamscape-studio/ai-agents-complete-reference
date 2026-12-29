@@ -1,6 +1,7 @@
 ---
 name: writing-sprint-planner
 description: "Use to plan writing sprints that produce a draft by a deadline."
+license: MIT
 ---
 
 # Writing Sprint Planner

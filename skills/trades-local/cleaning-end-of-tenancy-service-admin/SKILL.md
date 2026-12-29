@@ -1,6 +1,6 @@
 ---
 name: cleaning-end-of-tenancy-service-admin
-description: Administer end-of-tenancy cleans: inventory standards, photos, guarantees.
+description: "Administer end-of-tenancy cleans: inventory standards, photos, guarantees."
 license: MIT
 ---
 

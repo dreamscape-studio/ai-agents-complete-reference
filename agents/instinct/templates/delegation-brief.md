@@ -40,3 +40,16 @@ Access has been invite/waitlist controlled and general availability is NOT VERIF
 ---
 
 [Back to templates index](../templates/README.md) | [Instinct overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | delegation brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

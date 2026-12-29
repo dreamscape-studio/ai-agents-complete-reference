@@ -1,6 +1,6 @@
 ---
 name: fambot-school-closures-onboarding-routine
-description: School Closure and Delay Alerts: Onboarding Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "School Closure and Delay Alerts: Onboarding Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # School Closure and Delay Alerts: Onboarding Routine

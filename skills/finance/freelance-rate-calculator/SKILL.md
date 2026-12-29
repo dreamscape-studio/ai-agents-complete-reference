@@ -1,6 +1,7 @@
 ---
 name: freelance-rate-calculator
 description: "Use to calculate a freelance hourly or day rate from income needs and billable hours."
+license: MIT
 ---
 
 # Freelance Rate Calculator

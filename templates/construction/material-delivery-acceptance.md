@@ -36,10 +36,10 @@ Accept or reject a site delivery against order, quantity, and condition.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Item
@@ -55,10 +55,10 @@ Accept or reject a site delivery against order, quantity, and condition.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

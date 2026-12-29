@@ -1,6 +1,6 @@
 ---
 name: hvac-thermostat-controls-upgrade-admin
-description: Administer heating controls upgrades: programmers, smart thermostats, zoning.
+description: "Administer heating controls upgrades: programmers, smart thermostats, zoning."
 license: MIT
 ---
 

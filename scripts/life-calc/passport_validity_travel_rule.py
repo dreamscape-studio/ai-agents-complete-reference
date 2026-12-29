@@ -21,7 +21,7 @@ def run(a):
     expiry=datetime.strptime(a.expiry,"%Y-%m-%d").date()
     ret=datetime.strptime(a.return_date,"%Y-%m-%d").date()
     required=ret+timedelta(days=a.months_required*30)
-    return f"expiry: {expiry}\nvalidity needed until approx: {required}\nmeets rule: {expiry>=required}\nmargin days: {(expiry-required).days}" 
+    return f"expiry: {expiry}\nvalidity needed until approx: {required}\nmeets rule: {expiry>=required}\nmargin days: {(expiry-required).days}"
 
 
 def main():

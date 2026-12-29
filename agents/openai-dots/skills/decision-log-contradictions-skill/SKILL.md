@@ -1,6 +1,6 @@
 ---
 name: decision-log-contradictions-skill
-description: Skill: decision log contradiction surfacing for OpenAI dots — recording decisions and surfacing later work that contradicts them. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: decision log contradiction surfacing for OpenAI dots — recording decisions and surfacing later work that contradicts them. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: decision log contradiction surfacing — OpenAI dots

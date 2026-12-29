@@ -6,16 +6,18 @@
 
 ## Documented capabilities
 
-| Search, download and manage open-weight models from Hugging Face with hardware-fit guidance | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Graphical chat with local models, vision input with compatible models, multi-model comparison | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Chat with local documents entirely offline (built-in RAG) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Local API server on localhost:1234: OpenAI-compatible, Anthropic-compatible /v1/messages and native REST endpoints | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Tool use / function calling and structured JSON-schema output through APIs and SDKs | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| MCP host via mcp.json with per-tool-call confirmation dialogs | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| TypeScript plugins and shareable presets/per-model defaults via the LM Studio Hub | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| lms CLI for downloading, loading and listing models and managing the server | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| llmster headless daemon running the core as a background service without a GUI | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| MIT TypeScript and Python SDKs with agentic tool use; parallel requests, continuous batching and speculative decoding | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Capability | Verify |
+|---|---|
+| Search, download and manage open-weight models from Hugging Face with hardware-fit guidance | Verify with one low-stakes real task and compare against your own records |
+| Graphical chat with local models, vision input with compatible models, multi-model comparison | Check the approval gate before anything sends, spends or deletes |
+| Chat with local documents entirely offline (built-in RAG) | Test export and deletion before depending on this |
+| Local API server on localhost:1234: OpenAI-compatible, Anthropic-compatible /v1/messages and native REST endpoints | Confirm current limits on the official page; pricing and caps change quietly |
+| Tool use / function calling and structured JSON-schema output through APIs and SDKs | Keep secrets and other people's private data out of the first test |
+| MCP host via mcp.json with per-tool-call confirmation dialogs | Measure time and corrections, not just whether it answered |
+| TypeScript plugins and shareable presets/per-model defaults via the LM Studio Hub | Re-check after updates; documented behaviour can drift |
+| lms CLI for downloading, loading and listing models and managing the server | Name the evidence that proves it worked before you start |
+| llmster headless daemon running the core as a background service without a GUI | Try the failure case once: missing input, wrong name, tight deadline |
+| MIT TypeScript and Python SDKs with agentic tool use; parallel requests, continuous batching and speculative decoding | Save the output where you will find it again, dated |
 
 ## How to delegate well
 

@@ -56,3 +56,16 @@ Done means the pack index exists and has been checked against the source system 
 - [All Manus templates](README.md)
 - [Manus overview](../README.md)
 - [Safety and privacy](../safety-and-privacy.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | training pack index |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

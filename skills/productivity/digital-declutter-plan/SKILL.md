@@ -1,6 +1,7 @@
 ---
 name: digital-declutter-plan
 description: "Use to declutter devices, cloud storage, and subscriptions systematically."
+license: MIT
 ---
 
 # Digital Declutter Plan

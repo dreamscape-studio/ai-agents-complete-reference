@@ -1,6 +1,7 @@
 ---
 name: second-brain-organizer
 description: "Use to organise saved knowledge into projects, areas, resources, and archives."
+license: MIT
 ---
 
 # Second Brain Organizer

@@ -1,6 +1,6 @@
 ---
 name: proactive-recommendations-skill
-description: Skill: proactive recommendation triage for Orbits — approving or dismissing Bit suggestions with reasons. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: proactive recommendation triage for Orbits — approving or dismissing Bit suggestions with reasons. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: proactive recommendation triage — Orbits

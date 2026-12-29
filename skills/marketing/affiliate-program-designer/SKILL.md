@@ -1,6 +1,7 @@
 ---
 name: affiliate-program-designer
 description: "Use to design an affiliate program with commissions and fraud controls."
+license: MIT
 ---
 
 # Affiliate Program Designer

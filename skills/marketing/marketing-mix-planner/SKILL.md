@@ -1,6 +1,7 @@
 ---
 name: marketing-mix-planner
 description: "Use to plan product, price, place, and promotion as one coherent mix."
+license: MIT
 ---
 
 # Marketing Mix Planner

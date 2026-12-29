@@ -14,9 +14,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://www.ohai.ai/how-it-works/>
-- <https://www.ohai.ai/about-us/>
-- <https://www.ohai.ai/features/ai-household-collaboration-tools/>
 
 ## Method and honesty notes
 

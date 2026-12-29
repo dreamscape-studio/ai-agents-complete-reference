@@ -1,6 +1,7 @@
 ---
 name: video-thumbnail-design
 description: "Use when designing thumbnails that earn clicks honestly at small sizes."
+license: MIT
 ---
 
 # Video Thumbnail Design

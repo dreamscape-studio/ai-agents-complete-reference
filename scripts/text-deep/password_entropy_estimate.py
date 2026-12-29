@@ -22,7 +22,7 @@ def run(a):
         if re.search(pattern,p): pool+=size
     bits=len(p)*math.log2(pool) if pool else 0
     band="weak" if bits<40 else ("fair" if bits<60 else ("strong" if bits<90 else "very strong"))
-    return f"length: {len(p)}\npool size: {pool}\nentropy bits approx: {bits:.1f} ({band})" 
+    return f"length: {len(p)}\npool size: {pool}\nentropy bits approx: {bits:.1f} ({band})"
 
 
 def main():

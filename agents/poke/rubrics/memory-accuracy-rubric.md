@@ -10,11 +10,11 @@ Memory list, corrections made.
 
 ## Criteria (0 = absent, 1 = partial, 2 = strong)
 
-- [ ] Facts current — score 0/1/2, evidence: 
-- [ ] No stale roles/addresses — score 0/1/2, evidence: 
-- [ ] Preferences testable — score 0/1/2, evidence: 
-- [ ] Exclusions respected — score 0/1/2, evidence: 
-- [ ] Deletions confirmed — score 0/1/2, evidence: 
+- [ ] Facts current — score 0/1/2, evidence:
+- [ ] No stale roles/addresses — score 0/1/2, evidence:
+- [ ] Preferences testable — score 0/1/2, evidence:
+- [ ] Exclusions respected — score 0/1/2, evidence:
+- [ ] Deletions confirmed — score 0/1/2, evidence:
 
 ## Automatic fail
 

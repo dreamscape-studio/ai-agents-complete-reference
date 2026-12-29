@@ -1,6 +1,6 @@
 ---
 name: environmental-engineer-career-path
-description: "Plan entry and progression as a environmental engineer, covering the entry route, core tools, and water treatment, remediation, and emissions control."
+description: "Plan entry and progression as an environmental engineer, covering the entry route, core tools, and water treatment, remediation, and emissions control."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / engineering
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Environmental Engineer in engineering, especially around water treatment, remediation, and emissions control. Use it to turn the entry route (environmental engineering degree and chartered route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Environmental Engineer in engineering, especially around water treatment, remediation, and emissions control. Use it to turn the entry route (environmental engineering degree and chartered route) into dated milestones with supervised evidence.
 
 ## Inputs
 

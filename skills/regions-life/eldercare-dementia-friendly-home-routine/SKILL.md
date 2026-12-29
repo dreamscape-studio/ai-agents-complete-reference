@@ -1,6 +1,6 @@
 ---
 name: eldercare-dementia-friendly-home-routine
-description: Design a dementia-friendly home routine: cues, safety, calm, and familiar anchors.
+description: "Design a dementia-friendly home routine: cues, safety, calm, and familiar anchors."
 license: MIT
 ---
 

@@ -21,7 +21,7 @@ def run(a):
     def pct(p):
         k=(len(vals)-1)*p; lo=math.floor(k); hi=math.ceil(k)
         return vals[lo] if lo==hi else vals[lo]+(vals[hi]-vals[lo])*(k-lo)
-    return f"tickets: {len(vals)}\nmedian h: {pct(0.5):.2f}\np90 h: {pct(0.9):.2f}\nmean h: {statistics.mean(vals):.2f}" 
+    return f"tickets: {len(vals)}\nmedian h: {pct(0.5):.2f}\np90 h: {pct(0.9):.2f}\nmean h: {statistics.mean(vals):.2f}"
 
 
 def main():

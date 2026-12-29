@@ -5,3 +5,5 @@
 - **Audio:** text-to-speech, multi-voice podcasts, voice-note transcription (long recordings need chunking). No recognizing a song from its audio and no fetching recorded music.
 - **Quality:** review every output visually and audibly before publishing; text inside images, hands, and fine detail are common error spots.
 - **Licences:** outputs of external tools may be restricted to noncommercial use; check before any commercial use of an asset.
+
+Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 46 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

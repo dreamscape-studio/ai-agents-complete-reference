@@ -1,6 +1,6 @@
 ---
 name: parenting-music-practice-routine
-description: Build a music practice routine: short daily sessions, goals, and parent role limits.
+description: "Build a music practice routine: short daily sessions, goals, and parent role limits."
 license: MIT
 ---
 

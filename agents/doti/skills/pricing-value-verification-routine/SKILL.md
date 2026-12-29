@@ -1,6 +1,6 @@
 ---
 name: doti-pricing-value-verification-routine
-description: Pricing and Value Review: Verification Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Pricing and Value Review: Verification Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Pricing and Value Review: Verification Routine

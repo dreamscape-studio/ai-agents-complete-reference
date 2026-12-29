@@ -1,6 +1,7 @@
 ---
 name: search-interface-design
 description: "Use when designing search boxes, suggestions, filters, and results pages."
+license: MIT
 ---
 
 # Search Interface Design

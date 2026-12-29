@@ -1,6 +1,6 @@
 ---
 name: fambot-child-data-privacy-escalation-routine
-description: Child Data Privacy Review: Escalation Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Child Data Privacy Review: Escalation Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Child Data Privacy Review: Escalation Routine

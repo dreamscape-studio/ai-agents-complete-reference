@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     import zlib
     data=a.text.encode()
-    return f"bytes: {len(data)}\ncrc32: {zlib.crc32(data)&0xffffffff:08x}\nadler32: {zlib.adler32(data)&0xffffffff:08x}" 
+    return f"bytes: {len(data)}\ncrc32: {zlib.crc32(data)&0xffffffff:08x}\nadler32: {zlib.adler32(data)&0xffffffff:08x}"
 
 
 def main():

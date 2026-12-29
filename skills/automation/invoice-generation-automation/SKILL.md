@@ -1,6 +1,7 @@
 ---
 name: invoice-generation-automation
 description: "Use when generating invoices from orders, timesheets, or subscriptions automatically."
+license: MIT
 ---
 
 # Invoice Generation Automation

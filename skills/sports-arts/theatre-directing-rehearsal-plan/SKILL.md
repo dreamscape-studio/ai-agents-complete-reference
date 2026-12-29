@@ -1,6 +1,6 @@
 ---
 name: theatre-directing-rehearsal-plan
-description: Plan theatre directing: concept, casting, blocking, technical rehearsals.
+description: "Plan theatre directing: concept, casting, blocking, technical rehearsals."
 license: MIT
 ---
 

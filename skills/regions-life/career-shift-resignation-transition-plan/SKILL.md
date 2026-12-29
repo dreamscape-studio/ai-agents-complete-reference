@@ -1,6 +1,6 @@
 ---
 name: career-shift-resignation-transition-plan
-description: Resign professionally: notice, handover, relationships, and records to keep.
+description: "Resign professionally: notice, handover, relationships, and records to keep."
 license: MIT
 ---
 

@@ -2,9 +2,9 @@
 
 [All scripts](../README.md) · [Repository home](../../README.md)
 
-Status: script only. No finished video is published in this repository yet;
-production needs recording/editing outside this repo. This file is the
-complete shooting script so anyone can produce it.
+Status: produced. A finished 20-second 1280x720 MP4 with sidecar SRT
+subtitles and thumbnail is published in this repository (see ../README.md
+and ../PRODUCTION.md); this file is the shooting script it was built from.
 
 - Length: 60-90 seconds. Format: 16:9 and 9:16 cuts. Captions burned in.
 - Hook (0-5s): state the problem this feature solves, on camera or voiceover.

@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     y=[float(v) for v in a.values.split(",") if v.strip()]
     area=a.dx*(sum(y)-(y[0]+y[-1])/2)
-    return f"points: {len(y)}\ntrapezoidal integral: {area:.6f}" 
+    return f"points: {len(y)}\ntrapezoidal integral: {area:.6f}"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: doti-trip-planning-documentation-routine
-description: Trip and Weekend Planning: Documentation Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Trip and Weekend Planning: Documentation Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Trip and Weekend Planning: Documentation Routine

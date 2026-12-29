@@ -21,7 +21,7 @@ def run(a):
     for r in a.risks.split(","):
         name,prob,impact=r.split(":"); emv=float(prob)/100*float(impact); total+=emv
         rows.append(f"{name}: {prob}% x {impact} = EMV {emv:.2f}")
-    return "\n".join(rows)+f"\ntotal contingency (sum EMV): {total:.2f}" 
+    return "\n".join(rows)+f"\ntotal contingency (sum EMV): {total:.2f}"
 
 
 def main():

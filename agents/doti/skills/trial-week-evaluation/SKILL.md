@@ -1,6 +1,6 @@
 ---
 name: doti-trial-week-evaluation
-description: Trial Week Evaluation with Doti, the texting AI assistant. Use when: The 7-day free trial is running and a $200/month decision looms.
+description: "Trial Week Evaluation with Doti, the texting AI assistant. Use when: The 7-day free trial is running and a $200/month decision looms."
 ---
 
 # Trial Week Evaluation (Doti)

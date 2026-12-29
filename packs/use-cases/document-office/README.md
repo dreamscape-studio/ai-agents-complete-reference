@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-40 skills selected across agent references by documented skill names. Install with:
+65 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase document-office --target ./agent-skills
@@ -10,11 +10,16 @@ python3 tools/agentref.py install-usecase document-office --target ./agent-skill
 
 Skills:
 
+- [document-ingestion](../../../agents/anythingllm/skills/document-ingestion/SKILL.md) (anythingllm)
+- [document-ingestion-review](../../../agents/anythingllm/skills/document-ingestion-review/SKILL.md) (anythingllm)
 - [family-documents-location-talk](../../../agents/ask-proxy/skills/family-documents-location-talk/SKILL.md) (ask-proxy)
 - [car-service-and-document-expiry-watch](../../../agents/caddy/skills/car-service-and-document-expiry-watch/SKILL.md) (caddy)
 - [document-finding-across-drive-and-notion](../../../agents/caddy/skills/document-finding-across-drive-and-notion/SKILL.md) (caddy)
 - [tax-document-gathering-reminders](../../../agents/caddy/skills/tax-document-gathering-reminders/SKILL.md) (caddy)
 - [calendar-integration-documentation-routine](../../../agents/comma/skills/calendar-integration-documentation-routine/SKILL.md) (comma)
+- [book-chapter-structuring](../../../agents/delphi/skills/book-chapter-structuring/SKILL.md) (delphi)
+- [citation-quality-review](../../../agents/delphi/skills/citation-quality-review/SKILL.md) (delphi)
+- [contact-import-hygiene](../../../agents/delphi/skills/contact-import-hygiene/SKILL.md) (delphi)
 - [fax-and-document-sending](../../../agents/doti/skills/fax-and-document-sending/SKILL.md) (doti)
 - [fax-documents-onboarding-routine](../../../agents/doti/skills/fax-documents-onboarding-routine/SKILL.md) (doti)
 - [trip-planning-documentation-routine](../../../agents/doti/skills/trip-planning-documentation-routine/SKILL.md) (doti)
@@ -33,6 +38,10 @@ Skills:
 - [spreadsheet-cleaning](../../../agents/genspark/skills/spreadsheet-cleaning/SKILL.md) (genspark)
 - [spreadsheet-formula-audit](../../../agents/genspark/skills/spreadsheet-formula-audit/SKILL.md) (genspark)
 - [travel-itinerary-document](../../../agents/genspark/skills/travel-itinerary-document/SKILL.md) (genspark)
+- [documentation-writing](../../../agents/goose/skills/documentation-writing/SKILL.md) (goose)
+- [documentation-writing-review](../../../agents/goose/skills/documentation-writing-review/SKILL.md) (goose)
+- [private-document-question-answering](../../../agents/gpt4all/skills/private-document-question-answering/SKILL.md) (gpt4all)
+- [private-document-question-answering-review](../../../agents/gpt4all/skills/private-document-question-answering-review/SKILL.md) (gpt4all)
 - [document-summarisation](../../../agents/grok-bot/skills/document-summarisation/SKILL.md) (grok-bot)
 - [document-summarisation-skill](../../../agents/grok-bot/skills/document-summarisation-skill/SKILL.md) (grok-bot)
 - [spreadsheet-cleanup-bot](../../../agents/grok-bot/skills/spreadsheet-cleanup-bot/SKILL.md) (grok-bot)
@@ -40,8 +49,14 @@ Skills:
 - [will-and-documents-admin](../../../agents/hark-pro/skills/will-and-documents-admin/SKILL.md) (hark-pro)
 - [document-retrieval-brief](../../../agents/instinct/skills/document-retrieval-brief/SKILL.md) (instinct)
 - [travel-document-readiness](../../../agents/instinct/skills/travel-document-readiness/SKILL.md) (instinct)
+- [long-document-local-analysis](../../../agents/jan/skills/long-document-local-analysis/SKILL.md) (jan)
+- [long-document-local-analysis-review](../../../agents/jan/skills/long-document-local-analysis-review/SKILL.md) (jan)
+- [multilingual-documents](../../../agents/khoj/skills/multilingual-documents/SKILL.md) (khoj)
+- [multilingual-documents-review](../../../agents/khoj/skills/multilingual-documents-review/SKILL.md) (khoj)
 - [document-summary-to-action](../../../agents/lindy/skills/document-summary-to-action/SKILL.md) (lindy)
 - [spreadsheet-update-from-email](../../../agents/lindy/skills/spreadsheet-update-from-email/SKILL.md) (lindy)
+- [chat-with-documents-offline-rag-workflow](../../../agents/lm-studio/skills/chat-with-documents-offline-rag-workflow/SKILL.md) (lm-studio)
+- [chat-with-documents-offline-rag-workflow-review](../../../agents/lm-studio/skills/chat-with-documents-offline-rag-workflow-review/SKILL.md) (lm-studio)
 - [document-conversion-review](../../../agents/manus/skills/document-conversion-review/SKILL.md) (manus)
 - [pdf-extraction-checking](../../../agents/manus/skills/pdf-extraction-checking/SKILL.md) (manus)
 - [policy-document-draft](../../../agents/manus/skills/policy-document-draft/SKILL.md) (manus)
@@ -50,3 +65,13 @@ Skills:
 - [pdf-brief-parse-skill](../../../agents/martin/skills/pdf-brief-parse-skill/SKILL.md) (martin)
 - [drive-document-summary](../../../agents/maverick/skills/drive-document-summary/SKILL.md) (maverick)
 - [document-expiry-tracking](../../../agents/ohai/skills/document-expiry-tracking/SKILL.md) (ohai)
+- [rag-over-local-documents](../../../agents/ollama/skills/rag-over-local-documents/SKILL.md) (ollama)
+- [rag-over-local-documents-review](../../../agents/ollama/skills/rag-over-local-documents-review/SKILL.md) (ollama)
+- [summarising-local-documents](../../../agents/ollama/skills/summarising-local-documents/SKILL.md) (ollama)
+- [summarising-local-documents-review](../../../agents/ollama/skills/summarising-local-documents-review/SKILL.md) (ollama)
+- [desktop-office-document-work](../../../agents/open-interpreter/skills/desktop-office-document-work/SKILL.md) (open-interpreter)
+- [desktop-office-document-work-review](../../../agents/open-interpreter/skills/desktop-office-document-work-review/SKILL.md) (open-interpreter)
+- [document-upload-and-extraction](../../../agents/open-webui/skills/document-upload-and-extraction/SKILL.md) (open-webui)
+- [document-upload-and-extraction-review](../../../agents/open-webui/skills/document-upload-and-extraction-review/SKILL.md) (open-webui)
+- [document-upload-training](../../../agents/personal-ai/skills/document-upload-training/SKILL.md) (personal-ai)
+- [document-upload-training-review](../../../agents/personal-ai/skills/document-upload-training-review/SKILL.md) (personal-ai)

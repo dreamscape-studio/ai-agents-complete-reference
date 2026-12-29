@@ -1,6 +1,6 @@
 ---
 name: eldercare-transport-to-appointments-plan
-description: Plan transport to appointments: booking lead times, escorts, and backup options.
+description: "Plan transport to appointments: booking lead times, escorts, and backup options."
 license: MIT
 ---
 

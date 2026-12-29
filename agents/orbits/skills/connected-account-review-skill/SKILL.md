@@ -1,6 +1,6 @@
 ---
 name: connected-account-review-skill
-description: Skill: connected account permission review for Orbits — email and calendar connections checked monthly. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: connected account permission review for Orbits — email and calendar connections checked monthly. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: connected account permission review — Orbits

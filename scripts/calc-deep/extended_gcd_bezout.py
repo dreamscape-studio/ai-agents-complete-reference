@@ -20,7 +20,7 @@ def run(a):
     old_r,r=a.a_val,a.b_val; old_s,s=1,0; old_t,t=0,1
     while r:
         q=old_r//r; old_r,r=r,old_r-q*r; old_s,s=s,old_s-q*s; old_t,t=t,old_t-q*t
-    return f"gcd: {old_r}\nBezout: {old_s}*{a.a_val} + {old_t}*{a.b_val} = {old_s*a.a_val+old_t*a.b_val}\nlcm: {abs(a.a_val*a.b_val)//old_r}" 
+    return f"gcd: {old_r}\nBezout: {old_s}*{a.a_val} + {old_t}*{a.b_val} = {old_s*a.a_val+old_t*a.b_val}\nlcm: {abs(a.a_val*a.b_val)//old_r}"
 
 
 def main():

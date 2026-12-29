@@ -1,6 +1,6 @@
 ---
 name: locksmith-emergency-lockout-admin
-description: Administer lockout call-outs: identity checks, pricing transparency, records.
+description: "Administer lockout call-outs: identity checks, pricing transparency, records."
 license: MIT
 ---
 

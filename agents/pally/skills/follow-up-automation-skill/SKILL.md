@@ -1,6 +1,6 @@
 ---
 name: follow-up-automation-skill
-description: Skill: follow-up automation sequences for Pally — polite chases that stop on reply or after N tries. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: follow-up automation sequences for Pally — polite chases that stop on reply or after N tries. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: follow-up automation sequences — Pally

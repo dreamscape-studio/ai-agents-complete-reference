@@ -1,6 +1,6 @@
 ---
 name: doti-purchase-approval-gate
-description: Purchase Approval Gate with Doti, the texting AI assistant. Use when: Doti can assist with purchases; you want a hard ceiling.
+description: "Purchase Approval Gate with Doti, the texting AI assistant. Use when: Doti can assist with purchases; you want a hard ceiling."
 ---
 
 # Purchase Approval Gate (Doti)

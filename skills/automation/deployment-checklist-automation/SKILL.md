@@ -1,6 +1,7 @@
 ---
 name: deployment-checklist-automation
 description: "Use when automating pre-deployment checks: tests, backups, approvals, and rollback readiness."
+license: MIT
 ---
 
 # Deployment Checklist Automation

@@ -1,6 +1,6 @@
 ---
 name: career-shift-disability-accommodation-request-admin
-description: Administer a workplace accommodation request: needs, evidence, and follow-up records.
+description: "Administer a workplace accommodation request: needs, evidence, and follow-up records."
 license: MIT
 ---
 

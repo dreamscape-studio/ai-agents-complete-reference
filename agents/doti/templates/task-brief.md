@@ -19,3 +19,16 @@ Stop when: [condition or date]
 
 ## Note
 Fill every line; blanks become Doti's guesses.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | task brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

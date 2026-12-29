@@ -1,6 +1,6 @@
 ---
 name: lindy-partner-update-drafts
-description: Partner update drafts with Lindy: drafting partner updates from pipeline and product notes.
+description: "Partner update drafts with Lindy: drafting partner updates from pipeline and product notes."
 ---
 
 # Partner update drafts — Lindy skill

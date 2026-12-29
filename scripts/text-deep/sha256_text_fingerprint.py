@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     import hashlib
     data=a.text.encode()
-    return f"sha256: {hashlib.sha256(data).hexdigest()}\nsha1: {hashlib.sha1(data).hexdigest()}" 
+    return f"sha256: {hashlib.sha256(data).hexdigest()}\nsha1: {hashlib.sha1(data).hexdigest()}"
 
 
 def main():

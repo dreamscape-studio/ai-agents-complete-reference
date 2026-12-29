@@ -1,6 +1,7 @@
 ---
 name: broken-link-checker
 description: "Use when scanning sites and documents for dead links on a schedule."
+license: MIT
 ---
 
 # Broken Link Checker

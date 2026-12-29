@@ -1,6 +1,6 @@
 ---
 name: elearning-developer-career-path
-description: "Plan entry and progression as a e-learning developer, covering the entry route, core tools, and interactive modules and SCORM or xAPI packaging."
+description: "Plan entry and progression as an e-learning developer, covering the entry route, core tools, and interactive modules and SCORM or xAPI packaging."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / education technology
 
 ## When to use
 
-You are entering, retraining into, or progressing as a E-Learning Developer in education technology, especially around interactive modules and SCORM or xAPI packaging. Use it to turn the entry route (digital learning portfolio and vendor certifications) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an E-Learning Developer in education technology, especially around interactive modules and SCORM or xAPI packaging. Use it to turn the entry route (digital learning portfolio and vendor certifications) into dated milestones with supervised evidence.
 
 ## Inputs
 

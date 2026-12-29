@@ -33,7 +33,7 @@ Record small jobs done by the hour with materials and customer sign-off.
 
 - [
 
-## 
+##
 
 
 ## ]; Job
@@ -46,7 +46,7 @@ Record small jobs done by the hour with materials and customer sign-off.
 
 - [
 
-## 
+##
 
 
 ## ]; Job
@@ -59,7 +59,7 @@ Record small jobs done by the hour with materials and customer sign-off.
 
 - [
 
-## 
+##
 
 
 ## ]

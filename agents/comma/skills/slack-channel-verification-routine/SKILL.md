@@ -1,6 +1,6 @@
 ---
 name: comma-slack-channel-verification-routine
-description: Slack Channel Operations: Verification Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Slack Channel Operations: Verification Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Slack Channel Operations: Verification Routine

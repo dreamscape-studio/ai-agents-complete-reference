@@ -1,6 +1,6 @@
 ---
 name: folk-memory-erasure-exit-routine
-description: Memory Erasure and Account Deletion: Exit Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Memory Erasure and Account Deletion: Exit Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Memory Erasure and Account Deletion: Exit Routine

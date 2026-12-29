@@ -1,6 +1,6 @@
 ---
 name: comma-free-tier-evaluation
-description: Free Tier Evaluation for Comma, centred on free tier: $0, unlimited chat on included free model, own key for advanced.
+description: "Free Tier Evaluation for Comma, centred on free tier: $0, unlimited chat on included free model, own key for advanced."
 ---
 
 # Free Tier Evaluation

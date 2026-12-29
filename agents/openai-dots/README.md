@@ -1,10 +1,11 @@
+# OpenAI dots — complete reference
+
 [All agents](../README.md) | [Repository home](../../README.md)
 
 **Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with OpenAI. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. OpenAI writes the product name in lowercase: dots; one agent is a dot.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with OpenAI. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. OpenAI writes the product name in lowercase: dots; one agent is a dot.
 
-# OpenAI dots — complete reference
 
 ## What it is
 
@@ -26,7 +27,7 @@ and Switzerland, and are on by default in ChatGPT Enterprise workspaces
 | Launched | 2026-09-29 (DevDay), initially Pro and Business Premium in eligible markets, Enterprise beta |
 | Models (documented) | GPT-6 Astra at launch; GPT-6.1 Terra added 2026-11-03; Plus dots powered predominantly by GPT-6.2 Sol per the 2026-12-01 system card |
 | GitHub repository | No official public product repository found as of 2026-12-25; no star count is claimed. An unrelated third-party repository also named "dots" exists and is not OpenAI's product |
-| Checked | 2026-12-25 |
+| Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
 
@@ -115,3 +116,5 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 OpenAI dots's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

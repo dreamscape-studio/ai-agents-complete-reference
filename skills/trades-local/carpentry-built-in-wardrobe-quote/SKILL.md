@@ -1,6 +1,6 @@
 ---
 name: carpentry-built-in-wardrobe-quote
-description: Quote fitted wardrobes: carcasses, doors, internals, and finish options.
+description: "Quote fitted wardrobes: carcasses, doors, internals, and finish options."
 license: MIT
 ---
 

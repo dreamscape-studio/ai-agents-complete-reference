@@ -1,6 +1,7 @@
 ---
 name: csv-import-automation
 description: "Use when importing recurring CSV files into a database or spreadsheet reliably."
+license: MIT
 ---
 
 # CSV Import Automation

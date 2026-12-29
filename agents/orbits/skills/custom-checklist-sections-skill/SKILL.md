@@ -1,6 +1,6 @@
 ---
 name: custom-checklist-sections-skill
-description: Skill: custom checklist sections design for Orbits — sections that match how your household actually shops or packs. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: custom checklist sections design for Orbits — sections that match how your household actually shops or packs. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: custom checklist sections design — Orbits

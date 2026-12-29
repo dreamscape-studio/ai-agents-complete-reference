@@ -1,6 +1,6 @@
 ---
 name: cleaning-regular-domestic-rota-service
-description: Organise recurring home cleaning: tasks, access, quality checks, cover.
+description: "Organise recurring home cleaning: tasks, access, quality checks, cover."
 license: MIT
 ---
 

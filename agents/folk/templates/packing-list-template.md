@@ -33,3 +33,16 @@ Medicines and documents stay your responsibility; double-check personally.
 - Keep approvals explicit for anything that sends, books, buys, or shares.
 - Set quiet hours and a stop/pause rule for every proactive behaviour.
 - Review memory and connected-app permissions after the first week.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | packing list template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -47,3 +47,16 @@ The garage invoice and renewal documents filed by date. Keep it outside the conv
 - [Pricing and limits](../pricing-and-limits.md)
 - [Sources](../sources.md)
 - [Category index](README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | car service date tracking template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

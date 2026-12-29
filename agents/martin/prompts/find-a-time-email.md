@@ -21,3 +21,15 @@ Draft an email to [person] offering [three windows with timezone] for [duration 
 - Evidence matches the request: named account, dates with timezone, recipients and totals where relevant.
 - Anything Martin could not verify is marked NOT VERIFIED rather than smoothed over.
 - Nothing was sent, spent or moved beyond the approval in the prompt.
+
+## Copy-ready prompt
+
+```text
+Help me with find a time email.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

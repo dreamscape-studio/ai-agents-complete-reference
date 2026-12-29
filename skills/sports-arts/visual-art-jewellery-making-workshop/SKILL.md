@@ -1,6 +1,6 @@
 ---
 name: visual-art-jewellery-making-workshop
-description: Plan jewellery making: design, metalwork, stones, finishing, hallmarking.
+description: "Plan jewellery making: design, metalwork, stones, finishing, hallmarking."
 license: MIT
 ---
 

@@ -25,16 +25,16 @@
 
 10 further original checklists items, each grounded in Rene's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
 
-- [Before Sharing a Health Category](before-sharing-a-health-category.md) — Checks before sharing any Apple Health category with Rene
-- [Before Connecting Calendar Rene](before-connecting-calendar-rene.md) — Checks before connecting calendar to Rene
-- [Before Connecting Email Rene](before-connecting-email-rene.md) — Checks before connecting email in draft-only posture
-- [Before a Travel Week Rene](before-a-travel-week-rene.md) — Checks before a travel week: timelines, cascades, sleep, and fallbacks
-- [Monthly Consent Audit Checklist](monthly-consent-audit-checklist.md) — Monthly checklist auditing health categories and connection scopes
-- [Before Household Sharing](before-household-sharing.md) — Checks before extending Rene to household coordination
-- [After a Channel Switch Rene](after-a-channel-switch-rene.md) — Checks after switching Rene channels
-- [Before a Peak Load Week](before-a-peak-load-week.md) — Checks before a peak-load week: buffers, declines, recovery
-- [Quarterly Memory Review Rene](quarterly-memory-review-rene.md) — Quarterly checklist reviewing Rene memory and routine drift
-- [Before Subscribing Paid Rene](before-subscribing-paid-rene.md) — Checks before subscribing to paid Rene when pricing is NOT VERIFIED
+- [Rene — Before Sharing a Health Category](before-sharing-a-health-category.md) — Checks before sharing any Apple Health category with Rene
+- [Rene — Before Connecting Calendar Rene](before-connecting-calendar-rene.md) — Checks before connecting calendar to Rene
+- [Rene — Before Connecting Email Rene](before-connecting-email-rene.md) — Checks before connecting email in draft-only posture
+- [Rene — Before a Travel Week Rene](before-a-travel-week-rene.md) — Checks before a travel week: timelines, cascades, sleep, and fallbacks
+- [Rene — Monthly Consent Audit Checklist](monthly-consent-audit-checklist.md) — Monthly checklist auditing health categories and connection scopes
+- [Rene — Before Household Sharing](before-household-sharing.md) — Checks before extending Rene to household coordination
+- [Rene — After a Channel Switch Rene](after-a-channel-switch-rene.md) — Checks after switching Rene channels
+- [Rene — Before a Peak Load Week](before-a-peak-load-week.md) — Checks before a peak-load week: buffers, declines, recovery
+- [Rene — Quarterly Memory Review Rene](quarterly-memory-review-rene.md) — Quarterly checklist reviewing Rene memory and routine drift
+- [Rene — Before Subscribing Paid Rene](before-subscribing-paid-rene.md) — Checks before subscribing to paid Rene when pricing is NOT VERIFIED
 
 ---
 Original writing for this unofficial reference under the repository MIT licence. Not affiliated with Rene or its maker; official sources win on conflict. Checked 2026-12-25.

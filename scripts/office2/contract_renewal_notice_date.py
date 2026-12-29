@@ -20,7 +20,7 @@ def run(a):
     from datetime import datetime
     renewal=datetime.strptime(a.renewal_date,"%Y-%m-%d").date()
     notice=renewal-timedelta(days=a.notice_days)
-    return f"renewal: {renewal}\ngive notice by: {notice} ({notice.strftime('%A')})" 
+    return f"renewal: {renewal}\ngive notice by: {notice} ({notice.strftime('%A')})"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: doti-reservation-management
-description: Reservation Management with Doti, the texting AI assistant. Use when: Existing reservations need changing or cancelling.
+description: "Reservation Management with Doti, the texting AI assistant. Use when: Existing reservations need changing or cancelling."
 ---
 
 # Reservation Management (Doti)

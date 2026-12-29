@@ -1,10 +1,11 @@
+# OpenAI dots — safety and privacy
+
 [All agents](../README.md) | [Repository home](../../README.md)
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | **Safety and privacy** | [Sources](sources.md)
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with OpenAI. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. OpenAI writes the product name in lowercase: dots; one agent is a dot.
 
-# OpenAI dots — safety and privacy
 
 Checked 2026-12-25 from OpenAI's dots safety post and Help Center. This is a
 summary of documented controls, not a guarantee; dots can still make mistakes.

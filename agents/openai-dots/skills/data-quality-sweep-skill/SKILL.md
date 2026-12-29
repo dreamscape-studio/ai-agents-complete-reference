@@ -1,6 +1,6 @@
 ---
 name: data-quality-sweep-skill
-description: Skill: spreadsheet and CRM data-quality sweep for OpenAI dots — finding duplicates, missing fields, and stale dates without overwriting. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: spreadsheet and CRM data-quality sweep for OpenAI dots — finding duplicates, missing fields, and stale dates without overwriting. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: spreadsheet and CRM data-quality sweep — OpenAI dots

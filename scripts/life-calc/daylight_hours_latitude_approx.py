@@ -21,7 +21,7 @@ def run(a):
     lat=math.radians(a.latitude); d=math.radians(decl)
     cos_h=max(-1,min(1,-math.tan(lat)*math.tan(d)))
     hours=2*math.degrees(math.acos(cos_h))/15
-    return f"solar declination deg: {decl:.2f}\ndaylight hours approx: {hours:.2f}" 
+    return f"solar declination deg: {decl:.2f}\ndaylight hours approx: {hours:.2f}"
 
 
 def main():

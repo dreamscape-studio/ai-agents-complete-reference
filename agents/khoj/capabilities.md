@@ -16,15 +16,15 @@ or deadlines.
 
 | Capability (documented) | How to delegate it well |
 |---|---|
-| Semantic search and cited answers over your own documents (Markdown, org-mode, PDF, Word, Notion, GitHub) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Web search answers mixed with private document retrieval | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Any online or local LLM: GPT, Claude, Gemini, DeepSeek, Kimi or local models such as via Ollama | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Custom agents with their own prompts and tools | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Scheduled automations and deep research runs | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Clients for browser, Obsidian, Emacs, desktop and phone; WhatsApp client reported (current status NOT VERIFIED) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Code execution, image generation and voice features documented in the project | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Self-hosting with Docker Compose or pip install khoj | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Scales from on-device personal use to multi-user deployment | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Semantic search and cited answers over your own documents (Markdown, org-mode, PDF, Word, Notion, GitHub) | Verify with one low-stakes real task and compare against your own records |
+| Web search answers mixed with private document retrieval | Check the approval gate before anything sends, spends or deletes |
+| Any online or local LLM: GPT, Claude, Gemini, DeepSeek, Kimi or local models such as via Ollama | Test export and deletion before depending on this |
+| Custom agents with their own prompts and tools | Confirm current limits on the official page; pricing and caps change quietly |
+| Scheduled automations and deep research runs | Keep secrets and other people's private data out of the first test |
+| Clients for browser, Obsidian, Emacs, desktop and phone; WhatsApp client reported (current status NOT VERIFIED) | Measure time and corrections, not just whether it answered |
+| Code execution, image generation and voice features documented in the project | Re-check after updates; documented behaviour can drift |
+| Self-hosting with Docker Compose or pip install khoj | Name the evidence that proves it worked before you start |
+| Scales from on-device personal use to multi-user deployment | Try the failure case once: missing input, wrong name, tight deadline |
 
 ## Delegation pattern that works for Khoj
 

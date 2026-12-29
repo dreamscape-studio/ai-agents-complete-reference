@@ -19,3 +19,16 @@ Log: order number and date
 
 ## Note
 Vault cards make buying easy; the gate makes it deliberate.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | purchase request |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

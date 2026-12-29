@@ -38,3 +38,5 @@ Muse can generate new images from a description and edit existing ones: changing
 ---
 
 [Back to the capabilities index](README.md)
+
+Page checked 2026-12-29. Unofficial community reference; availability varies by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page.

@@ -1,6 +1,7 @@
 ---
 name: estate-planning-checklist-general
 description: "Use to organise estate documents and beneficiary information."
+license: MIT
 ---
 
 # Estate Planning Checklist General

@@ -36,3 +36,16 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - New 2.0 documentation is still being written; older guides mostly describe the previous version
 - The Windows installer is currently unsigned and may trigger warnings
 - Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Source install with Node 24 and pnpm |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

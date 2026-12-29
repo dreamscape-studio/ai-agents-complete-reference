@@ -1,6 +1,6 @@
 ---
 name: instinct-train-journey-booking
-description: Train journey booking with Instinct: booking trains with seat, luggage and refund terms checked.
+description: "Train journey booking with Instinct: booking trains with seat, luggage and refund terms checked."
 ---
 
 # Train journey booking — Instinct skill

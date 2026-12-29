@@ -1,6 +1,6 @@
 ---
 name: baking-home-baking-business-setup
-description: Set up a compliant home baking business: registration, costs, insurance.
+description: "Set up a compliant home baking business: registration, costs, insurance."
 license: MIT
 ---
 

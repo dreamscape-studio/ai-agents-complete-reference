@@ -10,11 +10,11 @@ Brief text, cap, evidence plan.
 
 ## Criteria (0 = absent, 1 = partial, 2 = strong)
 
-- [ ] Goal unambiguous — score 0/1/2, evidence: 
-- [ ] Constraints and deal-breakers named — score 0/1/2, evidence: 
-- [ ] Cap includes fees/tips — score 0/1/2, evidence: 
-- [ ] Substitutions bounded — score 0/1/2, evidence: 
-- [ ] Evidence specified — score 0/1/2, evidence: 
+- [ ] Goal unambiguous — score 0/1/2, evidence:
+- [ ] Constraints and deal-breakers named — score 0/1/2, evidence:
+- [ ] Cap includes fees/tips — score 0/1/2, evidence:
+- [ ] Substitutions bounded — score 0/1/2, evidence:
+- [ ] Evidence specified — score 0/1/2, evidence:
 
 ## Automatic fail
 

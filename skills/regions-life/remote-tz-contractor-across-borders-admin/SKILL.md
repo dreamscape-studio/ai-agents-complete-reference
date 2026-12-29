@@ -1,6 +1,6 @@
 ---
 name: remote-tz-contractor-across-borders-admin
-description: Administer cross-border contractors: contracts, invoices, payment routes, and records.
+description: "Administer cross-border contractors: contracts, invoices, payment routes, and records."
 license: MIT
 ---
 

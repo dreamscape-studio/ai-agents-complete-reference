@@ -1,6 +1,6 @@
 ---
 name: doti-github-linear-quality-gate-routine
-description: GitHub and Linear Summaries: Quality Gate Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "GitHub and Linear Summaries: Quality Gate Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # GitHub and Linear Summaries: Quality Gate Routine

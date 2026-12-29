@@ -21,3 +21,16 @@ Acting on an ambiguous reading of work follow-up record — template without con
 ## Next step
 
 If this works twice on low-stakes items, widen the scope one tool or one alert rule at a time; disconnect anything unused.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | work follow up record |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

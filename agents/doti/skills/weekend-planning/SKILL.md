@@ -1,6 +1,6 @@
 ---
 name: doti-weekend-planning
-description: Weekend Planning with Doti, the texting AI assistant. Use when: You want a plan, not a list of options.
+description: "Weekend Planning with Doti, the texting AI assistant. Use when: You want a plan, not a list of options."
 ---
 
 # Weekend Planning (Doti)

@@ -34,3 +34,16 @@ Credit budget per run / alert threshold:
 
 ## Filling guidance
 Grant Sai a least-privilege account for a machine. The fields that decide success are machine, sources, destination and approval boundary — complete those before debating wording. Keep one outcome per template instance; parallel outcomes get parallel tasks on separate machines where trust zones differ.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | access request |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

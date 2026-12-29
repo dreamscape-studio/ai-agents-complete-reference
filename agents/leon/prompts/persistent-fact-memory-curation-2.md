@@ -1,24 +1,23 @@
-# Leon — Persistent-fact memory curation (prompt)
+# Leon — Persistent-fact memory curation (advanced variant) (prompt)
 
 [Leon overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
 ## Why this matters for Leon
 
-Leon is open-source, self-hosted personal AI assistant with its own agent loop (MIT). This prompt guide is written for that shape and ties directly to your persistent-fact memory curation work: use the documented surface, not a demo. Checked 2026-12-27; unconfirmed product claims are marked NOT VERIFIED.
+Leon is open-source, self-hosted personal AI assistant with its own agent loop (MIT). This prompt guide is written for that shape and ties directly to your persistent-fact memory curation — advanced variant work: use the documented surface, not a demo. Checked 2026-12-29; unconfirmed product claims are marked NOT VERIFIED.
 
 ## Inputs
 
-- Your current persistent-fact memory curation setup and one recent real example
+- Your current persistent-fact memory curation — advanced variant setup and one recent real example
 - The outcome you want, with a date and a cost or time ceiling
 - What must never happen without your explicit approval
 
 ## Steps
 
-1. State the goal for persistent-fact memory curation in one sentence, with constraints and a deadline.
-2. Prepare the inputs only you know; remove secrets and other people's private data.
-3. Run a small first pass with Leon and read the result critically.
-4. Correct course explicitly: name what to keep and what to change.
-5. Save the useful output where you will actually find it again.
+1. Revisit persistent-fact memory curation after the basic pass works: name what still fails or costs too much.
+2. Add the hard cases: missing inputs, conflicting sources, tight deadlines.
+3. Tighten the approval gate for the advanced variant and log every override.
+4. Compare against the basic version on the same real example and keep the better one.
 
 ## Approval gate
 
@@ -36,3 +35,22 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - New 2.0 documentation is still being written; older guides mostly describe the previous version
 - The Windows installer is currently unsigned and may trigger warnings
 - Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with persistent-fact memory curation.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```
+
+## Hard cases for this variant
+
+- **Missing input:** the key fact for persistent-fact memory curation is absent — ask once, name exactly what is missing, do not guess it.
+- **Conflicting sources:** two sources disagree — show both, rank by source priority, escalate the tie.
+- **Tight deadline:** state what can be done safely in the time left and what must wait.
+- **Approval pressure:** a committing step is requested without a clear yes — stop at the gate and log the override request.

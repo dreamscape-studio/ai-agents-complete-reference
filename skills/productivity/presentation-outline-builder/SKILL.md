@@ -1,6 +1,7 @@
 ---
 name: presentation-outline-builder
 description: "Use to outline a presentation around one message and audience action."
+license: MIT
 ---
 
 # Presentation Outline Builder

@@ -1,6 +1,7 @@
 ---
 name: lead-magnet-creator
 description: "Use to create a lead magnet that solves one specific problem fast."
+license: MIT
 ---
 
 # Lead Magnet Creator

@@ -23,7 +23,7 @@ def run(a):
         chunk=min(remaining,width)
         if chunk<=0: break
         tax+=chunk*rate; rows.append(f"{chunk:.2f} at {rate*100:.0f}% = {chunk*rate:.2f}"); remaining-=chunk
-    return "\n".join(rows)+f"\ntotal tax: {tax:.2f}\neffective rate: {tax/a.income*100:.2f}%\nnet: {a.income-tax:.2f}" 
+    return "\n".join(rows)+f"\ntotal tax: {tax:.2f}\neffective rate: {tax/a.income*100:.2f}%\nnet: {a.income-tax:.2f}"
 
 
 def main():

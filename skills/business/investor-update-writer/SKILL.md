@@ -1,6 +1,7 @@
 ---
 name: investor-update-writer
 description: "Use to write a monthly investor update that builds trust."
+license: MIT
 ---
 
 # Investor Update Writer

@@ -1,6 +1,6 @@
 ---
 name: travel-destination-research-brief
-description: Research a destination: seasons, neighbourhoods, costs, etiquette, and risks.
+description: "Research a destination: seasons, neighbourhoods, costs, etiquette, and risks."
 license: MIT
 ---
 

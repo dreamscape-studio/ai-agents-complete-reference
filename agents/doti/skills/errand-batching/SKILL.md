@@ -1,6 +1,6 @@
 ---
 name: doti-errand-batching
-description: Errand Batching with Doti, the texting AI assistant. Use when: Many small tasks are clogging your head.
+description: "Errand Batching with Doti, the texting AI assistant. Use when: Many small tasks are clogging your head."
 ---
 
 # Errand Batching (Doti)

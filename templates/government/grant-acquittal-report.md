@@ -37,10 +37,10 @@ Acquit grant funds: spend against budget, outputs, and unspent balance.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Budget line
@@ -56,10 +56,10 @@ Acquit grant funds: spend against budget, outputs, and unspent balance.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

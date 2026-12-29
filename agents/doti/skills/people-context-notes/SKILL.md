@@ -1,6 +1,6 @@
 ---
 name: doti-people-context-notes
-description: People Context Notes with Doti, the texting AI assistant. Use when: Doti should remember who people are in your life and work.
+description: "People Context Notes with Doti, the texting AI assistant. Use when: Doti should remember who people are in your life and work."
 ---
 
 # People Context Notes (Doti)

@@ -4,7 +4,7 @@
 
 **Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Fyxer or Fyxer AI Limited. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. Original wording, MIT licence; product names belong to their owners.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Fyxer or Fyxer AI Limited. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. Original wording, MIT licence; product names belong to their owners.
 
 
 ## What it is
@@ -16,7 +16,7 @@ Fyxer is a hosted AI assistant for work conversations: it connects to a person's
 | Maker | Fyxer AI Limited (official information page lists founders Richard Hollingsworth, Archie Hollingsworth, and Matthew Ffrench; launch 2024) |
 | Type | Hosted AI assistant across email, chat, calendar, and meetings; works inside Gmail/Outlook rather than replacing them |
 | GitHub repository | No official public product repository found as of 2026-12-25, so no star count is given |
-| Checked | 2026-12-25 |
+| Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
 - Inbox sorting and labels such as To respond, FYI, and Marketing, with per-category stay-in-inbox or file-away choices (paid plans)
@@ -86,3 +86,5 @@ Original, unofficial, MIT-licensed expansion for Fyxer: 215 new content items pl
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Fyxer's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

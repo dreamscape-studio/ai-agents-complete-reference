@@ -1,6 +1,7 @@
 ---
 name: customer-journey-mapper
 description: "Use to map a customer's journey stages, actions, and pain points."
+license: MIT
 ---
 
 # Customer Journey Mapper

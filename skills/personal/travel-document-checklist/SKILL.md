@@ -1,6 +1,7 @@
 ---
 name: travel-document-checklist
 description: "Use when verifying passports, visas, insurance, and entry requirements before travel."
+license: MIT
 ---
 
 # Travel Document Checklist

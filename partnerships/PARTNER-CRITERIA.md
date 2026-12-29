@@ -58,7 +58,7 @@ partnerships are with the maintainers of this repository
 ## Maturity honesty
 
 This repository is new (created 2026-12-25; 0 stars when checked that
-day; v12.0.0). Partners are told this plainly. Where a partner's rules
+day at v12.0.0; current release v18.0.0). Partners are told this plainly. Where a partner's rules
 require traction we do not yet have (star thresholds, proven adoption,
 minimum age), we defer and log the exact threshold in TRACKING-LOG.md
 instead of submitting anyway.

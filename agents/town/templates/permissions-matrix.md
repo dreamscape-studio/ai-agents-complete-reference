@@ -21,3 +21,16 @@ Keep it to one screen; your Townie (one per user, own @town.com address) works f
 
 ## Review cadence
 Revisit after the first week and then monthly with credits used, draft edit rate and errors. Delete fields nobody reads; add a field only after a real failure it would have prevented.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | permissions matrix |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

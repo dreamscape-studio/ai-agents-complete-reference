@@ -11,5 +11,5 @@ Checked 2026-12-27. Official sources win over this reference.
 - [Road to 2.0](https://blog.getleon.ai/road-to-2-0/)
 - [The story behind Leon](https://blog.getleon.ai/the-story-behind-leon/)
 
-- GitHub: Official repository leon-ai/leon: 17,802 stars, 1,505 forks, measured 2026-12-28 via GitHub API
+- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,508 forks, measured 2026-12-29 via GitHub API
 - Pricing and capability claims in this reference are dated snapshots from official/public sources; anything unconfirmed is marked NOT VERIFIED.

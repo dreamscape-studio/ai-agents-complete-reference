@@ -1,6 +1,6 @@
 ---
 name: fambot-gmail-connection-quality-gate-routine
-description: Gmail Connection Scope: Quality Gate Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Gmail Connection Scope: Quality Gate Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Gmail Connection Scope: Quality Gate Routine

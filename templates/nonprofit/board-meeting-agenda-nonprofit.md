@@ -43,10 +43,10 @@ Set a board agenda with papers, decisions needed, and timings.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Item
@@ -62,10 +62,10 @@ Set a board agenda with papers, decisions needed, and timings.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

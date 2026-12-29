@@ -1,6 +1,6 @@
 ---
 name: caregiver-coordination-skill
-description: Skill: caregiver household coordination for Orbits — sharing the right slice with a caregiver, nothing more. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: caregiver household coordination for Orbits — sharing the right slice with a caregiver, nothing more. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: caregiver household coordination — Orbits

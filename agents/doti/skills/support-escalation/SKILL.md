@@ -1,6 +1,6 @@
 ---
 name: doti-support-escalation
-description: Support Escalation with Doti, the texting AI assistant. Use when: Something is broken, billed wrong, or unexplained.
+description: "Support Escalation with Doti, the texting AI assistant. Use when: Something is broken, billed wrong, or unexplained."
 ---
 
 # Support Escalation (Doti)

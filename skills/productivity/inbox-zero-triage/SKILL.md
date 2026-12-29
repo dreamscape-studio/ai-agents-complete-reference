@@ -1,6 +1,7 @@
 ---
 name: inbox-zero-triage
 description: "Use to process an overloaded inbox to zero with fast decisions."
+license: MIT
 ---
 
 # Inbox Zero Triage

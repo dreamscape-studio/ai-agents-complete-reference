@@ -1,6 +1,6 @@
 ---
 name: career-shift-academia-to-industry-transition
-description: Move from academia to industry: impact framing, timelines, and salary expectations.
+description: "Move from academia to industry: impact framing, timelines, and salary expectations."
 license: MIT
 ---
 

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     energy_kwh=a.cylinder_kg*12.8; daily=a.burner_kw*a.hours_per_day
-    return f"energy in cylinder approx: {energy_kwh:.1f} kWh\ndaily use: {daily:.2f} kWh\ndays of supply: {energy_kwh/daily:.1f}" 
+    return f"energy in cylinder approx: {energy_kwh:.1f} kWh\ndaily use: {daily:.2f} kWh\ndays of supply: {energy_kwh/daily:.1f}"
 
 
 def main():

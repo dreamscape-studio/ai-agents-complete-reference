@@ -1,6 +1,6 @@
 ---
 name: real-estate-landlord-compliance-file
-description: Maintain a landlord compliance file: safety certificates, licences, and renewal dates.
+description: "Maintain a landlord compliance file: safety certificates, licences, and renewal dates."
 license: MIT
 ---
 

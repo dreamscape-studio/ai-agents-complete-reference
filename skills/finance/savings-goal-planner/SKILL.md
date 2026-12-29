@@ -1,6 +1,7 @@
 ---
 name: savings-goal-planner
 description: "Use to plan saving for a specific goal by a specific date."
+license: MIT
 ---
 
 # Savings Goal Planner

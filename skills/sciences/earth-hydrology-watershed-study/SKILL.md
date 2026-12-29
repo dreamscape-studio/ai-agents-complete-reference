@@ -1,6 +1,6 @@
 ---
 name: earth-hydrology-watershed-study
-description: Trace a watershed: drainage divides, stream order, discharge, and flood behaviour.
+description: "Trace a watershed: drainage divides, stream order, discharge, and flood behaviour."
 license: MIT
 ---
 

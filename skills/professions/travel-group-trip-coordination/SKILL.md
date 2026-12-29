@@ -1,6 +1,6 @@
 ---
 name: travel-group-trip-coordination
-description: Coordinate a group trip: payments, rooming, activities, and decisions.
+description: "Coordinate a group trip: payments, rooming, activities, and decisions."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: doti-travel-itinerary-management
-description: Travel Itinerary Management with Doti, the texting AI assistant. Use when: A trip is booked and details are scattered.
+description: "Travel Itinerary Management with Doti, the texting AI assistant. Use when: A trip is booked and details are scattered."
 ---
 
 # Travel Itinerary Management (Doti)

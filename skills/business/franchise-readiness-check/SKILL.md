@@ -1,6 +1,7 @@
 ---
 name: franchise-readiness-check
 description: "Use to assess whether a business is ready to franchise."
+license: MIT
 ---
 
 # Franchise Readiness Check

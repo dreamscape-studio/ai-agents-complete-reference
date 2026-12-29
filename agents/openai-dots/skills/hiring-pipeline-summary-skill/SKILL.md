@@ -1,6 +1,6 @@
 ---
 name: hiring-pipeline-summary-skill
-description: Skill: hiring pipeline summary and next steps for OpenAI dots — summarising candidate stages and drafting next-step messages. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: hiring pipeline summary and next steps for OpenAI dots — summarising candidate stages and drafting next-step messages. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: hiring pipeline summary and next steps — OpenAI dots

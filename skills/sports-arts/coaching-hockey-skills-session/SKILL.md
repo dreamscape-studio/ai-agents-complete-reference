@@ -1,6 +1,6 @@
 ---
 name: coaching-hockey-skills-session
-description: Plan field hockey sessions: stick skills, passing, pressing, penalty corners.
+description: "Plan field hockey sessions: stick skills, passing, pressing, penalty corners."
 license: MIT
 ---
 

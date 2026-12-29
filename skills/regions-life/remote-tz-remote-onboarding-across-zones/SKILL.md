@@ -1,6 +1,6 @@
 ---
 name: remote-tz-remote-onboarding-across-zones
-description: Onboard remote hires across zones: buddy, first tasks, equipment, and access timing.
+description: "Onboard remote hires across zones: buddy, first tasks, equipment, and access timing."
 license: MIT
 ---
 

@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     x,y,z=a.a_side,a.b_side,a.c_side; sp=(x+y+z)/2
     area=math.sqrt(sp*(sp-x)*(sp-y)*(sp-z))
-    return f"semiperimeter: {sp:.6f}\narea: {area:.6f}\ninradius: {area/sp:.6f}\ncircumradius: {x*y*z/(4*area):.6f}" 
+    return f"semiperimeter: {sp:.6f}\narea: {area:.6f}\ninradius: {area/sp:.6f}\ncircumradius: {x*y*z/(4*area):.6f}"
 
 
 def main():

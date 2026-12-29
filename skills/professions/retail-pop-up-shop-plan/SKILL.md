@@ -1,6 +1,6 @@
 ---
 name: retail-pop-up-shop-plan
-description: Plan a temporary pop-up shop: site, stock, staffing, payments, and exit.
+description: "Plan a temporary pop-up shop: site, stock, staffing, payments, and exit."
 license: MIT
 ---
 

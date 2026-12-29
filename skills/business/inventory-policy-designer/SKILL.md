@@ -1,6 +1,7 @@
 ---
 name: inventory-policy-designer
 description: "Use to set reorder points, safety stock, and review cycles per item class."
+license: MIT
 ---
 
 # Inventory Policy Designer

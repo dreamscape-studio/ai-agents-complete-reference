@@ -1,6 +1,6 @@
 ---
 name: firewall-rule-review-skill
-description: Skill: firewall rule review for the Gateway for OpenClaw — justifying every open port that reaches the host. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: firewall rule review for the Gateway for OpenClaw — justifying every open port that reaches the host. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: firewall rule review for the Gateway — OpenClaw

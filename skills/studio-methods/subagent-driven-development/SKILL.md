@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: subagent-driven-development
-description: Execute a plan through subagents: one bounded task each, independent review, numbered fixes until acceptance.
+description: "Execute a plan through subagents: one bounded task each, independent review, numbered fixes until acceptance."
 ---
 
 # Subagent-Driven Development

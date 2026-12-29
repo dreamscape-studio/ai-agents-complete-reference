@@ -1,6 +1,6 @@
 ---
 name: doti-website-change-watch
-description: Website Change Watch with Doti, the texting AI assistant. Use when: A page matters and changes without notifying you.
+description: "Website Change Watch with Doti, the texting AI assistant. Use when: A page matters and changes without notifying you."
 ---
 
 # Website Change Watch (Doti)

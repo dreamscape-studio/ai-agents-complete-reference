@@ -6,16 +6,18 @@
 
 ## Documented capabilities
 
-| Create a Digital Mind grounded in the creator's own knowledge, content and experience | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Train the free Delphi on up to 1M words | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Let visitors talk to it by chat or voice call | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Create a callable voice from approximately 10 seconds of audio | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Publish perspectives to Discover so people in similar situations can find the creator | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Support 40+ languages | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Insights into how people use the Delphi | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Embed in websites and communities, including Mighty Networks and Substack, on Premium plans | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Pro Voice trained on at least 30 minutes of audio on Scaler | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Slack, Telegram, Actions, webhooks, product recommendations, broadcasts, alerts, contact import and access groups on Scaler; API and SSO on Scaler + API; SMS, WhatsApp and white label on Immortal | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Capability | Verify |
+|---|---|
+| Create a Digital Mind grounded in the creator's own knowledge, content and experience | Verify with one low-stakes real task and compare against your own records |
+| Train the free Delphi on up to 1M words | Check the approval gate before anything sends, spends or deletes |
+| Let visitors talk to it by chat or voice call | Test export and deletion before depending on this |
+| Create a callable voice from approximately 10 seconds of audio | Confirm current limits on the official page; pricing and caps change quietly |
+| Publish perspectives to Discover so people in similar situations can find the creator | Keep secrets and other people's private data out of the first test |
+| Support 40+ languages | Measure time and corrections, not just whether it answered |
+| Insights into how people use the Delphi | Re-check after updates; documented behaviour can drift |
+| Embed in websites and communities, including Mighty Networks and Substack, on Premium plans | Name the evidence that proves it worked before you start |
+| Pro Voice trained on at least 30 minutes of audio on Scaler | Try the failure case once: missing input, wrong name, tight deadline |
+| Slack, Telegram, Actions, webhooks, product recommendations, broadcasts, alerts, contact import and access groups on Scaler; API and SSO on Scaler + API; SMS, WhatsApp and white label on Immortal | Save the output where you will find it again, dated |
 
 ## How to delegate well
 

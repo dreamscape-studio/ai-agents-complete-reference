@@ -38,13 +38,13 @@ Report count variances, investigate causes, and adjust stock records.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; SKU
@@ -63,13 +63,13 @@ Report count variances, investigate causes, and adjust stock records.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

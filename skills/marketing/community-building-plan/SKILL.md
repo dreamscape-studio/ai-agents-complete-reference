@@ -1,6 +1,7 @@
 ---
 name: community-building-plan
 description: "Use to build an online community with purpose, rituals, and moderation."
+license: MIT
 ---
 
 # Community Building Plan

@@ -1,6 +1,7 @@
 ---
 name: receipt-scanning-workflow
 description: "Use when digitising receipts into searchable, categorised expense records."
+license: MIT
 ---
 
 # Receipt Scanning Workflow

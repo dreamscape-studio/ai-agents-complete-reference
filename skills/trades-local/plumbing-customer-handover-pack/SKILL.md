@@ -1,6 +1,6 @@
 ---
 name: plumbing-customer-handover-pack
-description: Prepare handover documents after plumbing work: warranties, valves, care.
+description: "Prepare handover documents after plumbing work: warranties, valves, care."
 license: MIT
 ---
 

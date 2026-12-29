@@ -1,6 +1,6 @@
 ---
 name: hark-pro-onboarding-first-week-plan
-description: First week with Hark: harmless tasks, one integration, one Handoff rehearsal, memory audit.
+description: "First week with Hark: harmless tasks, one integration, one Handoff rehearsal, memory audit."
 ---
 
 # Onboarding First Week Plan (Hark Pro skill)

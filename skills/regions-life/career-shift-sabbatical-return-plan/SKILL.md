@@ -1,6 +1,6 @@
 ---
 name: career-shift-sabbatical-return-plan
-description: Return from sabbatical: re-onboarding, changed landscape, and priority renegotiation.
+description: "Return from sabbatical: re-onboarding, changed landscape, and priority renegotiation."
 license: MIT
 ---
 

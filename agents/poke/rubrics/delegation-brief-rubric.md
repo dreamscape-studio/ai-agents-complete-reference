@@ -10,11 +10,11 @@ Brief text.
 
 ## Criteria (0 = absent, 1 = partial, 2 = strong)
 
-- [ ] Goal in one sentence — score 0/1/2, evidence: 
-- [ ] Window with timezone — score 0/1/2, evidence: 
-- [ ] Budget or impact cap — score 0/1/2, evidence: 
-- [ ] Approval gate explicit — score 0/1/2, evidence: 
-- [ ] Evidence named — score 0/1/2, evidence: 
+- [ ] Goal in one sentence — score 0/1/2, evidence:
+- [ ] Window with timezone — score 0/1/2, evidence:
+- [ ] Budget or impact cap — score 0/1/2, evidence:
+- [ ] Approval gate explicit — score 0/1/2, evidence:
+- [ ] Evidence named — score 0/1/2, evidence:
 
 ## Automatic fail
 

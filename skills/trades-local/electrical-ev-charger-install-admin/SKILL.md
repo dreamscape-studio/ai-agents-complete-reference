@@ -1,6 +1,6 @@
 ---
 name: electrical-ev-charger-install-admin
-description: Administer home EV charger installs: survey, grants, DNO notification, handover.
+description: "Administer home EV charger installs: survey, grants, DNO notification, handover."
 license: MIT
 ---
 

@@ -21,7 +21,7 @@ def run(a):
     for pair in a.coins.split(","):
         denom,n=pair.split(":"); value=float(denom)*int(n); total+=value; count+=int(n)
         rows.append(f"{denom} x {n} = {value:.2f}")
-    return "\n".join(rows)+f"\ncoins: {count}\ntotal value: {total:.2f}" 
+    return "\n".join(rows)+f"\ncoins: {count}\ntotal value: {total:.2f}"
 
 
 def main():

@@ -1,6 +1,7 @@
 ---
 name: component-state-design
 description: "Use when designing all interactive states of a component so developers never guess."
+license: MIT
 ---
 
 # Component State Design

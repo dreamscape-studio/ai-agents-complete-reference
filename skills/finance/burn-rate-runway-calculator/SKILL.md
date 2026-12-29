@@ -1,6 +1,7 @@
 ---
 name: burn-rate-runway-calculator
 description: "Use to compute monthly burn and cash runway for a startup or project."
+license: MIT
 ---
 
 # Burn Rate Runway Calculator

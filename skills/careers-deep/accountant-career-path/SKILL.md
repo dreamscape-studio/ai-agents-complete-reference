@@ -1,6 +1,6 @@
 ---
 name: accountant-career-path
-description: "Plan entry and progression as a accountant, covering the entry route, core tools, and financial statements, tax returns, and management accounts."
+description: "Plan entry and progression as an accountant, covering the entry route, core tools, and financial statements, tax returns, and management accounts."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / finance
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Accountant in finance, especially around financial statements, tax returns, and management accounts. Use it to turn the entry route (accountancy qualification and practising certificate route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Accountant in finance, especially around financial statements, tax returns, and management accounts. Use it to turn the entry route (accountancy qualification and practising certificate route) into dated milestones with supervised evidence.
 
 ## Inputs
 

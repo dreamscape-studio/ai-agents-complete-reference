@@ -1,6 +1,6 @@
 ---
 name: parenting-breastfeeding-support-navigation
-description: Navigate breastfeeding support: latch help, expressing, storage, and professional routes.
+description: "Navigate breastfeeding support: latch help, expressing, storage, and professional routes."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: user-generated-content-campaign
 description: "Use to run a UGC campaign with clear brief, rights, and incentives."
+license: MIT
 ---
 
 # User Generated Content Campaign

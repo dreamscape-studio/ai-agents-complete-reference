@@ -1,6 +1,6 @@
 ---
 name: illustrator-career-path
-description: "Plan entry and progression as a illustrator, covering the entry route, core tools, and editorial and publishing illustration commissions."
+description: "Plan entry and progression as an illustrator, covering the entry route, core tools, and editorial and publishing illustration commissions."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / creative media
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Illustrator in creative media, especially around editorial and publishing illustration commissions. Use it to turn the entry route (illustration portfolio route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Illustrator in creative media, especially around editorial and publishing illustration commissions. Use it to turn the entry route (illustration portfolio route) into dated milestones with supervised evidence.
 
 ## Inputs
 

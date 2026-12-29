@@ -1,6 +1,6 @@
 ---
 name: medical-patient-complaint-admin
-description: Administer patient complaints: acknowledgement, record gathering, and response tracking.
+description: "Administer patient complaints: acknowledgement, record gathering, and response tracking."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: todoist-review-skill
-description: Skill: Todoist review and rescheduling for Pally — overdue tasks triaged with realistic new dates. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Todoist review and rescheduling for Pally — overdue tasks triaged with realistic new dates. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Todoist review and rescheduling — Pally

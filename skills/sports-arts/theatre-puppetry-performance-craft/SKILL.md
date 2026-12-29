@@ -1,6 +1,6 @@
 ---
 name: theatre-puppetry-performance-craft
-description: Build and perform puppetry: manipulation, voice, staging, construction.
+description: "Build and perform puppetry: manipulation, voice, staging, construction."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: knowledge-organization
 description: Organize notes, files, and shared knowledge so one live copy of each thing exists and can be found fast. Use for workspaces, team knowledge bases, and file cleanups.
+license: MIT
 ---
 
 # Knowledge Organization

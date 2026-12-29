@@ -48,3 +48,16 @@ Appointment confirmations kept in your own calendar. Keep it outside the convers
 - [Pricing and limits](../pricing-and-limits.md)
 - [Sources](../sources.md)
 - [Category index](README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | dentist optician recall cycle template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

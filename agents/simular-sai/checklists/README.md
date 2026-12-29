@@ -25,13 +25,13 @@
 
 10 further original checklists items, each grounded in Simular Sai's documented boundary, with an approval gate, evidence of done, and NOT VERIFIED limits. Category total after this expansion is stated in the agent overview.
 
-- [Before First Routine Sai](before-first-routine-sai.md) — Checks before promoting a proven task to a scheduled routine
-- [Before Cloud Machine Signin](before-cloud-machine-signin.md) — Checks before signing accounts into a new cloud machine
-- [Before Byod Unattended Run](before-byod-unattended-run.md) — Checks before an unattended BYOD run on your own device
-- [Before API Key Creation Sai](before-api-key-creation-sai.md) — Checks before creating a Sai API key for an integration
-- [Monthly Fleet Audit Sai](monthly-fleet-audit-sai.md) — Monthly checklist for machines, sessions, Skills, routines, and credits
-- [Before Regulated Data Pilot](before-regulated-data-pilot.md) — Checks before piloting Sai anywhere near regulated data
-- [After Portal Redesign](after-portal-redesign.md) — Checks after a target portal or app redesign
-- [Before Payment Batch Sai](before-payment-batch-sai.md) — Checks before a Sai-prepared payment batch is released
-- [Quarterly Approval Audit Sai](quarterly-approval-audit-sai.md) — Quarterly checklist matching consequential actions to approvals
-- [Before Retiring a Routine](before-retiring-a-routine.md) — Checks before retiring a routine and its machine sessions
+- [Simular Sai — Before First Routine Sai](before-first-routine-sai.md) — Checks before promoting a proven task to a scheduled routine
+- [Simular Sai — Before Cloud Machine Signin](before-cloud-machine-signin.md) — Checks before signing accounts into a new cloud machine
+- [Simular Sai — Before Byod Unattended Run](before-byod-unattended-run.md) — Checks before an unattended BYOD run on your own device
+- [Simular Sai — Before API Key Creation Sai](before-api-key-creation-sai.md) — Checks before creating a Sai API key for an integration
+- [Simular Sai — Monthly Fleet Audit Sai](monthly-fleet-audit-sai.md) — Monthly checklist for machines, sessions, Skills, routines, and credits
+- [Simular Sai — Before Regulated Data Pilot](before-regulated-data-pilot.md) — Checks before piloting Sai anywhere near regulated data
+- [Simular Sai — After Portal Redesign](after-portal-redesign.md) — Checks after a target portal or app redesign
+- [Simular Sai — Before Payment Batch Sai](before-payment-batch-sai.md) — Checks before a Sai-prepared payment batch is released
+- [Simular Sai — Quarterly Approval Audit Sai](quarterly-approval-audit-sai.md) — Quarterly checklist matching consequential actions to approvals
+- [Simular Sai — Before Retiring a Routine](before-retiring-a-routine.md) — Checks before retiring a routine and its machine sessions

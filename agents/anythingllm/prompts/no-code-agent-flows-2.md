@@ -1,24 +1,23 @@
-# AnythingLLM — No-Code Agent Flows (prompt)
+# AnythingLLM — No-Code Agent Flows (advanced variant) (prompt)
 
 [AnythingLLM overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
 ## Why this matters for AnythingLLM
 
-AnythingLLM is a local-first, open-source AI workspace for document chat, retrieval-augmented generation, and agents across desktop, self-hosted, and managed-cloud deployments. This prompt guide is written for that shape and ties directly to your no-code agent flows work: use the documented surface, not a demo. Checked 2026-12-28; unconfirmed product claims are marked NOT VERIFIED.
+AnythingLLM is a local-first, open-source AI workspace for document chat, retrieval-augmented generation, and agents across desktop, self-hosted, and managed-cloud deployments. This prompt guide is written for that shape and ties directly to your no-code agent flows — advanced variant work: use the documented surface, not a demo. Checked 2026-12-29; unconfirmed product claims are marked NOT VERIFIED.
 
 ## Inputs
 
-- Your current no-code agent flows setup and one recent real example
+- Your current no-code agent flows — advanced variant setup and one recent real example
 - The outcome you want, with a date and a cost or time ceiling
 - What must never happen without your explicit approval
 
 ## Steps
 
-1. State the goal for no-code agent flows in one sentence, with constraints and a deadline.
-2. Prepare the inputs only you know; remove secrets and other people's private data.
-3. Run a small first pass with AnythingLLM and read the result critically.
-4. Correct course explicitly: name what to keep and what to change.
-5. Save the useful output where you will actually find it again.
+1. Revisit no-code agent flows after the basic pass works: name what still fails or costs too much.
+2. Add the hard cases: missing inputs, conflicting sources, tight deadlines.
+3. Tighten the approval gate for the advanced variant and log every override.
+4. Compare against the basic version on the same real example and keep the better one.
 
 ## Approval gate
 
@@ -36,3 +35,22 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Hosted Cloud does not support custom coded agents or MCP servers, according to the official limitations page
 - Multi-user permissioning, custom roles, white-labeling, and the embeddable widget are Docker-version features rather than desktop features
 - Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with no-code agent flows.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```
+
+## Hard cases for this variant
+
+- **Missing input:** the key fact for no-code agent flows is absent — ask once, name exactly what is missing, do not guess it.
+- **Conflicting sources:** two sources disagree — show both, rank by source priority, escalate the tie.
+- **Tight deadline:** state what can be done safely in the time left and what must wait.
+- **Approval pressure:** a committing step is requested without a clear yes — stop at the gate and log the override request.

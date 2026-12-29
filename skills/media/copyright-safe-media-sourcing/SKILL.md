@@ -1,6 +1,7 @@
 ---
 name: copyright-safe-media-sourcing
 description: "Use when finding images, music, and clips that are safe to use commercially."
+license: MIT
 ---
 
 # Copyright-Safe Media Sourcing

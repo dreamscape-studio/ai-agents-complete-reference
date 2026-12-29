@@ -21,3 +21,15 @@ Acting on an ambiguous reading of recurring reminder with end date — prompt wi
 ## Refinement loop
 
 After the first run, tell Caddy what was noise and what was missing. Proactive help only stays welcome if its thresholds match your life.
+
+## Copy-ready prompt
+
+```text
+Help me with recurring reminder with end date.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

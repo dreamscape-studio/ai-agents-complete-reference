@@ -1,6 +1,6 @@
 ---
 name: parenting-adoptive-family-transition-support
-description: Support adoptive family transition: bonding, routines, identity, and professional guidance.
+description: "Support adoptive family transition: bonding, routines, identity, and professional guidance."
 license: MIT
 ---
 

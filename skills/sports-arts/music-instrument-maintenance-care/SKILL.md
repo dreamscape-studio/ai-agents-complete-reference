@@ -1,6 +1,6 @@
 ---
 name: music-instrument-maintenance-care
-description: Maintain instruments: cleaning, humidity, strings, reeds, servicing schedules.
+description: "Maintain instruments: cleaning, humidity, strings, reeds, servicing schedules."
 license: MIT
 ---
 

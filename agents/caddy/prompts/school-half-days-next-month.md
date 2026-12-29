@@ -21,3 +21,15 @@ The main failure mode is acting on an ambiguous reading of school half-days next
 ## Try this text
 
 "Handle school half-days next month — prompt: use the concrete details for school half-days next month — prompt: names, dates, window, budget or threshold where relevant; show me a checkable result for school half-days next month — prompt (draft, event, reminder, list or link) shown before any sensitive action before any sending, inviting or ordering."
+
+## Copy-ready prompt
+
+```text
+Help me with school half days next month.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

@@ -25,3 +25,16 @@ A template never grants permission by itself. Sending, spending, deleting, or sh
 ## Verification
 
 Check names, amounts, dates, and recipients against source evidence; confirm placeholders are all replaced before use.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | price match request template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

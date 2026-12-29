@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "inbox-zero",
  "title": "Inbox zero",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
   {
    "agent": "caddy",

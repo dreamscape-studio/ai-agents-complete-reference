@@ -1,6 +1,6 @@
 ---
 name: folk-group-coordination-optimisation-routine
-description: Group Plan Coordination: Optimisation Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Group Plan Coordination: Optimisation Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Group Plan Coordination: Optimisation Routine

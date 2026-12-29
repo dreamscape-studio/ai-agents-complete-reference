@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     emp=a.salary*a.employee_percent/100
     employer=min(emp*a.match_percent/100,a.salary*a.match_cap_percent/100)
-    return f"employee/year: {emp:.2f}\nemployer match/year: {employer:.2f}\ntotal/year: {emp+employer:.2f}\nmonthly total: {(emp+employer)/12:.2f}" 
+    return f"employee/year: {emp:.2f}\nemployer match/year: {employer:.2f}\ntotal/year: {emp+employer:.2f}\nmonthly total: {(emp+employer)/12:.2f}"
 
 
 def main():

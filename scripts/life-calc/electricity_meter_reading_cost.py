@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     used=a.end_kwh-a.start_kwh; energy=used*a.tariff; standing=a.standing_daily*a.days
-    return f"used kWh: {used:.1f}\nenergy cost: {energy:.2f}\nstanding charge: {standing:.2f}\ntotal: {energy+standing:.2f}" 
+    return f"used kWh: {used:.1f}\nenergy cost: {energy:.2f}\nstanding charge: {standing:.2f}\ntotal: {energy+standing:.2f}"
 
 
 def main():

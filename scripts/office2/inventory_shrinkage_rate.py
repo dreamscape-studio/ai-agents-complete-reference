@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     lost=a.book_units-a.counted_units
-    return f"missing units: {lost:.0f}\nshrinkage rate: {lost/a.book_units*100:.2f}%\nvalue lost: {lost*a.unit_cost:.2f}" 
+    return f"missing units: {lost:.0f}\nshrinkage rate: {lost/a.book_units*100:.2f}%\nvalue lost: {lost*a.unit_cost:.2f}"
 
 
 def main():

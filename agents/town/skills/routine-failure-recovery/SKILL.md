@@ -1,6 +1,6 @@
 ---
 name: town-routine-failure-recovery
-description: Recover when a routine misfires: stop, inspect, fix the rule, retest on low stakes. Use with Town, the work-focused assistant (one Townie per user).
+description: "Recover when a routine misfires: stop, inspect, fix the rule, retest on low stakes. Use with Town, the work-focused assistant (one Townie per user)."
 ---
 
 # Town skill: Routine Failure Recovery

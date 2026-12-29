@@ -1,6 +1,7 @@
 ---
 name: sla-negotiation-prep
 description: "Use to prepare service-level targets, credits, and escalation terms before negotiating."
+license: MIT
 ---
 
 # SLA Negotiation Prep

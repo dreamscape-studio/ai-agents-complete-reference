@@ -1,6 +1,6 @@
 ---
 name: cleaning-deep-clean-spring-service
-description: Plan one-off deep cleans: scope, team size, products, and duration.
+description: "Plan one-off deep cleans: scope, team size, products, and duration."
 license: MIT
 ---
 

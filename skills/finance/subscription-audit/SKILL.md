@@ -1,6 +1,7 @@
 ---
 name: subscription-audit
 description: "Use to list, judge, and cancel subscriptions systematically."
+license: MIT
 ---
 
 # Subscription Audit

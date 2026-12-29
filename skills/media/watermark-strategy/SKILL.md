@@ -1,6 +1,7 @@
 ---
 name: watermark-strategy
 description: "Use when deciding watermark placement and strength for photos and videos."
+license: MIT
 ---
 
 # Watermark Strategy

@@ -1,6 +1,7 @@
 ---
 name: lecture-study
 description: Study from lecture files or recordings — summarize, extract methods, and generate exam-style practice with marking. Use for coursework and exam preparation.
+license: MIT
 ---
 
 # Lecture Study

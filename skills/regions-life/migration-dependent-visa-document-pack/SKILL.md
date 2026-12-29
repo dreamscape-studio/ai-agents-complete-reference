@@ -1,6 +1,6 @@
 ---
 name: migration-dependent-visa-document-pack
-description: Assemble dependent-visa documents: relationship, main applicant status, and maintenance funds.
+description: "Assemble dependent-visa documents: relationship, main applicant status, and maintenance funds."
 license: MIT
 ---
 

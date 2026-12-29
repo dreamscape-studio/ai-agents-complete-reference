@@ -27,3 +27,16 @@ A fill-in document to marketing, calendar, and data choices. Keep it truthful, c
 - No inflated titles, traction, or timelines
 - Consent explicit: introduction first, contact details only after both opt in
 - Reviewed within the last month; stale templates waste other people's time
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | monthly privacy review |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

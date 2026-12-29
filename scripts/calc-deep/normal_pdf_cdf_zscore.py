@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     z=(a.x-a.mean)/a.sd; pdf=math.exp(-z*z/2)/(a.sd*math.sqrt(2*math.pi))
     cdf=0.5*(1+math.erf(z/math.sqrt(2)))
-    return f"z-score: {z:.4f}\npdf: {pdf:.6f}\nP(X<=x): {cdf:.6f}\npercentile: {cdf*100:.2f}" 
+    return f"z-score: {z:.4f}\npdf: {pdf:.6f}\nP(X<=x): {cdf:.6f}\npercentile: {cdf*100:.2f}"
 
 
 def main():

@@ -1,6 +1,7 @@
 ---
 name: flight-booking-checklist
 description: "Use when comparing and booking flights with attention to total cost and timing."
+license: MIT
 ---
 
 # Flight Booking Checklist

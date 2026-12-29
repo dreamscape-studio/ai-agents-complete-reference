@@ -36,3 +36,16 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Consumer product deprioritised in 2026 positioning, which leads with telecom operators
 - Document uploads limited to PDF, DOCX, MD and TXT under 10MB
 - Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Meeting brief preparation |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

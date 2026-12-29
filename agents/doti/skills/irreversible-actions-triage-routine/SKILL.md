@@ -1,6 +1,6 @@
 ---
 name: doti-irreversible-actions-triage-routine
-description: Irreversible Action Review: Triage Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Irreversible Action Review: Triage Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Irreversible Action Review: Triage Routine

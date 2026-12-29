@@ -35,29 +35,10 @@ Record parcels handed to a courier with tracking numbers and count.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Tracking no.
-
-
-## Destination
-
-
-## Weight
-
-
-## Service
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Tracking no.
@@ -73,10 +54,29 @@ Record parcels handed to a courier with tracking numbers and count.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Tracking no.
+
+
+## Destination
+
+
+## Weight
+
+
+## Service
+
+- [
+
+##
+
+
+##
 
 
 ## ]

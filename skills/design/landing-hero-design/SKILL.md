@@ -1,6 +1,7 @@
 ---
 name: landing-hero-design
 description: "Use when designing the top hero section of a landing or home page."
+license: MIT
 ---
 
 # Landing Hero Design

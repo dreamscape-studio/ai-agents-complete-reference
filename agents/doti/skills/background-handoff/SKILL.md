@@ -1,6 +1,6 @@
 ---
 name: doti-background-handoff
-description: Background Handoff with Doti, the texting AI assistant. Use when: A task will take longer than you want to watch your phone.
+description: "Background Handoff with Doti, the texting AI assistant. Use when: A task will take longer than you want to watch your phone."
 ---
 
 # Background Handoff (Doti)

@@ -23,7 +23,7 @@ def run(a):
     age=today.year-birth.year-((today.month,today.day)<(birth.month,birth.day))
     next_b=date(today.year,birth.month,birth.day)
     if next_b<=today: next_b=date(today.year+1,birth.month,birth.day)
-    return f"age: {age}\ndays lived: {(today-birth).days}\ndays to next birthday: {(next_b-today).days}" 
+    return f"age: {age}\ndays lived: {(today-birth).days}\ndays to next birthday: {(next_b-today).days}"
 
 
 def main():

@@ -1,6 +1,7 @@
 ---
 name: product-launch-campaign
 description: "Use to plan a product launch campaign across owned, earned, and paid channels."
+license: MIT
 ---
 
 # Product Launch Campaign

@@ -1,6 +1,6 @@
 ---
 name: manus-image-batch-production
-description: Image batch production with Manus: producing image batches from briefs with rejection criteria.
+description: "Image batch production with Manus: producing image batches from briefs with rejection criteria."
 ---
 
 # Image batch production — Manus skill

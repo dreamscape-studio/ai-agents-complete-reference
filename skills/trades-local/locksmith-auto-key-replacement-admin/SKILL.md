@@ -1,6 +1,6 @@
 ---
 name: locksmith-auto-key-replacement-admin
-description: Administer car key replacement: proof of ownership, programming, pricing.
+description: "Administer car key replacement: proof of ownership, programming, pricing."
 license: MIT
 ---
 

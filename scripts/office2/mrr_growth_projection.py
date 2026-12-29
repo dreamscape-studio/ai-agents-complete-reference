@@ -21,7 +21,7 @@ def run(a):
     for m in range(1,a.months+1):
         value=value*(1+a.growth_percent/100)*(1-a.churn_percent/100)
         if m in (3,6,12) or m==a.months: rows.append(f"month {m}: {value:.2f}")
-    return "\n".join(rows)+f"\nARR at end: {value*12:.2f}" 
+    return "\n".join(rows)+f"\nARR at end: {value*12:.2f}"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: hark-pro-home-maintenance-schedule
-description: Home maintenance schedule with Hark Pro: scheduling boiler, alarm and appliance maintenance with service history.
+description: "Home maintenance schedule with Hark Pro: scheduling boiler, alarm and appliance maintenance with service history."
 ---
 
 # Home maintenance schedule — Hark Pro skill

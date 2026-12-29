@@ -1,6 +1,7 @@
 ---
 name: delegation-planner
 description: "Use to decide what to delegate, to whom, and with what guardrails."
+license: MIT
 ---
 
 # Delegation Planner

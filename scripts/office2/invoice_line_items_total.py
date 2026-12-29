@@ -22,7 +22,7 @@ def run(a):
         name,qty,unit,tax=line.split(":"); qty,unit,tax=int(qty),float(unit),float(tax)
         net=qty*unit; tax_amt=net*tax/100; subtotal+=net; tax_total+=tax_amt
         rows.append(f"{name}: {qty} x {unit:.2f} = {net:.2f} + tax {tax_amt:.2f}")
-    return "\n".join(rows)+f"\nsubtotal: {subtotal:.2f}\ntax: {tax_total:.2f}\ngrand total: {subtotal+tax_total:.2f}" 
+    return "\n".join(rows)+f"\nsubtotal: {subtotal:.2f}\ntax: {tax_total:.2f}\ngrand total: {subtotal+tax_total:.2f}"
 
 
 def main():

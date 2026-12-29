@@ -1,6 +1,6 @@
 ---
 name: boski-bill-negotiation-brief
-description: Turn an invoice into a negotiation brief: current price, competitor reference, target price and walk-away point
+description: "Turn an invoice into a negotiation brief: current price, competitor reference, target price and walk-away point"
 ---
 
 # Bill negotiation brief (Boski skill)

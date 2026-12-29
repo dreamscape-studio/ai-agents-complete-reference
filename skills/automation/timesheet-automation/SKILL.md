@@ -1,6 +1,7 @@
 ---
 name: timesheet-automation
 description: "Use when collecting timesheets with reminders, validation, and payroll export."
+license: MIT
 ---
 
 # Timesheet Automation

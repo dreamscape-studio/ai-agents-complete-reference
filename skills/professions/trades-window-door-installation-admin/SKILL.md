@@ -1,6 +1,6 @@
 ---
 name: trades-window-door-installation-admin
-description: Administer window and door replacement: survey, specification, certification.
+description: "Administer window and door replacement: survey, specification, certification."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: gateway-bind-audit-skill
-description: Skill: Gateway bind address audit for OpenClaw — proving the Gateway listens only where you intend. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Gateway bind address audit for OpenClaw — proving the Gateway listens only where you intend. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Gateway bind address audit — OpenClaw

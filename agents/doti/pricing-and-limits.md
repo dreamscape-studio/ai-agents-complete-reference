@@ -4,9 +4,9 @@
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | **Pricing and limits** | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Doti, HeyDoti, or Wordbricks, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Doti, HeyDoti, or Wordbricks, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
-## Published price (checked 2026-12-25)
+## Published price (checked 2026-12-29)
 
 | Item | Detail |
 |---|---|
@@ -50,3 +50,11 @@ errors caught, then divide. The [worksheets](worksheets/README.md) and
 2. Ask support (support@heydoti.co) what the starting plan includes and whether
    usage is capped; keep the answer. Until answered, treat quotas as NOT VERIFIED.
 3. Decide your approval thresholds for purchases and bookings in writing.
+
+## Pricing snapshot (data file)
+
+Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm on the official pricing page before paying.
+
+- Free 7-day trial; a trial, not a free tier (checked 2026-12-29)
+- Paid plans start at $200/month plus tax
+- iOS app is a free download but requires an existing Doti account

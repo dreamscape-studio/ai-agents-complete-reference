@@ -1,6 +1,6 @@
 ---
 name: launch-scope-revision-skill
-description: Skill: launch material revision after scope change for OpenAI dots — listing launch assets made stale by a scope change and drafting revisions. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: launch material revision after scope change for OpenAI dots — listing launch assets made stale by a scope change and drafting revisions. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: launch material revision after scope change — OpenAI dots

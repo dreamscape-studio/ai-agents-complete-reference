@@ -20,3 +20,15 @@ Pull status and blockers across project tools. Work on [machine name]. Steps: li
 
 ## Reviewing the result
 The artifact must carry source links/values beside every derived figure so review is checking, not re-doing. Refine in the task Chat, then consider Set as recurring only after a correct watched run.
+
+## Copy-ready prompt
+
+```text
+Help me with status blockers.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

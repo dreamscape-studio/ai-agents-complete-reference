@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: git-worktree-isolation
-description: Each lane in its own Git worktree: parallel branches, clean merge, cleanup after.
+description: "Each lane in its own Git worktree: parallel branches, clean merge, cleanup after."
 ---
 
 # Git Worktree Isolation

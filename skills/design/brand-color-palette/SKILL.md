@@ -1,6 +1,7 @@
 ---
 name: brand-color-palette
 description: "Use when building a usable brand colour palette with roles, tints, and accessibility pairs."
+license: MIT
 ---
 
 # Brand Color Palette

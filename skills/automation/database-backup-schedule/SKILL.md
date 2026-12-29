@@ -1,6 +1,7 @@
 ---
 name: database-backup-schedule
 description: "Use when scheduling database backups with retention and restore verification."
+license: MIT
 ---
 
 # Database Backup Schedule

@@ -1,6 +1,6 @@
 ---
 name: dance-ballet-class-plan
-description: Plan ballet classes: barre, centre, allegro, pointe readiness, musicality.
+description: "Plan ballet classes: barre, centre, allegro, pointe readiness, musicality."
 license: MIT
 ---
 

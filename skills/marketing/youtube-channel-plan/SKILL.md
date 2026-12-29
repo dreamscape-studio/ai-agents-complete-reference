@@ -1,6 +1,7 @@
 ---
 name: youtube-channel-plan
 description: "Use to plan a YouTube channel around searchable and browseable video pillars."
+license: MIT
 ---
 
 # Youtube Channel Plan

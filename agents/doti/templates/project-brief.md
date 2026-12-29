@@ -19,3 +19,16 @@ Archive when: [condition]
 
 ## Note
 Doti cannot remember offline events; text them.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | project brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

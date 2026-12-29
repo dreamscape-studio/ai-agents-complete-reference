@@ -1,6 +1,7 @@
 ---
 name: software-update-schedule
 description: "Use when scheduling operating system and application updates with testing and rollback."
+license: MIT
 ---
 
 # Software Update Schedule

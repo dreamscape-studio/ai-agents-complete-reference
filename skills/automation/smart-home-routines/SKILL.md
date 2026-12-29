@@ -1,6 +1,7 @@
 ---
 name: smart-home-routines
 description: "Use when designing home automation routines for morning, away, and night modes."
+license: MIT
 ---
 
 # Smart Home Routines

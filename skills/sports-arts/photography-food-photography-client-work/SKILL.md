@@ -1,6 +1,6 @@
 ---
 name: photography-food-photography-client-work
-description: Shoot food for restaurants and brands: styling, lighting, menu accuracy.
+description: "Shoot food for restaurants and brands: styling, lighting, menu accuracy."
 license: MIT
 ---
 

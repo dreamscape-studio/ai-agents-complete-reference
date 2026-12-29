@@ -20,7 +20,7 @@ def run(a):
     width_needed=a.track_width_m*a.fullness
     drops=math.ceil(width_needed/a.fabric_width_m)
     length=drops*(a.drop_m+0.3)
-    return f"fabric width needed: {width_needed:.2f} m\ndrops: {drops}\ntotal fabric length: {length:.2f} m" 
+    return f"fabric width needed: {width_needed:.2f} m\ndrops: {drops}\ntotal fabric length: {length:.2f} m"
 
 
 def main():

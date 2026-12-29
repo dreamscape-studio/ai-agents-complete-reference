@@ -1,6 +1,7 @@
 ---
 name: meal-prep-weekly
 description: "Use when preparing components or full meals for the week in one session."
+license: MIT
 ---
 
 # Weekly Meal Prep

@@ -18,3 +18,16 @@ Needs your decision: [forks]
 
 ## Note
 Found and did are different claims; keep them separate.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | completion report format |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

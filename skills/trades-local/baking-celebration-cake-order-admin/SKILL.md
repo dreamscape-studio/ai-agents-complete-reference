@@ -1,6 +1,6 @@
 ---
 name: baking-celebration-cake-order-admin
-description: Administer custom cake orders: design, servings, allergens, delivery.
+description: "Administer custom cake orders: design, servings, allergens, delivery."
 license: MIT
 ---
 

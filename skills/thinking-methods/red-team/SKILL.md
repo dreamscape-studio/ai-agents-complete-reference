@@ -1,6 +1,7 @@
 ---
 name: red-team
 description: Attack your own plan, product, or system the way a motivated adversary would, rank the attack paths by damage and likelihood, and close the worst ones before launch.
+license: MIT
 ---
 
 # Red Team

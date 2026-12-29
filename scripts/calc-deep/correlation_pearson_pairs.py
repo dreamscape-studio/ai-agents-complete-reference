@@ -21,7 +21,7 @@ def run(a):
     xs=[p[0] for p in pts]; ys=[p[1] for p in pts]; mx=statistics.mean(xs); my=statistics.mean(ys)
     num=sum((x-mx)*(y-my) for x,y in pts)
     den=math.sqrt(sum((x-mx)**2 for x in xs)*sum((y-my)**2 for y in ys))
-    return f"n: {len(pts)}\nPearson r: {num/den:.6f}" 
+    return f"n: {len(pts)}\nPearson r: {num/den:.6f}"
 
 
 def main():

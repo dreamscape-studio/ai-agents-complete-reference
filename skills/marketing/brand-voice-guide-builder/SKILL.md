@@ -1,6 +1,7 @@
 ---
 name: brand-voice-guide-builder
 description: "Use to define brand voice with do and do-not examples writers can follow."
+license: MIT
 ---
 
 # Brand Voice Guide Builder

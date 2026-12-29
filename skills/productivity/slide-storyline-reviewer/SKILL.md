@@ -1,6 +1,7 @@
 ---
 name: slide-storyline-reviewer
 description: "Use to review slides for storyline, headline clarity, and evidence."
+license: MIT
 ---
 
 # Slide Storyline Reviewer

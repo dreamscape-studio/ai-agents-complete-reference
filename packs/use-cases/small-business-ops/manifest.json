@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "small-business-ops",
  "title": "Small business ops",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
   {
    "agent": "boardy",
@@ -78,6 +78,16 @@
    "agent": "instinct",
    "skill": "invoice-payment-brief",
    "path": "agents/instinct/skills/invoice-payment-brief/SKILL.md"
+  },
+  {
+   "agent": "jan",
+   "skill": "small-model-prompt-design",
+   "path": "agents/jan/skills/small-model-prompt-design/SKILL.md"
+  },
+  {
+   "agent": "jan",
+   "skill": "small-model-prompt-design-review",
+   "path": "agents/jan/skills/small-model-prompt-design-review/SKILL.md"
   },
   {
    "agent": "lindy",

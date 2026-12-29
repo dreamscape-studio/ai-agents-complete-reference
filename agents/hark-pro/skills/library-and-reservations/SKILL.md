@@ -1,6 +1,6 @@
 ---
 name: hark-pro-library-and-reservations
-description: Library reservations with Hark Pro: managing library reservations, renewals and fines via Handoff.
+description: "Library reservations with Hark Pro: managing library reservations, renewals and fines via Handoff."
 ---
 
 # Library reservations — Hark Pro skill

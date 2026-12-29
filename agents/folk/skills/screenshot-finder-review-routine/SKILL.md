@@ -1,6 +1,6 @@
 ---
 name: folk-screenshot-finder-review-routine
-description: Screenshot Item Finding: Review Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Screenshot Item Finding: Review Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Screenshot Item Finding: Review Routine

@@ -1,6 +1,6 @@
 ---
 name: migration-address-registration-appointment-prep
-description: Prepare for address registration: forms, landlord confirmation, and appointment logistics.
+description: "Prepare for address registration: forms, landlord confirmation, and appointment logistics."
 license: MIT
 ---
 

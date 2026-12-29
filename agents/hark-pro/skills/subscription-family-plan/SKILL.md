@@ -1,6 +1,6 @@
 ---
 name: hark-pro-subscription-family-plan
-description: Family plan optimisation with Hark Pro: optimising family subscription plans across household members.
+description: "Family plan optimisation with Hark Pro: optimising family subscription plans across household members."
 ---
 
 # Family plan optimisation — Hark Pro skill

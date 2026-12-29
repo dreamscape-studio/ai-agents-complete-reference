@@ -1,6 +1,6 @@
 ---
 name: study-abroad-graduation-return-home-plan
-description: Plan graduation and return: credential documents, shipping, tax, and job search timing.
+description: "Plan graduation and return: credential documents, shipping, tax, and job search timing."
 license: MIT
 ---
 

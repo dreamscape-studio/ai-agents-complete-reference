@@ -1,6 +1,7 @@
 ---
 name: webinar-planning-checklist
 description: "Use to plan a webinar that teaches, engages, and converts ethically."
+license: MIT
 ---
 
 # Webinar Planning Checklist

@@ -1,6 +1,6 @@
 ---
 name: study-abroad-pre-departure-checklist
-description: Prepare departure: documents, money, health, packing, and first-week logistics.
+description: "Prepare departure: documents, money, health, packing, and first-week logistics."
 license: MIT
 ---
 

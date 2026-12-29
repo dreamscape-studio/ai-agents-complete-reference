@@ -1,6 +1,6 @@
 ---
 name: hark-pro-allotment-and-garden-plan
-description: Garden plan Project with Hark Pro: planning a garden or allotment season with seed orders and watering rota.
+description: "Garden plan Project with Hark Pro: planning a garden or allotment season with seed orders and watering rota."
 ---
 
 # Garden plan Project — Hark Pro skill

@@ -42,10 +42,10 @@ Estimate painting work by room, preparation, coats, and materials.
 ## walls/ceiling/woodwork
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Room / area
@@ -64,13 +64,13 @@ Estimate painting work by room, preparation, coats, and materials.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

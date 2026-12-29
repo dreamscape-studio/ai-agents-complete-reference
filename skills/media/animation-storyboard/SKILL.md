@@ -1,6 +1,7 @@
 ---
 name: animation-storyboard
 description: "Use when planning animation timing, key poses, and scene flow before production."
+license: MIT
 ---
 
 # Animation Storyboard

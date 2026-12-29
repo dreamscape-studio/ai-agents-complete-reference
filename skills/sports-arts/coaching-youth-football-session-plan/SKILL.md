@@ -1,6 +1,6 @@
 ---
 name: coaching-youth-football-session-plan
-description: Plan age-appropriate football sessions: warm-up, skills, small-sided games.
+description: "Plan age-appropriate football sessions: warm-up, skills, small-sided games."
 license: MIT
 ---
 

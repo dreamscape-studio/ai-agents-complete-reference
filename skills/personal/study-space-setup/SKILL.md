@@ -1,6 +1,7 @@
 ---
 name: study-space-setup
 description: "Use when creating a study area that supports concentration and materials organisation."
+license: MIT
 ---
 
 # Study Space Setup

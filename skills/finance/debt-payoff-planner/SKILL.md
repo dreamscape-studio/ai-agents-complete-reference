@@ -1,6 +1,7 @@
 ---
 name: debt-payoff-planner
 description: "Use to organise debts and build a payoff schedule."
+license: MIT
 ---
 
 # Debt Payoff Planner

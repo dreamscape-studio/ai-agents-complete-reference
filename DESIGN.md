@@ -70,7 +70,7 @@ shadows, no identical metric-card grid (stats are a ruled band).
   targets >= 44px, `prefers-reduced-motion` disables motion (there is
   almost none by design), no scroll hijack, no autoplay.
 - RTL: logical properties only; Arabic interface strings keep working.
-- Budget: one shared stylesheet (~9 KB), zero webfonts, zero images
+- Budget: one shared stylesheet (~11.6 KB measured 2026-12-29), zero webfonts, zero images
   on the index, catalog script stays lazy-loaded. Page must be usable
   before catalog.js arrives.
 

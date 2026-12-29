@@ -6,16 +6,18 @@
 
 ## Documented capabilities
 
-| Memory Stack of memory blocks storing thoughts, events and information | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Continuous personal training from messaging yourself and others and from stacked integration data | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Multiple AI personas for different passions and knowledge areas | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| AI Copilot auto-drafts replies for you to review and send | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| AI Autopilot auto-replies on your behalf in everyday messaging | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Channels and DMs: invite friends and peers to message your trained personal AI, with a branded AI domain | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Document upload training from PDF, DOCX, MD and TXT files under 10MB | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Personal Score estimating accuracy/authenticity of a generated message | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Zapier automation creating memories/messages from Gmail, Outlook, Slack, Notion and Google Calendar (deeper native integration NOT VERIFIED) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| MODEL-4 carrier agents (Executive Assistant, 24/7 Assistant, AI Receptionist, Car Companion) sharing connected memory over voice, text and chat | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Capability | Verify |
+|---|---|
+| Memory Stack of memory blocks storing thoughts, events and information | Verify with one low-stakes real task and compare against your own records |
+| Continuous personal training from messaging yourself and others and from stacked integration data | Check the approval gate before anything sends, spends or deletes |
+| Multiple AI personas for different passions and knowledge areas | Test export and deletion before depending on this |
+| AI Copilot auto-drafts replies for you to review and send | Confirm current limits on the official page; pricing and caps change quietly |
+| AI Autopilot auto-replies on your behalf in everyday messaging | Keep secrets and other people's private data out of the first test |
+| Channels and DMs: invite friends and peers to message your trained personal AI, with a branded AI domain | Measure time and corrections, not just whether it answered |
+| Document upload training from PDF, DOCX, MD and TXT files under 10MB | Re-check after updates; documented behaviour can drift |
+| Personal Score estimating accuracy/authenticity of a generated message | Name the evidence that proves it worked before you start |
+| Zapier automation creating memories/messages from Gmail, Outlook, Slack, Notion and Google Calendar (deeper native integration NOT VERIFIED) | Try the failure case once: missing input, wrong name, tight deadline |
+| MODEL-4 carrier agents (Executive Assistant, 24/7 Assistant, AI Receptionist, Car Companion) sharing connected memory over voice, text and chat | Save the output where you will find it again, dated |
 
 ## How to delegate well
 

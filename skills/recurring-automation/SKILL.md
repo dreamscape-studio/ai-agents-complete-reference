@@ -1,6 +1,7 @@
 ---
 name: recurring-automation
 description: Design a scheduled check, reminder, or watch that reports only real change and never spams. Use for monitoring, reminders, and periodic reports.
+license: MIT
 ---
 
 # Recurring Automation

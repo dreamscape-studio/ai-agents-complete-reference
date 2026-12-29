@@ -1,6 +1,6 @@
 ---
 name: philosophy-logic-formal-systems
-description: Work with propositional and predicate logic: symbolisation, proofs, validity.
+description: "Work with propositional and predicate logic: symbolisation, proofs, validity."
 license: MIT
 ---
 

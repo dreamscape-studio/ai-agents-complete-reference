@@ -37,29 +37,10 @@ Summarise vaccination dates from a record card for admin filing.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Vaccine
-
-
-## Dose
-
-
-## Date
-
-
-## Batch if shown
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Vaccine
@@ -75,10 +56,29 @@ Summarise vaccination dates from a record card for admin filing.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Vaccine
+
+
+## Dose
+
+
+## Date
+
+
+## Batch if shown
+
+- [
+
+##
+
+
+##
 
 
 ## ]

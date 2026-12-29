@@ -1,6 +1,6 @@
 ---
 name: retail-shrinkage-loss-prevention-review
-description: Review shrinkage by category and cause: theft, damage, admin, and supplier error.
+description: "Review shrinkage by category and cause: theft, damage, admin, and supplier error."
 license: MIT
 ---
 

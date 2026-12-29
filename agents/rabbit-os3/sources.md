@@ -14,9 +14,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://m.rabbit.tech/>
-- <https://m.rabbit.tech/support/article/os3-pricing>
-- <https://m.rabbit.tech/updates>
 
 ## Method and honesty notes
 

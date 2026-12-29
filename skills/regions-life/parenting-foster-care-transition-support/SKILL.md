@@ -1,6 +1,6 @@
 ---
 name: parenting-foster-care-transition-support
-description: Support foster-care transitions: introductions, belongings, contact arrangements, and records.
+description: "Support foster-care transitions: introductions, belongings, contact arrangements, and records."
 license: MIT
 ---
 

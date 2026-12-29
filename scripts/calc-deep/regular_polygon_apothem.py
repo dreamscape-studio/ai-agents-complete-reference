@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     n=a.sides; ap=a.side/(2*math.tan(math.pi/n)); area=n*a.side*ap/2
-    return f"apothem: {ap:.6f}\narea: {area:.6f}\ninterior angle deg: {(n-2)*180/n:.4f}\ncircumradius: {a.side/(2*math.sin(math.pi/n)):.6f}" 
+    return f"apothem: {ap:.6f}\narea: {area:.6f}\ninterior angle deg: {(n-2)*180/n:.4f}\ncircumradius: {a.side/(2*math.sin(math.pi/n)):.6f}"
 
 
 def main():

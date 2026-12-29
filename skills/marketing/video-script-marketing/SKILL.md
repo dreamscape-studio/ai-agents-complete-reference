@@ -1,6 +1,7 @@
 ---
 name: video-script-marketing
 description: "Use to script a marketing video with hook, story, proof, and call to action."
+license: MIT
 ---
 
 # Video Script Marketing

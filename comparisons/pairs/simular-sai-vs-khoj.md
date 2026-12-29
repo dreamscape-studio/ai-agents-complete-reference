@@ -2,14 +2,14 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Simular Sai
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (713 files, 80 skills)
-- Pricing snapshot: NOT VERIFIED — none recorded
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (757 files, 80 skills)
+- Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29)
 - Documented limits: NOT VERIFIED
 - GitHub: NOT VERIFIED
 
@@ -17,10 +17,10 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: Khoj Inc. and open-source contributors
 - Type: Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations
-- Reference: [Khoj reference](../../agents/khoj/README.md) (713 files, 80 skills)
+- Reference: [Khoj reference](../../agents/khoj/README.md) (757 files, 80 skills)
 - Pricing snapshot: Self-hosted software: $0 licence fee under AGPL-3.0
 - Documented limits: Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
-- GitHub: khoj-ai/khoj (AGPL-3.0): 38,554 stars, 2,610 forks, measured 2026-12-28 via GitHub API
+- GitHub: khoj-ai/khoj (AGPL-3.0): 38,560 stars, 2,611 forks, measured 2026-12-29 via GitHub API
 
 ## Cost note
 

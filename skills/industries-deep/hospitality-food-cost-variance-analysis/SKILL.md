@@ -1,6 +1,6 @@
 ---
 name: hospitality-food-cost-variance-analysis
-description: Explain food-cost variance: price, waste, portioning, theft, and mix effects.
+description: "Explain food-cost variance: price, waste, portioning, theft, and mix effects."
 license: MIT
 ---
 

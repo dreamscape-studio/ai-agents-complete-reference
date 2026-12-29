@@ -1,6 +1,6 @@
 ---
 name: lindy-board-pack-assembly
-description: Board pack assembly with Lindy: assembling board packs from finance, sales and ops sources.
+description: "Board pack assembly with Lindy: assembling board packs from finance, sales and ops sources."
 ---
 
 # Board pack assembly — Lindy skill

@@ -39,38 +39,13 @@ List components, quantities, and suppliers to build one unit of product.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Part no.
-
-
-## Description
-
-
-## Qty per unit
-
-
-## Unit
-
-
-## Supplier
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Part no.
@@ -89,13 +64,38 @@ List components, quantities, and suppliers to build one unit of product.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Part no.
+
+
+## Description
+
+
+## Qty per unit
+
+
+## Unit
+
+
+## Supplier
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

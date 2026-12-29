@@ -1,6 +1,6 @@
 ---
 name: visual-art-ceramics-glazing-plan
-description: Plan ceramic glazing: test tiles, application, firing schedules, defects.
+description: "Plan ceramic glazing: test tiles, application, firing schedules, defects."
 license: MIT
 ---
 

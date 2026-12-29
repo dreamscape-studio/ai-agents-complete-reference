@@ -1,6 +1,6 @@
 ---
 name: doti-routine-design
-description: Routine Design with Doti, the texting AI assistant. Use when: You want Doti to do something on a schedule, like a morning briefing.
+description: "Routine Design with Doti, the texting AI assistant. Use when: You want Doti to do something on a schedule, like a morning briefing."
 ---
 
 # Routine Design (Doti)

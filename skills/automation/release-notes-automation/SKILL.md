@@ -1,6 +1,7 @@
 ---
 name: release-notes-automation
 description: "Use when generating release notes from merged changes, tickets, and commits."
+license: MIT
 ---
 
 # Release Notes Automation

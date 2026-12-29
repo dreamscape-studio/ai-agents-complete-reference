@@ -1,6 +1,6 @@
 ---
 name: doti-appointment-watch
-description: Appointment Watch with Doti, the texting AI assistant. Use when: You want an earlier slot on a booking site, the documented web-watch pattern.
+description: "Appointment Watch with Doti, the texting AI assistant. Use when: You want an earlier slot on a booking site, the documented web-watch pattern."
 ---
 
 # Appointment Watch (Doti)

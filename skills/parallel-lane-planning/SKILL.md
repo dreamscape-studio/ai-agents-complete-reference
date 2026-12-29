@@ -1,6 +1,7 @@
 ---
 name: parallel-lane-planning
 description: Split a large project into parallel implementation lanes with single owners, exclusive file paths, independent reviewers, and one integration gate. Use for multi-agent or multi-person builds.
+license: MIT
 ---
 
 # Parallel Lane Planning

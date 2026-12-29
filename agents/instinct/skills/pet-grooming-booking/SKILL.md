@@ -1,6 +1,6 @@
 ---
 name: instinct-pet-grooming-booking
-description: Pet grooming booking with Instinct: booking pet grooming with coat, temperament and pickup notes.
+description: "Pet grooming booking with Instinct: booking pet grooming with coat, temperament and pickup notes."
 ---
 
 # Pet grooming booking — Instinct skill

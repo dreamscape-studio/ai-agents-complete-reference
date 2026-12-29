@@ -1,6 +1,7 @@
 ---
 name: podcast-show-notes
 description: "Use when writing episode show notes with summary, timestamps, and links."
+license: MIT
 ---
 
 # Podcast Show Notes

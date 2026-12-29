@@ -11,10 +11,10 @@ Weekly Review Log
 Purpose: Ten-minute weekly review record.
 Fields: Done, spent, sent, errors, rule changes
 
-- Fill from Poke's summary plus your memory: 
-- Note near-misses: 
-- One rule change max per week: 
-- Track plan value honestly: 
+- Fill from Poke's summary plus your memory:
+- Note near-misses:
+- One rule change max per week:
+- Track plan value honestly:
 Guardrail: Reviews skipped twice mean the system is too heavy.
 Result wanted: Steady, small corrections
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | weekly review log |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

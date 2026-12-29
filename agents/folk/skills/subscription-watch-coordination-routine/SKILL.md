@@ -1,6 +1,6 @@
 ---
 name: folk-subscription-watch-coordination-routine
-description: Subscription and Money Watching: Coordination Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Subscription and Money Watching: Coordination Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Subscription and Money Watching: Coordination Routine

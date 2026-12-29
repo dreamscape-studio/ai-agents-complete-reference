@@ -21,9 +21,9 @@ pull requests, and discussions — is expected to keep it useful and respectful.
 ## Enforcement
 
 Maintainers may edit, hide, or remove contributions that break this code, and
-may block repeat offenders. Report a problem by opening an issue titled
-"Conduct report" without including private details in public; a maintainer
-will follow up.
+may block repeat offenders. Report a problem through the correction issue template with the title
+prefixed "Conduct report:", without including private details in public;
+a maintainer will follow up.
 
 This code is adapted in spirit from common open-source community standards
 (such as the Contributor Covenant) and written for this project.

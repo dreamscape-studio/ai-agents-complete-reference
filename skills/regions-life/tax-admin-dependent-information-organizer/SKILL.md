@@ -1,6 +1,6 @@
 ---
 name: tax-admin-dependent-information-organizer
-description: Organize dependent information for filing: identity, residency, and support records.
+description: "Organize dependent information for filing: identity, residency, and support records."
 license: MIT
 ---
 

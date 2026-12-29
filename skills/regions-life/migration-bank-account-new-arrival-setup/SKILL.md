@@ -1,6 +1,6 @@
 ---
 name: migration-bank-account-new-arrival-setup
-description: Open banking as a new arrival: identity, address proof, and account features compared.
+description: "Open banking as a new arrival: identity, address proof, and account features compared."
 license: MIT
 ---
 

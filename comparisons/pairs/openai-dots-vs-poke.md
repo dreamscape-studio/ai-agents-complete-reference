@@ -2,14 +2,14 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## OpenAI dots
 
 - Maker: OpenAI
 - Type: Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser
-- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (713 files, 80 skills)
-- Pricing snapshot: NOT VERIFIED — none recorded
+- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (757 files, 80 skills)
+- Pricing snapshot: Dots are not sold standalone; one dot is included with ChatGPT Plus at $20/month billed monthly, 18+ in supported regions, rollout may not have reached every eligible account (checked 2026-12-29)
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed. An unrelated third-party repository also named "dots" exists and is not OpenAI's product
 
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: The Interaction Company of California Inc.; acquired by Cognition in July 2026 per Cognition/press reporting
 - Type: Hosted messaging-native personal assistant; no separate app required for the core experience
-- Reference: [Poke reference](../../agents/poke/README.md) (713 files, 80 skills)
+- Reference: [Poke reference](../../agents/poke/README.md) (757 files, 80 skills)
 - Pricing snapshot: Free: $0/month, no credit card; connect apps/email/calendar; small usage allowance, then a lighter mode until refill
 - Documented limits: Free/Pro allowances are not published as exact numeric quotas; after the allowance Poke continues in a lighter/slower mode
 - GitHub: No official public product repository found as of 2026-12-25

@@ -15,3 +15,15 @@ Status with identifiers.
 
 ## Caution
 Retries can duplicate external actions.
+
+## Copy-ready prompt
+
+```text
+Help me with status check no retry.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

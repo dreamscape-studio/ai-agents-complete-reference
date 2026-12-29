@@ -1,6 +1,6 @@
 ---
 name: aircraft-maintenance-engineer-career-path
-description: "Plan entry and progression as a aircraft maintenance engineer, covering the entry route, core tools, and line and base maintenance with certified release."
+description: "Plan entry and progression as an aircraft maintenance engineer, covering the entry route, core tools, and line and base maintenance with certified release."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / aviation
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Aircraft Maintenance Engineer in aviation, especially around line and base maintenance with certified release. Use it to turn the entry route (approved training and licensed engineer examinations) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Aircraft Maintenance Engineer in aviation, especially around line and base maintenance with certified release. Use it to turn the entry route (approved training and licensed engineer examinations) into dated milestones with supervised evidence.
 
 ## Inputs
 

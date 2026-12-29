@@ -1,6 +1,6 @@
 ---
 name: career-shift-startup-to-corporate-transition
-description: Move from startup to corporate: scale evidence, process fluency, and title translation.
+description: "Move from startup to corporate: scale evidence, process fluency, and title translation."
 license: MIT
 ---
 

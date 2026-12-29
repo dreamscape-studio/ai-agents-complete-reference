@@ -1,6 +1,6 @@
 ---
 name: hark-pro-broadband-contract-exit
-description: Broadband contract exit with Hark Pro: planning a broadband exit around contract end and equipment return.
+description: "Broadband contract exit with Hark Pro: planning a broadband exit around contract end and equipment return."
 ---
 
 # Broadband contract exit — Hark Pro skill

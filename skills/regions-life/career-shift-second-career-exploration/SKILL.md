@@ -1,6 +1,6 @@
 ---
 name: career-shift-second-career-exploration
-description: Explore a second career systematically: trials, shadowing, finances, and decision date.
+description: "Explore a second career systematically: trials, shadowing, finances, and decision date."
 license: MIT
 ---
 

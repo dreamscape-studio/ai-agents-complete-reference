@@ -1,6 +1,6 @@
 ---
 name: logistics-customs-documentation
-description: Assemble customs documents: commercial invoice, packing list, origin, and commodity codes.
+description: "Assemble customs documents: commercial invoice, packing list, origin, and commodity codes."
 license: MIT
 ---
 

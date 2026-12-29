@@ -1,6 +1,6 @@
 ---
 name: manus-accessibility-audit-build
-description: Accessibility audit of a build with Manus: auditing a built site or app for accessibility defects.
+description: "Accessibility audit of a build with Manus: auditing a built site or app for accessibility defects."
 ---
 
 # Accessibility audit of a build — Manus skill

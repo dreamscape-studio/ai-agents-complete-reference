@@ -1,6 +1,7 @@
 ---
 name: drone-shot-planning
 description: "Use when planning aerial shots legally and safely."
+license: MIT
 ---
 
 # Drone Shot Planning

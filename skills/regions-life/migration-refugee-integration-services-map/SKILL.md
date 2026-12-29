@@ -1,6 +1,6 @@
 ---
 name: migration-refugee-integration-services-map
-description: Map local integration services for refugees: language, housing, health, and legal aid.
+description: "Map local integration services for refugees: language, housing, health, and legal aid."
 license: MIT
 ---
 

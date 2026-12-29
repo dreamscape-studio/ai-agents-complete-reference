@@ -1,6 +1,6 @@
 ---
 name: quiet-thread-revival-skill
-description: Skill: quiet thread revival drafts for OpenAI dots — finding threads quiet past a threshold and drafting polite revivals. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: quiet thread revival drafts for OpenAI dots — finding threads quiet past a threshold and drafting polite revivals. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: quiet thread revival drafts — OpenAI dots

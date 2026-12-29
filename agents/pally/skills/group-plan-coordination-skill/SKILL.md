@@ -1,6 +1,6 @@
 ---
 name: group-plan-coordination-skill
-description: Skill: group plan coordination in chat for Pally — dinner or trip plans converged from a group thread. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: group plan coordination in chat for Pally — dinner or trip plans converged from a group thread. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: group plan coordination in chat — Pally

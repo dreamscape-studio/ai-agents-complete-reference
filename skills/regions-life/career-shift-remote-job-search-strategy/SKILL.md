@@ -1,6 +1,6 @@
 ---
 name: career-shift-remote-job-search-strategy
-description: Search remote jobs effectively: target companies, async proof, and scam screening.
+description: "Search remote jobs effectively: target companies, async proof, and scam screening."
 license: MIT
 ---
 

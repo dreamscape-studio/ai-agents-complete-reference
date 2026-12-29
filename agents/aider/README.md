@@ -13,7 +13,7 @@ Aider is a command-line coding assistant that works inside a project directory a
 | Official name | Aider |
 | Maker | Aider-AI (created by Paul Gauthier) |
 | Type | Open-source terminal AI pair-programming tool that edits code in a local Git repository using a chosen LLM |
-| GitHub repository | Aider-AI/aider on GitHub: 50,628 stars and 5,213 forks, Apache License 2.0, measured 2026-12-28 |
+| GitHub repository | Aider-AI/aider on GitHub: 50,645 stars and 5,221 forks, Apache License 2.0, measured 2026-12-29 |
 | Checked | 2026-12-28 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Aider-specific material: 713 files in total — 10 overview pages, 42 category indexes and 617 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Aider-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -108,14 +108,14 @@ Original, Aider-specific material: 713 files in total — 10 overview pages, 42 
 | [voice-interaction](voice-interaction/README.md) | 10 |
 | [privacy-controls](privacy-controls/README.md) | 10 |
 | [decision-support](decision-support/README.md) | 10 |
-
 | [tool-use-design](tool-use-design/README.md) | 10 |
-
 | [human-handoff](human-handoff/README.md) | 10 |
-
 | [reliability-engineering](reliability-engineering/README.md) | 10 |
-
 | [knowledge-management](knowledge-management/README.md) | 10 |
+| [context-engineering](context-engineering/README.md) | 10 |
+| [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
+| [personalization-design](personalization-design/README.md) | 10 |
+| [notification-design](notification-design/README.md) | 10 |
 
 Measured counts: recount with `find agents/aider -type f | wc -l` from the repository root.
 

@@ -1,6 +1,7 @@
 ---
 name: poster-layout
 description: "Use when laying out a poster that must be read from a distance in a few seconds."
+license: MIT
 ---
 
 # Poster Layout

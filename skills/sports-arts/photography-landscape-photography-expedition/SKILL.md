@@ -1,6 +1,6 @@
 ---
 name: photography-landscape-photography-expedition
-description: Plan landscape trips: locations, light, weather, composition, safety.
+description: "Plan landscape trips: locations, light, weather, composition, safety."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: openclaw-backup-scope-definition
-description: What must survive a dead disk: config, workspace, memory, channel state. Use when operating a self-hosted OpenClaw Gateway.
+description: "What must survive a dead disk: config, workspace, memory, channel state. Use when operating a self-hosted OpenClaw Gateway."
 ---
 
 # Define backup scope before choosing tools

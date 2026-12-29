@@ -20,7 +20,7 @@ def run(a):
     t=re.sub(r"[^A-Z]","",a.text.upper()); k=re.sub(r"[^A-Z]","",a.key.upper())
     enc="".join(chr((ord(c)-65+ord(k[n%len(k)])-65)%26+65) for n,c in enumerate(t))
     dec="".join(chr((ord(c)-65-(ord(k[n%len(k)])-65))%26+65) for n,c in enumerate(enc))
-    return f"ciphertext: {enc}\ndecoded check: {dec}" 
+    return f"ciphertext: {enc}\ndecoded check: {dec}"
 
 
 def main():

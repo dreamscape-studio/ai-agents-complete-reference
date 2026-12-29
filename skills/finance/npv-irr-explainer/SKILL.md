@@ -1,6 +1,7 @@
 ---
 name: npv-irr-explainer
 description: "Use to explain net present value and internal rate of return with examples."
+license: MIT
 ---
 
 # NPV IRR Explainer

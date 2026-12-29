@@ -8,22 +8,22 @@ Tick-box checklists for shutdown week, export, revocation, rebuilding, and revie
 
 ## Index (26)
 
-- [Shutdown week checklist](shutdown-week.md) - The first seven days after a farewell notice
-- [Export request checklist](export-request.md) - Asking for and receiving promised data
-- [Export audit checklist](export-audit.md) - Judging whether an export is complete enough
-- [Revoke access checklist](revoke-access.md) - Removing a closed service from your accounts
-- [Refund check checklist](refund-check.md) - Verifying money promised back
-- [Briefing rebuild checklist](briefing-rebuild.md) - Recreating the shared briefing
-- [Alert rebuild checklist](alert-rebuild.md) - Recreating deadline and conflict alerts
-- [Calendar cleanup checklist](calendar-cleanup.md) - Making shared calendars trustworthy
-- [Meal preservation checklist](meal-preservation.md) - Keeping meal knowledge after the assistant
-- [Replacement evaluation checklist](replacement-evaluation.md) - Judging candidates, including no agent
-- [Replacement trial checklist](replacement-trial.md) - Trialling without over-trusting
-- [Family adoption checklist](adoption.md) - Getting every member onto the new system
-- [Child information checklist](child-info.md) - Minimum-necessary sharing about children
-- [Exit readiness checklist](exit-readiness.md) - Being ready for the next shutdown
-- [Post-migration review checklist](post-migration-review.md) - One month after migration
-- [Source verification checklist](source-verification.md) - Keeping the historical record honest
+- [Checklist: Shutdown week checklist](shutdown-week.md) - The first seven days after a farewell notice
+- [Checklist: Export request checklist](export-request.md) - Asking for and receiving promised data
+- [Checklist: Export audit checklist](export-audit.md) - Judging whether an export is complete enough
+- [Checklist: Revoke access checklist](revoke-access.md) - Removing a closed service from your accounts
+- [Checklist: Refund check checklist](refund-check.md) - Verifying money promised back
+- [Checklist: Briefing rebuild checklist](briefing-rebuild.md) - Recreating the shared briefing
+- [Checklist: Alert rebuild checklist](alert-rebuild.md) - Recreating deadline and conflict alerts
+- [Checklist: Calendar cleanup checklist](calendar-cleanup.md) - Making shared calendars trustworthy
+- [Checklist: Meal preservation checklist](meal-preservation.md) - Keeping meal knowledge after the assistant
+- [Checklist: Replacement evaluation checklist](replacement-evaluation.md) - Judging candidates, including no agent
+- [Checklist: Replacement trial checklist](replacement-trial.md) - Trialling without over-trusting
+- [Checklist: Family adoption checklist](adoption.md) - Getting every member onto the new system
+- [Checklist: Child information checklist](child-info.md) - Minimum-necessary sharing about children
+- [Checklist: Exit readiness checklist](exit-readiness.md) - Being ready for the next shutdown
+- [Checklist: Post-migration review checklist](post-migration-review.md) - One month after migration
+- [Checklist: Source verification checklist](source-verification.md) - Keeping the historical record honest
 
 ## Added in the 2026-12-25 expansion (10; category total 26)
 

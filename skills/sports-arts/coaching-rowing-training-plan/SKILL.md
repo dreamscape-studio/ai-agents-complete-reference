@@ -1,6 +1,6 @@
 ---
 name: coaching-rowing-training-plan
-description: Structure rowing training: water sessions, ergometer, technique, strength.
+description: "Structure rowing training: water sessions, ergometer, technique, strength."
 license: MIT
 ---
 

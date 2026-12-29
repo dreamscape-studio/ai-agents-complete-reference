@@ -1,6 +1,7 @@
 ---
 name: email-template-library-builder
 description: "Use to build reusable email templates for recurring situations."
+license: MIT
 ---
 
 # Email Template Library Builder

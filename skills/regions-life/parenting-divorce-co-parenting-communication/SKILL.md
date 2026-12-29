@@ -1,6 +1,6 @@
 ---
 name: parenting-divorce-co-parenting-communication
-description: Structure co-parenting communication: channels, schedules, handovers, and child-first rules.
+description: "Structure co-parenting communication: channels, schedules, handovers, and child-first rules."
 license: MIT
 ---
 

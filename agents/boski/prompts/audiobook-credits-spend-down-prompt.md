@@ -42,3 +42,15 @@ Credits redeemed and membership status. Keep it outside the conversation (your f
 - [Pricing and limits](../pricing-and-limits.md)
 - [Sources](../sources.md)
 - [Category index](README.md)
+
+## Copy-ready prompt
+
+```text
+Help me with audiobook credits spend down prompt.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

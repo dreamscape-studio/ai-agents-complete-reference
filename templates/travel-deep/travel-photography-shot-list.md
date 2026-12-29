@@ -35,7 +35,7 @@ List must-get photos by location, light, and permission needs.
 
 - [
 
-## 
+##
 
 
 ## sunrise
@@ -54,7 +54,7 @@ List must-get photos by location, light, and permission needs.
 
 - [
 
-## 
+##
 
 
 ## golden hour
@@ -73,7 +73,7 @@ List must-get photos by location, light, and permission needs.
 
 - [
 
-## 
+##
 
 
 ## night

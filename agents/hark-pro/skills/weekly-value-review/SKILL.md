@@ -1,6 +1,6 @@
 ---
 name: hark-pro-weekly-value-review
-description: Judge weekly whether Hark earns its tier: tasks, time saved, errors, cost.
+description: "Judge weekly whether Hark earns its tier: tasks, time saved, errors, cost."
 ---
 
 # Weekly Value Review (Hark Pro skill)

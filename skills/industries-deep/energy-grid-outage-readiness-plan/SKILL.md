@@ -1,6 +1,6 @@
 ---
 name: energy-grid-outage-readiness-plan
-description: Prepare a household or small site for power outages: loads, backup, comms, and restart order.
+description: "Prepare a household or small site for power outages: loads, backup, comms, and restart order."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: expense-tracker-setup
 description: "Use to set up expense tracking you will maintain daily."
+license: MIT
 ---
 
 # Expense Tracker Setup

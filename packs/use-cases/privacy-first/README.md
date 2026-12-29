@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-35 skills selected across agent references by documented skill names. Install with:
+63 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase privacy-first --target ./agent-skills
@@ -10,17 +10,41 @@ python3 tools/agentref.py install-usecase privacy-first --target ./agent-skills
 
 Skills:
 
+- [privacy-with-hosted-versus-local-models](../../../agents/aider/skills/privacy-with-hosted-versus-local-models/SKILL.md) (aider)
+- [privacy-with-hosted-versus-local-models-review](../../../agents/aider/skills/privacy-with-hosted-versus-local-models-review/SKILL.md) (aider)
+- [telemetry-and-privacy](../../../agents/anythingllm/skills/telemetry-and-privacy/SKILL.md) (anythingllm)
+- [telemetry-and-privacy-review](../../../agents/anythingllm/skills/telemetry-and-privacy-review/SKILL.md) (anythingllm)
 - [privacy-claims-reading](../../../agents/ask-proxy/skills/privacy-claims-reading/SKILL.md) (ask-proxy)
 - [work-version-privacy-questions](../../../agents/ask-proxy/skills/work-version-privacy-questions/SKILL.md) (ask-proxy)
+- [access-group-design](../../../agents/delphi/skills/access-group-design/SKILL.md) (delphi)
+- [alert-threshold-design](../../../agents/delphi/skills/alert-threshold-design/SKILL.md) (delphi)
 - [child-data-privacy-escalation-routine](../../../agents/fambot/skills/child-data-privacy-escalation-routine/SKILL.md) (fambot)
 - [exit-and-export-planning](../../../agents/fambot/skills/exit-and-export-planning/SKILL.md) (fambot)
 - [privacy-review-child-data](../../../agents/fambot/skills/privacy-review-child-data/SKILL.md) (fambot)
 - [deliverable-export-handover](../../../agents/genspark/skills/deliverable-export-handover/SKILL.md) (genspark)
+- [choosing-a-first-gguf-model](../../../agents/gpt4all/skills/choosing-a-first-gguf-model/SKILL.md) (gpt4all)
+- [choosing-a-first-gguf-model-review](../../../agents/gpt4all/skills/choosing-a-first-gguf-model-review/SKILL.md) (gpt4all)
+- [privacy-and-datalake-opt-in](../../../agents/gpt4all/skills/privacy-and-datalake-opt-in/SKILL.md) (gpt4all)
+- [privacy-and-datalake-opt-in-review](../../../agents/gpt4all/skills/privacy-and-datalake-opt-in-review/SKILL.md) (gpt4all)
+- [remote-providers-privacy-tradeoffs](../../../agents/gpt4all/skills/remote-providers-privacy-tradeoffs/SKILL.md) (gpt4all)
+- [remote-providers-privacy-tradeoffs-review](../../../agents/gpt4all/skills/remote-providers-privacy-tradeoffs-review/SKILL.md) (gpt4all)
 - [backup-and-export](../../../agents/grok-bot/skills/backup-and-export/SKILL.md) (grok-bot)
 - [backup-and-export-skill](../../../agents/grok-bot/skills/backup-and-export-skill/SKILL.md) (grok-bot)
 - [exit-and-export-drill](../../../agents/hark-pro/skills/exit-and-export-drill/SKILL.md) (hark-pro)
 - [exit-and-export](../../../agents/instinct/skills/exit-and-export/SKILL.md) (instinct)
+- [jan-first-launch-setup](../../../agents/jan/skills/jan-first-launch-setup/SKILL.md) (jan)
+- [jan-first-launch-setup-review](../../../agents/jan/skills/jan-first-launch-setup-review/SKILL.md) (jan)
+- [offline-privacy-checklist](../../../agents/jan/skills/offline-privacy-checklist/SKILL.md) (jan)
+- [offline-privacy-checklist-review](../../../agents/jan/skills/offline-privacy-checklist-review/SKILL.md) (jan)
+- [telemetry-privacy](../../../agents/khoj/skills/telemetry-privacy/SKILL.md) (khoj)
+- [telemetry-privacy-review](../../../agents/khoj/skills/telemetry-privacy-review/SKILL.md) (khoj)
+- [privacy-threat-model](../../../agents/leon/skills/privacy-threat-model/SKILL.md) (leon)
+- [privacy-threat-model-review](../../../agents/leon/skills/privacy-threat-model-review/SKILL.md) (leon)
 - [exit-and-export-drill](../../../agents/lindy/skills/exit-and-export-drill/SKILL.md) (lindy)
+- [choosing-a-first-gguf-model-that-fits-your-ram-and-vram](../../../agents/lm-studio/skills/choosing-a-first-gguf-model-that-fits-your-ram-and-vram/SKILL.md) (lm-studio)
+- [choosing-a-first-gguf-model-that-fits-your-ram-and-vram-review](../../../agents/lm-studio/skills/choosing-a-first-gguf-model-that-fits-your-ram-and-vram-review/SKILL.md) (lm-studio)
+- [offline-use-and-privacy-verification](../../../agents/lm-studio/skills/offline-use-and-privacy-verification/SKILL.md) (lm-studio)
+- [offline-use-and-privacy-verification-review](../../../agents/lm-studio/skills/offline-use-and-privacy-verification-review/SKILL.md) (lm-studio)
 - [export-and-exit-planning](../../../agents/manus/skills/export-and-exit-planning/SKILL.md) (manus)
 - [privacy-settings-review](../../../agents/maverick/skills/privacy-settings-review/SKILL.md) (maverick)
 - [privacy-boundaries-in-circle](../../../agents/ohai/skills/privacy-boundaries-in-circle/SKILL.md) (ohai)
@@ -30,11 +54,15 @@ Skills:
 - [export-redaction](../../../agents/ollie/skills/export-redaction/SKILL.md) (ollie)
 - [privacy-policy-review](../../../agents/ollie/skills/privacy-policy-review/SKILL.md) (ollie)
 - [text-export-capture-skill](../../../agents/ollie/skills/text-export-capture-skill/SKILL.md) (ollie)
+- [hosted-versus-bring-your-own-key-privacy](../../../agents/open-interpreter/skills/hosted-versus-bring-your-own-key-privacy/SKILL.md) (open-interpreter)
+- [hosted-versus-bring-your-own-key-privacy-review](../../../agents/open-interpreter/skills/hosted-versus-bring-your-own-key-privacy-review/SKILL.md) (open-interpreter)
 - [export-and-exit-plan](../../../agents/openclaw/skills/export-and-exit-plan/SKILL.md) (openclaw)
 - [account-deletion-and-export-readiness](../../../agents/orbits/skills/account-deletion-and-export-readiness/SKILL.md) (orbits)
 - [exit-and-export](../../../agents/pally/skills/exit-and-export/SKILL.md) (pally)
 - [privacy-opt-out-check](../../../agents/pally/skills/privacy-opt-out-check/SKILL.md) (pally)
 - [privacy-opt-out-skill](../../../agents/pally/skills/privacy-opt-out-skill/SKILL.md) (pally)
+- [privacy-and-consent-review](../../../agents/personal-ai/skills/privacy-and-consent-review/SKILL.md) (personal-ai)
+- [privacy-and-consent-review-review](../../../agents/personal-ai/skills/privacy-and-consent-review-review/SKILL.md) (personal-ai)
 - [memory-export-habit](../../../agents/poke/skills/memory-export-habit/SKILL.md) (poke)
 - [privacy-boundary-setting](../../../agents/poke/skills/privacy-boundary-setting/SKILL.md) (poke)
 - [exit-and-export-drill](../../../agents/rabbit-os3/skills/exit-and-export-drill/SKILL.md) (rabbit-os3)

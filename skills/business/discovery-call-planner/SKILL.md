@@ -1,6 +1,7 @@
 ---
 name: discovery-call-planner
 description: "Use to plan a discovery call that uncovers need, impact, and decision process."
+license: MIT
 ---
 
 # Discovery Call Planner

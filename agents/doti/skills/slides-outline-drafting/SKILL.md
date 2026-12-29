@@ -1,6 +1,6 @@
 ---
 name: doti-slides-outline-drafting
-description: Slides Outline Drafting with Doti, the texting AI assistant. Use when: You need a presentation structure from notes or a doc.
+description: "Slides Outline Drafting with Doti, the texting AI assistant. Use when: You need a presentation structure from notes or a doc."
 ---
 
 # Slides Outline Drafting (Doti)

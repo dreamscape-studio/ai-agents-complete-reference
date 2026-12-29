@@ -38,38 +38,13 @@ Map exam dates, venues, and revision blocks in the run-up.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Course
-
-
-## Date
-
-
-## Time
-
-
-## Venue
-
-
-## Format
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Course
@@ -88,13 +63,38 @@ Map exam dates, venues, and revision blocks in the run-up.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Course
+
+
+## Date
+
+
+## Time
+
+
+## Venue
+
+
+## Format
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

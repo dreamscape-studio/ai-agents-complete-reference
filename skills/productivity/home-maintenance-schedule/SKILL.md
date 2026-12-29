@@ -1,6 +1,7 @@
 ---
 name: home-maintenance-schedule
 description: "Use to schedule home maintenance tasks by season and frequency."
+license: MIT
 ---
 
 # Home Maintenance Schedule

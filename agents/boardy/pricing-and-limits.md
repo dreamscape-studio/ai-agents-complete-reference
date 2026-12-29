@@ -4,10 +4,10 @@
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Boardy or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Boardy or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
 
-## Pricing snapshot, checked 2026-12-25
+## Pricing snapshot, checked 2026-12-29
 
 | Item | Documented position | Source |
 |---|---|---|
@@ -16,7 +16,7 @@
 | Paid extras | Exist; example given is the partner model for events. Prices NOT VERIFIED (not published on pages checked) | Official FAQ |
 | General fees | Terms say Boardy is currently free to use; if service fees are introduced, users will be notified in advance. Carrier charges for calls are yours. | Terms (last updated 2026-11-25) |
 | CC scheduling after "Kill the Cal" payout | $100/month plus taxes, only for users who accepted that specific offer and chose the $100 payment instead of free CC scheduling | Terms |
-| Boardy Pro tier | Third-party coverage in 2026 reported a Pro tier around $100/month for scheduling/meeting help. NOT VERIFIED on official pages checked 2026-12-25 — confirm inside Boardy before budgeting | Third-party only |
+| Boardy Pro tier | Third-party coverage in 2026 reported a Pro tier around $100/month for scheduling/meeting help. NOT VERIFIED on official pages checked 2026-12-29 — confirm inside Boardy before budgeting | Third-party only |
 
 Do not budget around third-party prices. The only official $100/month figure found is the narrow Kill the Cal condition above.
 
@@ -35,3 +35,12 @@ Do not budget around third-party prices. The only official $100/month figure fou
 2. Spend customer introductions only on accounts matching your ideal-customer profile closely.
 3. Keep a local tracker (see [scripts/README.md](scripts/README.md)) so caps, declines, and follow-ups are visible.
 4. When capped or unmatched, improve the brief instead of repeating the same ask louder.
+
+## Pricing snapshot (data file)
+
+Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm on the official pricing page before paying.
+
+- Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29)
+- Paid extras exist (example: partner model for events); no public prices published on the official FAQ or terms
+- Terms: currently free apart from carrier charges; future service fees would be announced in advance
+- Boardy Pro at $100/month was stated on Boardy's official LinkedIn on 2026-08-11; no current Pro offer on the official website, so current availability is NOT VERIFIED

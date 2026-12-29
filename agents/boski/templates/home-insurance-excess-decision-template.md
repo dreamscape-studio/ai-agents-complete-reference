@@ -47,3 +47,16 @@ The policy schedule with excess stated. Keep it outside the conversation (your f
 - [Pricing and limits](../pricing-and-limits.md)
 - [Sources](../sources.md)
 - [Category index](README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | home insurance excess decision template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

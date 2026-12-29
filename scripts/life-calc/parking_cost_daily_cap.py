@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     per_day=min(a.hours*a.hourly_rate,a.daily_cap)
-    return f"uncapped per day: {a.hours*a.hourly_rate:.2f}\ncharged per day: {per_day:.2f}\ntotal {a.days} days: {per_day*a.days:.2f}" 
+    return f"uncapped per day: {a.hours*a.hourly_rate:.2f}\ncharged per day: {per_day:.2f}\ntotal {a.days} days: {per_day*a.days:.2f}"
 
 
 def main():

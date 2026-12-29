@@ -1,6 +1,6 @@
 ---
 name: hvac-air-conditioning-service-plan
-description: Plan AC maintenance: filters, coils, refrigerant checks by certified technicians.
+description: "Plan AC maintenance: filters, coils, refrigerant checks by certified technicians."
 license: MIT
 ---
 

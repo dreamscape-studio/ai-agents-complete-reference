@@ -1,6 +1,6 @@
 ---
 name: realestate-lease-renewal-negotiation-prep
-description: Prepare a lease renewal: market rent evidence, break options, and walk-away terms.
+description: "Prepare a lease renewal: market rent evidence, break options, and walk-away terms."
 license: MIT
 ---
 

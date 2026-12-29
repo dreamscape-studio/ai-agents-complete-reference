@@ -1,6 +1,7 @@
 ---
 name: slideshow-creation
 description: "Use when building a photo or video slideshow for events, memorials, or presentations."
+license: MIT
 ---
 
 # Slideshow Creation

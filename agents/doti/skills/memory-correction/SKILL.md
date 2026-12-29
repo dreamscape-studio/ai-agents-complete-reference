@@ -1,6 +1,6 @@
 ---
 name: doti-memory-correction
-description: Memory Correction with Doti, the texting AI assistant. Use when: Doti remembered something wrong or stale.
+description: "Memory Correction with Doti, the texting AI assistant. Use when: Doti remembered something wrong or stale."
 ---
 
 # Memory Correction (Doti)

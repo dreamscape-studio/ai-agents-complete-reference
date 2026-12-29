@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     total=a.promoters+a.passives+a.detractors
     nps=(a.promoters-a.detractors)/total*100
-    return f"responses: {total}\nNPS: {nps:.1f}\npromoter share: {a.promoters/total*100:.1f}%" 
+    return f"responses: {total}\nNPS: {nps:.1f}\npromoter share: {a.promoters/total*100:.1f}%"
 
 
 def main():

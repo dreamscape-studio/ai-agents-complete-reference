@@ -1,6 +1,7 @@
 ---
 name: git-guardrails
 description: Put explicit guards around version control so destructive commands are blocked or confirmed, history stays recoverable, and no secret ever enters the repository.
+license: MIT
 ---
 
 # Git Guardrails

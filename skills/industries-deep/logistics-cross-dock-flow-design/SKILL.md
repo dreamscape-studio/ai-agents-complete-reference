@@ -1,6 +1,6 @@
 ---
 name: logistics-cross-dock-flow-design
-description: Design cross-dock flow: inbound doors, sort lanes, outbound waves, and exception handling.
+description: "Design cross-dock flow: inbound doors, sort lanes, outbound waves, and exception handling."
 license: MIT
 ---
 

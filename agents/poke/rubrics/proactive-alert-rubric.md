@@ -10,11 +10,11 @@ Alert text, timing, outcome.
 
 ## Criteria (0 = absent, 1 = partial, 2 = strong)
 
-- [ ] Material change stated — score 0/1/2, evidence: 
-- [ ] Old vs new included — score 0/1/2, evidence: 
-- [ ] Recommendation attached — score 0/1/2, evidence: 
-- [ ] Arrived outside quiet hours — score 0/1/2, evidence: 
-- [ ] You acted on it — score 0/1/2, evidence: 
+- [ ] Material change stated — score 0/1/2, evidence:
+- [ ] Old vs new included — score 0/1/2, evidence:
+- [ ] Recommendation attached — score 0/1/2, evidence:
+- [ ] Arrived outside quiet hours — score 0/1/2, evidence:
+- [ ] You acted on it — score 0/1/2, evidence:
 
 ## Automatic fail
 

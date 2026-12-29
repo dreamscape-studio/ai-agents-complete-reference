@@ -1,6 +1,6 @@
 ---
 name: manus-financial-model-review
-description: Financial model review with Manus: reviewing a spreadsheet model for formula and assumption errors.
+description: "Financial model review with Manus: reviewing a spreadsheet model for formula and assumption errors."
 ---
 
 # Financial model review — Manus skill

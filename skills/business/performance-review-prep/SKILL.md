@@ -1,6 +1,7 @@
 ---
 name: performance-review-prep
 description: "Use to prepare evidence-based performance reviews for a team member."
+license: MIT
 ---
 
 # Performance Review Prep

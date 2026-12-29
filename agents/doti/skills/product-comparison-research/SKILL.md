@@ -1,6 +1,6 @@
 ---
 name: doti-product-comparison-research
-description: Product Comparison Research with Doti, the texting AI assistant. Use when: You want Doti to compare products under a budget, its documented research pattern.
+description: "Product Comparison Research with Doti, the texting AI assistant. Use when: You want Doti to compare products under a budget, its documented research pattern."
 ---
 
 # Product Comparison Research (Doti)

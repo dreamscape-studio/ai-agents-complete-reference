@@ -1,0 +1,32 @@
+# Ollama — checklists index
+
+[Ollama overview](../README.md) | [All agents](../../README.md)
+
+26 items, added in v18.0.0 (2026-12-29).
+
+- [Ollama — local model selection by hardware (checklist)](local-model-selection-by-hardware.md)
+- [Ollama — pulling and updating models (checklist)](pulling-and-updating-models.md)
+- [Ollama — Modelfile custom assistant design (checklist)](modelfile-custom-assistant-design.md)
+- [Ollama — system prompt personas (checklist)](system-prompt-personas.md)
+- [Ollama — context window tuning (checklist)](context-window-tuning.md)
+- [Ollama — temperature and sampling control (checklist)](temperature-and-sampling-control.md)
+- [Ollama — quantisation and memory fit (checklist)](quantisation-and-memory-fit.md)
+- [Ollama — GPU and CPU offload tuning (checklist)](gpu-and-cpu-offload-tuning.md)
+- [Ollama — local REST API setup (checklist)](local-rest-api-setup.md)
+- [Ollama — OpenAI-compatible endpoint use (checklist)](openai-compatible-endpoint-use.md)
+- [Ollama — Anthropic-compatible endpoint use (checklist)](anthropic-compatible-endpoint-use.md)
+- [Ollama — Python SDK assistant scripts (checklist)](python-sdk-assistant-scripts.md)
+- [Ollama — JavaScript SDK assistant scripts (checklist)](javascript-sdk-assistant-scripts.md)
+- [Ollama — tool calling agent loops (checklist)](tool-calling-agent-loops.md)
+- [Ollama — parallel tool calls (checklist)](parallel-tool-calls.md)
+- [Ollama — structured JSON extraction (checklist)](structured-json-extraction.md)
+- [Ollama — vision image question answering (checklist)](vision-image-question-answering.md)
+- [Ollama — embeddings for personal notes (checklist)](embeddings-for-personal-notes.md)
+- [Ollama — RAG over local documents (checklist)](rag-over-local-documents.md)
+- [Ollama — semantic search over files (checklist)](semantic-search-over-files.md)
+- [Ollama — cloud model handoff (checklist)](cloud-model-handoff.md)
+- [Ollama — API key hygiene for cloud (checklist)](api-key-hygiene-for-cloud.md)
+- [Ollama — coding agent launch setup (checklist)](coding-agent-launch-setup.md)
+- [Ollama — Claude Code with local models (checklist)](claude-code-with-local-models.md)
+- [Ollama — Codex with local models (checklist)](codex-with-local-models.md)
+- [Ollama — OpenCode with local models (checklist)](opencode-with-local-models.md)

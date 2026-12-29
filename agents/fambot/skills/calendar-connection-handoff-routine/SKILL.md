@@ -1,6 +1,6 @@
 ---
 name: fambot-calendar-connection-handoff-routine
-description: Google Calendar Connection: Handoff Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Google Calendar Connection: Handoff Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Google Calendar Connection: Handoff Routine

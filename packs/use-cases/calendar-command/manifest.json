@@ -2,8 +2,38 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "calendar-command",
  "title": "Calendar command",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
+  {
+   "agent": "aider",
+   "skill": "in-chat-slash-commands",
+   "path": "agents/aider/skills/in-chat-slash-commands/SKILL.md"
+  },
+  {
+   "agent": "aider",
+   "skill": "in-chat-slash-commands-review",
+   "path": "agents/aider/skills/in-chat-slash-commands-review/SKILL.md"
+  },
+  {
+   "agent": "aider",
+   "skill": "scripting-aider-from-the-command-line",
+   "path": "agents/aider/skills/scripting-aider-from-the-command-line/SKILL.md"
+  },
+  {
+   "agent": "aider",
+   "skill": "scripting-aider-from-the-command-line-review",
+   "path": "agents/aider/skills/scripting-aider-from-the-command-line-review/SKILL.md"
+  },
+  {
+   "agent": "anythingllm",
+   "skill": "calendar-agent-skills",
+   "path": "agents/anythingllm/skills/calendar-agent-skills/SKILL.md"
+  },
+  {
+   "agent": "anythingllm",
+   "skill": "calendar-agent-skills-review",
+   "path": "agents/anythingllm/skills/calendar-agent-skills-review/SKILL.md"
+  },
   {
    "agent": "ask-proxy",
    "skill": "calendar-connection-decision",
@@ -203,6 +233,26 @@
    "agent": "fambot",
    "skill": "schedule-change-response",
    "path": "agents/fambot/skills/schedule-change-response/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "shell-commands",
+   "path": "agents/goose/skills/shell-commands/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "shell-commands-review",
+   "path": "agents/goose/skills/shell-commands-review/SKILL.md"
+  },
+  {
+   "agent": "lm-studio",
+   "skill": "lms-cli-get-load-ls-and-server-commands",
+   "path": "agents/lm-studio/skills/lms-cli-get-load-ls-and-server-commands/SKILL.md"
+  },
+  {
+   "agent": "lm-studio",
+   "skill": "lms-cli-get-load-ls-and-server-commands-review",
+   "path": "agents/lm-studio/skills/lms-cli-get-load-ls-and-server-commands-review/SKILL.md"
   }
  ]
 }

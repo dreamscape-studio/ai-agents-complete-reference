@@ -11,10 +11,10 @@ Calendar Rules Sheet
 Purpose: Buffers, focus blocks, invite rules.
 Fields: Buffers by type, focus hours, accept/decline rules
 
-- Buffer lengths realistic: 
-- Override list short: 
-- Decline wording prepared: 
-- Weekly conflict review: 
+- Buffer lengths realistic:
+- Override list short:
+- Decline wording prepared:
+- Weekly conflict review:
 Guardrail: Rules everyone can override are decoration.
 Result wanted: A defensible calendar
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | calendar rules sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

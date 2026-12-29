@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     tau=a.resistance*a.capacitance_uf*1e-6
     v=a.supply*(1-math.exp(-a.seconds/tau))
-    return f"time constant s: {tau:.6f}\ncapacitor voltage: {v:.4f} V ({v/a.supply*100:.2f}% charged)\ntime to 99%: {-tau*math.log(0.01):.6f} s" 
+    return f"time constant s: {tau:.6f}\ncapacitor voltage: {v:.4f} V ({v/a.supply*100:.2f}% charged)\ntime to 99%: {-tau*math.log(0.01):.6f} s"
 
 
 def main():

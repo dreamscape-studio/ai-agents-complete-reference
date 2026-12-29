@@ -1,6 +1,7 @@
 ---
 name: internal-communication-plan
 description: "Use to plan internal announcements so people hear, understand, and act."
+license: MIT
 ---
 
 # Internal Communication Plan

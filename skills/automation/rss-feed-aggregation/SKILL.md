@@ -1,6 +1,7 @@
 ---
 name: rss-feed-aggregation
 description: "Use when collecting articles from many sources into one filtered reading stream."
+license: MIT
 ---
 
 # RSS Feed Aggregation

@@ -1,6 +1,7 @@
 ---
 name: banner-ad-design
 description: "Use when designing display banner ads in standard sizes with one message each."
+license: MIT
 ---
 
 # Banner Ad Design

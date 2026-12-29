@@ -1,6 +1,6 @@
 ---
 name: parenting-travel-with-children-planning
-description: Plan travel with children: documents, sleep, food, entertainment, and contingency.
+description: "Plan travel with children: documents, sleep, food, entertainment, and contingency."
 license: MIT
 ---
 

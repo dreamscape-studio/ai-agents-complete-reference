@@ -1,6 +1,6 @@
 ---
 name: eldercare-bereavement-support-planning
-description: Plan bereavement support: practical tasks, rituals, support services, and anniversaries.
+description: "Plan bereavement support: practical tasks, rituals, support services, and anniversaries."
 license: MIT
 ---
 

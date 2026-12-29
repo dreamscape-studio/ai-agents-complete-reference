@@ -1,6 +1,6 @@
 ---
 name: study-abroad-part-time-work-rules-organizer
-description: Organize part-time work rules for students: hour limits, permits, and tax registration.
+description: "Organize part-time work rules for students: hour limits, permits, and tax registration."
 license: MIT
 ---
 

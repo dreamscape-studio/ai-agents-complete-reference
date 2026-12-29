@@ -1,6 +1,7 @@
 ---
 name: utm-tagging-system
 description: "Use to standardise UTM parameters so campaign reporting stays clean."
+license: MIT
 ---
 
 # UTM Tagging System

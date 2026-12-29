@@ -114,3 +114,8 @@ Rules for the log:
 - It does not grant access by itself. Access follows the role process above,
   decided by the repository owners.
 - It is not transferable and cannot be claimed for someone else's work.
+
+## Recognition log
+
+Role changes and sustained help are recorded here, in the same change that
+updates the role. Entries are added by pull request; no entries yet.

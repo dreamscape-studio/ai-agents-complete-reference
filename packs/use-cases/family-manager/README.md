@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-40 skills selected across agent references by documented skill names. Install with:
+46 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase family-manager --target ./agent-skills
@@ -38,6 +38,8 @@ Skills:
 - [home-maintenance-schedule](../../../agents/hark-pro/skills/home-maintenance-schedule/SKILL.md) (hark-pro)
 - [home-office-setup](../../../agents/hark-pro/skills/home-office-setup/SKILL.md) (hark-pro)
 - [subscription-family-plan](../../../agents/hark-pro/skills/subscription-family-plan/SKILL.md) (hark-pro)
+- [system-prompts-and-prompt-templates-per-model-family](../../../agents/lm-studio/skills/system-prompts-and-prompt-templates-per-model-family/SKILL.md) (lm-studio)
+- [system-prompts-and-prompt-templates-per-model-family-review](../../../agents/lm-studio/skills/system-prompts-and-prompt-templates-per-model-family-review/SKILL.md) (lm-studio)
 - [age-and-family-use](../../../agents/maverick/skills/age-and-family-use/SKILL.md) (maverick)
 - [family-meeting-facilitation](../../../agents/ohai/skills/family-meeting-facilitation/SKILL.md) (ohai)
 - [home-maintenance-reminders](../../../agents/ohai/skills/home-maintenance-reminders/SKILL.md) (ohai)
@@ -50,3 +52,7 @@ Skills:
 - [family-adoption-planning](../../../agents/ollie/skills/family-adoption-planning/SKILL.md) (ollie)
 - [family-memory-schools-skill](../../../agents/ollie/skills/family-memory-schools-skill/SKILL.md) (ollie)
 - [family-workflow-inventory](../../../agents/ollie/skills/family-workflow-inventory/SKILL.md) (ollie)
+- [family-communication-coordination](../../../agents/personal-ai/skills/family-communication-coordination/SKILL.md) (personal-ai)
+- [family-communication-coordination-review](../../../agents/personal-ai/skills/family-communication-coordination-review/SKILL.md) (personal-ai)
+- [family-conversation-prep](../../../agents/pi/skills/family-conversation-prep/SKILL.md) (pi)
+- [family-conversation-prep-review](../../../agents/pi/skills/family-conversation-prep-review/SKILL.md) (pi)

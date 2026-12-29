@@ -1,6 +1,6 @@
 ---
 name: real-estate-closing-checklist
-description: Coordinate a property closing: funds, documents, keys, and completion-day sequence.
+description: "Coordinate a property closing: funds, documents, keys, and completion-day sequence."
 license: MIT
 ---
 

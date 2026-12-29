@@ -1,6 +1,7 @@
 ---
 name: design-accessibility-audit
 description: "Use when reviewing a design for accessibility barriers before development or release."
+license: MIT
 ---
 
 # Design Accessibility Audit

@@ -1,6 +1,6 @@
 ---
 name: manus-geospatial-analysis
-description: Geospatial analysis brief with Manus: analysing location data into maps with privacy aggregation.
+description: "Geospatial analysis brief with Manus: analysing location data into maps with privacy aggregation."
 ---
 
 # Geospatial analysis brief — Manus skill

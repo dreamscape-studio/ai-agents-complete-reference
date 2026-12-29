@@ -1,6 +1,7 @@
 ---
 name: procurement-requirements-brief
 description: "Use to write a clear procurement brief before requesting quotes."
+license: MIT
 ---
 
 # Procurement Requirements Brief

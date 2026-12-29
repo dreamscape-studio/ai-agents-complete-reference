@@ -1,6 +1,6 @@
 ---
 name: eldercare-emergency-contact-plan
-description: Build an emergency contact plan: who calls whom, keys, medical summary, and hospital bag.
+description: "Build an emergency contact plan: who calls whom, keys, medical summary, and hospital bag."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: household-budget-plan
 description: "Use when building a household budget from real income and spending categories."
+license: MIT
 ---
 
 # Household Budget Plan

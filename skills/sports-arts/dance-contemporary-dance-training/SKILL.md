@@ -1,6 +1,6 @@
 ---
 name: dance-contemporary-dance-training
-description: Train contemporary dance: floor work, release, improvisation, choreography.
+description: "Train contemporary dance: floor work, release, improvisation, choreography."
 license: MIT
 ---
 

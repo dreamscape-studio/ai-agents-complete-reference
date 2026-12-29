@@ -16,9 +16,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://ollie.ai/farewell/>
-- <https://www.ollie.ai/privacy-policy/>
-- <https://ollie.ai/terms-of-service/>
 
 ## Method and honesty notes
 

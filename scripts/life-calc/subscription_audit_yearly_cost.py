@@ -20,7 +20,7 @@ def run(a):
     subs=[(k,float(v)) for k,v in (x.split(":") for x in a.subs.split(","))]
     cancel={x.strip() for x in a.cancel.split(",") if x.strip()}
     monthly=sum(v for _,v in subs); saved=sum(v for k,v in subs if k in cancel)
-    return f"monthly total: {monthly:.2f} yearly: {monthly*12:.2f}\ncancelling {sorted(cancel)} saves yearly: {saved*12:.2f}" 
+    return f"monthly total: {monthly:.2f} yearly: {monthly*12:.2f}\ncancelling {sorted(cancel)} saves yearly: {saved*12:.2f}"
 
 
 def main():

@@ -8,66 +8,66 @@ Fill-in delegation, review and governance templates.
 
 **Count: 60** (measured at generation; recount with `scripts/count_reference.py`).
 
-- [Delegation brief](delegation-brief.md) — Original fill-in template for Town delegation and review.
-- [Standing rules card](standing-rules-card.md) — Original fill-in template for Town delegation and review.
-- [Morning briefing specification](morning-briefing-spec.md) — Original fill-in template for Town delegation and review.
-- [Meeting brief](meeting-brief.md) — Original fill-in template for Town delegation and review.
-- [Follow-up tracker](follow-up-tracker.md) — Original fill-in template for Town delegation and review.
-- [Routine specification](routine-spec.md) — Original fill-in template for Town delegation and review.
-- [Credit ledger](credit-ledger.md) — Original fill-in template for Town delegation and review.
-- [Plan comparison worksheet](plan-comparison.md) — Original fill-in template for Town delegation and review.
-- [Person research brief](person-research-brief.md) — Original fill-in template for Town delegation and review.
-- [Writing style guide for your Townie](writing-style-guide.md) — Original fill-in template for Town delegation and review.
-- [Contact priority tiers](contact-tiers.md) — Original fill-in template for Town delegation and review.
-- [Draft approval log](draft-approval-log.md) — Original fill-in template for Town delegation and review.
-- [Scheduling request (cc your Townie)](scheduling-request.md) — Original fill-in template for Town delegation and review.
-- [Document request](document-request.md) — Original fill-in template for Town delegation and review.
-- [Research commission](research-commission.md) — Original fill-in template for Town delegation and review.
-- [Slack delegation record](slack-delegation-record.md) — Original fill-in template for Town delegation and review.
-- [GitHub digest specification](github-digest-spec.md) — Original fill-in template for Town delegation and review.
-- [Linear hygiene specification](linear-hygiene-spec.md) — Original fill-in template for Town delegation and review.
-- [CRM update proposal](crm-update-proposal.md) — Original fill-in template for Town delegation and review.
-- [Assistant-to-assistant handoff brief](assistant-handoff-brief.md) — Original fill-in template for Town delegation and review.
-- [Town MCP access request](mcp-access-request.md) — Original fill-in template for Town delegation and review.
-- [Team pooled-credit policy](team-credit-policy.md) — Original fill-in template for Town delegation and review.
-- [Teammate Townie onboarding](teammate-onboarding.md) — Original fill-in template for Town delegation and review.
-- [Permissions matrix](permissions-matrix.md) — Original fill-in template for Town delegation and review.
-- [Connected-accounts register](integration-register.md) — Original fill-in template for Town delegation and review.
-- [Inbox label taxonomy](label-taxonomy.md) — Original fill-in template for Town delegation and review.
-- [Decision log](decision-log.md) — Original fill-in template for Town delegation and review.
-- [Action items list](action-items-list.md) — Original fill-in template for Town delegation and review.
-- [Deadline register](deadline-register.md) — Original fill-in template for Town delegation and review.
-- [Client meeting pack](client-meeting-pack.md) — Original fill-in template for Town delegation and review.
-- [Expense bundle index](expense-bundle-index.md) — Original fill-in template for Town delegation and review.
-- [Vendor negotiation brief](vendor-negotiation-brief.md) — Original fill-in template for Town delegation and review.
-- [Interview loop plan](interview-loop-plan.md) — Original fill-in template for Town delegation and review.
-- [New-hire onboarding checklist](onboarding-checklist-hire.md) — Original fill-in template for Town delegation and review.
-- [Performance evidence pack](performance-evidence-pack.md) — Original fill-in template for Town delegation and review.
-- [Sales call brief](sales-call-brief.md) — Original fill-in template for Town delegation and review.
-- [Escalation brief](escalation-brief-template.md) — Original fill-in template for Town delegation and review.
-- [Incident note](incident-note.md) — Original fill-in template for Town delegation and review.
-- [Exit and export checklist](exit-checklist-template.md) — Original fill-in template for Town delegation and review.
-- [Quarterly value review](quarterly-value-review.md) — Original fill-in template for Town delegation and review.
+- [Town template: Delegation brief](delegation-brief.md)
+- [Town template: Standing rules card](standing-rules-card.md)
+- [Town template: Morning briefing specification](morning-briefing-spec.md)
+- [Town template: Meeting brief](meeting-brief.md)
+- [Town template: Follow-up tracker](follow-up-tracker.md)
+- [Town template: Routine specification](routine-spec.md)
+- [Town template: Credit ledger](credit-ledger.md)
+- [Town template: Plan comparison worksheet](plan-comparison.md)
+- [Town template: Person research brief](person-research-brief.md)
+- [Town template: Writing style guide for your Townie](writing-style-guide.md)
+- [Town template: Contact priority tiers](contact-tiers.md)
+- [Town template: Draft approval log](draft-approval-log.md)
+- [Town template: Scheduling request (cc your Townie)](scheduling-request.md)
+- [Town template: Document request](document-request.md)
+- [Town template: Research commission](research-commission.md)
+- [Town template: Slack delegation record](slack-delegation-record.md)
+- [Town template: GitHub digest specification](github-digest-spec.md)
+- [Town template: Linear hygiene specification](linear-hygiene-spec.md)
+- [Town template: CRM update proposal](crm-update-proposal.md)
+- [Town template: Assistant-to-assistant handoff brief](assistant-handoff-brief.md)
+- [Town template: Town MCP access request](mcp-access-request.md)
+- [Town template: Team pooled-credit policy](team-credit-policy.md)
+- [Town template: Teammate Townie onboarding](teammate-onboarding.md)
+- [Town template: Permissions matrix](permissions-matrix.md)
+- [Town template: Connected-accounts register](integration-register.md)
+- [Town template: Inbox label taxonomy](label-taxonomy.md)
+- [Town template: Decision log](decision-log.md)
+- [Town template: Action items list](action-items-list.md)
+- [Town template: Deadline register](deadline-register.md)
+- [Town template: Client meeting pack](client-meeting-pack.md)
+- [Town template: Expense bundle index](expense-bundle-index.md)
+- [Town template: Vendor negotiation brief](vendor-negotiation-brief.md)
+- [Town template: Interview loop plan](interview-loop-plan.md)
+- [Town template: New-hire onboarding checklist](onboarding-checklist-hire.md)
+- [Town template: Performance evidence pack](performance-evidence-pack.md)
+- [Town template: Sales call brief](sales-call-brief.md)
+- [Town template: Escalation brief](escalation-brief-template.md)
+- [Town template: Incident note](incident-note.md)
+- [Town template: Exit and export checklist](exit-checklist-template.md)
+- [Town template: Quarterly value review](quarterly-value-review.md)
 
 ## Expansion additions (20 new, 60 total)
 
-- [Template: board pack index](board-pack-index-template.md) — Packs fail on missing inputs
-- [Template: investor update with sources](investor-update-template-town.md) — Figures need traceability
-- [Template: interview loop plan](interview-loop-plan-template.md) — Loops need stages and owners
-- [Template: client onboarding tracker](client-onboarding-tracker.md) — Forms stall starts
-- [Template: QBR briefing pack](qbr-briefing-pack-template.md) — Account history in one place
-- [Template: expense bundle index](expense-bundle-index-template.md) — Receipts need policy checks
-- [Template: meeting series move plan](series-move-plan.md) — Series moves need attendee consent
-- [Template: vendor renewal brief](vendor-renewal-brief-template.md) — Usage evidence wins renewals
-- [Template: conference trip plan](conference-trip-plan-town.md) — Meetings and briefings collide
-- [Template: all-hands Q and A sheet](all-hands-qa-sheet.md) — Questions need owners
-- [Template: pipeline hygiene report](pipeline-hygiene-report.md) — Stale deals distort forecasts
-- [Template: incident update log](incident-update-log.md) — Updates need send records
-- [Template: fundraising pipeline sheet](fundraising-pipeline-sheet.md) — Conversations outgrow memory
-- [Template: office move log](office-move-log.md) — Deadlines interlock
-- [Template: offsite pre-read index](offsite-pre-read-index.md) — Inputs arrive unevenly
-- [Template: credit threshold card](credit-threshold-card.md) — Credits warn before ending
-- [Template: routine health log](routine-health-log.md) — Silent death is the risk
-- [Template: external scheduling note](external-scheduling-note.md) — Zones and approvals
-- [Template: document index](document-index-template-town.md) — Hunts repeat weekly
-- [Template: standup digest](standup-digest-template.md) — Blockers need owners
+- [Template: board pack index](board-pack-index-template.md)
+- [Template: investor update with sources](investor-update-template-town.md)
+- [Template: interview loop plan](interview-loop-plan-template.md)
+- [Template: client onboarding tracker](client-onboarding-tracker.md)
+- [Template: QBR briefing pack](qbr-briefing-pack-template.md)
+- [Template: expense bundle index](expense-bundle-index-template.md)
+- [Template: meeting series move plan](series-move-plan.md)
+- [Template: vendor renewal brief](vendor-renewal-brief-template.md)
+- [Template: conference trip plan](conference-trip-plan-town.md)
+- [Template: all-hands Q and A sheet](all-hands-qa-sheet.md)
+- [Template: pipeline hygiene report](pipeline-hygiene-report.md)
+- [Template: incident update log](incident-update-log.md)
+- [Template: fundraising pipeline sheet](fundraising-pipeline-sheet.md)
+- [Template: office move log](office-move-log.md)
+- [Template: offsite pre-read index](offsite-pre-read-index.md)
+- [Template: credit threshold card](credit-threshold-card.md)
+- [Template: routine health log](routine-health-log.md)
+- [Template: external scheduling note](external-scheduling-note.md)
+- [Template: document index](document-index-template-town.md)
+- [Template: standup digest](standup-digest-template.md)

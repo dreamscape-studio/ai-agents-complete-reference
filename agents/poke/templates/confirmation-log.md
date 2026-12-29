@@ -11,10 +11,10 @@ Confirmation Log
 Purpose: Your own log of bookings, payments, deliveries.
 Fields: Date, type, reference, amount, source mail
 
-- One line per confirmation: 
-- Reference copied exactly: 
-- Weekly copy outside Poke: 
-- Flag unmatched confirmations: 
+- One line per confirmation:
+- Reference copied exactly:
+- Weekly copy outside Poke:
+- Flag unmatched confirmations:
 Guardrail: Poke's summary is not your archive.
 Result wanted: Portable proof
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | confirmation log |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

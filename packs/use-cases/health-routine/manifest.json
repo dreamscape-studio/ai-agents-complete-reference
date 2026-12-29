@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "health-routine",
  "title": "Health routine",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
   {
    "agent": "ask-proxy",
@@ -25,6 +25,26 @@
    "path": "agents/folk/skills/workout-accountability/SKILL.md"
   },
   {
+   "agent": "leon",
+   "skill": "household-routine-assistant",
+   "path": "agents/leon/skills/household-routine-assistant/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "household-routine-assistant-review",
+   "path": "agents/leon/skills/household-routine-assistant-review/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "setup-health-check",
+   "path": "agents/leon/skills/setup-health-check/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "setup-health-check-review",
+   "path": "agents/leon/skills/setup-health-check-review/SKILL.md"
+  },
+  {
    "agent": "openclaw",
    "skill": "health-check-interpretation",
    "path": "agents/openclaw/skills/health-check-interpretation/SKILL.md"
@@ -38,6 +58,26 @@
    "agent": "orbits",
    "skill": "health-appointment-prep-skill",
    "path": "agents/orbits/skills/health-appointment-prep-skill/SKILL.md"
+  },
+  {
+   "agent": "personal-ai",
+   "skill": "24-7-assistant-routines",
+   "path": "agents/personal-ai/skills/24-7-assistant-routines/SKILL.md"
+  },
+  {
+   "agent": "personal-ai",
+   "skill": "24-7-assistant-routines-review",
+   "path": "agents/personal-ai/skills/24-7-assistant-routines-review/SKILL.md"
+  },
+  {
+   "agent": "personal-ai",
+   "skill": "smart-device-routine-memory",
+   "path": "agents/personal-ai/skills/smart-device-routine-memory/SKILL.md"
+  },
+  {
+   "agent": "personal-ai",
+   "skill": "smart-device-routine-memory-review",
+   "path": "agents/personal-ai/skills/smart-device-routine-memory-review/SKILL.md"
   },
   {
    "agent": "rene",

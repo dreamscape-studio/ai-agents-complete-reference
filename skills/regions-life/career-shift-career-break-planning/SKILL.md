@@ -1,6 +1,6 @@
 ---
 name: career-shift-career-break-planning
-description: Plan a career break: finances, skills upkeep, re-entry story, and employer negotiation.
+description: "Plan a career break: finances, skills upkeep, re-entry story, and employer negotiation."
 license: MIT
 ---
 

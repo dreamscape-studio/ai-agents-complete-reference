@@ -1,6 +1,7 @@
 ---
 name: portfolio-project-planner
 description: "Use to plan a portfolio project that demonstrates employable skills."
+license: MIT
 ---
 
 # Portfolio Project Planner

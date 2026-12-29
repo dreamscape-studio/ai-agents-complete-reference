@@ -1,6 +1,7 @@
 ---
 name: image-upscaling-plan
 description: "Use when enlarging images for print or display while managing quality expectations."
+license: MIT
 ---
 
 # Image Upscaling Plan

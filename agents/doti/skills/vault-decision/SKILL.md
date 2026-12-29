@@ -1,6 +1,6 @@
 ---
 name: doti-vault-decision
-description: Vault Decision with Doti, the texting AI assistant. Use when: You are deciding whether to store a login or card in the Vault.
+description: "Vault Decision with Doti, the texting AI assistant. Use when: You are deciding whether to store a login or card in the Vault."
 ---
 
 # Vault Decision (Doti)

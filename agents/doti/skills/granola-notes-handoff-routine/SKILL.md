@@ -1,6 +1,6 @@
 ---
 name: doti-granola-notes-handoff-routine
-description: Granola Meeting Notes: Handoff Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Granola Meeting Notes: Handoff Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Granola Meeting Notes: Handoff Routine

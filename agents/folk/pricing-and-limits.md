@@ -4,10 +4,10 @@
 
 **Pricing and limits** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Folk, Nozomio Labs, or Nozomio, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. This section is original writing under the repository MIT licence; no vendor text is copied.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Folk, Nozomio Labs, or Nozomio, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. This section is original writing under the repository MIT licence; no vendor text is copied.
 
 
-## Current official position (checked 2026-12-25)
+## Current official position (checked 2026-12-29)
 
 - Folk is free: no card or subscription needed to chat with characters, create
   your own, or play a story (official FAQ). Signing in is free with no card.
@@ -61,3 +61,11 @@ folk+, the purchase screen in your account is the only price that counts.
 3. Compare the purchase-screen price against that list, not against marketing.
 4. Prefer monthly first if offered; yearly discounts only help if you stay.
 5. Re-check after any product repositioning; Folk changed emphasis in 2026.
+
+## Pricing snapshot (data file)
+
+Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm on the official pricing page before paying.
+
+- Free: no card, subscription, or trial required to chat with characters, create characters, or play stories; daily usage limits apply and may differ by region (checked 2026-12-29)
+- folk+ optional add-on (extras such as more call time, no ads): $7.99/week or $14.99/month in the US per the official FAQ; purchase screen shows local price and renewal terms
+- Accounts without a paid plan may see labelled sponsored cards; subscriptions started before folk became free continue until cancelled

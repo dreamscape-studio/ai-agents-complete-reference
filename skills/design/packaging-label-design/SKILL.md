@@ -1,6 +1,7 @@
 ---
 name: packaging-label-design
 description: "Use when designing a product label with legal text, barcode space, and shelf impact."
+license: MIT
 ---
 
 # Packaging Label Design

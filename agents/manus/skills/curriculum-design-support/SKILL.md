@@ -1,6 +1,6 @@
 ---
 name: manus-curriculum-design-support
-description: Curriculum design support with Manus: designing course curricula from learning objectives.
+description: "Curriculum design support with Manus: designing course curricula from learning objectives."
 ---
 
 # Curriculum design support — Manus skill

@@ -1,6 +1,7 @@
 ---
 name: brand-positioning-statement
 description: "Use to write a positioning statement naming audience, category, benefit, and proof."
+license: MIT
 ---
 
 # Brand Positioning Statement

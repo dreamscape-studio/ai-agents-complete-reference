@@ -1,6 +1,6 @@
 ---
 name: instinct-hotel-late-checkout
-description: Hotel late checkout with Instinct: arranging late checkout and luggage storage after a stay.
+description: "Hotel late checkout with Instinct: arranging late checkout and luggage storage after a stay."
 ---
 
 # Hotel late checkout — Instinct skill

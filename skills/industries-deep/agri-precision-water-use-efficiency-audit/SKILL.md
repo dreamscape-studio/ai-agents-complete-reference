@@ -1,6 +1,6 @@
 ---
 name: agri-precision-water-use-efficiency-audit
-description: Audit farm water use: sources, losses, scheduling, and crop per drop.
+description: "Audit farm water use: sources, losses, scheduling, and crop per drop."
 license: MIT
 ---
 

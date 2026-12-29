@@ -1,6 +1,7 @@
 ---
 name: log-monitoring-alerts
 description: "Use when alerting on error patterns in application and server logs."
+license: MIT
 ---
 
 # Log Monitoring Alerts

@@ -1,6 +1,6 @@
 ---
 name: parenting-birthday-party-planning-budget
-description: Plan a child's birthday party within budget: guests, venue, food, and activities.
+description: "Plan a child's birthday party within budget: guests, venue, food, and activities."
 license: MIT
 ---
 

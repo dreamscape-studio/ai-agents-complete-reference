@@ -1,6 +1,6 @@
 ---
 name: notion-capture-skill
-description: Skill: Notion capture and filing rules for Pally — notes filed to the right Notion place with tags. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Notion capture and filing rules for Pally — notes filed to the right Notion place with tags. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Notion capture and filing rules — Pally

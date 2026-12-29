@@ -1,6 +1,6 @@
 ---
 name: doti-drive-file-finding
-description: Drive File Finding with Doti, the texting AI assistant. Use when: A file exists somewhere in Drive and you cannot recall its name.
+description: "Drive File Finding with Doti, the texting AI assistant. Use when: A file exists somewhere in Drive and you cannot recall its name."
 ---
 
 # Drive File Finding (Doti)

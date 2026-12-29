@@ -1,6 +1,6 @@
 ---
 name: comma-meeting-to-board-reporting-routine
-description: Meeting to Task Board: Reporting Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Meeting to Task Board: Reporting Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Meeting to Task Board: Reporting Routine

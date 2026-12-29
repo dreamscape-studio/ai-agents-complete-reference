@@ -40,13 +40,13 @@ Check a supplier delivery into store against order and condition.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; SKU
@@ -65,13 +65,13 @@ Check a supplier delivery into store against order and condition.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

@@ -1,22 +1,23 @@
+# Gemini Spark — complete reference
+
 [All agents](../README.md) | [Repository home](../../README.md)
 
 **Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Google. Gemini Spark was renamed Task / Tasks in Gemini according to Google's help page; this folder keeps the launch name for findability. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Google. Gemini Spark was renamed Task / Tasks in Gemini according to Google's help page; this folder keeps the launch name for findability. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
-# Gemini Spark — complete reference
 
 Gemini Spark is Google's personal AI agent announced at Google I/O on 19 May 2026: a 24/7 agent inside the Gemini app that takes action on the user's behalf, under the user's direction, across Google services such as Gmail, Docs, and Slides, running in the cloud so it keeps working when the laptop is closed or the phone is locked. Google's help page now says Spark was renamed **Task** (Tasks in Gemini), found via the Chat/Task toggle by the prompt box, with existing tasks and schedules preserved. This folder keeps the launch name, Gemini Spark, so readers searching either name land here, and uses "Task" for current behaviour.
 
 | Field | Detail |
 |---|---|
-| Official name | Gemini Spark at launch (19 May 2026); renamed Task / Tasks in Gemini (Google help page, checked 2026-12-25) |
+| Official name | Gemini Spark at launch (19 May 2026); renamed Task / Tasks in Gemini (Google help page, checked 2026-12-29) |
 | Maker | Google |
 | Type | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) |
 | Launch access | Trusted testers, then beta for Google AI Ultra subscribers in the US |
 | Later access | AI Pro and Ultra in over 160 countries by August 2026; free rollout in six countries on 17 November 2026 (official blog) |
 | GitHub repository | No official public product repository found as of 2026-12-25; no star count claimed |
-| Checked | 2026-12-25 |
+| Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
 
@@ -87,3 +88,5 @@ Original, unofficial, MIT-licensed expansion for Gemini Spark: 215 new content i
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Gemini Spark's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

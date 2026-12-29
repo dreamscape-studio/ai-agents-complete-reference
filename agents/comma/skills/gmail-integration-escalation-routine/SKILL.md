@@ -1,6 +1,6 @@
 ---
 name: comma-gmail-integration-escalation-routine
-description: Gmail Integration: Escalation Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Gmail Integration: Escalation Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Gmail Integration: Escalation Routine

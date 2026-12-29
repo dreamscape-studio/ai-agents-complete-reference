@@ -1,6 +1,7 @@
 ---
 name: bill-payment-calendar
 description: "Use when mapping bill due dates against income to avoid late fees and overdrafts."
+license: MIT
 ---
 
 # Bill Payment Calendar

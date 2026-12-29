@@ -1,6 +1,7 @@
 ---
 name: project-kickoff-checklist
 description: "Use to kick off a project with scope, roles, and risks aligned."
+license: MIT
 ---
 
 # Project Kickoff Checklist

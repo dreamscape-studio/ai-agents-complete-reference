@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Leon
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (713 files, 80 skills)
+- Reference: [Leon reference](../../agents/leon/README.md) (757 files, 80 skills)
 - Pricing snapshot: Leon software: $0, open source under MIT
 - Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
-- GitHub: Official repository leon-ai/leon: 17,802 stars, 1,505 forks, measured 2026-12-28 via GitHub API
+- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,508 forks, measured 2026-12-29 via GitHub API
 
 ## Open Interpreter
 
 - Maker: Open Interpreter project, created by Killian Lucas
 - Type: Open-source terminal coding/computer agent (Apache-2.0 Rust version), provider-agnostic and optimised for low-cost and open-weight models, plus a related desktop workstation app
-- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (713 files, 80 skills)
+- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (757 files, 80 skills)
 - Pricing snapshot: Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees
 - Documented limits: Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals
-- GitHub: Official repository openinterpreter/openinterpreter: 69,134 stars, 5,958 forks, measured 2026-12-28 via GitHub
+- GitHub: Official repository openinterpreter/openinterpreter: 69,142 stars, 5,959 forks, measured 2026-12-29 via GitHub
 
 ## Cost note
 

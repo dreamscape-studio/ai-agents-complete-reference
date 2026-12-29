@@ -1,6 +1,7 @@
 ---
 name: video-storyboard
 description: "Use when storyboarding a video so shooting day has no guesswork."
+license: MIT
 ---
 
 # Video Storyboard

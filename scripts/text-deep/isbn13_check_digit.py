@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     d=[int(c) for c in a.isbn if c.isdigit()]
     check=(10-sum(v*(1 if k%2==0 else 3) for k,v in enumerate(d[:12]))%10)%10
-    return f"expected check digit: {check}\ngiven: {d[12] if len(d)>12 else 'none'}\nvalid: {len(d)==13 and check==d[12]}" 
+    return f"expected check digit: {check}\ngiven: {d[12] if len(d)>12 else 'none'}\nvalid: {len(d)==13 and check==d[12]}"
 
 
 def main():

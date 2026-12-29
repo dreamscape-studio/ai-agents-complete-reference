@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     rice=a.servings*a.rice_g_each; cups=rice/185; water_ml=cups*a.water_ratio*240
-    return f"dry rice: {rice:.0f} g ({cups:.2f} cups)\nwater: {water_ml:.0f} ml" 
+    return f"dry rice: {rice:.0f} g ({cups:.2f} cups)\nwater: {water_ml:.0f} ml"
 
 
 def main():

@@ -8,66 +8,66 @@ Ready-to-copy prompts with variables, expected outputs and rejection criteria, b
 
 **Count: 40**
 
-- [Cancel forgotten subscriptions](cancel-forgotten-subscriptions.md) - ranked table plus cancellation shortlist
-- [Audit my subscriptions](audit-my-subscriptions.md) - flags with yearly cost each
-- [Stop a trial converting](stop-trial-conversion.md) - reminder plus recorded decision
-- [Negotiate this bill](negotiate-this-bill.md) - negotiation brief
-- [Challenge this fee](challenge-this-fee.md) - draft request with policy basis
-- [Chase a promised credit](chase-promised-credit.md) - posting confirmation or missing-credit alert
-- [Compare delivered prices](compare-delivered-prices.md) - ranked delivered totals with links
-- [Unit price check](unit-price-check.md) - unit-price table
-- [Is this sale real](is-this-sale-real.md) - recent low, median, verdict
-- [Watch this price](watch-this-price.md) - alert with delivered total and link
-- [Find a cheaper equivalent](find-cheaper-equivalent.md) - equivalents table with differences
-- [Basket split check](basket-split-check.md) - both totals with shipping shown
-- [Coupon stack check](coupon-stack-check.md) - verified total per code combination
-- [Refund from a receipt](refund-from-receipt.md) - eligibility verdict plus draft claim
-- [Return this item](return-this-item.md) - return plan with costs and dates
-- [Wrong item arrived](wrong-item-arrived.md) - remedy path with deadlines
-- [Damaged on arrival](damaged-on-arrival.md) - claim pack checklist
-- [Repair or replace](repair-or-replace.md) - costed three-option table
-- [Chase my refund](chase-my-refund.md) - chase log with dates
-- [Price-match request](price-match-request.md) - condition checklist plus draft
-- [Buy after approval](buy-after-approval.md) - approval packet
-- [Track my order](track-my-order.md) - exception alerts with tracking facts
-- [Book around my calendar](book-around-calendar.md) - confirmed booking details
-- [Weekly savings report](weekly-savings-report.md) - four-section report with amounts
-- [Monthly value review](monthly-value-review.md) - net value summary with recommendation
-- [Verify this saving](verify-this-saving.md) - verdict with matched evidence
-- [Explain this invoice](explain-this-invoice.md) - annotated line list
-- [Find duplicate services](find-duplicate-services.md) - overlap map with saving per drop
-- [Renewal rise alert](renewal-rise-alert.md) - alert with old and new amounts
-- [Contract end plan](contract-end-plan.md) - dated action plan
-- [Plan tier fit](plan-tier-fit.md) - fitting tier with yearly saving
-- [Retention offer check](retention-offer-check.md) - total-cost comparison both ways
-- [Prepaid exit check](prepaid-exit-check.md) - dated recommendation with maths
-- [Seller trust check](seller-trust-check.md) - trust checklist with sources
-- [Import cost check](import-cost-check.md) - landed-cost comparison with rate and date
-- [Free-shipping math](free-shipping-math.md) - both totals and the difference
-- [Standing money rules](standing-money-rules.md) - rules echoed for correction
-- [Failure report for a money errand](failure-report-money.md) - failure report with money state
-- [Exit and export](exit-and-export.md) - exit inventory with revocation paths
-- [Memory money profile](memory-money-profile.md) - memory list for correction
+- [Cancel forgotten subscriptions (Boski prompt)](cancel-forgotten-subscriptions.md)
+- [Audit my subscriptions (Boski prompt)](audit-my-subscriptions.md)
+- [Stop a trial converting (Boski prompt)](stop-trial-conversion.md)
+- [Negotiate this bill (Boski prompt)](negotiate-this-bill.md)
+- [Challenge this fee (Boski prompt)](challenge-this-fee.md)
+- [Chase a promised credit (Boski prompt)](chase-promised-credit.md)
+- [Compare delivered prices (Boski prompt)](compare-delivered-prices.md)
+- [Unit price check (Boski prompt)](unit-price-check.md)
+- [Is this sale real (Boski prompt)](is-this-sale-real.md)
+- [Watch this price (Boski prompt)](watch-this-price.md)
+- [Find a cheaper equivalent (Boski prompt)](find-cheaper-equivalent.md)
+- [Basket split check (Boski prompt)](basket-split-check.md)
+- [Coupon stack check (Boski prompt)](coupon-stack-check.md)
+- [Refund from a receipt (Boski prompt)](refund-from-receipt.md)
+- [Return this item (Boski prompt)](return-this-item.md)
+- [Wrong item arrived (Boski prompt)](wrong-item-arrived.md)
+- [Damaged on arrival (Boski prompt)](damaged-on-arrival.md)
+- [Repair or replace (Boski prompt)](repair-or-replace.md)
+- [Chase my refund (Boski prompt)](chase-my-refund.md)
+- [Price-match request (Boski prompt)](price-match-request.md)
+- [Buy after approval (Boski prompt)](buy-after-approval.md)
+- [Track my order (Boski prompt)](track-my-order.md)
+- [Book around my calendar (Boski prompt)](book-around-calendar.md)
+- [Weekly savings report (Boski prompt)](weekly-savings-report.md)
+- [Monthly value review (Boski prompt)](monthly-value-review.md)
+- [Verify this saving (Boski prompt)](verify-this-saving.md)
+- [Explain this invoice (Boski prompt)](explain-this-invoice.md)
+- [Find duplicate services (Boski prompt)](find-duplicate-services.md)
+- [Renewal rise alert (Boski prompt)](renewal-rise-alert.md)
+- [Contract end plan (Boski prompt)](contract-end-plan.md)
+- [Plan tier fit (Boski prompt)](plan-tier-fit.md)
+- [Retention offer check (Boski prompt)](retention-offer-check.md)
+- [Prepaid exit check (Boski prompt)](prepaid-exit-check.md)
+- [Seller trust check (Boski prompt)](seller-trust-check.md)
+- [Import cost check (Boski prompt)](import-cost-check.md)
+- [Free-shipping math (Boski prompt)](free-shipping-math.md)
+- [Standing money rules (Boski prompt)](standing-money-rules.md)
+- [Failure report for a money errand (Boski prompt)](failure-report-money.md)
+- [Exit and export (Boski prompt)](exit-and-export.md)
+- [Memory money profile (Boski prompt)](memory-money-profile.md)
 
 ## Added in the 2026-12-25 expansion (20 new, 60 total)
 
-- [Coffee subscription cadence tuning prompt](coffee-subscription-cadence-prompt.md) - coffee arrives faster than it is drunk and freshness suffers
-- [Blade and grooming subscription pause prompt](blade-subscription-pause-prompt.md) - grooming supplies accumulate faster than they are used
-- [Vitamin subscription overstock prompt](vitamin-subscription-overstock-prompt.md) - supplements pile up beyond expiry dates
-- [Domain renewal price jump prompt](domain-renewal-price-jump-prompt.md) - a domain renews at triple the first-year price
-- [Website hosting renewal negotiation prompt](hosting-renewal-negotiation-prompt.md) - hosting renews at a price the introductory offer never hinted at
-- [VPN renewal auto-price check prompt](vpn-renewal-auto-price-prompt.md) - a VPN bought on a three-year deal renews at full annual price
-- [Password manager family plan fit prompt](password-manager-family-plan-prompt.md) - individual plans across a household cost more than one family plan
-- [Music family plan seat review prompt](music-family-plan-seats-prompt.md) - a music family plan includes people who moved out years ago
-- [Game subscription backlog value test prompt](game-subscription-backlog-value-prompt.md) - a game subscription renews while the backlog grows unplayed
-- [Ebook subscription credits expiry prompt](ebook-credits-expiry-prompt.md) - ebook credits expire monthly whether or not you read
-- [Audiobook credits spend-down plan prompt](audiobook-credits-spend-down-prompt.md) - audiobook credits accumulated past any listening capacity
-- [Course platform finish-or-cancel decision prompt](course-platform-finish-or-cancel-prompt.md) - a course platform renews while courses sit half finished
-- [Dating app subscription exit prompt](dating-app-subscription-exit-prompt.md) - a dating subscription renews through an app store maze
-- [Recurring charity donation review prompt](charity-donation-review-prompt.md) - charitable donations deserve the same review as subscriptions, respectfully
-- [Professional membership renewal value prompt](professional-membership-renewal-prompt.md) - a professional membership renews at a price its benefits may not justify
-- [Magazine subscription renewal trap prompt](magazine-subscription-renewal-trap-prompt.md) - a cheap introductory magazine deal renews at full price automatically
-- [Box subscription skip versus cancel prompt](box-subscription-skip-versus-cancel-prompt.md) - a subscription box delights twice a year and wastes money ten times
-- [Car wash membership break-even prompt](car-wash-membership-breakeven-prompt.md) - an unlimited car wash membership needs more washes than life allows
-- [Parking permit comparison prompt](parking-permit-comparison-prompt.md) - parking permits and apps charge differently for the same street
-- [Storage unit downsizing prompt](storage-unit-downsizing-prompt.md) - a storage unit holds things worth less than a year of rent
+- [Boski - Coffee subscription cadence tuning prompt](coffee-subscription-cadence-prompt.md)
+- [Boski - Blade and grooming subscription pause prompt](blade-subscription-pause-prompt.md)
+- [Boski - Vitamin subscription overstock prompt](vitamin-subscription-overstock-prompt.md)
+- [Boski - Domain renewal price jump prompt](domain-renewal-price-jump-prompt.md)
+- [Boski - Website hosting renewal negotiation prompt](hosting-renewal-negotiation-prompt.md)
+- [Boski - VPN renewal auto-price check prompt](vpn-renewal-auto-price-prompt.md)
+- [Boski - Password manager family plan fit prompt](password-manager-family-plan-prompt.md)
+- [Boski - Music family plan seat review prompt](music-family-plan-seats-prompt.md)
+- [Boski - Game subscription backlog value test prompt](game-subscription-backlog-value-prompt.md)
+- [Boski - Ebook subscription credits expiry prompt](ebook-credits-expiry-prompt.md)
+- [Boski - Audiobook credits spend-down plan prompt](audiobook-credits-spend-down-prompt.md)
+- [Boski - Course platform finish-or-cancel decision prompt](course-platform-finish-or-cancel-prompt.md)
+- [Boski - Dating app subscription exit prompt](dating-app-subscription-exit-prompt.md)
+- [Boski - Recurring charity donation review prompt](charity-donation-review-prompt.md)
+- [Boski - Professional membership renewal value prompt](professional-membership-renewal-prompt.md)
+- [Boski - Magazine subscription renewal trap prompt](magazine-subscription-renewal-trap-prompt.md)
+- [Boski - Box subscription skip versus cancel prompt](box-subscription-skip-versus-cancel-prompt.md)
+- [Boski - Car wash membership break-even prompt](car-wash-membership-breakeven-prompt.md)
+- [Boski - Parking permit comparison prompt](parking-permit-comparison-prompt.md)
+- [Boski - Storage unit downsizing prompt](storage-unit-downsizing-prompt.md)

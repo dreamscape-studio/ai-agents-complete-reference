@@ -1,6 +1,6 @@
 ---
 name: folk-character-sharing-documentation-routine
-description: Character and Skill Sharing: Documentation Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Character and Skill Sharing: Documentation Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Character and Skill Sharing: Documentation Routine

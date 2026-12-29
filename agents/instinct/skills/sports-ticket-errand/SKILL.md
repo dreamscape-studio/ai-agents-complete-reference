@@ -1,6 +1,6 @@
 ---
 name: instinct-sports-ticket-errand
-description: Sports ticket errand with Instinct: booking sports tickets with membership and transfer rules.
+description: "Sports ticket errand with Instinct: booking sports tickets with membership and transfer rules."
 ---
 
 # Sports ticket errand — Instinct skill

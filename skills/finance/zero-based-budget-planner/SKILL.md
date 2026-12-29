@@ -1,6 +1,7 @@
 ---
 name: zero-based-budget-planner
 description: "Use to give every unit of income a job in a zero-based budget."
+license: MIT
 ---
 
 # Zero Based Budget Planner

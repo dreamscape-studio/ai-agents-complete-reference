@@ -1,6 +1,6 @@
 ---
 name: coaching-sailing-training-plan
-description: Train sailing skills: boat handling, racing tactics, safety and weather.
+description: "Train sailing skills: boat handling, racing tactics, safety and weather."
 license: MIT
 ---
 

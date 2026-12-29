@@ -1,6 +1,7 @@
 ---
 name: channel-partner-onboarding-plan
 description: "Use to onboard resellers or affiliates with training, assets, and first-sale support."
+license: MIT
 ---
 
 # Channel Partner Onboarding Plan

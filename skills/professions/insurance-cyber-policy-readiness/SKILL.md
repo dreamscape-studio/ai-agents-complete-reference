@@ -1,6 +1,6 @@
 ---
 name: insurance-cyber-policy-readiness
-description: Prepare evidence insurers require for cyber cover: controls, backups, and response plan.
+description: "Prepare evidence insurers require for cyber cover: controls, backups, and response plan."
 license: MIT
 ---
 

@@ -24,3 +24,16 @@ Guard against acting on an ambiguous reading of research request with criteria â
 ## Done when
 
 You can point to a checkable result for research request with criteria â€” template (draft, event, reminder, list or link) shown before any sensitive action and confirm it matches the source material.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | research request with criteria |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

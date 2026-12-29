@@ -1,6 +1,6 @@
 ---
 name: comma-personal-plan-planning-routine
-description: Personal Plan Value: Planning Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Personal Plan Value: Planning Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Personal Plan Value: Planning Routine

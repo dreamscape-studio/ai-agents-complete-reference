@@ -1,6 +1,6 @@
 ---
 name: environment-chemical-storage-compliance-admin
-description: Administer chemical storage compliance: segregation, bunding, labels, and inventory limits.
+description: "Administer chemical storage compliance: segregation, bunding, labels, and inventory limits."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: travel-budget-plan
 description: "Use when budgeting a trip across transport, lodging, food, activities, and buffer."
+license: MIT
 ---
 
 # Travel Budget Plan

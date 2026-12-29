@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     effort=a.load_kg*a.load_arm_m/a.effort_arm_m; torque=a.load_kg*9.81*a.load_arm_m
-    return f"effort mass kg: {effort:.4f}\ntorque N m: {torque:.4f}\nmechanical advantage: {a.effort_arm_m/a.load_arm_m:.4f}" 
+    return f"effort mass kg: {effort:.4f}\ntorque N m: {torque:.4f}\nmechanical advantage: {a.effort_arm_m/a.load_arm_m:.4f}"
 
 
 def main():

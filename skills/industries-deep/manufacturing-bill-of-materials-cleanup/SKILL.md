@@ -1,6 +1,6 @@
 ---
 name: manufacturing-bill-of-materials-cleanup
-description: Clean a bill of materials: duplicates, phantom parts, units, and revision mismatches.
+description: "Clean a bill of materials: duplicates, phantom parts, units, and revision mismatches."
 license: MIT
 ---
 

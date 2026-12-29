@@ -1,6 +1,7 @@
 ---
 name: ethical-web-data-collection
 description: "Use when collecting public web data within site terms, robots rules, and rate limits."
+license: MIT
 ---
 
 # Ethical Web Data Collection

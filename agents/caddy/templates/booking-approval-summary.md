@@ -21,3 +21,16 @@ The main failure mode is acting on an ambiguous reading of booking approval summ
 ## Try this text
 
 "Handle booking approval summary — template: use the concrete details for booking approval summary — template: names, dates, window, budget or threshold where relevant; show me a checkable result for booking approval summary — template (draft, event, reminder, list or link) shown before any sensitive action before any sending, inviting or ordering."
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | booking approval summary |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     yearly=a.photos_per_day*365*a.photo_mb/1000+a.video_gb_month*12
-    return f"yearly growth GB: {yearly:.2f}\nyears to fill: {a.storage_gb/yearly:.2f}" 
+    return f"yearly growth GB: {yearly:.2f}\nyears to fill: {a.storage_gb/yearly:.2f}"
 
 
 def main():

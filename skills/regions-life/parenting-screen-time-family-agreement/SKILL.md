@@ -1,6 +1,6 @@
 ---
 name: parenting-screen-time-family-agreement
-description: Agree family screen-time rules: amounts, content, devices, and parent modelling.
+description: "Agree family screen-time rules: amounts, content, devices, and parent modelling."
 license: MIT
 ---
 

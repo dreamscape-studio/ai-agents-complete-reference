@@ -21,3 +21,16 @@ The main failure mode is acting on an ambiguous reading of travel check-in brief
 ## Try this text
 
 "Handle travel check-in brief — template: use the concrete details for travel check-in brief — template: names, dates, window, budget or threshold where relevant; show me a checkable result for travel check-in brief — template (draft, event, reminder, list or link) shown before any sensitive action before any sending, inviting or ordering."
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | travel check in brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -15,15 +15,17 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: "3.13"
       - name: Detect documented pricing changes
         id: detect
         run: |
           out=$(python3 tools/price_watch.py)
           echo "$out"
-          echo "result=$out" >> "$GITHUB_OUTPUT"
+          { echo "result<<EOF"; echo "$out"; echo "EOF"; } >> "$GITHUB_OUTPUT"
       - name: Open an issue when a change is detected
         if: startsWith(steps.detect.outputs.result, 'changed:')
         env:

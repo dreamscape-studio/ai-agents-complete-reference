@@ -1,6 +1,7 @@
 ---
 name: logo-concept-brief
 description: "Use when turning a brand idea into a clear brief and first logo directions before any drawing starts."
+license: MIT
 ---
 
 # Logo Concept Brief

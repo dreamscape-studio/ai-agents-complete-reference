@@ -16,15 +16,15 @@ or deadlines.
 
 | Capability (documented) | How to delegate it well |
 |---|---|
-| Desktop app, CLI and API sharing one agent engine on macOS, Linux and Windows | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Shell command execution, file editing and test running on your machine | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| MCP-native extensions: connect tools and data through Model Context Protocol servers | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Model-agnostic: many cloud providers or local models (provider count changes; exact count NOT VERIFIED) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Recipes: reusable, shareable task definitions (documented by the project) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Sessions with conversation history and resumable work | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Coding, research, writing, data and automation tasks beyond code completion | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Apache-2.0 open source, community-governed under the Agentic AI Foundation | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Configuration through files and environment variables, including locale settings | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Desktop app, CLI and API sharing one agent engine on macOS, Linux and Windows | Verify with one low-stakes real task and compare against your own records |
+| Shell command execution, file editing and test running on your machine | Check the approval gate before anything sends, spends or deletes |
+| MCP-native extensions: connect tools and data through Model Context Protocol servers | Test export and deletion before depending on this |
+| Model-agnostic: many cloud providers or local models (provider count changes; exact count NOT VERIFIED) | Confirm current limits on the official page; pricing and caps change quietly |
+| Recipes: reusable, shareable task definitions (documented by the project) | Keep secrets and other people's private data out of the first test |
+| Sessions with conversation history and resumable work | Measure time and corrections, not just whether it answered |
+| Coding, research, writing, data and automation tasks beyond code completion | Re-check after updates; documented behaviour can drift |
+| Apache-2.0 open source, community-governed under the Agentic AI Foundation | Name the evidence that proves it worked before you start |
+| Configuration through files and environment variables, including locale settings | Try the failure case once: missing input, wrong name, tight deadline |
 
 ## Delegation pattern that works for goose
 

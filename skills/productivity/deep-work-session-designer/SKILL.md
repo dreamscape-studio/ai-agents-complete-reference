@@ -1,6 +1,7 @@
 ---
 name: deep-work-session-designer
 description: "Use to design a long, distraction-free session for hard cognitive work."
+license: MIT
 ---
 
 # Deep Work Session Designer

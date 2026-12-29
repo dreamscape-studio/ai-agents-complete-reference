@@ -1,6 +1,7 @@
 ---
 name: image-compression-optimization
 description: "Use when shrinking image file sizes for web or email without visible quality loss."
+license: MIT
 ---
 
 # Image Compression Optimization

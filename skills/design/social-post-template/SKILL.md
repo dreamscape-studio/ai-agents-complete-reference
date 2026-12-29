@@ -1,6 +1,7 @@
 ---
 name: social-post-template
 description: "Use when creating reusable social media post templates a team can fill in minutes."
+license: MIT
 ---
 
 # Social Post Template

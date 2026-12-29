@@ -1,6 +1,6 @@
 ---
 name: lindy-investor-update-assembly
-description: Investor update assembly with Lindy: assembling investor updates from metrics and milestones.
+description: "Investor update assembly with Lindy: assembling investor updates from metrics and milestones."
 ---
 
 # Investor update assembly — Lindy skill

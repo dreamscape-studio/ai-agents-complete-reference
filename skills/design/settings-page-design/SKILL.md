@@ -1,6 +1,7 @@
 ---
 name: settings-page-design
 description: "Use when organising settings so users find and understand every control."
+license: MIT
 ---
 
 # Settings Page Design

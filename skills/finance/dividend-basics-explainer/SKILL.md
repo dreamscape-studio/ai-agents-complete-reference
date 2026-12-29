@@ -1,6 +1,7 @@
 ---
 name: dividend-basics-explainer
 description: "Use to explain dividends, yield, and payout sustainability."
+license: MIT
 ---
 
 # Dividend Basics Explainer

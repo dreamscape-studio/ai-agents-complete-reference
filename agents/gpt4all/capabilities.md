@@ -6,16 +6,18 @@
 
 ## Documented capabilities
 
-| Offline desktop chat with downloaded GGUF models on Windows, Windows ARM, macOS and Ubuntu | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Built-in model browser for discovering and downloading supported open-weight models | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| LocalDocs retrieval-augmented generation over local .txt, .pdf, .md and .rst collections | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| On-device Nomic embedding models for LocalDocs indexing and semantic retrieval | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Source references shown for LocalDocs answers in chat | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| OpenAI-compatible local API server, off by default, on localhost port 4891 | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Python SDK installable with pip install gpt4all, with chat sessions and text generation | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| CPU inference without a required GPU, with Auto, CPU, GPU and Apple Metal device options where supported | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Adjustable model and application settings including context, temperature, threads and download path | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Optional remote-provider and Nomic Embed API settings in later builds, separate from fully local use | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Capability | Verify |
+|---|---|
+| Offline desktop chat with downloaded GGUF models on Windows, Windows ARM, macOS and Ubuntu | Verify with one low-stakes real task and compare against your own records |
+| Built-in model browser for discovering and downloading supported open-weight models | Check the approval gate before anything sends, spends or deletes |
+| LocalDocs retrieval-augmented generation over local .txt, .pdf, .md and .rst collections | Test export and deletion before depending on this |
+| On-device Nomic embedding models for LocalDocs indexing and semantic retrieval | Confirm current limits on the official page; pricing and caps change quietly |
+| Source references shown for LocalDocs answers in chat | Keep secrets and other people's private data out of the first test |
+| OpenAI-compatible local API server, off by default, on localhost port 4891 | Measure time and corrections, not just whether it answered |
+| Python SDK installable with pip install gpt4all, with chat sessions and text generation | Re-check after updates; documented behaviour can drift |
+| CPU inference without a required GPU, with Auto, CPU, GPU and Apple Metal device options where supported | Name the evidence that proves it worked before you start |
+| Adjustable model and application settings including context, temperature, threads and download path | Try the failure case once: missing input, wrong name, tight deadline |
+| Optional remote-provider and Nomic Embed API settings in later builds, separate from fully local use | Save the output where you will find it again, dated |
 
 ## How to delegate well
 

@@ -1,6 +1,7 @@
 ---
 name: meditation-routine-beginner
 description: "Use when starting a short daily meditation practice with realistic expectations."
+license: MIT
 ---
 
 # Beginner Meditation Routine

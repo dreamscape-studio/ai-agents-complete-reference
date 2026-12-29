@@ -1,6 +1,6 @@
 ---
 name: comma-linear-integration-onboarding-routine
-description: Linear Integration: Onboarding Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Linear Integration: Onboarding Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Linear Integration: Onboarding Routine

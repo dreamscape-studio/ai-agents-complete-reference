@@ -1,6 +1,7 @@
 ---
 name: photo-print-preparation
 description: "Use when preparing photos for quality prints at home or a lab."
+license: MIT
 ---
 
 # Photo Print Preparation

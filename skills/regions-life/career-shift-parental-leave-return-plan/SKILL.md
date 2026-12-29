@@ -1,6 +1,6 @@
 ---
 name: career-shift-parental-leave-return-plan
-description: Return from parental leave: phased hours, childcare backup, and manager agreement.
+description: "Return from parental leave: phased hours, childcare backup, and manager agreement."
 license: MIT
 ---
 

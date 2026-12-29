@@ -1,6 +1,7 @@
 ---
 name: weather-alert-automation
 description: "Use when alerting on weather conditions that affect plans, travel, or operations."
+license: MIT
 ---
 
 # Weather Alert Automation

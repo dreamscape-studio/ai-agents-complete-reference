@@ -1,6 +1,6 @@
 ---
 name: fambot-sports-practice-verification-routine
-description: Sports Practice Changes: Verification Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Sports Practice Changes: Verification Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Sports Practice Changes: Verification Routine

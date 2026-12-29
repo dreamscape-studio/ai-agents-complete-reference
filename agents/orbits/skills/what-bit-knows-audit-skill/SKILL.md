@@ -1,6 +1,6 @@
 ---
 name: what-bit-knows-audit-skill
-description: Skill: What Bit knows memory audit for Orbits — reviewing, editing, or removing saved details in Settings. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: What Bit knows memory audit for Orbits — reviewing, editing, or removing saved details in Settings. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: What Bit knows memory audit — Orbits

@@ -23,7 +23,7 @@ def run(a):
             for m in range(p*p,n+1,p): sieve[m]=False
     primes=[k for k,v in enumerate(sieve) if v]
     gaps=[primes[k+1]-primes[k] for k in range(len(primes)-1)]
-    return f"count: {len(primes)}\nlargest prime: {primes[-1]}\nmax gap: {max(gaps) if gaps else 0}\nprimes: {primes}" 
+    return f"count: {len(primes)}\nlargest prime: {primes[-1]}\nmax gap: {max(gaps) if gaps else 0}\nprimes: {primes}"
 
 
 def main():

@@ -14,9 +14,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://github.com/openclaw/openclaw>
-- <https://docs.openclaw.ai/start/getting-started>
-- <https://openclaw.ai/>
 
 ## Method and honesty notes
 

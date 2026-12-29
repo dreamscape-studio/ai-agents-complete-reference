@@ -1,6 +1,6 @@
 ---
 name: architect-career-path
-description: "Plan entry and progression as a architect, covering the entry route, core tools, and concept design, planning, and technical detailing."
+description: "Plan entry and progression as an architect, covering the entry route, core tools, and concept design, planning, and technical detailing."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / design and construction
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Architect in design and construction, especially around concept design, planning, and technical detailing. Use it to turn the entry route (architecture degrees, practice experience, registration) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Architect in design and construction, especially around concept design, planning, and technical detailing. Use it to turn the entry route (architecture degrees, practice experience, registration) into dated milestones with supervised evidence.
 
 ## Inputs
 

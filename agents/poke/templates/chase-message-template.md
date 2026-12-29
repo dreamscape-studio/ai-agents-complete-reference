@@ -11,10 +11,10 @@ Chase Message Template
 Purpose: Follow-up chase wording.
 Fields: Original date, ask restated, easy-no line
 
-- Reference original: 
-- One-line ask: 
-- Easy no offered: 
-- Deadline only if real: 
+- Reference original:
+- One-line ask:
+- Easy no offered:
+- Deadline only if real:
 Guardrail: Fake deadlines corrode trust.
 Result wanted: Chases that get answers
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | chase message template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

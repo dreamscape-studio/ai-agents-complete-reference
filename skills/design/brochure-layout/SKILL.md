@@ -1,6 +1,7 @@
 ---
 name: brochure-layout
 description: "Use when structuring a multi-panel brochure so folds and reading order work together."
+license: MIT
 ---
 
 # Brochure Layout

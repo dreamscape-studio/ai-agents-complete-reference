@@ -1,6 +1,7 @@
 ---
 name: churn-diagnosis-playbook
 description: "Use to diagnose why customers churn using data and exit feedback."
+license: MIT
 ---
 
 # Churn Diagnosis Playbook

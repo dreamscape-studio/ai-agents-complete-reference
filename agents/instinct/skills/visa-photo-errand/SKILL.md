@@ -1,6 +1,6 @@
 ---
 name: instinct-visa-photo-errand
-description: Visa photo errand with Instinct: arranging compliant visa photos and document copies.
+description: "Visa photo errand with Instinct: arranging compliant visa photos and document copies."
 ---
 
 # Visa photo errand — Instinct skill

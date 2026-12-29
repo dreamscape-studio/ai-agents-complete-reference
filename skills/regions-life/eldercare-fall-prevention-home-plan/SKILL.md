@@ -1,6 +1,6 @@
 ---
 name: eldercare-fall-prevention-home-plan
-description: Build a fall-prevention plan: lighting, rails, footwear, strength, and medication review prompts.
+description: "Build a fall-prevention plan: lighting, rails, footwear, strength, and medication review prompts."
 license: MIT
 ---
 

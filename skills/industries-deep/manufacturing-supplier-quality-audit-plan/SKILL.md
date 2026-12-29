@@ -1,6 +1,6 @@
 ---
 name: manufacturing-supplier-quality-audit-plan
-description: Plan a supplier quality audit: scope, evidence, sampling, and corrective-action tracking.
+description: "Plan a supplier quality audit: scope, evidence, sampling, and corrective-action tracking."
 license: MIT
 ---
 

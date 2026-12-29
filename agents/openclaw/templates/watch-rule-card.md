@@ -33,3 +33,16 @@ Expiry date:
 
 Expire watches by default. Never record passwords, one-time codes or full credential values in
 any template; record where a credential lives and how it is revoked instead.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | watch rule card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

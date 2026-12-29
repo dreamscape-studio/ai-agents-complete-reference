@@ -36,29 +36,10 @@ Log premium instalments, missed payments, and cover continuity.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Due date
-
-
-## Amount
-
-
-## Paid date
-
-
-## Status
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Due date
@@ -74,10 +55,29 @@ Log premium instalments, missed payments, and cover continuity.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Due date
+
+
+## Amount
+
+
+## Paid date
+
+
+## Status
+
+- [
+
+##
+
+
+##
 
 
 ## ]

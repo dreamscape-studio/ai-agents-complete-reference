@@ -2,8 +2,8 @@
 
 [All use-case guides](README.md) · [Repository home](../../README.md)
 
-Checked 2026-12-28 against the dated snapshots in [data/agents.json](../../data/agents.json),
-covering all 43 agent references. Ranking method, stated plainly: keyword match between this use case and each
+Checked 2026-12-29 against the dated snapshots in [data/agents.json](../../data/agents.json),
+covering 45 active agent references (shut-down agents excluded from ranking). Ranking method, stated plainly: keyword match between this use case and each
 agent's documented type, skill names and pricing snapshot in this reference.
 It is a shortlist generator, not a benchmark. Confirm pricing and limits on
 the official site before paying; anything unconfirmed is marked NOT VERIFIED.
@@ -11,13 +11,13 @@ the official site before paying; anything unconfirmed is marked NOT VERIFIED.
 | Rank | Agent | Documented type | Pricing snapshot (first line) | First documented limit |
 |---:|---|---|---|---|
 | 1 | [Boski](../../agents/boski/README.md) | Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping | Free: free usage allowance that refills each week; exact allowance unpublished in sources checked | Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin |
-| 2 | [OpenAI dots](../../agents/openai-dots/README.md) | Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser | NOT VERIFIED — no pricing snapshot recorded | NOT VERIFIED |
-| 3 | [Manus](../../agents/manus/README.md) | Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API | Free: $0/month; 300 credits/day, Manus 2.0 Lite, 3 tasks at once, 2 automations | Credit system with no fixed published per-task price; cost predictability is weak |
+| 2 | [Genspark](../../agents/genspark/README.md) | General-purpose AI workspace / multi-agent productivity platform | Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week | Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply |
+| 3 | [OpenAI dots](../../agents/openai-dots/README.md) | Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser | Dots are not sold standalone; one dot is included with ChatGPT Plus at $20/month billed monthly, 18+ in supported regions, rollout may not have reached every eligible account (checked 2026-12-29) | NOT VERIFIED |
 | 4 | [Grok Bot](../../agents/grok-bot/README.md) | Closed cloud agent product: named Bots on a persistent shared cloud computer | No standalone price; bundled into The X Subscription | No free or Plus access to Grok Bot |
-| 5 | [Delphi](../../agents/delphi/README.md) | Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice | Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages | Primarily an audience-facing representation of a person, not a general task-performing personal assistant |
-| 6 | [Gemini Spark](../../agents/gemini-spark/README.md) | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) | NOT VERIFIED — no pricing snapshot recorded | Up to 15 tasks running at a given time; a schedule will not run while 15 are already running. |
-| 7 | [Genspark](../../agents/genspark/README.md) | General-purpose AI workspace / multi-agent productivity platform | Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week | Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply |
-| 8 | [Hark Pro](../../agents/hark-pro/README.md) | Closed cloud personal-agent app with a cloud computer-use agent (Handoff) | Hark Pro: $0/month, all features, unpublished usage cap | Usage limits are described only as multiples, not concrete quotas |
+| 5 | [Manus](../../agents/manus/README.md) | Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API | Free: $0/month; 300 credits/day, Manus 2.0 Lite, 3 tasks at once, 2 automations | Credit system with no fixed published per-task price; cost predictability is weak |
+| 6 | [Boardy](../../agents/boardy/README.md) | Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement — no official API/SDK page was found on 2026-12-25) | Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29) | NOT VERIFIED |
+| 7 | [Fambot](../../agents/fambot/README.md) | Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product | Current: free while in beta, $0, no credit card required | Beta product launched September 2026; pricing, limits and features can change before general availability |
+| 8 | [Gemini Spark](../../agents/gemini-spark/README.md) | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) | Tasks in Gemini (successor to Gemini Spark) is free of charge; Google stated on 2026-12-14 that everyday tasks were already free in 190+ countries (checked 2026-12-29) | Up to 15 tasks running at a given time; a schedule will not run while 15 are already running. |
 
 ## One-week trial plan
 

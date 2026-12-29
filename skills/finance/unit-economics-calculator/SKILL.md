@@ -1,6 +1,7 @@
 ---
 name: unit-economics-calculator
 description: "Use to compute revenue and cost per customer or per order."
+license: MIT
 ---
 
 # Unit Economics Calculator

@@ -1,6 +1,7 @@
 ---
 name: note-taking-system-designer
 description: "Use to design a note system you will actually maintain."
+license: MIT
 ---
 
 # Note Taking System Designer

@@ -1,6 +1,6 @@
 ---
 name: automotive-tyre-service-booking-admin
-description: Administer tyre replacement: sizes, quality tiers, alignment, and disposal.
+description: "Administer tyre replacement: sizes, quality tiers, alignment, and disposal."
 license: MIT
 ---
 

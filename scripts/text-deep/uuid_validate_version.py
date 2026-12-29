@@ -20,7 +20,7 @@ def run(a):
     import uuid
     try: u=uuid.UUID(a.value)
     except ValueError: return "invalid UUID"
-    return f"canonical: {u}\nversion: {u.version}\nvariant: {u.variant}\ninteger: {u.int}" 
+    return f"canonical: {u}\nversion: {u.version}\nvariant: {u.variant}\ninteger: {u.int}"
 
 
 def main():

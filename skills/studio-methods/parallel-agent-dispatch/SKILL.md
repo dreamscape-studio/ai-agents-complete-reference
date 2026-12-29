@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: parallel-agent-dispatch
-description: Dispatch work to parallel agents without collisions: independent lanes, exclusive files, one accountable merge.
+description: "Dispatch work to parallel agents without collisions: independent lanes, exclusive files, one accountable merge."
 ---
 
 # Parallel Agent Dispatch

@@ -1,6 +1,7 @@
 ---
+license: Apache-2.0
 name: webapp-testing
-description: Test a web interface the way a human uses it: real flows in a browser, screenshots at each step, and console and network error checks.
+description: "Test a web interface the way a human uses it: real flows in a browser, screenshots at each step, and console and network error checks."
 ---
 
 # Web App Testing

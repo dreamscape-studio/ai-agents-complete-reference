@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     lifetime=100/a.churn_percent; ltv=a.monthly_revenue*a.margin_percent/100*lifetime
-    return f"expected lifetime months: {lifetime:.2f}\nLTV: {ltv:.2f}\nLTV/CAC: {ltv/a.cac:.2f}" 
+    return f"expected lifetime months: {lifetime:.2f}\nLTV: {ltv:.2f}\nLTV/CAC: {ltv/a.cac:.2f}"
 
 
 def main():

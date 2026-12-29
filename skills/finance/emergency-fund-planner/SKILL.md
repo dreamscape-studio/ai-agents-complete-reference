@@ -1,6 +1,7 @@
 ---
 name: emergency-fund-planner
 description: "Use to size and build an emergency fund in stages."
+license: MIT
 ---
 
 # Emergency Fund Planner

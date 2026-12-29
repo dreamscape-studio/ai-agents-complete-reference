@@ -1,6 +1,6 @@
 ---
 name: study-abroad-student-banking-setup
-description: Set up student banking: account opening, transfers, fees, and fraud protection.
+description: "Set up student banking: account opening, transfers, fees, and fraud protection."
 license: MIT
 ---
 

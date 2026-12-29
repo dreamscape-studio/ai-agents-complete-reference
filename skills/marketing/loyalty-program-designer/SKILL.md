@@ -1,6 +1,7 @@
 ---
 name: loyalty-program-designer
 description: "Use to design a loyalty program that rewards repeat behaviour profitably."
+license: MIT
 ---
 
 # Loyalty Program Designer

@@ -1,6 +1,7 @@
 ---
 name: webinar-presentation-media
 description: "Use when preparing slides, demos, and media for a live webinar."
+license: MIT
 ---
 
 # Webinar Presentation Media

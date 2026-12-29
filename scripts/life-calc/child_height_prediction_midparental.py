@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     base=(a.father_cm+a.mother_cm)/2
     pred=base+6.5 if a.child.lower()=="son" else base-6.5
-    return f"predicted adult height: {pred:.1f} cm\ntypical range: {pred-8.5:.1f}-{pred+8.5:.1f} cm" 
+    return f"predicted adult height: {pred:.1f} cm\ntypical range: {pred-8.5:.1f}-{pred+8.5:.1f} cm"
 
 
 def main():

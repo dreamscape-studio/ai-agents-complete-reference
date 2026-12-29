@@ -1,6 +1,6 @@
 ---
 name: hospitality-concierge-local-guide-curation
-description: Curate a concierge local guide guests trust: verified hours, booking routes, and backups.
+description: "Curate a concierge local guide guests trust: verified hours, booking routes, and backups."
 license: MIT
 ---
 

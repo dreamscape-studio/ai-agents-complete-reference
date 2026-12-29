@@ -1,6 +1,6 @@
 ---
 name: doti-standing-rules-authoring
-description: Standing Rules Authoring with Doti, the texting AI assistant. Use when: You want Doti to behave consistently without repeating yourself.
+description: "Standing Rules Authoring with Doti, the texting AI assistant. Use when: You want Doti to behave consistently without repeating yourself."
 ---
 
 # Standing Rules Authoring (Doti)

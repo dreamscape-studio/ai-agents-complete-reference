@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     s2=re.sub(r"\s","",a.iban).upper(); rearr=s2[4:]+s2[:4]
     num="".join(str(int(c,36)) for c in rearr)
-    return f"country: {s2[:2]} check digits: {s2[2:4]}\nlength: {len(s2)}\nmod97: {int(num)%97}\nvalid: {int(num)%97==1}" 
+    return f"country: {s2[:2]} check digits: {s2[2:4]}\nlength: {len(s2)}\nmod97: {int(num)%97}\nvalid: {int(num)%97==1}"
 
 
 def main():

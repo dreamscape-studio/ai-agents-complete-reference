@@ -1,6 +1,6 @@
 ---
 name: fambot-accuracy-first-week-review-routine
-description: First-Week Accuracy Audit: Review Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "First-Week Accuracy Audit: Review Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # First-Week Accuracy Audit: Review Routine

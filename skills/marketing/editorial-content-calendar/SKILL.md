@@ -1,6 +1,7 @@
 ---
 name: editorial-content-calendar
 description: "Use to plan content topics, formats, and publishing dates for a channel."
+license: MIT
 ---
 
 # Editorial Content Calendar

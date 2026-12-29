@@ -1,6 +1,7 @@
 ---
 name: test-driven-development
 description: Write the failing test first, make it pass with the smallest change, then refactor under green tests — one vertical slice at a time.
+license: MIT
 ---
 
 # Test-Driven Development

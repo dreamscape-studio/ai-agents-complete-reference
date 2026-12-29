@@ -1,6 +1,6 @@
 ---
 name: weather-aware-planning-skill
-description: Skill: weather-aware day planning for Orbits — adjusting outdoor plans from Today weather. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: weather-aware day planning for Orbits — adjusting outdoor plans from Today weather. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: weather-aware day planning — Orbits

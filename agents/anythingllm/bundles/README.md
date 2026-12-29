@@ -4,13 +4,13 @@
 
 10 items, added in v17.0.0 (2026-12-28).
 
-- [workspace-design-bundle](workspace-design-bundle/README.md)
-- [document-ingestion-bundle](document-ingestion-bundle/README.md)
-- [pdf-chat-workflows-bundle](pdf-chat-workflows-bundle/README.md)
-- [source-citation-review-bundle](source-citation-review-bundle/README.md)
-- [chunking-and-embedding-bundle](chunking-and-embedding-bundle/README.md)
-- [lancedb-setup-bundle](lancedb-setup-bundle/README.md)
-- [pgvector-migration-bundle](pgvector-migration-bundle/README.md)
-- [pinecone-integration-bundle](pinecone-integration-bundle/README.md)
-- [qdrant-configuration-bundle](qdrant-configuration-bundle/README.md)
-- [built-in-local-models-bundle](built-in-local-models-bundle/README.md)
+- [Workspace Design (bundle)](workspace-design-bundle/README.md)
+- [Document Ingestion (bundle)](document-ingestion-bundle/README.md)
+- [PDF Chat Workflows (bundle)](pdf-chat-workflows-bundle/README.md)
+- [Source Citation Review (bundle)](source-citation-review-bundle/README.md)
+- [Chunking And Embedding (bundle)](chunking-and-embedding-bundle/README.md)
+- [LanceDB Setup (bundle)](lancedb-setup-bundle/README.md)
+- [PGVector Migration (bundle)](pgvector-migration-bundle/README.md)
+- [Pinecone Integration (bundle)](pinecone-integration-bundle/README.md)
+- [Qdrant Configuration (bundle)](qdrant-configuration-bundle/README.md)
+- [Built-In Local Models (bundle)](built-in-local-models-bundle/README.md)

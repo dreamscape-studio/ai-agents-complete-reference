@@ -1,6 +1,6 @@
 ---
 name: pickup-dropoff-rota-skill
-description: Skill: pickup and dropoff coordination for Orbits — who drives, backup driver, and change alerts. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: pickup and dropoff coordination for Orbits — who drives, backup driver, and change alerts. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: pickup and dropoff coordination — Orbits

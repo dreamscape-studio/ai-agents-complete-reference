@@ -1,6 +1,6 @@
 ---
 name: lindy-churn-risk-briefing
-description: Churn risk briefing with Lindy: briefing on churn-risk accounts from CRM and support signals.
+description: "Churn risk briefing with Lindy: briefing on churn-risk accounts from CRM and support signals."
 ---
 
 # Churn risk briefing — Lindy skill

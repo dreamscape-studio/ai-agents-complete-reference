@@ -1,6 +1,7 @@
 ---
 name: disk-cleanup-automation
 description: "Use when automatically clearing caches, temp files, and old downloads safely."
+license: MIT
 ---
 
 # Disk Cleanup Automation

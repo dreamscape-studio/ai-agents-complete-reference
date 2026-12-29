@@ -1,6 +1,7 @@
 ---
 name: workout-schedule-planner
 description: "Use to schedule workouts around recovery, equipment, and real availability."
+license: MIT
 ---
 
 # Workout Schedule Planner

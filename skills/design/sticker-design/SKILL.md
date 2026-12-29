@@ -1,6 +1,7 @@
 ---
 name: sticker-design
 description: "Use when designing die-cut or sheet stickers that peel, stick, and survive handling."
+license: MIT
 ---
 
 # Sticker Design

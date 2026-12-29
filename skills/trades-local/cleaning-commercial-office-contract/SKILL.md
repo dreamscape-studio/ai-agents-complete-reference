@@ -1,6 +1,6 @@
 ---
 name: cleaning-commercial-office-contract
-description: Structure office cleaning contracts: specification, audits, consumables.
+description: "Structure office cleaning contracts: specification, audits, consumables."
 license: MIT
 ---
 

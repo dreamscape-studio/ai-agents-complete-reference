@@ -1,6 +1,7 @@
 ---
 name: album-cover-design
 description: "Use when designing square album or single artwork for streaming and print."
+license: MIT
 ---
 
 # Album Cover Design

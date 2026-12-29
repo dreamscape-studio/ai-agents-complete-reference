@@ -1,6 +1,6 @@
 ---
 name: astronomy-telescope-observing-plan
-description: Plan a telescope session: targets, eyepieces, alignment, and dark adaptation.
+description: "Plan a telescope session: targets, eyepieces, alignment, and dark adaptation."
 license: MIT
 ---
 

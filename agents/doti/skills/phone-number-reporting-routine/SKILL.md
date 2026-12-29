@@ -1,6 +1,6 @@
 ---
 name: doti-phone-number-reporting-routine
-description: Phone Number Hygiene: Reporting Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Phone Number Hygiene: Reporting Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Phone Number Hygiene: Reporting Routine

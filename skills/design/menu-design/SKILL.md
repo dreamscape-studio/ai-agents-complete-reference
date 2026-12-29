@@ -1,6 +1,7 @@
 ---
 name: menu-design
 description: "Use when designing a restaurant or cafe menu that guides choices and prints durably."
+license: MIT
 ---
 
 # Menu Design

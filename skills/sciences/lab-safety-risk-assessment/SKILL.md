@@ -1,6 +1,6 @@
 ---
 name: lab-safety-risk-assessment
-description: Write risk assessments for laboratory activities: hazards, controls, residual risk.
+description: "Write risk assessments for laboratory activities: hazards, controls, residual risk."
 license: MIT
 ---
 

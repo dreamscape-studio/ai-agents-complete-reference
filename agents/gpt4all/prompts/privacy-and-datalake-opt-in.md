@@ -36,3 +36,15 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Newer GGUF architectures released after its bundled backend may fail to load, and the curated model catalog can lag current releases
 - Quality and speed are bounded by local hardware; larger models need substantial RAM or VRAM and CPU-only generation can be slow
 - Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with privacy and datalake opt-in.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

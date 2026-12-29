@@ -1,6 +1,6 @@
 ---
 name: environment-noise-assessment-planning
-description: Plan a noise assessment: receptors, measurement periods, and background levels.
+description: "Plan a noise assessment: receptors, measurement periods, and background levels."
 license: MIT
 ---
 

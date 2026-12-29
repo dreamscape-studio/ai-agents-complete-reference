@@ -1,6 +1,6 @@
 ---
 name: tax-admin-receipt-organization
-description: Organize receipts so expenses are provable: capture, naming, and monthly reconciliation.
+description: "Organize receipts so expenses are provable: capture, naming, and monthly reconciliation."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: executive-summary-writer
 description: "Use to condense a long document into a decision-ready executive summary."
+license: MIT
 ---
 
 # Executive Summary Writer

@@ -1,6 +1,7 @@
 ---
 name: kitchen-cleaning-schedule
 description: "Use when scheduling kitchen cleaning tasks daily, weekly, and monthly."
+license: MIT
 ---
 
 # Kitchen Cleaning Schedule

@@ -1,6 +1,7 @@
 ---
 name: evening-shutdown-ritual
 description: "Use to design an end-of-work ritual that closes loops and protects rest."
+license: MIT
 ---
 
 # Evening Shutdown Ritual

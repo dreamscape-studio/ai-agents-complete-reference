@@ -19,13 +19,9 @@
 
 Official (preferred; current pages win over older material):
 
-- <https://www.folk.com/faq> — channels, free/folk+ pricing, characters,
   memory controls, skills, connected apps, calls, age rules, support.
-- <https://www.folk.com/privacy> — sandbox/hosting, data collected, Plaid
   read-only bank link, connected-app keys, Google read-only, billing providers.
-- <https://www.folk.com/terms> — eligibility, agent actions, free use with
   daily regional limits, folk+, sponsored cards, acceptable use, no training.
-- <https://www.folk.com/llms-full.txt> — official summary text; character-first
   positioning and free/folk+ framing.
 - <https://www.folk.com/blog/best-ai-productivity-apps-2026> — official blog
   describing cloud computer, multi-step tasks, inbox handling, code/PR help,

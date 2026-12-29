@@ -1,6 +1,7 @@
 ---
 name: sleep-routine-planner
 description: "Use to improve sleep with consistent timing and wind-down habits."
+license: MIT
 ---
 
 # Sleep Routine Planner

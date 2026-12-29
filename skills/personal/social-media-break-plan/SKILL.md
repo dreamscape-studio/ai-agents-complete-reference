@@ -1,6 +1,7 @@
 ---
 name: social-media-break-plan
 description: "Use when taking a planned break from social platforms while keeping real connections."
+license: MIT
 ---
 
 # Social Media Break Plan

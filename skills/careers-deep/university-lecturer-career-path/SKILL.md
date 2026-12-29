@@ -1,6 +1,6 @@
 ---
 name: university-lecturer-career-path
-description: "Plan entry and progression as a university lecturer, covering the entry route, core tools, and teaching, research, and doctoral supervision."
+description: "Plan entry and progression as an university lecturer, covering the entry route, core tools, and teaching, research, and doctoral supervision."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / higher education
 
 ## When to use
 
-You are entering, retraining into, or progressing as a University Lecturer in higher education, especially around teaching, research, and doctoral supervision. Use it to turn the entry route (doctorate and teaching fellowship route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an University Lecturer in higher education, especially around teaching, research, and doctoral supervision. Use it to turn the entry route (doctorate and teaching fellowship route) into dated milestones with supervised evidence.
 
 ## Inputs
 

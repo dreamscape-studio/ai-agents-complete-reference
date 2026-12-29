@@ -1,6 +1,6 @@
 ---
 name: jira-digest-skill
-description: Skill: Jira digest by project for Pally — ticket movement and blockers summarised per project. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Jira digest by project for Pally — ticket movement and blockers summarised per project. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Jira digest by project — Pally

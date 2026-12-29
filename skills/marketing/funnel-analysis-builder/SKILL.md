@@ -1,6 +1,7 @@
 ---
 name: funnel-analysis-builder
 description: "Use to analyse a marketing funnel from awareness to purchase and retention."
+license: MIT
 ---
 
 # Funnel Analysis Builder

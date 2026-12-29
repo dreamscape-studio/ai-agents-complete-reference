@@ -1,10 +1,11 @@
+# OpenAI dots — pricing and limits
+
 [All agents](../README.md) | [Repository home](../../README.md)
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | **Pricing and limits** | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with OpenAI. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. OpenAI writes the product name in lowercase: dots; one agent is a dot.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with OpenAI. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. OpenAI writes the product name in lowercase: dots; one agent is a dot.
 
-# OpenAI dots — pricing and limits
 
 Checked 2026-12-25 against OpenAI's announcement updates, the Help Center,
 and the ChatGPT pricing page. Prices are a dated snapshot in USD; confirm on
@@ -70,3 +71,13 @@ announced as planned, with pricing NOT VERIFIED.
   security-sensitive access require confirmation each time.
 - Mobile web is not supported. Meeting notes are limited-rollout
   Business/Enterprise on macOS. Texting is limited beta (see channels page).
+
+## Pricing snapshot (data file)
+
+Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm on the official pricing page before paying.
+
+- Dots are not sold standalone; one dot is included with ChatGPT Plus at $20/month billed monthly, 18+ in supported regions, rollout may not have reached every eligible account (checked 2026-12-29)
+- Included with ChatGPT Pro: $100/month (Pro 100), $200/month (Pro 200), $500/month (Pro 500), billed monthly
+- ChatGPT Business Standard: $20/seat/month billed annually or $25/seat/month monthly; Business Premium: $100/seat/month billed annually or $125/seat/month monthly
+- Enterprise custom-priced; no dot fee through 2027-01-13, billing for enabled dots begins 2027-01-14; those rates are NOT VERIFIED (unpublished)
+- Free and Go plans do not include dots

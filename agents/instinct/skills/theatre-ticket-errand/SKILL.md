@@ -1,6 +1,6 @@
 ---
 name: instinct-theatre-ticket-errand
-description: Theatre ticket errand with Instinct: booking theatre tickets with seat, access and exchange rules.
+description: "Theatre ticket errand with Instinct: booking theatre tickets with seat, access and exchange rules."
 ---
 
 # Theatre ticket errand — Instinct skill

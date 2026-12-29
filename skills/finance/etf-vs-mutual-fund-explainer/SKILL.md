@@ -1,6 +1,7 @@
 ---
 name: etf-vs-mutual-fund-explainer
 description: "Use to compare ETFs and mutual funds on cost, trading, and structure."
+license: MIT
 ---
 
 # ETF Vs Mutual Fund Explainer

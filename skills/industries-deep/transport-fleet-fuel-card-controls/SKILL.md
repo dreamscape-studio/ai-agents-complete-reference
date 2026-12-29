@@ -1,6 +1,6 @@
 ---
 name: transport-fleet-fuel-card-controls
-description: Set fuel-card controls: limits, exception reports, and misuse investigation steps.
+description: "Set fuel-card controls: limits, exception reports, and misuse investigation steps."
 license: MIT
 ---
 

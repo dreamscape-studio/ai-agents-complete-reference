@@ -17,11 +17,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://comma.surf/pricing>
-- <https://comma.surf/comma>
-- <https://comma.surf/docs/agent>
-- <https://comma.surf/self-host>
-- <https://github.com/AFK-surf/Comma>
 
 ## Method and honesty notes
 

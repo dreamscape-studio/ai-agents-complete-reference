@@ -1,6 +1,7 @@
 ---
 name: investment-basics-tutor
 description: "Use to learn core investment concepts before putting money at risk."
+license: MIT
 ---
 
 # Investment Basics Tutor

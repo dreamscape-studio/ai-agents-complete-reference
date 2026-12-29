@@ -1,6 +1,6 @@
 ---
 name: privacy-opt-out-skill
-description: Skill: training opt-out verification for Pally — checking the opt-out that stops data training or evaluation. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: training opt-out verification for Pally — checking the opt-out that stops data training or evaluation. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: training opt-out verification — Pally

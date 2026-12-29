@@ -1,6 +1,6 @@
 ---
 name: carpentry-kitchen-cabinet-refacing
-description: Quote cabinet refacing versus replacement: doors, worktops, hardware.
+description: "Quote cabinet refacing versus replacement: doors, worktops, hardware."
 license: MIT
 ---
 

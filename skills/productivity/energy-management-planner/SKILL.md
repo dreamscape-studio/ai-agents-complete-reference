@@ -1,6 +1,7 @@
 ---
 name: energy-management-planner
 description: "Use to schedule work around daily energy patterns instead of only time."
+license: MIT
 ---
 
 # Energy Management Planner

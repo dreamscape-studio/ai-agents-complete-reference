@@ -1,6 +1,7 @@
 ---
 name: form-ui-design
 description: "Use when designing forms that people complete accurately the first time."
+license: MIT
 ---
 
 # Form UI Design

@@ -1,6 +1,6 @@
 ---
 name: doti-calendar-slot-finding
-description: Calendar Slot Finding with Doti, the texting AI assistant. Use when: You need meeting time with a named person.
+description: "Calendar Slot Finding with Doti, the texting AI assistant. Use when: You need meeting time with a named person."
 ---
 
 # Calendar Slot Finding (Doti)

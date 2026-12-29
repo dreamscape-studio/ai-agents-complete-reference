@@ -1,6 +1,7 @@
 ---
 name: picnic-planning
 description: "Use when planning a picnic menu, location, and transport of food safely."
+license: MIT
 ---
 
 # Picnic Planning

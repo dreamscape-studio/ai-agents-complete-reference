@@ -1,6 +1,6 @@
 ---
 name: doti-linear-issue-briefing
-description: Linear Issue Briefing with Doti, the texting AI assistant. Use when: Linear may be connected, depending on availability.
+description: "Linear Issue Briefing with Doti, the texting AI assistant. Use when: Linear may be connected, depending on availability."
 ---
 
 # Linear Issue Briefing (Doti)

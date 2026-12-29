@@ -1,6 +1,7 @@
 ---
 name: remittance-cost-comparison
 description: "Use to compare money transfer services by amount received and speed."
+license: MIT
 ---
 
 # Remittance Cost Comparison

@@ -40,3 +40,16 @@ Email and document connection is documented for Instinct; a specific third-party
 ---
 
 [Back to templates index](../templates/README.md) | [Instinct overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | document request brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

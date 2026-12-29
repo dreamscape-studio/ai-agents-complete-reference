@@ -19,3 +19,16 @@ Gate: approve every send
 
 ## Note
 Guest data deletion after the event is part of the plan.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | event plan |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

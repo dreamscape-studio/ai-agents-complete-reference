@@ -1,6 +1,6 @@
 ---
 name: music-piano-practice-plan
-description: Structure piano practice: technique, repertoire, sight-reading, theory.
+description: "Structure piano practice: technique, repertoire, sight-reading, theory."
 license: MIT
 ---
 

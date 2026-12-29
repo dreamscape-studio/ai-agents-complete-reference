@@ -1,6 +1,6 @@
 ---
 name: migration-expat-record-keeping-residency
-description: Keep expatriate residency records: days present, addresses, and status changes by country.
+description: "Keep expatriate residency records: days present, addresses, and status changes by country."
 license: MIT
 ---
 

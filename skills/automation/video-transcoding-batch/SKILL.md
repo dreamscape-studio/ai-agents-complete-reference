@@ -1,6 +1,7 @@
 ---
 name: video-transcoding-batch
 description: "Use when converting batches of videos to delivery formats and resolutions."
+license: MIT
 ---
 
 # Video Transcoding Batch

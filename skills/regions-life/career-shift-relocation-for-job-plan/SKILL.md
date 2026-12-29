@@ -1,6 +1,6 @@
 ---
 name: career-shift-relocation-for-job-plan
-description: Relocate for a job: offer terms, housing, family logistics, and fallback options.
+description: "Relocate for a job: offer terms, housing, family logistics, and fallback options."
 license: MIT
 ---
 

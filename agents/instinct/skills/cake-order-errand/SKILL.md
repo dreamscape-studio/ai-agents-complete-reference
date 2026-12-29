@@ -1,6 +1,6 @@
 ---
 name: instinct-cake-order-errand
-description: Cake order errand with Instinct: ordering a celebration cake with allergen and inscription checks.
+description: "Cake order errand with Instinct: ordering a celebration cake with allergen and inscription checks."
 ---
 
 # Cake order errand — Instinct skill

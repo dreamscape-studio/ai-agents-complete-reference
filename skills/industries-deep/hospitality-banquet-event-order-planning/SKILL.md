@@ -1,6 +1,6 @@
 ---
 name: hospitality-banquet-event-order-planning
-description: Plan banquet events from BEO: timings, room set, staffing, and billing accuracy.
+description: "Plan banquet events from BEO: timings, room set, staffing, and billing accuracy."
 license: MIT
 ---
 

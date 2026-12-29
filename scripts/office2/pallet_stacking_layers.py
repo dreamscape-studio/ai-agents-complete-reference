@@ -20,7 +20,7 @@ def run(a):
     option1=int(a.pallet_l//a.carton_l)*int(a.pallet_w//a.carton_w)
     option2=int(a.pallet_l//a.carton_w)*int(a.pallet_w//a.carton_l)
     per_layer=max(option1,option2); layers=int(a.max_height//a.carton_h)
-    return f"per layer (best orientation): {per_layer}\nlayers: {layers}\ncartons per pallet: {per_layer*layers}" 
+    return f"per layer (best orientation): {per_layer}\nlayers: {layers}\ncartons per pallet: {per_layer*layers}"
 
 
 def main():

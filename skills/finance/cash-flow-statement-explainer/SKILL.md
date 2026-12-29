@@ -1,6 +1,7 @@
 ---
 name: cash-flow-statement-explainer
 description: "Use to explain operating, investing, and financing cash flows."
+license: MIT
 ---
 
 # Cash Flow Statement Explainer

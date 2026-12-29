@@ -1,6 +1,7 @@
 ---
 name: location-selection-scorecard
 description: "Use to compare sites for a shop, office, or facility."
+license: MIT
 ---
 
 # Location Selection Scorecard

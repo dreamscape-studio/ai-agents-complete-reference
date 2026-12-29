@@ -23,7 +23,7 @@ def run(a):
             while lo>=0 and hi<len(t) and t[lo]==t[hi]: lo-=1; hi+=1
             cand=t[lo+1:hi]
             if len(cand)>len(best): best=cand
-    return f"longest palindrome: {best!r}\nlength: {len(best)}" 
+    return f"longest palindrome: {best!r}\nlength: {len(best)}"
 
 
 def main():

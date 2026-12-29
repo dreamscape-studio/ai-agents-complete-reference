@@ -1,6 +1,6 @@
 ---
 name: tax-admin-sales-tax-vat-record-admin
-description: Administer sales-tax or VAT records: invoices, rates, and filing-period summaries.
+description: "Administer sales-tax or VAT records: invoices, rates, and filing-period summaries."
 license: MIT
 ---
 

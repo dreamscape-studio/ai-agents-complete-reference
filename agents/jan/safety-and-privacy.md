@@ -18,3 +18,7 @@
 - Principally single-user desktop; no official mobile or multi-user team edition verified
 - 0.x versioning: settings, CLI surface and integrations may change between releases
 - Small local models can produce confident errors; source checking still required for professional, medical, legal or financial work
+
+## Network exposure
+
+Local or self-hosted does not mean unreachable: keep any local API bound to localhost unless you deliberately put it behind authentication and a proxy, treat API keys and model-provider keys as secrets that never go into prompts or shared configs, and assume content the tool reads (web pages, files, tool output) can carry prompt injection aimed at the model.

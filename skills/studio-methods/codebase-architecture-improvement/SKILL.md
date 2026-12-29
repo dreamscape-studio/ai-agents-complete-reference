@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: codebase-architecture-improvement
-description: Architecture improvement without rewrite: coupling, shallow vs deep modules, small test-guarded steps.
+description: "Architecture improvement without rewrite: coupling, shallow vs deep modules, small test-guarded steps."
 ---
 
 # Codebase Architecture Improvement

@@ -1,6 +1,7 @@
 ---
 name: dark-mode-design
 description: "Use when designing a dark theme that preserves hierarchy and readability, not just inverted colours."
+license: MIT
 ---
 
 # Dark Mode Design

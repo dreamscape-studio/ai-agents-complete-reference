@@ -1,6 +1,6 @@
 ---
 name: doti-duplicate-retry-archiving-routine
-description: Duplicate Action Prevention: Archiving Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Duplicate Action Prevention: Archiving Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Duplicate Action Prevention: Archiving Routine

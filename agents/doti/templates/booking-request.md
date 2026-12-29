@@ -19,3 +19,16 @@ Save: confirmation outside chat
 
 ## Note
 Non-refundable is a decision, not a detail.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | booking request |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

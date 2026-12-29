@@ -36,3 +36,15 @@ Revise only these points: [numbered fixes]. Keep everything else unchanged, re-c
 ## Watch out
 
 AI Drive storage differs sharply by plan in the checked snapshot; archive before upgrading.
+
+## Copy-ready prompt
+
+```text
+Help me with ai drive organisation.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

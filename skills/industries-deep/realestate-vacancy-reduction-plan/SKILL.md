@@ -1,6 +1,6 @@
 ---
 name: realestate-vacancy-reduction-plan
-description: Reduce rental vacancy: pricing, presentation, channel, and enquiry response speed.
+description: "Reduce rental vacancy: pricing, presentation, channel, and enquiry response speed."
 license: MIT
 ---
 

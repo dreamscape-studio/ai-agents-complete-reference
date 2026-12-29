@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     vol=a.length_cm*a.width_cm*a.height_cm/a.divisor
-    return f"volumetric kg: {vol:.2f}\nactual kg: {a.actual_kg}\nchargeable kg: {max(vol,a.actual_kg):.2f}" 
+    return f"volumetric kg: {vol:.2f}\nactual kg: {a.actual_kg}\nchargeable kg: {max(vol,a.actual_kg):.2f}"
 
 
 def main():

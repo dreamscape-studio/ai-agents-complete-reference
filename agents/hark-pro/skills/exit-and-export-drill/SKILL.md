@@ -1,6 +1,6 @@
 ---
 name: hark-pro-exit-and-export-drill
-description: Prove you can leave Hark: export Projects, confirmations and connection register, revoke access.
+description: "Prove you can leave Hark: export Projects, confirmations and connection register, revoke access."
 ---
 
 # Exit And Export Drill (Hark Pro skill)

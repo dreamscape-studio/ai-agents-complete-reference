@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     words=re.findall(r"[A-Za-z']+",a.text); rev=list(reversed(words)); it=iter(rev)
     out=re.sub(r"[A-Za-z']+",lambda m: next(it),a.text)
-    return f"original: {a.text}\nreversed words: {out}" 
+    return f"original: {a.text}\nreversed words: {out}"
 
 
 def main():

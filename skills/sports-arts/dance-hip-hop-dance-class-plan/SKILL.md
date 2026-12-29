@@ -1,6 +1,6 @@
 ---
 name: dance-hip-hop-dance-class-plan
-description: Plan hip-hop dance classes: foundations, grooves, choreography, battles.
+description: "Plan hip-hop dance classes: foundations, grooves, choreography, battles."
 license: MIT
 ---
 

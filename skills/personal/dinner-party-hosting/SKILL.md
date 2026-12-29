@@ -1,6 +1,7 @@
 ---
 name: dinner-party-hosting
 description: "Use when hosting a dinner party with a menu you can cook without disappearing."
+license: MIT
 ---
 
 # Dinner Party Hosting

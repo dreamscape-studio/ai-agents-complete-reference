@@ -19,3 +19,16 @@ Confirm final billing and cancellation
 
 ## Note
 Exit is a process, not a button.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | exit checklist template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

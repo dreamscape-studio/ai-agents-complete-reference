@@ -1,6 +1,7 @@
 ---
 name: distraction-audit
 description: "Use to find and reduce the distractions eating focused time."
+license: MIT
 ---
 
 # Distraction Audit

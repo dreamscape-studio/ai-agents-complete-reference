@@ -1,6 +1,6 @@
 ---
 name: doti-web-form-preparation
-description: Web Form Preparation with Doti, the texting AI assistant. Use when: A form needs filling on a real website.
+description: "Web Form Preparation with Doti, the texting AI assistant. Use when: A form needs filling on a real website."
 ---
 
 # Web Form Preparation (Doti)

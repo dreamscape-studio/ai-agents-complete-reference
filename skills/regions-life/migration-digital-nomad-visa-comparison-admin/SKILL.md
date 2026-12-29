@@ -1,6 +1,6 @@
 ---
 name: migration-digital-nomad-visa-comparison-admin
-description: Compare digital-nomad visa options administratively: income proof, tax, and renewal terms.
+description: "Compare digital-nomad visa options administratively: income proof, tax, and renewal terms."
 license: MIT
 ---
 

@@ -35,29 +35,10 @@ Log visits to a safe deposit box and contents changes.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Date
-
-
-## Visitor
-
-
-## ID shown
-
-
-## Items added/removed
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Date
@@ -73,10 +54,29 @@ Log visits to a safe deposit box and contents changes.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Date
+
+
+## Visitor
+
+
+## ID shown
+
+
+## Items added/removed
+
+- [
+
+##
+
+
+##
 
 
 ## ]

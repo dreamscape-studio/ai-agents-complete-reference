@@ -11,10 +11,10 @@ Project Brief Card
 Purpose: One-paragraph living project brief.
 Fields: Goal, status, milestone, blockers, owner
 
-- Update at milestones: 
-- Blockers named: 
-- Archive when done: 
-- Quote before tasks: 
+- Update at milestones:
+- Blockers named:
+- Archive when done:
+- Quote before tasks:
 Guardrail: Stale briefs misdirect work.
 Result wanted: Current project context
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | project brief card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

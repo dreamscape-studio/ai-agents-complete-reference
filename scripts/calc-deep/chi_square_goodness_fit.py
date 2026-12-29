@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     o=[float(x) for x in a.observed.split(",")]; e=[float(x) for x in a.expected.split(",")]
     chi=sum((x-y)**2/y for x,y in zip(o,e))
-    return f"categories: {len(o)}\nchi-square: {chi:.6f}\ndegrees of freedom: {len(o)-1}" 
+    return f"categories: {len(o)}\nchi-square: {chi:.6f}\ndegrees of freedom: {len(o)-1}"
 
 
 def main():

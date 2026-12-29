@@ -1,6 +1,6 @@
 ---
 name: doti-outlook-yahoo-mail-bridging
-description: Outlook and Yahoo Mail Bridging with Doti, the texting AI assistant. Use when: Privacy policy names Microsoft and Yahoo services depending on availability.
+description: "Outlook and Yahoo Mail Bridging with Doti, the texting AI assistant. Use when: Privacy policy names Microsoft and Yahoo services depending on availability."
 ---
 
 # Outlook and Yahoo Mail Bridging (Doti)

@@ -1,6 +1,6 @@
 ---
 name: visual-art-oil-painting-studio-practice
-description: Practise oil painting: underpainting, colour mixing, fat-over-lean, varnishing.
+description: "Practise oil painting: underpainting, colour mixing, fat-over-lean, varnishing."
 license: MIT
 ---
 

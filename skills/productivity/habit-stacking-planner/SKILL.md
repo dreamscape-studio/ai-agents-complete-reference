@@ -1,6 +1,7 @@
 ---
 name: habit-stacking-planner
 description: "Use to attach new habits to existing routines so they stick."
+license: MIT
 ---
 
 # Habit Stacking Planner

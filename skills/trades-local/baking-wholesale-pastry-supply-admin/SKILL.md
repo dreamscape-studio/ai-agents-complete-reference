@@ -1,6 +1,6 @@
 ---
 name: baking-wholesale-pastry-supply-admin
-description: Supply cafes wholesale: price lists, order cut-offs, delivery, invoicing.
+description: "Supply cafes wholesale: price lists, order cut-offs, delivery, invoicing."
 license: MIT
 ---
 

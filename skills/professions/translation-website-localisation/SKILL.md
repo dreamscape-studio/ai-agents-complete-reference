@@ -1,6 +1,6 @@
 ---
 name: translation-website-localisation
-description: Localise a website beyond translation: formats, imagery, SEO, and legal pages.
+description: "Localise a website beyond translation: formats, imagery, SEO, and legal pages."
 license: MIT
 ---
 

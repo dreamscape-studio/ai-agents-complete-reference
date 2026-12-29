@@ -35,3 +35,16 @@ Fambot documents a shared family account, task check-off and assignment, adding 
 
 ---
 *Unofficial community reference for Fambot (beta), original writing under the repository MIT licence. Documented capabilities are vendor claims checked 2026-12-25; anything unconfirmed is marked NOT VERIFIED. Fambot states it does not send email or edit calendars without permission — the parent always sends, signs, pays, and confirms.*
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | two parent weekly assignments |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

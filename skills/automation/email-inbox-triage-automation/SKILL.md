@@ -1,6 +1,7 @@
 ---
 name: email-inbox-triage-automation
 description: "Use when setting up rules that sort, label, and flag incoming email automatically."
+license: MIT
 ---
 
 # Email Inbox Triage Automation

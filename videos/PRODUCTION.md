@@ -19,7 +19,7 @@ thumbnail in [`thumbnails/`](thumbnails/), metadata in
 [`metadata.json`](metadata.json) and embedded in each MP4 (title,
 description, language).
 
-Rebuild: `python3 tools/build_videos.py` (needs ffmpeg, ffprobe, Pillow).
+Rebuild: `python3 videos/tools/build_videos.py` (needs ffmpeg, ffprobe, Pillow).
 Rebuilding overwrites `mp4/`, `subtitles/`, `thumbnails/`, and
 `metadata.json` deterministically from the wording in the script.
 

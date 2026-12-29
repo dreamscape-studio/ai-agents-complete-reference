@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     cycle=a.inventory_days+a.receivable_days-a.payable_days
-    return f"operating cycle: {a.inventory_days+a.receivable_days:.1f} days\ncash conversion cycle: {cycle:.1f} days" 
+    return f"operating cycle: {a.inventory_days+a.receivable_days:.1f} days\ncash conversion cycle: {cycle:.1f} days"
 
 
 def main():

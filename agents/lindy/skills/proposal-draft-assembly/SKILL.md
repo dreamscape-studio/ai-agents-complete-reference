@@ -1,6 +1,6 @@
 ---
 name: lindy-proposal-draft-assembly
-description: Proposal draft assembly with Lindy: assembling proposal drafts from briefs, pricing and past wins.
+description: "Proposal draft assembly with Lindy: assembling proposal drafts from briefs, pricing and past wins."
 ---
 
 # Proposal draft assembly — Lindy skill

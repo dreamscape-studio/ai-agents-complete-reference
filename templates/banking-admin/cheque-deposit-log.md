@@ -38,38 +38,13 @@ Log cheques deposited, clearing dates, and any returns unpaid.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Date deposited
-
-
-## Cheque no.
-
-
-## Payer
-
-
-## Amount
-
-
-## Clears
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Date deposited
@@ -88,13 +63,38 @@ Log cheques deposited, clearing dates, and any returns unpaid.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Date deposited
+
+
+## Cheque no.
+
+
+## Payer
+
+
+## Amount
+
+
+## Clears
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

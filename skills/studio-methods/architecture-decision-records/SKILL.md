@@ -1,6 +1,7 @@
 ---
+license: CC-BY-4.0
 name: architecture-decision-records
-description: Each important decision recorded briefly: context, options, decision, consequences; not reopened without new evidence.
+description: "Each important decision recorded briefly: context, options, decision, consequences; not reopened without new evidence."
 ---
 
 # Architecture Decision Records

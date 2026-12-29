@@ -25,3 +25,16 @@ One home per message. Copy the table, fill it before delegating, and keep your c
 ## Review rhythm
 - Revisit this template after any incident, plan change or new account connection.
 - Delete stale entries rather than archiving them forever; a template full of dead rules trains you to skip reading it.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | folder rule sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

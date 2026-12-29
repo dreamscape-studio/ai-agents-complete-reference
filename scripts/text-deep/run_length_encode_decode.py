@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     enc="".join(f"{len(list(g))}{ch}" for ch,g in __import__("itertools").groupby(a.text))
     dec="".join(int(n)*ch for n,ch in re.findall(r"(\d+)(.)",enc))
-    return f"encoded: {enc}\ndecoded: {dec}\nround-trip ok: {dec==a.text}" 
+    return f"encoded: {enc}\ndecoded: {dec}\nround-trip ok: {dec==a.text}"
 
 
 def main():

@@ -13,7 +13,7 @@ LM Studio is a desktop application for developing and experimenting with large l
 | Official name | LM Studio |
 | Maker | Element Labs, Inc. (founded by Yagil Burowski) |
 | Type | Free proprietary desktop app for macOS, Windows and Linux to download, chat with and serve open-weight LLMs locally, plus headless daemon, CLI and SDKs |
-| GitHub repository | Desktop app is proprietary; official org lmstudio-ai open-source components measured 2026-12-27: lms CLI ~5.5k stars, lmstudio-js ~1.8k, mlx-engine ~1.2k, lmstudio-python ~900 |
+| GitHub repository | Desktop app is proprietary; official org lmstudio-ai open-source components measured 2026-12-29: lms CLI 5,530 stars, lmstudio-js 1,832, mlx-engine 1,218, lmstudio-python 899, all MIT |
 | Checked | 2026-12-27 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, LM Studio-specific material: 713 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, LM Studio-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -104,22 +104,18 @@ Original, LM Studio-specific material: 713 files in total — 10 overview pages,
 | [quality-assurance](quality-assurance/README.md) | 10 |
 | [community](community/README.md) | 10 |
 | [lifecycle](lifecycle/README.md) | 10 |
-
 | [memory-design](memory-design/README.md) | 10 |
-
 | [voice-interaction](voice-interaction/README.md) | 10 |
-
 | [privacy-controls](privacy-controls/README.md) | 10 |
-
 | [decision-support](decision-support/README.md) | 10 |
-
 | [tool-use-design](tool-use-design/README.md) | 10 |
-
 | [human-handoff](human-handoff/README.md) | 10 |
-
 | [reliability-engineering](reliability-engineering/README.md) | 10 |
-
 | [knowledge-management](knowledge-management/README.md) | 10 |
+| [context-engineering](context-engineering/README.md) | 10 |
+| [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
+| [personalization-design](personalization-design/README.md) | 10 |
+| [notification-design](notification-design/README.md) | 10 |
 
 Measured counts: recount with `find agents/lm-studio -type f | wc -l` from the repository root.
 

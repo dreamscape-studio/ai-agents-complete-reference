@@ -1,6 +1,7 @@
 ---
 name: home-office-setup
 description: "Use when setting up a home workspace for posture, light, and focus."
+license: MIT
 ---
 
 # Home Office Setup

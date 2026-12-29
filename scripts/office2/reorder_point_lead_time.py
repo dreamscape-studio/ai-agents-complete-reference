@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     rop=a.daily_demand*a.lead_days+a.safety_stock
-    return f"lead-time demand: {a.daily_demand*a.lead_days:.2f}\nreorder point: {rop:.2f} units" 
+    return f"lead-time demand: {a.daily_demand*a.lead_days:.2f}\nreorder point: {rop:.2f} units"
 
 
 def main():

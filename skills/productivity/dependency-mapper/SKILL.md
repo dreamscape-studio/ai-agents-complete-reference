@@ -1,6 +1,7 @@
 ---
 name: dependency-mapper
 description: "Use to map dependencies between tasks, teams, and external parties."
+license: MIT
 ---
 
 # Dependency Mapper

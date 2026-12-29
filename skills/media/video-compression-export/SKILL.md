@@ -1,6 +1,7 @@
 ---
 name: video-compression-export
 description: "Use when exporting video at the right quality and size for each platform."
+license: MIT
 ---
 
 # Video Compression Export

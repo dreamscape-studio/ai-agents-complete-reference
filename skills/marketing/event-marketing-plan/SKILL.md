@@ -1,6 +1,7 @@
 ---
 name: event-marketing-plan
 description: "Use to market an event from announcement to post-event follow-up."
+license: MIT
 ---
 
 # Event Marketing Plan

@@ -1,10 +1,11 @@
+# OpenAI dots — prompts
+
 [All agents](../README.md) | [Repository home](../../README.md)
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | **Prompts** | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
 > Unofficial community reference, checked 2026-12-25. Not affiliated with OpenAI. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. OpenAI writes the product name in lowercase: dots; one agent is a dot.
 
-# OpenAI dots — prompts
 
 Original ready-to-copy prompts. Replace bracketed parts. Each prompt states
 the outcome, sources, approval line, and evidence to return — the four things

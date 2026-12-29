@@ -1,6 +1,6 @@
 ---
 name: doti-fine-print-reading
-description: Fine Print Reading with Doti, the texting AI assistant. Use when: A subscription, contract, or booking page hides costs in small text.
+description: "Fine Print Reading with Doti, the texting AI assistant. Use when: A subscription, contract, or booking page hides costs in small text."
 ---
 
 # Fine Print Reading (Doti)

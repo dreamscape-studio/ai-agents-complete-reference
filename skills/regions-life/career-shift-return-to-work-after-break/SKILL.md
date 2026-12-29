@@ -1,6 +1,6 @@
 ---
 name: career-shift-return-to-work-after-break
-description: Return to work after a break: refresh skills, explain the gap, and phase the search.
+description: "Return to work after a break: refresh skills, explain the gap, and phase the search."
 license: MIT
 ---
 

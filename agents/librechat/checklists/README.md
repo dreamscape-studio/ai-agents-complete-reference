@@ -1,0 +1,32 @@
+# LibreChat — checklists index
+
+[LibreChat overview](../README.md) | [All agents](../../README.md)
+
+26 items, added in v18.0.0 (2026-12-29).
+
+- [LibreChat — Docker Compose self-hosting (checklist)](docker-compose-self-hosting.md)
+- [LibreChat — librechat.yaml configuration (checklist)](librechat-yaml-configuration.md)
+- [LibreChat — environment variable setup (checklist)](environment-variable-setup.md)
+- [LibreChat — connecting OpenAI models (checklist)](connecting-openai-models.md)
+- [LibreChat — connecting Anthropic models (checklist)](connecting-anthropic-models.md)
+- [LibreChat — connecting Google and Vertex models (checklist)](connecting-google-and-vertex-models.md)
+- [LibreChat — connecting AWS Bedrock (checklist)](connecting-aws-bedrock.md)
+- [LibreChat — connecting Azure OpenAI (checklist)](connecting-azure-openai.md)
+- [LibreChat — connecting Ollama local models (checklist)](connecting-ollama-local-models.md)
+- [LibreChat — custom OpenAI-compatible endpoints (checklist)](custom-openai-compatible-endpoints.md)
+- [LibreChat — Agent Builder basics (checklist)](agent-builder-basics.md)
+- [LibreChat — agent instructions design (checklist)](agent-instructions-design.md)
+- [LibreChat — agent skills reuse (checklist)](agent-skills-reuse.md)
+- [LibreChat — subagents and handoffs (checklist)](subagents-and-handoffs.md)
+- [LibreChat — tool approval policies (checklist)](tool-approval-policies.md)
+- [LibreChat — MCP server setup (checklist)](mcp-server-setup.md)
+- [LibreChat — MCP OAuth sign-in (checklist)](mcp-oauth-sign-in.md)
+- [LibreChat — custom Actions from APIs (checklist)](custom-actions-from-apis.md)
+- [LibreChat — deferred tool discovery (checklist)](deferred-tool-discovery.md)
+- [LibreChat — file search and citations (checklist)](file-search-and-citations.md)
+- [LibreChat — file context for agents (checklist)](file-context-for-agents.md)
+- [LibreChat — web search provider setup (checklist)](web-search-provider-setup.md)
+- [LibreChat — code interpreter sandbox (checklist)](code-interpreter-sandbox.md)
+- [LibreChat — artifacts creation (checklist)](artifacts-creation.md)
+- [LibreChat — memory configuration (checklist)](memory-configuration.md)
+- [LibreChat — projects organisation (checklist)](projects-organisation.md)

@@ -1,6 +1,6 @@
 ---
 name: doti-follow-up-texting
-description: Follow-Up Texting with Doti, the texting AI assistant. Use when: You need to continue or correct a task already in flight.
+description: "Follow-Up Texting with Doti, the texting AI assistant. Use when: You need to continue or correct a task already in flight."
 ---
 
 # Follow-Up Texting (Doti)

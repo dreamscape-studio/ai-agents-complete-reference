@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     remaining=a.cycle_days-a.days_used
     credit=a.old_monthly*remaining/a.cycle_days; charge=a.new_monthly*remaining/a.cycle_days
-    return f"unused credit: {credit:.2f}\nnew plan remainder: {charge:.2f}\ndue now: {charge-credit:.2f}" 
+    return f"unused credit: {credit:.2f}\nnew plan remainder: {charge:.2f}\ndue now: {charge-credit:.2f}"
 
 
 def main():

@@ -2,8 +2,18 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "research-desk",
  "title": "Research desk",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
+  {
+   "agent": "anythingllm",
+   "skill": "desktop-assistant",
+   "path": "agents/anythingllm/skills/desktop-assistant/SKILL.md"
+  },
+  {
+   "agent": "anythingllm",
+   "skill": "desktop-assistant-review",
+   "path": "agents/anythingllm/skills/desktop-assistant-review/SKILL.md"
+  },
   {
    "agent": "boardy",
    "skill": "university-research-partner",
@@ -28,6 +38,21 @@
    "agent": "comma",
    "skill": "meeting-to-board-reporting-routine",
    "path": "agents/comma/skills/meeting-to-board-reporting-routine/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "audience-question-mining",
+   "path": "agents/delphi/skills/audience-question-mining/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "citation-quality-review",
+   "path": "agents/delphi/skills/citation-quality-review/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "digital-mind-source-audit",
+   "path": "agents/delphi/skills/digital-mind-source-audit/SKILL.md"
   },
   {
    "agent": "doti",
@@ -155,6 +180,26 @@
    "path": "agents/genspark/skills/super-agent-research-report/SKILL.md"
   },
   {
+   "agent": "goose",
+   "skill": "desktop-app-setup",
+   "path": "agents/goose/skills/desktop-app-setup/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "desktop-app-setup-review",
+   "path": "agents/goose/skills/desktop-app-setup-review/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "research-tasks",
+   "path": "agents/goose/skills/research-tasks/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "research-tasks-review",
+   "path": "agents/goose/skills/research-tasks-review/SKILL.md"
+  },
+  {
    "agent": "grok-bot",
    "skill": "report-writing-bot",
    "path": "agents/grok-bot/skills/report-writing-bot/SKILL.md"
@@ -180,6 +225,66 @@
    "path": "agents/hark-pro/skills/research-brief-with-sources/SKILL.md"
   },
   {
+   "agent": "jan",
+   "skill": "jan-nano-research-workflow",
+   "path": "agents/jan/skills/jan-nano-research-workflow/SKILL.md"
+  },
+  {
+   "agent": "jan",
+   "skill": "jan-nano-research-workflow-review",
+   "path": "agents/jan/skills/jan-nano-research-workflow-review/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "deep-research",
+   "path": "agents/khoj/skills/deep-research/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "deep-research-review",
+   "path": "agents/khoj/skills/deep-research-review/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "desktop-client",
+   "path": "agents/khoj/skills/desktop-client/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "desktop-client-review",
+   "path": "agents/khoj/skills/desktop-client-review/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "research-library",
+   "path": "agents/khoj/skills/research-library/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "research-library-review",
+   "path": "agents/khoj/skills/research-library-review/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "leon-desktop-pre-alpha-install",
+   "path": "agents/leon/skills/leon-desktop-pre-alpha-install/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "leon-desktop-pre-alpha-install-review",
+   "path": "agents/leon/skills/leon-desktop-pre-alpha-install-review/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "research-session-memory",
+   "path": "agents/leon/skills/research-session-memory/SKILL.md"
+  },
+  {
+   "agent": "leon",
+   "skill": "research-session-memory-review",
+   "path": "agents/leon/skills/research-session-memory-review/SKILL.md"
+  },
+  {
    "agent": "lindy",
    "skill": "client-report-assembly",
    "path": "agents/lindy/skills/client-report-assembly/SKILL.md"
@@ -203,6 +308,26 @@
    "agent": "manus",
    "skill": "research-brief-writing",
    "path": "agents/manus/skills/research-brief-writing/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "desktop-browser-form-filling",
+   "path": "agents/open-interpreter/skills/desktop-browser-form-filling/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "desktop-browser-form-filling-review",
+   "path": "agents/open-interpreter/skills/desktop-browser-form-filling-review/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "desktop-office-document-work",
+   "path": "agents/open-interpreter/skills/desktop-office-document-work/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "desktop-office-document-work-review",
+   "path": "agents/open-interpreter/skills/desktop-office-document-work-review/SKILL.md"
   }
  ]
 }

@@ -41,3 +41,16 @@ Known limits the receiver must be told:
 ## Template note
 
 Scorecards support judgement, they do not replace it; keep humans deciding on people. A filled template is also your audit trail when a deliverable is challenged weeks later.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | hiring scorecard pack brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

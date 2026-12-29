@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     runtime=a.tank_litres/a.consumption_l_h; needed=a.consumption_l_h*a.outage_hours
-    return f"runtime per tank: {runtime:.2f} h\nfuel for {a.outage_hours} h: {needed:.2f} L\nrefills needed: {max(0,math.ceil(needed/a.tank_litres)-1)}" 
+    return f"runtime per tank: {runtime:.2f} h\nfuel for {a.outage_hours} h: {needed:.2f} L\nrefills needed: {max(0,math.ceil(needed/a.tank_litres)-1)}"
 
 
 def main():

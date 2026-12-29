@@ -1,6 +1,7 @@
 ---
 name: content-calendar-media
 description: "Use when planning a month of media content across platforms sustainably."
+license: MIT
 ---
 
 # Media Content Calendar

@@ -33,3 +33,16 @@ Write in your own words; use Folk for structure and feedback, not submission tex
 - Keep approvals explicit for anything that sends, books, buys, or shares.
 - Set quiet hours and a stop/pause rule for every proactive behaviour.
 - Review memory and connected-app permissions after the first week.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | essay sprint template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

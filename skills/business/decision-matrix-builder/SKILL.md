@@ -1,6 +1,7 @@
 ---
 name: decision-matrix-builder
 description: "Use to compare options against weighted criteria for a defensible decision."
+license: MIT
 ---
 
 # Decision Matrix Builder

@@ -1,6 +1,6 @@
 ---
 name: career-shift-public-to-private-sector-transition
-description: Move from public to private sector: value framing, pace, and compensation translation.
+description: "Move from public to private sector: value framing, pace, and compensation translation."
 license: MIT
 ---
 

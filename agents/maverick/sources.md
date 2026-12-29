@@ -16,9 +16,6 @@
 ## Sources checked on 2026-12-25
 
 Official:
-- <https://usemaverick.io/messages> — iMessage (text a number, no app, no account) and Telegram (own bot via web app) channels.
-- <https://usemaverick.io/privacy> — operator DCS DIGITAL SRL; 18+; messaging identifier, group-chat processing, human review and opt-out, Google Workspace scopes, AI processing via Cloudflare/OpenAI routes, no-training statement.
-- <https://usemaverick.io/terms> — DCS DIGITAL SRL, Bucharest, Romania; Romanian law; auto-renewing subscriptions, cancel at least 24 hours before cycle end; deletion requests via contact@usemaverick.io.
 
 Reputable reporting:
 - TechCrunch, "Here are the top AI agents that can live in your text messages" (21 November 2026): <https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/> — companion-in-your-texts positioning; typo fixing, subscription cancelling, voice-note scheduling, group date settling; asks permission before acting; hundreds of integrations including Discord, Gmail, Slack; free beta on iMessage; Pro EUR 27/month (about USD 30.25) with 500 tasks, 20 connected apps, scheduled tasks and memory.

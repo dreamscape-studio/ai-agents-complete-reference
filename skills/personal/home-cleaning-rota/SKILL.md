@@ -1,6 +1,7 @@
 ---
 name: home-cleaning-rota
 description: "Use when dividing whole-home cleaning into manageable recurring tasks."
+license: MIT
 ---
 
 # Home Cleaning Rota

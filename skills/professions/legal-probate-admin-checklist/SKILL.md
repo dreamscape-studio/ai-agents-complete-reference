@@ -1,6 +1,6 @@
 ---
 name: legal-probate-admin-checklist
-description: Administer probate paperwork: asset lists, valuations, and grant application documents.
+description: "Administer probate paperwork: asset lists, valuations, and grant application documents."
 license: MIT
 ---
 

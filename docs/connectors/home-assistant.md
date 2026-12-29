@@ -66,3 +66,5 @@ move money should stay behind explicit approval until you trust the setup.
 See also: [Connectors overview](../04-connectors.md) ·
 [Limits and safety](../06-limits-and-safety.md) ·
 [All connector guides](README.md)
+
+Guide checked 2026-12-29 against the general documented shape of this service category. Availability of an official agent connector for this specific service is NOT VERIFIED unless the page says otherwise; product names belong to their makers, no affiliation is implied, and this guide is MIT-licensed original text.

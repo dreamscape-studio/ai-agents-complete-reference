@@ -1,6 +1,6 @@
 ---
 name: sports-pro-equipment-kit-management
-description: Manage kit and equipment: inventory, laundry cycle, spares, and matchday checklists.
+description: "Manage kit and equipment: inventory, laundry cycle, spares, and matchday checklists."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: map-style-design
 description: "Use when styling maps and markers for a site, app, or printed guide."
+license: MIT
 ---
 
 # Map Style Design

@@ -1,6 +1,6 @@
 ---
 name: eldercare-sleep-routine-support
-description: Support better sleep routines: light, naps, caffeine, pain, and clinician review prompts.
+description: "Support better sleep routines: light, naps, caffeine, pain, and clinician review prompts."
 license: MIT
 ---
 

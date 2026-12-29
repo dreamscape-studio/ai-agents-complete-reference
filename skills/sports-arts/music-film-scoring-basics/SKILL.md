@@ -1,6 +1,6 @@
 ---
 name: music-film-scoring-basics
-description: Compose to picture: spotting, themes, timing, mock-ups, delivery.
+description: "Compose to picture: spotting, themes, timing, mock-ups, delivery."
 license: MIT
 ---
 

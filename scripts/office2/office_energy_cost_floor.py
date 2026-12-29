@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     kwh=a.load_kw*a.hours_per_day*a.days_per_month
-    return f"monthly kWh: {kwh:.1f}\nmonthly cost: {kwh*a.tariff:.2f}\nannual cost: {kwh*a.tariff*12:.2f}" 
+    return f"monthly kWh: {kwh:.1f}\nmonthly cost: {kwh*a.tariff:.2f}\nannual cost: {kwh*a.tariff*12:.2f}"
 
 
 def main():

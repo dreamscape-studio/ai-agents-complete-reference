@@ -1,6 +1,7 @@
 ---
 name: ab-test-plan-builder
 description: "Use to plan an A/B test with hypothesis, sample size, and decision rule."
+license: MIT
 ---
 
 # A/B Test Plan Builder

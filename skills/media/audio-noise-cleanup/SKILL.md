@@ -1,6 +1,7 @@
 ---
 name: audio-noise-cleanup
 description: "Use when reducing hum, hiss, echo, or background noise in recordings."
+license: MIT
 ---
 
 # Audio Noise Cleanup

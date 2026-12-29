@@ -1,6 +1,6 @@
 ---
 name: theatre-stage-management-system
-description: Run stage management: prompt book, calls, props, cues, show reports.
+description: "Run stage management: prompt book, calls, props, cues, show reports."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: logistics-dangerous-goods-admin
-description: Administer dangerous-goods shipments: classification data, labels, and carrier acceptance.
+description: "Administer dangerous-goods shipments: classification data, labels, and carrier acceptance."
 license: MIT
 ---
 

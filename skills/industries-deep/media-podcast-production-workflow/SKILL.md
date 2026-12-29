@@ -1,6 +1,6 @@
 ---
 name: media-podcast-production-workflow
-description: Run a podcast from booking to publish: recording checks, edit, notes, and promotion assets.
+description: "Run a podcast from booking to publish: recording checks, edit, notes, and promotion assets."
 license: MIT
 ---
 

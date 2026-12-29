@@ -1,6 +1,7 @@
 ---
 name: invitation-design
 description: "Use when designing event invitations with all practical details guests need."
+license: MIT
 ---
 
 # Invitation Design

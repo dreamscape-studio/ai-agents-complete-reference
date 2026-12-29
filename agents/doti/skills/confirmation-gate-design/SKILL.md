@@ -1,6 +1,6 @@
 ---
 name: doti-confirmation-gate-design
-description: Confirmation Gate Design with Doti, the texting AI assistant. Use when: You want approvals exactly where consequences live.
+description: "Confirmation Gate Design with Doti, the texting AI assistant. Use when: You want approvals exactly where consequences live."
 ---
 
 # Confirmation Gate Design (Doti)

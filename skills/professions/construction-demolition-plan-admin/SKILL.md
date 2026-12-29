@@ -1,6 +1,6 @@
 ---
 name: construction-demolition-plan-admin
-description: Administer demolition planning: surveys, notifications, waste, and neighbour protection.
+description: "Administer demolition planning: surveys, notifications, waste, and neighbour protection."
 license: MIT
 ---
 

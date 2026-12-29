@@ -1,6 +1,6 @@
 ---
 name: theatre-set-design-construction-admin
-description: Administer set design and build: models, materials, safety, transport.
+description: "Administer set design and build: models, materials, safety, transport."
 license: MIT
 ---
 

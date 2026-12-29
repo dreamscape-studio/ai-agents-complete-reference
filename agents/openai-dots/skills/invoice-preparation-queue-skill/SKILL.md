@@ -1,6 +1,6 @@
 ---
 name: invoice-preparation-queue-skill
-description: Skill: invoice preparation after approval for OpenAI dots — preparing invoices for delivered work once you approve the list. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: invoice preparation after approval for OpenAI dots — preparing invoices for delivered work once you approve the list. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: invoice preparation after approval — OpenAI dots

@@ -1,6 +1,7 @@
 ---
 name: flashcard-deck-builder
 description: "Use to build flashcards that test recall instead of recognition."
+license: MIT
 ---
 
 # Flashcard Deck Builder

@@ -1,6 +1,6 @@
 ---
 name: manus-ebook-production
-description: Ebook production with Manus: turning a manuscript into a formatted ebook with checks.
+description: "Ebook production with Manus: turning a manuscript into a formatted ebook with checks."
 ---
 
 # Ebook production — Manus skill

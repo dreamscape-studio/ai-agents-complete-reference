@@ -1,6 +1,7 @@
 ---
 name: interview-question-kit
 description: "Use to build structured interview questions with scoring anchors."
+license: MIT
 ---
 
 # Interview Question Kit

@@ -1,6 +1,6 @@
 ---
 name: lindy-travel-booking-team
-description: Team travel booking with Lindy: coordinating team travel bookings with policy checks.
+description: "Team travel booking with Lindy: coordinating team travel bookings with policy checks."
 ---
 
 # Team travel booking — Lindy skill

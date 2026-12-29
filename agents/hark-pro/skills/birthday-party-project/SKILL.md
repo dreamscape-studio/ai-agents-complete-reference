@@ -1,6 +1,6 @@
 ---
 name: hark-pro-birthday-party-project
-description: Birthday party Project with Hark Pro: planning a birthday party with venue, cake and guest list admin.
+description: "Birthday party Project with Hark Pro: planning a birthday party with venue, cake and guest list admin."
 ---
 
 # Birthday party Project — Hark Pro skill

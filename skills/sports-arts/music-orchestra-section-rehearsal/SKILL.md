@@ -1,6 +1,6 @@
 ---
 name: music-orchestra-section-rehearsal
-description: Prepare orchestral parts: bowings, transpositions, cues, ensemble listening.
+description: "Prepare orchestral parts: bowings, transpositions, cues, ensemble listening."
 license: MIT
 ---
 

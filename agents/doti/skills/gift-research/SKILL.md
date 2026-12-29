@@ -1,6 +1,6 @@
 ---
 name: doti-gift-research
-description: Gift Research with Doti, the texting AI assistant. Use when: A gift needs thought, budget discipline, and a deadline.
+description: "Gift Research with Doti, the texting AI assistant. Use when: A gift needs thought, budget discipline, and a deadline."
 ---
 
 # Gift Research (Doti)

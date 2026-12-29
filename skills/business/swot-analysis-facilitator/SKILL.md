@@ -1,6 +1,7 @@
 ---
 name: swot-analysis-facilitator
 description: "Use to run a structured SWOT analysis for a company, product, or project and turn it into actions."
+license: MIT
 ---
 
 # SWOT Analysis Facilitator

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     fare=a.flag_fall+a.distance_km*a.per_km+a.waiting_min*a.per_min_wait
-    return f"fare before tip: {fare:.2f}\ntip: {fare*a.tip_percent/100:.2f}\ntotal: {fare*(1+a.tip_percent/100):.2f}" 
+    return f"fare before tip: {fare:.2f}\ntip: {fare*a.tip_percent/100:.2f}\ntotal: {fare*(1+a.tip_percent/100):.2f}"
 
 
 def main():

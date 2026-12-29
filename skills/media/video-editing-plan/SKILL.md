@@ -1,6 +1,7 @@
 ---
 name: video-editing-plan
 description: "Use when planning an edit: structure, selects, pacing, and deliverables."
+license: MIT
 ---
 
 # Video Editing Plan

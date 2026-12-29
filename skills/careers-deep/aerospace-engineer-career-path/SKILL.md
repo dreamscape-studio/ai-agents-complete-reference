@@ -1,6 +1,6 @@
 ---
 name: aerospace-engineer-career-path
-description: "Plan entry and progression as a aerospace engineer, covering the entry route, core tools, and airframe, propulsion, and systems certification evidence."
+description: "Plan entry and progression as an aerospace engineer, covering the entry route, core tools, and airframe, propulsion, and systems certification evidence."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / engineering
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Aerospace Engineer in engineering, especially around airframe, propulsion, and systems certification evidence. Use it to turn the entry route (aerospace degree and chartered route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Aerospace Engineer in engineering, especially around airframe, propulsion, and systems certification evidence. Use it to turn the entry route (aerospace degree and chartered route) into dated milestones with supervised evidence.
 
 ## Inputs
 

@@ -1,6 +1,7 @@
 ---
 name: gif-creation
 description: "Use when creating short looping GIFs from video or image sequences."
+license: MIT
 ---
 
 # GIF Creation

@@ -1,6 +1,7 @@
 ---
+license: Apache-2.0
 name: frontend-design-craft
-description: Design an interface with intent, not a template: deliberate identity, clear hierarchy, meaningful motion, and complete empty, error, and loading states.
+description: "Design an interface with intent, not a template: deliberate identity, clear hierarchy, meaningful motion, and complete empty, error, and loading states."
 ---
 
 # Frontend Design Craft

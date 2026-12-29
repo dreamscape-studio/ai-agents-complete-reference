@@ -1,6 +1,7 @@
 ---
 name: subtitle-translation-workflow
 description: "Use when translating subtitles while preserving timing, meaning, and readability."
+license: MIT
 ---
 
 # Subtitle Translation Workflow

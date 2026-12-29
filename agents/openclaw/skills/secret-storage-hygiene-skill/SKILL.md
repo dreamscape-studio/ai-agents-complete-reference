@@ -1,6 +1,6 @@
 ---
 name: secret-storage-hygiene-skill
-description: Skill: secret storage hygiene for OpenClaw — keeping keys and tokens out of chat, files, and logs. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: secret storage hygiene for OpenClaw — keeping keys and tokens out of chat, files, and logs. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: secret storage hygiene — OpenClaw

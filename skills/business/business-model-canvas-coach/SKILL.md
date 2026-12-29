@@ -1,6 +1,7 @@
 ---
 name: business-model-canvas-coach
 description: "Use to draft or critique a business model canvas block by block."
+license: MIT
 ---
 
 # Business Model Canvas Coach

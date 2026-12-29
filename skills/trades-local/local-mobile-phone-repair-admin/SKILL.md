@@ -1,6 +1,6 @@
 ---
 name: local-mobile-phone-repair-admin
-description: Administer phone repairs: diagnostics, parts quality, data warnings, warranty.
+description: "Administer phone repairs: diagnostics, parts quality, data warnings, warranty."
 license: MIT
 ---
 

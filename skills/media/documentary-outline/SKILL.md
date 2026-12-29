@@ -1,6 +1,7 @@
 ---
 name: documentary-outline
 description: "Use when outlining a documentary's story, interviews, and evidence."
+license: MIT
 ---
 
 # Documentary Outline

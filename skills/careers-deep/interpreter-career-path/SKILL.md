@@ -1,6 +1,6 @@
 ---
 name: interpreter-career-path
-description: "Plan entry and progression as a interpreter, covering the entry route, core tools, and consecutive and simultaneous interpreting assignments."
+description: "Plan entry and progression as an interpreter, covering the entry route, core tools, and consecutive and simultaneous interpreting assignments."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / language services
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Interpreter in language services, especially around consecutive and simultaneous interpreting assignments. Use it to turn the entry route (interpreting qualification and professional membership) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Interpreter in language services, especially around consecutive and simultaneous interpreting assignments. Use it to turn the entry route (interpreting qualification and professional membership) into dated milestones with supervised evidence.
 
 ## Inputs
 

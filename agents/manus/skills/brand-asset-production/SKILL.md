@@ -1,6 +1,6 @@
 ---
 name: manus-brand-asset-production
-description: Brand asset production with Manus: producing brand assets from a brief with usage rules.
+description: "Brand asset production with Manus: producing brand assets from a brief with usage rules."
 ---
 
 # Brand asset production — Manus skill

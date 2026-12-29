@@ -1,6 +1,7 @@
 ---
 name: emergency-kit-preparation
 description: "Use when assembling a household emergency kit for power cuts, storms, or evacuation."
+license: MIT
 ---
 
 # Emergency Kit Preparation

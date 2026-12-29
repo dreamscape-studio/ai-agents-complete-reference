@@ -1,6 +1,6 @@
 ---
 name: study-abroad-academic-integrity-expectations-brief
-description: Brief academic-integrity expectations: citation, collaboration, and AI-use rules by institution.
+description: "Brief academic-integrity expectations: citation, collaboration, and AI-use rules by institution."
 license: MIT
 ---
 

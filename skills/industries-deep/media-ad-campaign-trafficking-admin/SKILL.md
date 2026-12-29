@@ -1,6 +1,6 @@
 ---
 name: media-ad-campaign-trafficking-admin
-description: Traffic ad campaigns: specs, tags, QA, pacing, and discrepancy resolution.
+description: "Traffic ad campaigns: specs, tags, QA, pacing, and discrepancy resolution."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: sidebar-design
 description: "Use when designing sidebar navigation for dashboards and documentation."
+license: MIT
 ---
 
 # Sidebar Design

@@ -1,6 +1,6 @@
 ---
 name: doti-slack-catchup
-description: Slack Catchup with Doti, the texting AI assistant. Use when: Slack is connected and channels moved while you were away.
+description: "Slack Catchup with Doti, the texting AI assistant. Use when: Slack is connected and channels moved while you were away."
 ---
 
 # Slack Catchup (Doti)

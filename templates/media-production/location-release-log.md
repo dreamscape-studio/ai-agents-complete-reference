@@ -38,13 +38,13 @@ Track location permissions, fees, and restrictions for filming.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Location
@@ -63,13 +63,13 @@ Track location permissions, fees, and restrictions for filming.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

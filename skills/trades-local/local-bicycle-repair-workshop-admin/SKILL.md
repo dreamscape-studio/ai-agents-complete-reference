@@ -1,6 +1,6 @@
 ---
 name: local-bicycle-repair-workshop-admin
-description: Run bike workshop bookings: service tiers, parts, safety checks, turnaround.
+description: "Run bike workshop bookings: service tiers, parts, safety checks, turnaround."
 license: MIT
 ---
 

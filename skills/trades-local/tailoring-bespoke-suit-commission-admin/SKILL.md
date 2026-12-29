@@ -1,6 +1,6 @@
 ---
 name: tailoring-bespoke-suit-commission-admin
-description: Administer bespoke suit commissions: measurements, cloth, fittings, payments.
+description: "Administer bespoke suit commissions: measurements, cloth, fittings, payments."
 license: MIT
 ---
 

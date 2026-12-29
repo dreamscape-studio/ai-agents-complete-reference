@@ -1,6 +1,7 @@
 ---
 name: pricing-page-design
 description: "Use when designing pricing tables that help visitors choose a plan confidently."
+license: MIT
 ---
 
 # Pricing Page Design

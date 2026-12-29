@@ -1,6 +1,6 @@
 ---
 name: bill-increase-evidence-skill
-description: Skill: bill increase evidence pack for OpenAI dots — catching a bill rise and preparing questions for the provider. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: bill increase evidence pack for OpenAI dots — catching a bill rise and preparing questions for the provider. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: bill increase evidence pack — OpenAI dots

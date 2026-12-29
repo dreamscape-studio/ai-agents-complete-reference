@@ -24,3 +24,15 @@ Guard against acting on an ambiguous reading of itinerary from booking emails â€
 ## Done when
 
 You can point to a checkable result for itinerary from booking emails â€” prompt (draft, event, reminder, list or link) shown before any sensitive action and confirm it matches the source material.
+
+## Copy-ready prompt
+
+```text
+Help me with itinerary from booking emails.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

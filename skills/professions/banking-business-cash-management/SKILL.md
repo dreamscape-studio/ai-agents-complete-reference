@@ -1,6 +1,6 @@
 ---
 name: banking-business-cash-management
-description: Run daily and weekly cash routines: receipts, payments, and balance visibility.
+description: "Run daily and weekly cash routines: receipts, payments, and balance visibility."
 license: MIT
 ---
 

@@ -11,10 +11,10 @@ Thank-You and Close Template
 Purpose: Close a thread with thanks and next step.
 Fields: Help received, outcome, next step or none
 
-- Specific thanks: 
-- Outcome stated: 
-- Next step owned and dated: 
-- No new asks hidden inside: 
+- Specific thanks:
+- Outcome stated:
+- Next step owned and dated:
+- No new asks hidden inside:
 Guardrail: Closures prevent zombie threads.
 Result wanted: Threads that end well
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | thank you and close template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

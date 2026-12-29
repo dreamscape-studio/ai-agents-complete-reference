@@ -1,6 +1,6 @@
 ---
 name: plumbing-rental-property-compliance-log
-description: Track landlord plumbing duties: safety checks, repairs, and tenant reports.
+description: "Track landlord plumbing duties: safety checks, repairs, and tenant reports."
 license: MIT
 ---
 

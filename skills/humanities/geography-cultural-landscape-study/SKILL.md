@@ -1,6 +1,6 @@
 ---
 name: geography-cultural-landscape-study
-description: Read cultural landscapes: settlement, fields, sacred sites, and memory.
+description: "Read cultural landscapes: settlement, fields, sacred sites, and memory."
 license: MIT
 ---
 

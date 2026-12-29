@@ -1,6 +1,7 @@
 ---
 name: council
 description: Convene several distinct expert viewpoints on one question, let each argue independently, then synthesize where they agree, where they clash, and what would settle it.
+license: MIT
 ---
 
 # Council

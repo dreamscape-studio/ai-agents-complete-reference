@@ -1,6 +1,7 @@
 ---
+license: Apache-2.0
 name: design-theme-system
-description: A coherent theme system: colours, type, and spacing as named tokens, light and dark modes, and both text directions from one source.
+description: "A coherent theme system: colours, type, and spacing as named tokens, light and dark modes, and both text directions from one source."
 ---
 
 # Design Theme System

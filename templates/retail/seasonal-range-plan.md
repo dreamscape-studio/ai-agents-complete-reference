@@ -36,29 +36,10 @@ Plan a seasonal product range: lines, quantities, launch, and markdown exit.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Category
-
-
-## Lines planned
-
-
-## Price points
-
-
-## Units
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Category
@@ -74,10 +55,29 @@ Plan a seasonal product range: lines, quantities, launch, and markdown exit.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Category
+
+
+## Lines planned
+
+
+## Price points
+
+
+## Units
+
+- [
+
+##
+
+
+##
 
 
 ## ]

@@ -1,6 +1,6 @@
 ---
 name: carpentry-staircase-renovation-estimate
-description: Estimate staircase refurbishment: treads, balustrade, regulations, finishes.
+description: "Estimate staircase refurbishment: treads, balustrade, regulations, finishes."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: pre-mortem
 description: Before a major decision or plan, imagine six months have passed and it clearly failed, then write the failure stories, early warning signs, the single biggest hidden assumption, and a revised plan that closes the gaps.
+license: MIT
 ---
 
 # Pre-Mortem

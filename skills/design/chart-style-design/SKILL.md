@@ -1,6 +1,7 @@
 ---
 name: chart-style-design
 description: "Use when styling charts so data is honest, legible, and on brand."
+license: MIT
 ---
 
 # Chart Style Design

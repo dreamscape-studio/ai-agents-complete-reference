@@ -1,6 +1,6 @@
 ---
 name: airline-pilot-career-path
-description: "Plan entry and progression as a airline pilot, covering the entry route, core tools, and flight operation, checks, and crew resource management."
+description: "Plan entry and progression as an airline pilot, covering the entry route, core tools, and flight operation, checks, and crew resource management."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / aviation
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Airline Pilot in aviation, especially around flight operation, checks, and crew resource management. Use it to turn the entry route (commercial pilot licence and type rating) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Airline Pilot in aviation, especially around flight operation, checks, and crew resource management. Use it to turn the entry route (commercial pilot licence and type rating) into dated milestones with supervised evidence.
 
 ## Inputs
 

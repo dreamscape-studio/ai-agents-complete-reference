@@ -1,6 +1,6 @@
 ---
 name: manus-policy-document-draft
-description: Policy document draft with Manus: drafting policy documents from requirements and examples.
+description: "Policy document draft with Manus: drafting policy documents from requirements and examples."
 ---
 
 # Policy document draft — Manus skill

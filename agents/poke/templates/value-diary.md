@@ -11,10 +11,10 @@ Value Diary
 Purpose: Daily one-line value log for plan decisions.
 Fields: Date, task, minutes saved, annoyance noted
 
-- One line, same day: 
-- Annoyances logged too: 
-- Weekly totals: 
-- Feed plan review: 
+- One line, same day:
+- Annoyances logged too:
+- Weekly totals:
+- Feed plan review:
 Guardrail: Memory inflates value; logs do not.
 Result wanted: Honest plan decisions
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | value diary |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

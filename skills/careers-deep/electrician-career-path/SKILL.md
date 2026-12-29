@@ -1,6 +1,6 @@
 ---
 name: electrician-career-path
-description: "Plan entry and progression as a electrician, covering the entry route, core tools, and installation, testing, and fault-finding on low-voltage systems."
+description: "Plan entry and progression as an electrician, covering the entry route, core tools, and installation, testing, and fault-finding on low-voltage systems."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / skilled trades
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Electrician in skilled trades, especially around installation, testing, and fault-finding on low-voltage systems. Use it to turn the entry route (electrical apprenticeship and inspection-and-testing qualification) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Electrician in skilled trades, especially around installation, testing, and fault-finding on low-voltage systems. Use it to turn the entry route (electrical apprenticeship and inspection-and-testing qualification) into dated milestones with supervised evidence.
 
 ## Inputs
 

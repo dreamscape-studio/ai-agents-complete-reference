@@ -1,6 +1,7 @@
 ---
 name: journaling-habit
 description: "Use when starting a journaling practice for reflection, planning, or gratitude."
+license: MIT
 ---
 
 # Journaling Habit

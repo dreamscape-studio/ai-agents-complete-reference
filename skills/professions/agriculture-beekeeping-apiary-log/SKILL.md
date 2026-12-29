@@ -1,6 +1,6 @@
 ---
 name: agriculture-beekeeping-apiary-log
-description: Keep apiary records: inspections, treatments, honey harvest, and colony health.
+description: "Keep apiary records: inspections, treatments, honey harvest, and colony health."
 license: MIT
 ---
 

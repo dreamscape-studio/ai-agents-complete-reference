@@ -1,6 +1,7 @@
 ---
 name: tax-deduction-checklist-general
 description: "Use to list commonly missed deduction categories to verify locally."
+license: MIT
 ---
 
 # Tax Deduction Checklist General

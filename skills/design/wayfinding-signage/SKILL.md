@@ -1,6 +1,7 @@
 ---
 name: wayfinding-signage
 description: "Use when planning signs that guide people through a building, event, or campus."
+license: MIT
 ---
 
 # Wayfinding Signage

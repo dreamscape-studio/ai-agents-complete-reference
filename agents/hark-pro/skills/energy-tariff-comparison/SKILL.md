@@ -1,6 +1,6 @@
 ---
 name: hark-pro-energy-tariff-comparison
-description: Energy tariff comparison with Hark Pro: comparing energy tariffs on annual cost, exit fees and meter type.
+description: "Energy tariff comparison with Hark Pro: comparing energy tariffs on annual cost, exit fees and meter type."
 ---
 
 # Energy tariff comparison — Hark Pro skill

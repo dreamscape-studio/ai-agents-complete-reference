@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "rene",
  "name": "Rene",
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "licence": "MIT",
  "skills": [
   "agent-handoff-packet",

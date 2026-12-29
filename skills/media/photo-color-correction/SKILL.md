@@ -1,6 +1,7 @@
 ---
 name: photo-color-correction
 description: "Use when correcting exposure, white balance, and colour across a photo set consistently."
+license: MIT
 ---
 
 # Photo Color Correction

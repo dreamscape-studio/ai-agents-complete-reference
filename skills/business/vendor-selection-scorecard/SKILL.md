@@ -1,6 +1,7 @@
 ---
 name: vendor-selection-scorecard
 description: "Use to evaluate vendors against requirements, cost, and risk."
+license: MIT
 ---
 
 # Vendor Selection Scorecard

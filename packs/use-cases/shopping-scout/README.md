@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-37 skills selected across agent references by documented skill names. Install with:
+39 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase shopping-scout --target ./agent-skills
@@ -44,6 +44,8 @@ Skills:
 - [price-match-window-skill](../../../agents/openai-dots/skills/price-match-window-skill/SKILL.md) (openai-dots)
 - [direct-vs-agent-price](../../../agents/pally/skills/direct-vs-agent-price/SKILL.md) (pally)
 - [price-comparison](../../../agents/pally/skills/price-comparison/SKILL.md) (pally)
+- [shopping-list](../../../agents/pi/skills/shopping-list/SKILL.md) (pi)
+- [shopping-list-review](../../../agents/pi/skills/shopping-list-review/SKILL.md) (pi)
 - [price-book-update-verification](../../../agents/simular-sai/skills/price-book-update-verification/SKILL.md) (simular-sai)
 - [price-monitoring](../../../agents/simular-sai/skills/price-monitoring/SKILL.md) (simular-sai)
 - [price-comparison-evidence](../../../agents/szn/skills/price-comparison-evidence/SKILL.md) (szn)

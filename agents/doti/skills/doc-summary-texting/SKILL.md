@@ -1,6 +1,6 @@
 ---
 name: doti-doc-summary-texting
-description: Doc Summary Texting with Doti, the texting AI assistant. Use when: A long document needs to become a readable text.
+description: "Doc Summary Texting with Doti, the texting AI assistant. Use when: A long document needs to become a readable text."
 ---
 
 # Doc Summary Texting (Doti)

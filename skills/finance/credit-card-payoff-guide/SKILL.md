@@ -1,6 +1,7 @@
 ---
 name: credit-card-payoff-guide
 description: "Use to plan clearing a credit card balance and stopping new charges."
+license: MIT
 ---
 
 # Credit Card Payoff Guide

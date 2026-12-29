@@ -1,6 +1,7 @@
 ---
 name: family-activity-planning
 description: "Use when planning regular family activities everyone can enjoy within budget."
+license: MIT
 ---
 
 # Family Activity Planning

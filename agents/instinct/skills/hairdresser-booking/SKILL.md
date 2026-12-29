@@ -1,6 +1,6 @@
 ---
 name: instinct-hairdresser-booking
-description: Hairdresser booking with Instinct: booking hair appointments with stylist and service duration rules.
+description: "Hairdresser booking with Instinct: booking hair appointments with stylist and service duration rules."
 ---
 
 # Hairdresser booking — Instinct skill

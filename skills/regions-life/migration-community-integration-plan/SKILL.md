@@ -1,6 +1,6 @@
 ---
 name: migration-community-integration-plan
-description: Build a community integration plan: local groups, volunteering, and neighbourhood knowledge.
+description: "Build a community integration plan: local groups, volunteering, and neighbourhood knowledge."
 license: MIT
 ---
 

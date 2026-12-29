@@ -11,10 +11,10 @@ Follow-Up Tracker
 Purpose: Track chases owed and sent.
 Fields: Person, matter, last contact, chase count, stop date
 
-- Cap chases at three: 
-- Stop on any reply: 
-- Drafts approved before send: 
-- Close or escalate at cap: 
+- Cap chases at three:
+- Stop on any reply:
+- Drafts approved before send:
+- Close or escalate at cap:
 Guardrail: Chasing after a reply is carelessness.
 Result wanted: Polite persistence
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | follow up tracker |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

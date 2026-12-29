@@ -1,6 +1,7 @@
 ---
 name: business-card-design
 description: "Use when designing a business card that stays legible and prints cleanly."
+license: MIT
 ---
 
 # Business Card Design

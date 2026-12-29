@@ -1,6 +1,7 @@
 ---
 name: paid-search-campaign-planner
 description: "Use to plan a search ads campaign structure, keywords, and budget."
+license: MIT
 ---
 
 # Paid Search Campaign Planner

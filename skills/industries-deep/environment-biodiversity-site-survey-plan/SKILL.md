@@ -1,6 +1,6 @@
 ---
 name: environment-biodiversity-site-survey-plan
-description: Plan a biodiversity site survey: habitats, seasons, species groups, and survey effort.
+description: "Plan a biodiversity site survey: habitats, seasons, species groups, and survey effort."
 license: MIT
 ---
 

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     total=sum(a.start_amount+a.increment*(w-1) for w in range(1,53))
-    return f"week 52 amount: {a.start_amount+a.increment*51:.2f}\ntotal saved: {total:.2f}" 
+    return f"week 52 amount: {a.start_amount+a.increment*51:.2f}\ntotal saved: {total:.2f}"
 
 
 def main():

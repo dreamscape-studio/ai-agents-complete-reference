@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     changed=a.tank_litres*a.change_percent/100
-    return f"water to change: {changed:.1f} L\nconditioner dose: {changed/10*a.conditioner_ml_per_10l:.2f} ml" 
+    return f"water to change: {changed:.1f} L\nconditioner dose: {changed/10*a.conditioner_ml_per_10l:.2f} ml"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: career-shift-manager-transition-first-90-days
-description: Plan the first 90 days as a new manager: listening, quick wins, and team agreements.
+description: "Plan the first 90 days as a new manager: listening, quick wins, and team agreements."
 license: MIT
 ---
 

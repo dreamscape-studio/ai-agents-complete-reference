@@ -43,3 +43,16 @@ Evidence kept: An extraction log showing all dates found and their type
 - Could a second adult run this workflow from this sheet alone, without asking the author?
 - Does any field depend on a service with no export or no shutdown notice commitment?
 - Is children's or health information present here only where the workflow truly needs it?
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | pdf to event workflow |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

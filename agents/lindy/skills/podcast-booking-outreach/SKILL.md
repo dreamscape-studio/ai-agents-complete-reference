@@ -1,6 +1,6 @@
 ---
 name: lindy-podcast-booking-outreach
-description: Podcast booking outreach with Lindy: researching and drafting podcast guest outreach.
+description: "Podcast booking outreach with Lindy: researching and drafting podcast guest outreach."
 ---
 
 # Podcast booking outreach — Lindy skill

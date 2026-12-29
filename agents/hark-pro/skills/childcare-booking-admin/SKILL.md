@@ -1,6 +1,6 @@
 ---
 name: hark-pro-childcare-booking-admin
-description: Childcare booking admin with Hark Pro: booking childcare sessions with funding hours and cancellation terms.
+description: "Childcare booking admin with Hark Pro: booking childcare sessions with funding hours and cancellation terms."
 ---
 
 # Childcare booking admin — Hark Pro skill

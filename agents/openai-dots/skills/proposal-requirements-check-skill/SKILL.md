@@ -1,6 +1,6 @@
 ---
 name: proposal-requirements-check-skill
-description: Skill: proposal requirements cross-check for OpenAI dots — checking a sales proposal against customer requirements and product docs. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: proposal requirements cross-check for OpenAI dots — checking a sales proposal against customer requirements and product docs. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: proposal requirements cross-check — OpenAI dots

@@ -1,6 +1,7 @@
 ---
 name: second-order-effects
-description: Trace what a decision causes next, and what that causes next: incentives changed, behavior adapted, costs moved, and who reacts — before committing.
+description: "Trace what a decision causes next, and what that causes next: incentives changed, behavior adapted, costs moved, and who reacts — before committing."
+license: MIT
 ---
 
 # Second-Order Effects

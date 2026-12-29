@@ -1,6 +1,6 @@
 ---
 name: electrical-fault-report-intake
-description: Intake electrical fault reports safely: burning smells, tripping, shocks.
+description: "Intake electrical fault reports safely: burning smells, tripping, shocks."
 license: MIT
 ---
 

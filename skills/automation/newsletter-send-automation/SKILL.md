@@ -1,6 +1,7 @@
 ---
 name: newsletter-send-automation
 description: "Use when automating newsletter assembly, segmentation, and sending."
+license: MIT
 ---
 
 # Newsletter Send Automation

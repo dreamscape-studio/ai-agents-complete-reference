@@ -1,6 +1,6 @@
 ---
 name: landscaping-patio-driveway-estimate
-description: Estimate patios and driveways: excavation, sub-base, paving, drainage.
+description: "Estimate patios and driveways: excavation, sub-base, paving, drainage."
 license: MIT
 ---
 

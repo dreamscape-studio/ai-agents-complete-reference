@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     accrued=a.annual_days*a.months_worked/12
-    return f"accrued: {accrued:.2f} days\ntaken: {a.days_taken}\nbalance: {accrued-a.days_taken:.2f} days" 
+    return f"accrued: {accrued:.2f} days\ntaken: {a.days_taken}\nbalance: {accrued-a.days_taken:.2f} days"
 
 
 def main():

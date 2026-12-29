@@ -11,10 +11,10 @@ Noise Budget Sheet
 Purpose: Cap proactive interruptions per day.
 Fields: Alert budget, per-Recipe counts, cuts made
 
-- Budget in numbers: 
-- Count weekly: 
-- Cut ignored Recipes: 
-- Protect true emergencies: 
+- Budget in numbers:
+- Count weekly:
+- Cut ignored Recipes:
+- Protect true emergencies:
 Guardrail: Ignored alerts are misdesign.
 Result wanted: Signal over noise
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | noise budget sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

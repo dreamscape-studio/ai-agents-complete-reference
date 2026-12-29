@@ -1,6 +1,6 @@
 ---
 name: landscaping-garden-maintenance-round
-description: Organise recurring garden maintenance: mowing, pruning, seasonal tasks.
+description: "Organise recurring garden maintenance: mowing, pruning, seasonal tasks."
 license: MIT
 ---
 

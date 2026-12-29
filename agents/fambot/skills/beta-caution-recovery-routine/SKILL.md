@@ -1,6 +1,6 @@
 ---
 name: fambot-beta-caution-recovery-routine
-description: Beta Product Caution: Recovery Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Beta Product Caution: Recovery Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Beta Product Caution: Recovery Routine

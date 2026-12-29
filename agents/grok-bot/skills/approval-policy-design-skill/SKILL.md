@@ -1,6 +1,6 @@
 ---
 name: grok-bot-approval-policy-design-skill
-description: Design approval policy by action risk: allow once, allow always, deny. Use with Grok Bot via the named Bot.
+description: "Design approval policy by action risk: allow once, allow always, deny. Use with Grok Bot via the named Bot."
 ---
 
 # Approval policy design skill — Grok Bot

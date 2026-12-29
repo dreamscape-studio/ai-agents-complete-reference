@@ -1,6 +1,7 @@
 ---
 name: dashboard-ui-design
 description: "Use when designing a data dashboard that answers questions at a glance."
+license: MIT
 ---
 
 # Dashboard UI Design

@@ -1,6 +1,6 @@
 ---
 name: energy-industrial-compressed-air-audit
-description: Find compressed-air waste: leaks, pressure drops, idle running, and inappropriate uses.
+description: "Find compressed-air waste: leaks, pressure drops, idle running, and inappropriate uses."
 license: MIT
 ---
 

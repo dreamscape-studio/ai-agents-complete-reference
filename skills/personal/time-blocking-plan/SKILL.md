@@ -1,6 +1,7 @@
 ---
 name: time-blocking-plan
 description: "Use when allocating calendar blocks for deep work, admin, family, and rest."
+license: MIT
 ---
 
 # Time Blocking Plan

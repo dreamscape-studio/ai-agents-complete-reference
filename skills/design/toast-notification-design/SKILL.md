@@ -1,6 +1,7 @@
 ---
 name: toast-notification-design
 description: "Use when designing transient toast messages for success, errors, and undo actions."
+license: MIT
 ---
 
 # Toast Notification Design

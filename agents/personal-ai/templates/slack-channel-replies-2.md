@@ -1,24 +1,23 @@
-# Personal.ai — Slack channel replies (template)
+# Personal.ai — Slack channel replies (advanced variant) (template)
 
 [Personal.ai overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
 ## Why this matters for Personal.ai
 
-Personal.ai is identity-bound AI memory and personal-intelligence platform: a personal model trained on your own messages and documents, now positioned mainly as MODEL-4 infrastructure for telecom operators. This template guide is written for that shape and ties directly to your slack channel replies work: use the documented surface, not a demo. Checked 2026-12-27; unconfirmed product claims are marked NOT VERIFIED.
+Personal.ai is identity-bound AI memory and personal-intelligence platform: a personal model trained on your own messages and documents, now positioned mainly as MODEL-4 infrastructure for telecom operators. This template guide is written for that shape and ties directly to your slack channel replies — advanced variant work: use the documented surface, not a demo. Checked 2026-12-29; unconfirmed product claims are marked NOT VERIFIED.
 
 ## Inputs
 
-- Your current slack channel replies setup and one recent real example
+- Your current slack channel replies — advanced variant setup and one recent real example
 - The outcome you want, with a date and a cost or time ceiling
 - What must never happen without your explicit approval
 
 ## Steps
 
-1. State the goal for slack channel replies in one sentence, with constraints and a deadline.
-2. Prepare the inputs only you know; remove secrets and other people's private data.
-3. Run a small first pass with Personal.ai and read the result critically.
-4. Correct course explicitly: name what to keep and what to change.
-5. Save the useful output where you will actually find it again.
+1. Revisit slack channel replies after the basic pass works: name what still fails or costs too much.
+2. Add the hard cases: missing inputs, conflicting sources, tight deadlines.
+3. Tighten the approval gate for the advanced variant and log every override.
+4. Compare against the basic version on the same real example and keep the better one.
 
 ## Approval gate
 
@@ -36,3 +35,23 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Consumer product deprioritised in 2026 positioning, which leads with telecom operators
 - Document uploads limited to PDF, DOCX, MD and TXT under 10MB
 - Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Slack channel replies |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |
+
+## Hard cases for this variant
+
+- **Missing input:** the key fact for slack channel replies is absent — ask once, name exactly what is missing, do not guess it.
+- **Conflicting sources:** two sources disagree — show both, rank by source priority, escalate the tie.
+- **Tight deadline:** state what can be done safely in the time left and what must wait.
+- **Approval pressure:** a committing step is requested without a clear yes — stop at the gate and log the override request.

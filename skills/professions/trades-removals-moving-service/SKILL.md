@@ -1,6 +1,6 @@
 ---
 name: trades-removals-moving-service
-description: Plan household removals: survey, packing, transport, and delivery.
+description: "Plan household removals: survey, packing, transport, and delivery."
 license: MIT
 ---
 

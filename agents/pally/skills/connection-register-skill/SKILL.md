@@ -1,6 +1,6 @@
 ---
 name: connection-register-skill
-description: Skill: connection register upkeep for Pally — every connected account, scope, and revocation route in one list. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: connection register upkeep for Pally — every connected account, scope, and revocation route in one list. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: connection register upkeep — Pally

@@ -1,6 +1,6 @@
 ---
 name: migration-work-permit-employer-documents
-description: Organize employer-side work-permit documents: role, salary, recruitment, and compliance file.
+description: "Organize employer-side work-permit documents: role, salary, recruitment, and compliance file."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: parenting-family-meeting-facilitation
-description: Run family meetings children actually participate in: agenda, turns, and decisions kept.
+description: "Run family meetings children actually participate in: agenda, turns, and decisions kept."
 license: MIT
 ---
 

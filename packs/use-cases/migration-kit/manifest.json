@@ -2,8 +2,18 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "migration-kit",
  "title": "Migration kit",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
+  {
+   "agent": "anythingllm",
+   "skill": "pgvector-migration",
+   "path": "agents/anythingllm/skills/pgvector-migration/SKILL.md"
+  },
+  {
+   "agent": "anythingllm",
+   "skill": "pgvector-migration-review",
+   "path": "agents/anythingllm/skills/pgvector-migration-review/SKILL.md"
+  },
   {
    "agent": "ask-proxy",
    "skill": "childcare-backup-sick-day-plan",
@@ -15,6 +25,16 @@
    "path": "agents/comma/skills/selfhost-backup-exit/SKILL.md"
   },
   {
+   "agent": "delphi",
+   "skill": "contact-import-hygiene",
+   "path": "agents/delphi/skills/contact-import-hygiene/SKILL.md"
+  },
+  {
+   "agent": "delphi",
+   "skill": "digital-mind-source-audit",
+   "path": "agents/delphi/skills/digital-mind-source-audit/SKILL.md"
+  },
+  {
    "agent": "fambot",
    "skill": "exit-and-export-planning",
    "path": "agents/fambot/skills/exit-and-export-planning/SKILL.md"
@@ -23,6 +43,16 @@
    "agent": "genspark",
    "skill": "deliverable-export-handover",
    "path": "agents/genspark/skills/deliverable-export-handover/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "migration-from-block-docs",
+   "path": "agents/goose/skills/migration-from-block-docs/SKILL.md"
+  },
+  {
+   "agent": "goose",
+   "skill": "migration-from-block-docs-review",
+   "path": "agents/goose/skills/migration-from-block-docs-review/SKILL.md"
   },
   {
    "agent": "grok-bot",
@@ -45,6 +75,26 @@
    "path": "agents/instinct/skills/exit-and-export/SKILL.md"
   },
   {
+   "agent": "khoj",
+   "skill": "pipali-migration",
+   "path": "agents/khoj/skills/pipali-migration/SKILL.md"
+  },
+  {
+   "agent": "khoj",
+   "skill": "pipali-migration-review",
+   "path": "agents/khoj/skills/pipali-migration-review/SKILL.md"
+  },
+  {
+   "agent": "librechat",
+   "skill": "chatgpt-import-migration",
+   "path": "agents/librechat/skills/chatgpt-import-migration/SKILL.md"
+  },
+  {
+   "agent": "librechat",
+   "skill": "chatgpt-import-migration-review",
+   "path": "agents/librechat/skills/chatgpt-import-migration-review/SKILL.md"
+  },
+  {
    "agent": "lindy",
    "skill": "exit-and-export-drill",
    "path": "agents/lindy/skills/exit-and-export-drill/SKILL.md"
@@ -53,6 +103,16 @@
    "agent": "manus",
    "skill": "export-and-exit-planning",
    "path": "agents/manus/skills/export-and-exit-planning/SKILL.md"
+  },
+  {
+   "agent": "ollama",
+   "skill": "backup-and-migration-of-models",
+   "path": "agents/ollama/skills/backup-and-migration-of-models/SKILL.md"
+  },
+  {
+   "agent": "ollama",
+   "skill": "backup-and-migration-of-models-review",
+   "path": "agents/ollama/skills/backup-and-migration-of-models-review/SKILL.md"
   },
   {
    "agent": "ollie",
@@ -93,6 +153,16 @@
    "agent": "ollie",
    "skill": "text-export-capture-skill",
    "path": "agents/ollie/skills/text-export-capture-skill/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "legacy-python-fork-migration",
+   "path": "agents/open-interpreter/skills/legacy-python-fork-migration/SKILL.md"
+  },
+  {
+   "agent": "open-interpreter",
+   "skill": "legacy-python-fork-migration-review",
+   "path": "agents/open-interpreter/skills/legacy-python-fork-migration-review/SKILL.md"
   },
   {
    "agent": "openclaw",

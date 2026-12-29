@@ -1,6 +1,6 @@
 ---
 name: operating-department-practitioner-career-path
-description: "Plan entry and progression as a operating department practitioner, covering the entry route, core tools, and anaesthetic, scrub, and recovery roles in theatre."
+description: "Plan entry and progression as an operating department practitioner, covering the entry route, core tools, and anaesthetic, scrub, and recovery roles in theatre."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / healthcare
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Operating Department Practitioner in healthcare, especially around anaesthetic, scrub, and recovery roles in theatre. Use it to turn the entry route (operating department practice degree and registration) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Operating Department Practitioner in healthcare, especially around anaesthetic, scrub, and recovery roles in theatre. Use it to turn the entry route (operating department practice degree and registration) into dated milestones with supervised evidence.
 
 ## Inputs
 

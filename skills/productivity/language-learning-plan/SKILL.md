@@ -1,6 +1,7 @@
 ---
 name: language-learning-plan
 description: "Use to plan language learning around speaking, listening, reading, and writing."
+license: MIT
 ---
 
 # Language Learning Plan

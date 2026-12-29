@@ -1,6 +1,7 @@
 ---
 name: header-design
 description: "Use when designing a site or app header with logo, navigation, and actions."
+license: MIT
 ---
 
 # Header Design

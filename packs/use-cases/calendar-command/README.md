@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-40 skills selected across agent references by documented skill names. Install with:
+50 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase calendar-command --target ./agent-skills
@@ -10,6 +10,12 @@ python3 tools/agentref.py install-usecase calendar-command --target ./agent-skil
 
 Skills:
 
+- [in-chat-slash-commands](../../../agents/aider/skills/in-chat-slash-commands/SKILL.md) (aider)
+- [in-chat-slash-commands-review](../../../agents/aider/skills/in-chat-slash-commands-review/SKILL.md) (aider)
+- [scripting-aider-from-the-command-line](../../../agents/aider/skills/scripting-aider-from-the-command-line/SKILL.md) (aider)
+- [scripting-aider-from-the-command-line-review](../../../agents/aider/skills/scripting-aider-from-the-command-line-review/SKILL.md) (aider)
+- [calendar-agent-skills](../../../agents/anythingllm/skills/calendar-agent-skills/SKILL.md) (anythingllm)
+- [calendar-agent-skills-review](../../../agents/anythingllm/skills/calendar-agent-skills-review/SKILL.md) (anythingllm)
 - [calendar-connection-decision](../../../agents/ask-proxy/skills/calendar-connection-decision/SKILL.md) (ask-proxy)
 - [sleep-and-feeding-schedules](../../../agents/ask-proxy/skills/sleep-and-feeding-schedules/SKILL.md) (ask-proxy)
 - [calendar-connection-review](../../../agents/boardy/skills/calendar-connection-review/SKILL.md) (boardy)
@@ -50,3 +56,7 @@ Skills:
 - [music-lesson-schedule-watch](../../../agents/fambot/skills/music-lesson-schedule-watch/SKILL.md) (fambot)
 - [parent-teacher-meeting-prep](../../../agents/fambot/skills/parent-teacher-meeting-prep/SKILL.md) (fambot)
 - [schedule-change-response](../../../agents/fambot/skills/schedule-change-response/SKILL.md) (fambot)
+- [shell-commands](../../../agents/goose/skills/shell-commands/SKILL.md) (goose)
+- [shell-commands-review](../../../agents/goose/skills/shell-commands-review/SKILL.md) (goose)
+- [lms-cli-get-load-ls-and-server-commands](../../../agents/lm-studio/skills/lms-cli-get-load-ls-and-server-commands/SKILL.md) (lm-studio)
+- [lms-cli-get-load-ls-and-server-commands-review](../../../agents/lm-studio/skills/lms-cli-get-load-ls-and-server-commands-review/SKILL.md) (lm-studio)

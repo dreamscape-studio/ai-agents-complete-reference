@@ -1,6 +1,7 @@
 ---
 name: portfolio-rebalancing-guide
 description: "Use to explain and plan rebalancing a portfolio to target weights."
+license: MIT
 ---
 
 # Portfolio Rebalancing Guide

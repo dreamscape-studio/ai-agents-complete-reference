@@ -1,6 +1,7 @@
 ---
 name: workforce-planning-estimator
 description: "Use to estimate headcount needs from workload drivers."
+license: MIT
 ---
 
 # Workforce Planning Estimator

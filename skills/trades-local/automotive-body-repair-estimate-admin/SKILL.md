@@ -1,6 +1,6 @@
 ---
 name: automotive-body-repair-estimate-admin
-description: Administer accident body repairs: estimates, insurer approval, courtesy cars.
+description: "Administer accident body repairs: estimates, insurer approval, courtesy cars."
 license: MIT
 ---
 

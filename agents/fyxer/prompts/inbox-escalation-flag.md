@@ -20,3 +20,15 @@ Tell me when an important email has sat unanswered more than one business day, n
 
 ## Done when
 The output is reviewed by a named human, owners and dates are explicit, and anything shared is visible only to the right people.
+
+## Copy-ready prompt
+
+```text
+Help me with inbox escalation flag.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

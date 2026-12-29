@@ -1,6 +1,6 @@
 ---
 name: onboarding-source-boundary-skill
-description: Skill: onboarding buddy source boundary for OpenAI dots — answering a new teammate only from documents you approve. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: onboarding buddy source boundary for OpenAI dots — answering a new teammate only from documents you approve. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: onboarding buddy source boundary — OpenAI dots

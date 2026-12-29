@@ -1,6 +1,6 @@
 ---
 name: carpentry-decking-build-estimate
-description: Estimate garden decking: subframe, boards, drainage, and maintenance.
+description: "Estimate garden decking: subframe, boards, drainage, and maintenance."
 license: MIT
 ---
 

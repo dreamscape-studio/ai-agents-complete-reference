@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     coffee=a.water_ml/a.ratio
-    return f"coffee dose: {coffee:.1f} g\nwater: {a.water_ml:.0f} ml\nbloom water (2x dose): {coffee*2:.0f} ml" 
+    return f"coffee dose: {coffee:.1f} g\nwater: {a.water_ml:.0f} ml\nbloom water (2x dose): {coffee*2:.0f} ml"
 
 
 def main():

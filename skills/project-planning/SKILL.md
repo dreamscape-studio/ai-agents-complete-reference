@@ -1,6 +1,7 @@
 ---
 name: project-planning
 description: Turn a project idea into a scoped plan with lanes, milestones, risks, and open decisions. Use before building anything larger than a day of work.
+license: MIT
 ---
 
 # Project Planning

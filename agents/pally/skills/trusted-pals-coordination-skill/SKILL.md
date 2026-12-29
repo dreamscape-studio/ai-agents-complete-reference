@@ -1,6 +1,6 @@
 ---
 name: trusted-pals-coordination-skill
-description: Skill: Trusted Pals coordination boundaries for Pally — your Pally coordinating with another user's Pally. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Trusted Pals coordination boundaries for Pally — your Pally coordinating with another user's Pally. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Trusted Pals coordination boundaries — Pally

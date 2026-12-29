@@ -1,6 +1,7 @@
 ---
 name: travel-packing-list
 description: "Use when building a packing list by trip type, weather, and baggage limits."
+license: MIT
 ---
 
 # Travel Packing List

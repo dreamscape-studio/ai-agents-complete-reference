@@ -1,6 +1,7 @@
 ---
 name: stock-media-licensing-check
 description: "Use when verifying stock photo, video, or music licences before commercial use."
+license: MIT
 ---
 
 # Stock Media Licensing Check

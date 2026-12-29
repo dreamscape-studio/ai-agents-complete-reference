@@ -21,7 +21,7 @@ def run(a):
     for idx,ch in enumerate(reversed(d)):
         v=ch*2 if idx%2==1 else ch
         total+=v-9 if v>9 else v
-    return f"digits: {len(d)}\nluhn sum: {total}\nvalid: {total%10==0}" 
+    return f"digits: {len(d)}\nluhn sum: {total}\nvalid: {total%10==0}"
 
 
 def main():

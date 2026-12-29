@@ -24,3 +24,16 @@ Guard against acting on an ambiguous reading of follow-up nudge draft — templa
 ## Done when
 
 You can point to a checkable result for follow-up nudge draft — template (draft, event, reminder, list or link) shown before any sensitive action and confirm it matches the source material.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | follow up nudge draft |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

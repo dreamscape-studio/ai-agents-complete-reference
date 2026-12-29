@@ -56,3 +56,16 @@ Done means the validity sheet exists and has been checked against the source sys
 - [All Hark Pro templates](README.md)
 - [Hark Pro overview](../README.md)
 - [Safety and privacy](../safety-and-privacy.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | travel document sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

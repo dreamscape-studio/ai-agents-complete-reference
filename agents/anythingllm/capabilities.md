@@ -6,16 +6,18 @@
 
 ## Documented capabilities
 
-| Workspace-scoped document chat with retrieved context and source citations | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Ingestion of PDFs, text, office documents, web content, and other supported document types | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Built-in local LLM engine for compatible GGUF models on CPU or supported GPUs | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Connections to numerous local and cloud LLM providers, including Ollama, LM Studio, OpenAI, and Anthropic | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Configurable embedding models and vector databases, with LanceDB available by default | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Workspace agents for tasks such as web browsing, document work, and tool use | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| No-code agent flows, custom agent skills, and Model Context Protocol server support in supported deployments | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Dynamic model routing, user or workspace memories, and cron-scheduled agent tasks | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Multi-user Docker deployment with permissions, custom roles, theming, and white-labeling | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Developer API and an embeddable website chat widget in the Docker deployment | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Capability | Verify |
+|---|---|
+| Workspace-scoped document chat with retrieved context and source citations | Verify with one low-stakes real task and compare against your own records |
+| Ingestion of PDFs, text, office documents, web content, and other supported document types | Check the approval gate before anything sends, spends or deletes |
+| Built-in local LLM engine for compatible GGUF models on CPU or supported GPUs | Test export and deletion before depending on this |
+| Connections to numerous local and cloud LLM providers, including Ollama, LM Studio, OpenAI, and Anthropic | Confirm current limits on the official page; pricing and caps change quietly |
+| Configurable embedding models and vector databases, with LanceDB available by default | Keep secrets and other people's private data out of the first test |
+| Workspace agents for tasks such as web browsing, document work, and tool use | Measure time and corrections, not just whether it answered |
+| No-code agent flows, custom agent skills, and Model Context Protocol server support in supported deployments | Re-check after updates; documented behaviour can drift |
+| Dynamic model routing, user or workspace memories, and cron-scheduled agent tasks | Name the evidence that proves it worked before you start |
+| Multi-user Docker deployment with permissions, custom roles, theming, and white-labeling | Try the failure case once: missing input, wrong name, tight deadline |
+| Developer API and an embeddable website chat widget in the Docker deployment | Save the output where you will find it again, dated |
 
 ## How to delegate well
 

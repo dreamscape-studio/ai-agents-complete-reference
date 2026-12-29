@@ -52,3 +52,7 @@ Forty-one side-by-side comparison tables for housing, money, transport, technolo
 | [Office vs Remote vs Hybrid Work](office-remote-hybrid.md) | Work |
 
 All material in this collection is original and published under the repository's MIT licence. It is general information, not a substitute for qualified professional advice where safety, health, law, tax or regulated work is involved.
+
+## Pairwise comparisons
+
+[1,035 pairwise comparison pages](pairs/README.md) — one documented page per pair of the 46 agents.

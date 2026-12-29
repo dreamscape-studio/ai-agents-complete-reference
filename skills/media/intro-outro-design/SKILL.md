@@ -1,6 +1,7 @@
 ---
 name: intro-outro-design
 description: "Use when designing channel or series intros and outros that respect viewer time."
+license: MIT
 ---
 
 # Intro and Outro Design

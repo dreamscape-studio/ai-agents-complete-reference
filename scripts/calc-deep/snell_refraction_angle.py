@@ -20,7 +20,7 @@ def run(a):
     s2=a.n1*math.sin(math.radians(a.angle_deg))/a.n2
     if s2>1: return "total internal reflection (no refracted ray)"
     crit=math.degrees(math.asin(a.n2/a.n1)) if a.n1>a.n2 else None
-    return f"refracted angle deg: {math.degrees(math.asin(s2)):.4f}\ncritical angle deg: {crit}" 
+    return f"refracted angle deg: {math.degrees(math.asin(s2)):.4f}\ncritical angle deg: {crit}"
 
 
 def main():

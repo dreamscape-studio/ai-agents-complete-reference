@@ -18,11 +18,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://www.lindy.ai/>
-- <https://wf.lindy.ai/pricing>
-- <https://docs.lindy.ai/teammate/lindy-teammate-billing>
-- <https://docs.lindy.ai/account-billing/usage>
-- <https://docs.lindy.ai/integrations/overview>
 
 ## Method and honesty notes
 

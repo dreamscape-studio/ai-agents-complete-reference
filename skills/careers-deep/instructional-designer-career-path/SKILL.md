@@ -1,6 +1,6 @@
 ---
 name: instructional-designer-career-path
-description: "Plan entry and progression as a instructional designer, covering the entry route, core tools, and learning objectives, storyboards, and assessment design."
+description: "Plan entry and progression as an instructional designer, covering the entry route, core tools, and learning objectives, storyboards, and assessment design."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / education technology
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Instructional Designer in education technology, especially around learning objectives, storyboards, and assessment design. Use it to turn the entry route (learning design qualification or portfolio route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Instructional Designer in education technology, especially around learning objectives, storyboards, and assessment design. Use it to turn the entry route (learning design qualification or portfolio route) into dated milestones with supervised evidence.
 
 ## Inputs
 

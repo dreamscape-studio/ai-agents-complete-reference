@@ -1,6 +1,6 @@
 ---
 name: linear-issue-brief-skill
-description: Skill: Linear issue brief drafting for Pally — turning a bug report into a scoped Linear issue. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Linear issue brief drafting for Pally — turning a bug report into a scoped Linear issue. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Linear issue brief drafting — Pally

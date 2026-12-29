@@ -1,6 +1,6 @@
 ---
 name: environment-tree-planting-survival-plan
-description: Plan tree planting for survival: species-site match, protection, and aftercare years.
+description: "Plan tree planting for survival: species-site match, protection, and aftercare years."
 license: MIT
 ---
 

@@ -38,38 +38,13 @@ Track seed stock by variety, lot, germination, and expiry.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Variety
-
-
-## Lot no.
-
-
-## Bags / kg
-
-
-## Germination %
-
-
-## Expiry
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Variety
@@ -88,13 +63,38 @@ Track seed stock by variety, lot, germination, and expiry.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Variety
+
+
+## Lot no.
+
+
+## Bags / kg
+
+
+## Germination %
+
+
+## Expiry
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

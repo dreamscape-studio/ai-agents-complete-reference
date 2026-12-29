@@ -1,6 +1,7 @@
 ---
 name: feature-prioritization-framework
 description: "Use to prioritise features with reach, impact, confidence, and effort scoring."
+license: MIT
 ---
 
 # Feature Prioritization Framework

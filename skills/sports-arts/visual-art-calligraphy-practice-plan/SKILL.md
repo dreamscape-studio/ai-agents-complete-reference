@@ -1,6 +1,6 @@
 ---
 name: visual-art-calligraphy-practice-plan
-description: Practise calligraphy scripts: letterforms, spacing, tools, layout.
+description: "Practise calligraphy scripts: letterforms, spacing, tools, layout."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: fambot-music-lessons-coordination-routine
-description: Music Lesson Schedule: Coordination Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Music Lesson Schedule: Coordination Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Music Lesson Schedule: Coordination Routine

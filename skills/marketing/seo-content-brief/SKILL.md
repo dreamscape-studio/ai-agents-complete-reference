@@ -1,6 +1,7 @@
 ---
 name: seo-content-brief
 description: "Use to brief an SEO article that satisfies search intent and readers."
+license: MIT
 ---
 
 # SEO Content Brief

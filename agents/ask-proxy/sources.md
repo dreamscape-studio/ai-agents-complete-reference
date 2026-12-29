@@ -17,11 +17,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://askproxy.com/> — official site (search-indexed content; direct fetch returned a robot-challenge screen)
-- <https://askproxy.com/ask-proxy-for-personal-use/> — personal pricing $29/month billed annually ($348), $39 month-to-month, unlimited 24/7 claim, privacy claims
-- <https://askproxy.com/for-dads/> — $348/year or $39/month, calendar optional, no email/message scanning claim, no external human review claim
-- <https://askproxy.com/for-husbands/> — plans from $29/month billed annually, proactive support and unlimited texting claim
-- <https://askproxy.com/disclaimer/> — Peacock Parent Inc. ownership, educational/informational disclaimer
 - <https://www.prnewswire.com/news-releases/ask-proxy-launches-a-personal-ai-assistant-for-adults-who-dont-have-time-to-learn-ai-but-need-more-support-at-home-302841856.html> — launch announcement, US/Canada, roughly 20-minute setup, optional calendar, individual subscription, no ads/data sale/training claims
 - <https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/> — anticipation framing, SMS number, personal $1/day summary, reported work pricing $15/$23 per employee per month
 - <https://sdvoyager.com/interview/community-highlights-meet-christine-landis-of-ask-proxy> — founder interview: launched 2026-08-04, first 30 messages free, gift/packing/camp lead-time examples

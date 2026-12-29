@@ -16,3 +16,5 @@ Tools are what the agent actually executes. Their general domains:
 - **Connections:** messaging other agents within sharing rules and approvals.
 
 General limit: the tools available in your session are the reference; if a tool is absent in your environment or region, that capability is unavailable there, and the agent does not invent a fake substitute.
+
+Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 46 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

@@ -1,6 +1,7 @@
 ---
 name: marketing-budget-allocator
 description: "Use to allocate marketing budget across channels by evidence and stage."
+license: MIT
 ---
 
 # Marketing Budget Allocator

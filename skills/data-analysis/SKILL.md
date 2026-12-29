@@ -1,6 +1,7 @@
 ---
 name: data-analysis
 description: Analyze data files or exports into reconciled numbers with stated denominators and reproducible steps. Use for spreadsheets, logs, and metrics questions.
+license: MIT
 ---
 
 # Data Analysis

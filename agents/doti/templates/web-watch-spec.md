@@ -19,3 +19,16 @@ Ends: [date]
 
 ## Note
 Silence means no change only if cadence is defined.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | web watch spec |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

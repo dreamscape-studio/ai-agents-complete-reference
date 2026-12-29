@@ -36,29 +36,10 @@ Guide picking by location order with quantities and checker sign-off.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Location
-
-
-## SKU
-
-
-## Description
-
-
-## Qty
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Location
@@ -74,10 +55,29 @@ Guide picking by location order with quantities and checker sign-off.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Location
+
+
+## SKU
+
+
+## Description
+
+
+## Qty
+
+- [
+
+##
+
+
+##
 
 
 ## ]

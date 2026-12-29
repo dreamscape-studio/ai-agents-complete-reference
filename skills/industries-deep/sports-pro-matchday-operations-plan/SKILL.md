@@ -1,6 +1,6 @@
 ---
 name: sports-pro-matchday-operations-plan
-description: Plan matchday operations: gates, stewarding, concessions, and incident command.
+description: "Plan matchday operations: gates, stewarding, concessions, and incident command."
 license: MIT
 ---
 

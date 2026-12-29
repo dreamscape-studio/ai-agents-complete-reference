@@ -1,6 +1,7 @@
 ---
 name: change-management-plan
 description: "Use to plan adoption of a change, not just its announcement."
+license: MIT
 ---
 
 # Change Management Plan

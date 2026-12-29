@@ -1,6 +1,6 @@
 ---
 name: town-quarterly-town-value-review
-description: Review Town's value quarterly: time saved, credits spent, errors, keep/downgrade/cancel. Use with Town, the work-focused assistant (one Townie per user).
+description: "Review Town's value quarterly: time saved, credits spent, errors, keep/downgrade/cancel. Use with Town, the work-focused assistant (one Townie per user)."
 ---
 
 # Town skill: Quarterly Town Value Review

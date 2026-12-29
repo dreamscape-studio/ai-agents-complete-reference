@@ -1,6 +1,7 @@
 ---
 name: cost-plus-pricing-calculator
 description: "Use to price a product from costs plus a target margin."
+license: MIT
 ---
 
 # Cost Plus Pricing Calculator

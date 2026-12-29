@@ -22,7 +22,7 @@ def run(a):
     slope=sum((x-mx)*(y-my) for x,y in pts)/sum((x-mx)**2 for x in xs)
     inter=my-slope*mx; ss_res=sum((y-(slope*x+inter))**2 for x,y in pts)
     ss_tot=sum((y-my)**2 for y in ys)
-    return f"slope: {slope:.6f}\nintercept: {inter:.6f}\nR^2: {1-ss_res/ss_tot:.6f}" 
+    return f"slope: {slope:.6f}\nintercept: {inter:.6f}\nR^2: {1-ss_res/ss_tot:.6f}"
 
 
 def main():

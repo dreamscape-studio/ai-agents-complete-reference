@@ -1,6 +1,7 @@
 ---
 name: travel-journal
 description: "Use when keeping a travel journal that captures places, people, and costs meaningfully."
+license: MIT
 ---
 
 # Travel Journal

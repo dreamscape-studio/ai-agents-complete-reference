@@ -35,10 +35,10 @@ Roster volunteers by shift with gaps and backup cover flagged.
 
 - [Mon
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Day
@@ -54,10 +54,10 @@ Roster volunteers by shift with gaps and backup cover flagged.
 
 - [Tue
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Day
@@ -73,10 +73,10 @@ Roster volunteers by shift with gaps and backup cover flagged.
 
 - [Wed
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

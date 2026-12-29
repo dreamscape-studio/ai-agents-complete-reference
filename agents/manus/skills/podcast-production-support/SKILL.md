@@ -1,6 +1,6 @@
 ---
 name: manus-podcast-production-support
-description: Podcast production support with Manus: transcribing, summarising and clipping podcast episodes.
+description: "Podcast production support with Manus: transcribing, summarising and clipping podcast episodes."
 ---
 
 # Podcast production support — Manus skill

@@ -1,6 +1,7 @@
 ---
 name: role-clarity-matrix
 description: "Use to build a RACI matrix that ends ownership arguments."
+license: MIT
 ---
 
 # Role Clarity Matrix

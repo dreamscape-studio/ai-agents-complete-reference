@@ -1,6 +1,6 @@
 ---
 name: environment-water-discharge-monitoring-admin
-description: Administer discharge monitoring: sampling schedule, lab results, and limit tracking.
+description: "Administer discharge monitoring: sampling schedule, lab results, and limit tracking."
 license: MIT
 ---
 

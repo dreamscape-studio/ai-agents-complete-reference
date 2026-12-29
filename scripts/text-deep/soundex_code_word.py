@@ -24,7 +24,7 @@ def run(a):
         c=codes.get(ch.lower(),"")
         if c and c!=prev: digits.append(c)
         if ch not in "HW": prev=c
-    return f"soundex: {(w[0]+''.join(digits)+'000')[:4]}" 
+    return f"soundex: {(w[0]+''.join(digits)+'000')[:4]}"
 
 
 def main():

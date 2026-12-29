@@ -1,6 +1,6 @@
 ---
 name: study-abroad-housing-contract-review-admin
-description: Review a student housing contract administratively: term, deposits, break clauses, and duties.
+description: "Review a student housing contract administratively: term, deposits, break clauses, and duties."
 license: MIT
 ---
 

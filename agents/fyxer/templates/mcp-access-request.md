@@ -50,3 +50,16 @@ The data owner approves which Spaces, threads, and recordings are in scope, and 
 - Sub-processor list, certificate scope and dates, and deletion timelines are NOT VERIFIED here; verify in the Trust Center.
 - Capability, pricing, and limit statements here reflect sources checked 2026-12-25; where this page and official or in-product sources conflict, the official source wins.
 - Anything about current plan gating, regional availability, or exact allowances that is not stated above should be treated as NOT VERIFIED until checked in-product.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | mcp access request |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -1,6 +1,6 @@
 ---
 name: doti-news-briefing-routine
-description: News Briefing Routine with Doti, the texting AI assistant. Use when: You want a short scheduled headline roundup.
+description: "News Briefing Routine with Doti, the texting AI assistant. Use when: You want a short scheduled headline roundup."
 ---
 
 # News Briefing Routine (Doti)

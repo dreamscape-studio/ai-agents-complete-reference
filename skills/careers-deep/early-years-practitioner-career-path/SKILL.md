@@ -1,6 +1,6 @@
 ---
 name: early-years-practitioner-career-path
-description: "Plan entry and progression as a early years practitioner, covering the entry route, core tools, and play-based learning and observation of under-fives."
+description: "Plan entry and progression as an early years practitioner, covering the entry route, core tools, and play-based learning and observation of under-fives."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / education
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Early Years Practitioner in education, especially around play-based learning and observation of under-fives. Use it to turn the entry route (early years qualification at level 2 or 3) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Early Years Practitioner in education, especially around play-based learning and observation of under-fives. Use it to turn the entry route (early years qualification at level 2 or 3) into dated milestones with supervised evidence.
 
 ## Inputs
 

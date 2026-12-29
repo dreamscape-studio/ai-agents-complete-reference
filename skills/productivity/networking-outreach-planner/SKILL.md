@@ -1,6 +1,7 @@
 ---
 name: networking-outreach-planner
 description: "Use to plan professional outreach that gives before it asks."
+license: MIT
 ---
 
 # Networking Outreach Planner

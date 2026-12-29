@@ -1,6 +1,7 @@
 ---
 name: audio-level-normalization
 description: "Use when balancing loudness across audio files, episodes, or clips."
+license: MIT
 ---
 
 # Audio Level Normalization

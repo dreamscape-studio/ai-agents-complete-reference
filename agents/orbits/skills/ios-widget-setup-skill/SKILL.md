@@ -1,6 +1,6 @@
 ---
 name: ios-widget-setup-skill
-description: Skill: iOS widget setup for glanceable truth for Orbits — schedule, tasks, weather, and a list on the home screen. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: iOS widget setup for glanceable truth for Orbits — schedule, tasks, weather, and a list on the home screen. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: iOS widget setup for glanceable truth — Orbits

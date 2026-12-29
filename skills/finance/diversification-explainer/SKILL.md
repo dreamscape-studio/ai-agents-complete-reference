@@ -1,6 +1,7 @@
 ---
 name: diversification-explainer
 description: "Use to explain diversification and concentration risk with examples."
+license: MIT
 ---
 
 # Diversification Explainer

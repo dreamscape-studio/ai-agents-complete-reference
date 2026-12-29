@@ -1,6 +1,7 @@
 ---
 name: customer-acquisition-cost-calculator
 description: "Use to compute fully loaded customer acquisition cost by channel."
+license: MIT
 ---
 
 # Customer Acquisition Cost Calculator

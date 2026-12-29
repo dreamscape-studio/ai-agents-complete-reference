@@ -1,6 +1,6 @@
 ---
 name: remote-tz-time-zone-aware-release-planning
-description: Plan releases across zones: freeze windows, support cover, and rollback timing.
+description: "Plan releases across zones: freeze windows, support cover, and rollback timing."
 license: MIT
 ---
 

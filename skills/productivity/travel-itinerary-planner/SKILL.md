@@ -1,6 +1,7 @@
 ---
 name: travel-itinerary-planner
 description: "Use to plan a trip itinerary balancing sights, rest, and logistics."
+license: MIT
 ---
 
 # Travel Itinerary Planner

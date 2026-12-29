@@ -1,6 +1,7 @@
 ---
 name: sales-pipeline-review
 description: "Use to review pipeline health and forecast honestly."
+license: MIT
 ---
 
 # Sales Pipeline Review

@@ -1,6 +1,6 @@
 ---
 name: chemistry-acid-base-titration-plan
-description: Plan a titration: indicator choice, standardisation, and endpoint technique.
+description: "Plan a titration: indicator choice, standardisation, and endpoint technique."
 license: MIT
 ---
 

@@ -11,10 +11,10 @@ Human Errand Brief Sheet
 Purpose: Brief sheet for Ultra human errands.
 Fields: Goal, constraints, budget cap, substitutions, evidence
 
-- Write for a stranger: 
-- Cap includes fees and tips: 
-- Substitutions per item: 
-- Evidence required named: 
+- Write for a stranger:
+- Cap includes fees and tips:
+- Substitutions per item:
+- Evidence required named:
 Guardrail: Errand scope details NOT VERIFIED; confirm before relying.
 Result wanted: Errands executed as intended
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | errand brief sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

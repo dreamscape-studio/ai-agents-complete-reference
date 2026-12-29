@@ -1,6 +1,6 @@
 ---
 name: folk-restaurant-booking-maintenance-routine
-description: Restaurant Booking: Maintenance Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Restaurant Booking: Maintenance Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Restaurant Booking: Maintenance Routine

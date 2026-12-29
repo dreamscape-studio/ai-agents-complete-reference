@@ -1,6 +1,6 @@
 ---
 name: electoral-services-officer-career-path
-description: "Plan entry and progression as a electoral services officer, covering the entry route, core tools, and voter registration, nominations, and count administration."
+description: "Plan entry and progression as an electoral services officer, covering the entry route, core tools, and voter registration, nominations, and count administration."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / public services
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Electoral Services Officer in public services, especially around voter registration, nominations, and count administration. Use it to turn the entry route (electoral administration training) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Electoral Services Officer in public services, especially around voter registration, nominations, and count administration. Use it to turn the entry route (electoral administration training) into dated milestones with supervised evidence.
 
 ## Inputs
 

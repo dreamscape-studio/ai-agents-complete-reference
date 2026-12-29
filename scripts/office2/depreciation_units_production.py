@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     rate=(a.cost-a.salvage)/a.lifetime_units; charge=rate*a.units_this_year
-    return f"depreciation per unit: {rate:.4f}\nthis year charge: {charge:.2f}\nremaining depreciable: {a.cost-a.salvage-charge:.2f}" 
+    return f"depreciation per unit: {rate:.4f}\nthis year charge: {charge:.2f}\nremaining depreciable: {a.cost-a.salvage-charge:.2f}"
 
 
 def main():

@@ -25,13 +25,13 @@
 
 ## Added 2026-12-25
 
-- [Before connecting an app checklist](before-connecting-an-app-checklist.md) — Checks before connecting an app or MCP server: operator, scope, data, revocation.
-- [Before scheduling unattended tasks checklist](before-scheduling-unattended-tasks-checklist.md) — Checks before a schedule runs while you are offline: sensitivity, caps, alerts.
-- [Before checkout approval checklist](before-checkout-approval-checklist.md) — Checks before approving checkout: merchant, total, delivery, cap, receipt home.
-- [Before sharing files checklist](before-sharing-files-checklist.md) — Checks before sharing Drive files or albums: audience, metadata, expiry.
-- [Weekly task hygiene checklist](weekly-task-hygiene-checklist.md) — Weekly review of tasks, schedules, skills, and connected apps for staleness.
-- [Travel readiness checklist](travel-readiness-checklist.md) — Checks before travel: documents, bookings, insurance, contingency, receipts.
-- [School term start checklist](school-term-start-checklist.md) — Checks at term start: calendar sync, forms, fees, pickups, reminders.
-- [Research quality checklist](research-quality-checklist.md) — Checks before trusting research: citations opened, unknowns labelled, dates checked.
-- [Account eligibility checklist](account-eligibility-checklist.md) — Checks for eligibility: personal account, History on, age, region, plan.
-- [Exit and deletion checklist](exit-and-deletion-checklist.md) — Checks for exit: exports, disconnects, remote data deletion, schedule pauses.
+- [Before connecting an app checklist — Gemini Spark](before-connecting-an-app-checklist.md) — Checks before connecting an app or MCP server: operator, scope, data, revocation.
+- [Before scheduling unattended tasks checklist — Gemini Spark](before-scheduling-unattended-tasks-checklist.md) — Checks before a schedule runs while you are offline: sensitivity, caps, alerts.
+- [Before checkout approval checklist — Gemini Spark](before-checkout-approval-checklist.md) — Checks before approving checkout: merchant, total, delivery, cap, receipt home.
+- [Before sharing files checklist — Gemini Spark](before-sharing-files-checklist.md) — Checks before sharing Drive files or albums: audience, metadata, expiry.
+- [Weekly task hygiene checklist — Gemini Spark](weekly-task-hygiene-checklist.md) — Weekly review of tasks, schedules, skills, and connected apps for staleness.
+- [Travel readiness checklist — Gemini Spark](travel-readiness-checklist.md) — Checks before travel: documents, bookings, insurance, contingency, receipts.
+- [School term start checklist — Gemini Spark](school-term-start-checklist.md) — Checks at term start: calendar sync, forms, fees, pickups, reminders.
+- [Research quality checklist — Gemini Spark](research-quality-checklist.md) — Checks before trusting research: citations opened, unknowns labelled, dates checked.
+- [Account eligibility checklist — Gemini Spark](account-eligibility-checklist.md) — Checks for eligibility: personal account, History on, age, region, plan.
+- [Exit and deletion checklist — Gemini Spark](exit-and-deletion-checklist.md) — Checks for exit: exports, disconnects, remote data deletion, schedule pauses.

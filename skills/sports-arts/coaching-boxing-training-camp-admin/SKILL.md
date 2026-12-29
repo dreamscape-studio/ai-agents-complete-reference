@@ -1,6 +1,6 @@
 ---
 name: coaching-boxing-training-camp-admin
-description: Administer boxing camps: medicals, sparring matching, weight, safeguarding.
+description: "Administer boxing camps: medicals, sparring matching, weight, safeguarding."
 license: MIT
 ---
 

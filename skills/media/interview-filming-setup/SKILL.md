@@ -1,6 +1,7 @@
 ---
 name: interview-filming-setup
 description: "Use when filming interviews with good eye lines, sound, and background."
+license: MIT
 ---
 
 # Interview Filming Setup

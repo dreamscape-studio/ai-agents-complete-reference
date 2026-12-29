@@ -1,6 +1,7 @@
 ---
 name: go-to-market-plan-builder
 description: "Use to plan how a product reaches its first repeatable customers."
+license: MIT
 ---
 
 # Go To Market Plan Builder

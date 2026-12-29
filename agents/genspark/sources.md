@@ -15,9 +15,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://jpw.genspark.ai/helpcenter/membership-plans>
-- <https://www.genspark.ai/helpcenter/super-agent>
-- <https://jpw.genspark.ai/helpcenter/connectors-and-integrations>
 
 ## Method and honesty notes
 
@@ -27,3 +24,4 @@
 - Prices are a dated snapshot (2026-12-25); confirm on the official pricing page or at checkout.
 - No official public product GitHub repository was found as of 2026-12-25; no star count is claimed.
 - This section is original writing for AI Agents - Complete - Reference under the repository MIT licence. Product names belong to their owners; no affiliation or endorsement is implied.
+- Official site confirmed alive via search crawl on 2026-12-29 (direct HEAD requests were refused by bot protection; that is not evidence the product is down).

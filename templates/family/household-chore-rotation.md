@@ -47,13 +47,13 @@ Rotate household chores fairly by week with standards stated.
 
 - [1
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Week
@@ -72,13 +72,13 @@ Rotate household chores fairly by week with standards stated.
 
 - [2
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Week
@@ -97,13 +97,13 @@ Rotate household chores fairly by week with standards stated.
 
 - [3
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

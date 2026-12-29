@@ -1,6 +1,6 @@
 ---
 name: carpentry-shed-workshop-build-plan
-description: Plan garden shed or workshop builds: base, structure, insulation, power.
+description: "Plan garden shed or workshop builds: base, structure, insulation, power."
 license: MIT
 ---
 

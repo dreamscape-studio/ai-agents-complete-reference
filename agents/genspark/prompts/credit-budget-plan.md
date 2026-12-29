@@ -36,3 +36,15 @@ Revise only these points: [numbered fixes]. Keep everything else unchanged, re-c
 ## Watch out
 
 Credits do not roll over on downgrade per the checked snapshot; plan spend inside the cycle.
+
+## Copy-ready prompt
+
+```text
+Help me with credit budget plan.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

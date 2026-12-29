@@ -1,6 +1,7 @@
 ---
 name: business-case-builder
 description: "Use to build an investment business case with costs, benefits, and risks."
+license: MIT
 ---
 
 # Business Case Builder

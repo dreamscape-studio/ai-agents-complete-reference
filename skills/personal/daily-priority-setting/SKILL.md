@@ -1,6 +1,7 @@
 ---
 name: daily-priority-setting
 description: "Use when choosing the day's few important tasks each morning or the night before."
+license: MIT
 ---
 
 # Daily Priority Setting

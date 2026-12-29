@@ -1,6 +1,6 @@
 ---
 name: photography-wedding-photography-workflow
-description: Plan wedding photography: timeline, shot list, backup, delivery, contracts.
+description: "Plan wedding photography: timeline, shot list, backup, delivery, contracts."
 license: MIT
 ---
 

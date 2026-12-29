@@ -1,6 +1,6 @@
 ---
 name: tax-admin-capital-gains-record-organizer
-description: Organize capital-gains records: acquisition cost, dates, fees, and disposal proceeds.
+description: "Organize capital-gains records: acquisition cost, dates, fees, and disposal proceeds."
 license: MIT
 ---
 

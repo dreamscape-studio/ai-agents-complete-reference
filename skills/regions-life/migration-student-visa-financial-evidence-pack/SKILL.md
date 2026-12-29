@@ -1,6 +1,6 @@
 ---
 name: migration-student-visa-financial-evidence-pack
-description: Prepare student-visa financial evidence: funds, source, and holding-period records.
+description: "Prepare student-visa financial evidence: funds, source, and holding-period records."
 license: MIT
 ---
 

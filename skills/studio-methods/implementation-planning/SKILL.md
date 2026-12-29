@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: implementation-planning
-description: A plan of small verifiable steps: named files, a test per step, stop points at risk.
+description: "A plan of small verifiable steps: named files, a test per step, stop points at risk."
 ---
 
 # Implementation Planning

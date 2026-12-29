@@ -1,6 +1,6 @@
 ---
 name: hark-pro-travel-insurance-claim
-description: Travel insurance claim with Hark Pro: preparing a travel insurance claim with disruption evidence.
+description: "Travel insurance claim with Hark Pro: preparing a travel insurance claim with disruption evidence."
 ---
 
 # Travel insurance claim — Hark Pro skill

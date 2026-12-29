@@ -1,6 +1,6 @@
 ---
 name: eldercare-home-care-agency-vetting
-description: Vet home-care agencies: licensing, staff checks, continuity, and complaint routes.
+description: "Vet home-care agencies: licensing, staff checks, continuity, and complaint routes."
 license: MIT
 ---
 

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     litres=a.distance_km*a.consumption_l_100km/100; cost=litres*a.fuel_price
-    return f"fuel litres: {litres:.2f}\ntotal cost: {cost:.2f}\nper person: {cost/a.people:.2f}" 
+    return f"fuel litres: {litres:.2f}\ntotal cost: {cost:.2f}\nper person: {cost/a.people:.2f}"
 
 
 def main():

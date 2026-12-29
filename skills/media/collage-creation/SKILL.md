@@ -1,6 +1,7 @@
 ---
 name: collage-creation
 description: "Use when combining photos into a collage for gifts, boards, or social posts."
+license: MIT
 ---
 
 # Collage Creation

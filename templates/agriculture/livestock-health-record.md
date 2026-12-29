@@ -39,13 +39,13 @@ Keep treatment, vaccination, and withdrawal dates for a herd or flock group.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Date
@@ -64,13 +64,13 @@ Keep treatment, vaccination, and withdrawal dates for a herd or flock group.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

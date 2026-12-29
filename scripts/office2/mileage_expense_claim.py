@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     base=a.km*a.rate_per_km; uplift=a.km*0.05*a.passengers
-    return f"base claim: {base:.2f}\npassenger uplift: {uplift:.2f}\ntotal: {base+uplift:.2f}" 
+    return f"base claim: {base:.2f}\npassenger uplift: {uplift:.2f}\ntotal: {base+uplift:.2f}"
 
 
 def main():

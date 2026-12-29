@@ -1,6 +1,7 @@
 ---
 name: modal-dialog-design
 description: "Use when designing dialogs that interrupt for confirmation, forms, or alerts."
+license: MIT
 ---
 
 # Modal Dialog Design

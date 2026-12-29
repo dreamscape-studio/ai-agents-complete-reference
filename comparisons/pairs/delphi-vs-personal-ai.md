@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Delphi
 
 - Maker: Delphi, founded by Dara Ladjevardian
 - Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
-- Reference: [Delphi reference](../../agents/delphi/README.md) (713 files, 80 skills)
+- Reference: [Delphi reference](../../agents/delphi/README.md) (757 files, 80 skills)
 - Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
 - Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-28 from [data/agents.json](../../data/agents.json
 
 - Maker: Human AI Labs, Inc. (founded 2020 by Suman Kanuganti, Sharon Zhang and Kristie Kaiser)
 - Type: Identity-bound AI memory and personal-intelligence platform: a personal model trained on your own messages and documents, now positioned mainly as MODEL-4 infrastructure for telecom operators
-- Reference: [Personal.ai reference](../../agents/personal-ai/README.md) (713 files, 80 skills)
+- Reference: [Personal.ai reference](../../agents/personal-ai/README.md) (757 files, 80 skills)
 - Pricing snapshot: Official pricing page returned 404 on the 2026-12-28 check (it published no consumer plans when checked 2026-12-27); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED
 - Documented limits: No transparent self-serve pricing: the official pricing page publishes no consumer plans; buying is sales-led
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed

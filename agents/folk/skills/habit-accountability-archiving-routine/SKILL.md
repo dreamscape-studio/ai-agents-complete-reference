@@ -1,6 +1,6 @@
 ---
 name: folk-habit-accountability-archiving-routine
-description: Habit Accountability: Archiving Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Habit Accountability: Archiving Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Habit Accountability: Archiving Routine

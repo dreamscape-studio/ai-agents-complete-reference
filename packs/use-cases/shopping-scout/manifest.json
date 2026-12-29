@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "shopping-scout",
  "title": "Shopping scout",
- "checked": "2026-12-25",
+ "checked": "2026-12-29",
  "skills": [
   {
    "agent": "boski",
@@ -173,6 +173,16 @@
    "agent": "pally",
    "skill": "price-comparison",
    "path": "agents/pally/skills/price-comparison/SKILL.md"
+  },
+  {
+   "agent": "pi",
+   "skill": "shopping-list",
+   "path": "agents/pi/skills/shopping-list/SKILL.md"
+  },
+  {
+   "agent": "pi",
+   "skill": "shopping-list-review",
+   "path": "agents/pi/skills/shopping-list-review/SKILL.md"
   },
   {
    "agent": "simular-sai",

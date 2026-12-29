@@ -1,6 +1,6 @@
 ---
 name: lindy-survey-results-summary
-description: Survey results summary with Lindy: summarising survey results with bases and caveats.
+description: "Survey results summary with Lindy: summarising survey results with bases and caveats."
 ---
 
 # Survey results summary — Lindy skill

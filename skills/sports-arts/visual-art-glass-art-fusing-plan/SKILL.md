@@ -1,6 +1,6 @@
 ---
 name: visual-art-glass-art-fusing-plan
-description: Plan fused glass projects: cutting, layering, firing schedules, annealing.
+description: "Plan fused glass projects: cutting, layering, firing schedules, annealing."
 license: MIT
 ---
 

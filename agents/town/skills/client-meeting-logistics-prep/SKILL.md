@@ -1,6 +1,6 @@
 ---
 name: town-client-meeting-logistics-prep
-description: Prepare client meeting logistics: attendees, materials, directions and follow-up draft, approval-gated. Use with Town, the work-focused assistant (one Townie per user).
+description: "Prepare client meeting logistics: attendees, materials, directions and follow-up draft, approval-gated. Use with Town, the work-focused assistant (one Townie per user)."
 ---
 
 # Town skill: Client Meeting Logistics Prep

@@ -14,8 +14,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://www.nomadicfutures.ai/privacy>
-- <https://theszn.ai/aup>
 
 ## Method and honesty notes
 

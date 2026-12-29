@@ -1,6 +1,6 @@
 ---
 name: manus-pricing-page-analysis
-description: Pricing page analysis with Manus: analysing competitor pricing pages into a checked comparison.
+description: "Pricing page analysis with Manus: analysing competitor pricing pages into a checked comparison."
 ---
 
 # Pricing page analysis — Manus skill

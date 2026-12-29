@@ -1,6 +1,6 @@
 ---
 name: energy-adviser-career-path
-description: "Plan entry and progression as a energy adviser, covering the entry route, core tools, and home energy advice and retrofit referrals."
+description: "Plan entry and progression as an energy adviser, covering the entry route, core tools, and home energy advice and retrofit referrals."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / utilities
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Energy Adviser in utilities, especially around home energy advice and retrofit referrals. Use it to turn the entry route (energy advice qualification route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Energy Adviser in utilities, especially around home energy advice and retrofit referrals. Use it to turn the entry route (energy advice qualification route) into dated milestones with supervised evidence.
 
 ## Inputs
 

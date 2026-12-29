@@ -1,6 +1,7 @@
 ---
 name: skill-creator
-description: Turn a repeated way of working into a reusable skill: capture the trigger, the steps, the limits, and a test that proves the skill actually helps.
+description: "Turn a repeated way of working into a reusable skill: capture the trigger, the steps, the limits, and a test that proves the skill actually helps."
+license: MIT
 ---
 
 # Skill Creator

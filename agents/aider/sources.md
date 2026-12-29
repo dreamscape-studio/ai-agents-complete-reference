@@ -11,5 +11,5 @@ Checked 2026-12-28. Official sources win over this reference.
 - [Installation Guide](https://aider.chat/docs/install.html)
 - [GitHub Repository](https://github.com/Aider-AI/aider)
 
-- GitHub: Aider-AI/aider on GitHub: 50,628 stars and 5,213 forks, Apache License 2.0, measured 2026-12-28
+- GitHub: Aider-AI/aider on GitHub: 50,645 stars and 5,221 forks, Apache License 2.0, measured 2026-12-29
 - Pricing and capability claims in this reference are dated snapshots from official/public sources; anything unconfirmed is marked NOT VERIFIED.

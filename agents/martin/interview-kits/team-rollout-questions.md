@@ -9,20 +9,20 @@ Before colleagues copy your setup. Record answers with evidence, not impressions
 
 ## Questions
 1. Whose accounts and data are involved?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 2. Employer policy on AI access to Slack and mail?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 3. Shared calendars or individual only?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 4. Who approves sends?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 5. What is the exit path per person?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 
 ## Scoring the session
 - Answers with dates, counts or artefacts outrank confident generalities.

@@ -1,6 +1,7 @@
 ---
 name: meta-tags-copywriter
 description: "Use to write meta titles and descriptions that earn clicks honestly."
+license: MIT
 ---
 
 # Meta Tags Copywriter

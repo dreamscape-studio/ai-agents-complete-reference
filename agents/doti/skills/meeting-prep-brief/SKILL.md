@@ -1,6 +1,6 @@
 ---
 name: doti-meeting-prep-brief
-description: Meeting Prep Brief with Doti, the texting AI assistant. Use when: A meeting is coming and context is scattered in mail and files.
+description: "Meeting Prep Brief with Doti, the texting AI assistant. Use when: A meeting is coming and context is scattered in mail and files."
 ---
 
 # Meeting Prep Brief (Doti)

@@ -40,3 +40,16 @@ Shopping-application connection and payment through Link or a credit card are do
 ---
 
 [Back to templates index](../templates/README.md) | [Instinct overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | price comparison sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

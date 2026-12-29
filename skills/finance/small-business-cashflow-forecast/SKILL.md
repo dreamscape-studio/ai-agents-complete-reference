@@ -1,6 +1,7 @@
 ---
 name: small-business-cashflow-forecast
 description: "Use to forecast business cash flow week by week."
+license: MIT
 ---
 
 # Small Business Cashflow Forecast

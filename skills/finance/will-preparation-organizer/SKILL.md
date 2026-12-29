@@ -1,6 +1,7 @@
 ---
 name: will-preparation-organizer
 description: "Use to gather information a lawyer needs to draft a will."
+license: MIT
 ---
 
 # Will Preparation Organizer

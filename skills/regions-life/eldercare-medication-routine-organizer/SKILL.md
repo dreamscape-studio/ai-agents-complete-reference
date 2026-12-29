@@ -1,6 +1,6 @@
 ---
 name: eldercare-medication-routine-organizer
-description: Organize a medication routine: schedule, storage, refills, and questions for the clinician.
+description: "Organize a medication routine: schedule, storage, refills, and questions for the clinician."
 license: MIT
 ---
 

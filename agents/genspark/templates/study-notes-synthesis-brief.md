@@ -41,3 +41,16 @@ Known limits the receiver must be told:
 ## Template note
 
 Synthesis is not a substitute for the source text when exact wording matters. A filled template is also your audit trail when a deliverable is challenged weeks later.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | study notes synthesis brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

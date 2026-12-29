@@ -1,6 +1,7 @@
 ---
 name: calendar-ui-design
 description: "Use when designing month, week, and agenda calendar views."
+license: MIT
 ---
 
 # Calendar UI Design

@@ -1,6 +1,7 @@
 ---
 name: grocery-list-planning
 description: "Use when building a grocery list from meal plans, pantry stock, and store layout."
+license: MIT
 ---
 
 # Grocery List Planning

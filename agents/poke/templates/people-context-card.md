@@ -11,10 +11,10 @@ People Context Card
 Purpose: Respectful context per person.
 Fields: Role, open topics, communication preference
 
-- Courtesy, not dossier: 
-- No third-party secrets: 
-- Update after big exchanges: 
-- Delete when irrelevant: 
+- Courtesy, not dossier:
+- No third-party secrets:
+- Update after big exchanges:
+- Delete when irrelevant:
 Guardrail: Context serves kindness.
 Result wanted: Messages that remember
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | people context card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

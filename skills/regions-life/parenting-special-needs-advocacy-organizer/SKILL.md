@@ -1,6 +1,6 @@
 ---
 name: parenting-special-needs-advocacy-organizer
-description: Organize advocacy for a child with special needs: assessments, plans, and meeting evidence.
+description: "Organize advocacy for a child with special needs: assessments, plans, and meeting evidence."
 license: MIT
 ---
 

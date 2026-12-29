@@ -17,11 +17,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://hark.com/>
-- <https://hark.com/articles/introducing-hark-pro>
-- <https://hark.com/articles/introducing-hark-handoff-now-2x-faster>
-- <https://hark.com/articles/hark-arrives-on-imessage-and-rcs>
-- <https://hark.com/articles/hark-card>
 
 ## Method and honesty notes
 

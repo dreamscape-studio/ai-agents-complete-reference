@@ -10,11 +10,11 @@ Value diary, total cost, error log.
 
 ## Criteria (0 = absent, 1 = partial, 2 = strong)
 
-- [ ] Time saved measured — score 0/1/2, evidence: 
-- [ ] Total cost complete — score 0/1/2, evidence: 
-- [ ] Errors trending down — score 0/1/2, evidence: 
-- [ ] Features used, not owned — score 0/1/2, evidence: 
-- [ ] Decision dated — score 0/1/2, evidence: 
+- [ ] Time saved measured — score 0/1/2, evidence:
+- [ ] Total cost complete — score 0/1/2, evidence:
+- [ ] Errors trending down — score 0/1/2, evidence:
+- [ ] Features used, not owned — score 0/1/2, evidence:
+- [ ] Decision dated — score 0/1/2, evidence:
 
 ## Automatic fail
 

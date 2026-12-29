@@ -36,3 +36,5 @@ General health and fitness skills help build sustainable habits: training plans 
 ---
 
 [Back to the capabilities index](README.md)
+
+Page checked 2026-12-29. Unofficial community reference; availability varies by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page.

@@ -1,6 +1,6 @@
 ---
 name: music-children-music-classes-plan
-description: Plan early-years music classes: singing, movement, instruments, listening.
+description: "Plan early-years music classes: singing, movement, instruments, listening."
 license: MIT
 ---
 

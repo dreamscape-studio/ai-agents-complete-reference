@@ -1,6 +1,7 @@
 ---
 name: furniture-arrangement
 description: "Use when arranging furniture for conversation, flow, and function."
+license: MIT
 ---
 
 # Furniture Arrangement

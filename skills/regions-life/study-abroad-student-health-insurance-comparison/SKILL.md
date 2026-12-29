@@ -1,6 +1,6 @@
 ---
 name: study-abroad-student-health-insurance-comparison
-description: Compare student health insurance: coverage, network, exclusions, and waiver rules.
+description: "Compare student health insurance: coverage, network, exclusions, and waiver rules."
 license: MIT
 ---
 

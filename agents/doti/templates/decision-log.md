@@ -14,3 +14,16 @@ Decision | Date | Options considered | Reason | Revisit when
 
 ## Note
 Decisions without reasons get relitigated by summaries.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | decision log |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

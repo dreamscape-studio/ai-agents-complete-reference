@@ -1,6 +1,6 @@
 ---
 name: procurement-quote-comparison-skill
-description: Skill: procurement quote comparison for OpenAI dots — comparing supplier quotes on total cost, terms, and risk. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: procurement quote comparison for OpenAI dots — comparing supplier quotes on total cost, terms, and risk. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: procurement quote comparison — OpenAI dots

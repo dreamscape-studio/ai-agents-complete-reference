@@ -1,6 +1,6 @@
 ---
 name: ask-proxy-talk-it-out-work-worry
-description: Talk it out: work worry at home with Ask Proxy, the SMS personal agent that anticipates needs. Use for sorting a job concern that is spilling into family time.
+description: "Talk it out: work worry at home with Ask Proxy, the SMS personal agent that anticipates needs. Use for sorting a job concern that is spilling into family time."
 ---
 
 # Ask Proxy — Talk it out: work worry at home

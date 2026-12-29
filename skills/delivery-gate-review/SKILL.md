@@ -1,6 +1,7 @@
 ---
 name: delivery-gate-review
 description: Review any delivery (code, document, design) through evidence gates before accepting it. Use when accepting work from an agent, a contractor, or your own earlier draft.
+license: MIT
 ---
 
 # Delivery Gate Review

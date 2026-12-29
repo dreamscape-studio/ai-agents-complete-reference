@@ -1,6 +1,7 @@
 ---
 name: badge-achievement-design
 description: "Use when designing achievement badges, levels, or reward visuals."
+license: MIT
 ---
 
 # Badge and Achievement Design

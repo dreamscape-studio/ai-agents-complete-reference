@@ -1,6 +1,6 @@
 ---
 name: realestate-building-energy-certificate-prep
-description: Prepare for a building energy certificate: evidence pack and improvement options.
+description: "Prepare for a building energy certificate: evidence pack and improvement options."
 license: MIT
 ---
 

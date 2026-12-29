@@ -1,6 +1,6 @@
 ---
 name: local-pest-management-service-admin
-description: Administer pest control visits: identification, treatment plans, proofing.
+description: "Administer pest control visits: identification, treatment plans, proofing."
 license: MIT
 ---
 

@@ -40,3 +40,16 @@ Rescheduling appointments and reservations is a documented Instinct capability, 
 ---
 
 [Back to templates index](../templates/README.md) | [Instinct overview](../README.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | recurring change spec |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

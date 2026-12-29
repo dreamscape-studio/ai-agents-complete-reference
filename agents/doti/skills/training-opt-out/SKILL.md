@@ -1,6 +1,6 @@
 ---
 name: doti-training-opt-out
-description: Training Opt-Out with Doti, the texting AI assistant. Use when: You do not want eligible interactions used to improve Wordbricks models.
+description: "Training Opt-Out with Doti, the texting AI assistant. Use when: You do not want eligible interactions used to improve Wordbricks models."
 ---
 
 # Training Opt-Out (Doti)

@@ -1,6 +1,7 @@
 ---
 name: news-digest-automation
 description: "Use when producing a scheduled digest of news on chosen topics from trusted sources."
+license: MIT
 ---
 
 # News Digest Automation

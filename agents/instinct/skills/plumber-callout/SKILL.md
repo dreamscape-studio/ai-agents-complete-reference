@@ -1,6 +1,6 @@
 ---
 name: instinct-plumber-callout
-description: Plumber callout with Instinct: booking a plumber with callout fee and quote approval rules.
+description: "Plumber callout with Instinct: booking a plumber with callout fee and quote approval rules."
 ---
 
 # Plumber callout — Instinct skill

@@ -1,6 +1,6 @@
 ---
 name: migration-translation-certification-coordination
-description: Coordinate certified translations: translator credentials, formatting, and deadline control.
+description: "Coordinate certified translations: translator credentials, formatting, and deadline control."
 license: MIT
 ---
 

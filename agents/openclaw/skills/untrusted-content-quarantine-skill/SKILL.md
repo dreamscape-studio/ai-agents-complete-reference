@@ -1,6 +1,6 @@
 ---
 name: untrusted-content-quarantine-skill
-description: Skill: untrusted content quarantine for OpenClaw — isolating forwarded or pasted content before the agent acts on it. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: untrusted content quarantine for OpenClaw — isolating forwarded or pasted content before the agent acts on it. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: untrusted content quarantine — OpenClaw

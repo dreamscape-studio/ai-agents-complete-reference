@@ -56,3 +56,16 @@ Done means the follow-up plan exists and has been checked against the source sys
 - [All Lindy templates](README.md)
 - [Lindy overview](../README.md)
 - [Safety and privacy](../safety-and-privacy.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | webinar followup plan |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

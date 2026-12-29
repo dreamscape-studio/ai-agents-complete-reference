@@ -44,10 +44,10 @@ Track trekking permits, guide, route days, and altitude plan.
 
 - [1
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Day
@@ -63,10 +63,10 @@ Track trekking permits, guide, route days, and altitude plan.
 
 - [2
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Day
@@ -82,10 +82,10 @@ Track trekking permits, guide, route days, and altitude plan.
 
 - [3
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

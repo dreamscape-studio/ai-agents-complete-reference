@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     letters=[c for c in a.text.lower() if c.isalpha()]
     missing=sorted(set("abcdefghijklmnopqrstuvwxyz")-set(letters))
-    return f"letters: {len(letters)} distinct: {len(set(letters))}\npangram: {not missing} (missing {missing})\nisogram: {len(letters)==len(set(letters))}" 
+    return f"letters: {len(letters)} distinct: {len(set(letters))}\npangram: {not missing} (missing {missing})\nisogram: {len(letters)==len(set(letters))}"
 
 
 def main():

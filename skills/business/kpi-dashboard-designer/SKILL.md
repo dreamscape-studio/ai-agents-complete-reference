@@ -1,6 +1,7 @@
 ---
 name: kpi-dashboard-designer
 description: "Use to design a KPI dashboard people actually use for decisions."
+license: MIT
 ---
 
 # KPI Dashboard Designer

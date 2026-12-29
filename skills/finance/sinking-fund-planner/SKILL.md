@@ -1,6 +1,7 @@
 ---
 name: sinking-fund-planner
 description: "Use to save monthly for predictable irregular expenses."
+license: MIT
 ---
 
 # Sinking Fund Planner

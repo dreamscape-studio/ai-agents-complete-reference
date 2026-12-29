@@ -1,6 +1,7 @@
 ---
 name: pomodoro-session-planner
 description: "Use to plan focused work sprints with breaks for a defined task."
+license: MIT
 ---
 
 # Pomodoro Session Planner

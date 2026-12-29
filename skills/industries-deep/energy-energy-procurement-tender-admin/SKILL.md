@@ -1,6 +1,6 @@
 ---
 name: energy-energy-procurement-tender-admin
-description: Run the administrative side of an energy tender: data pack, bids log, and like-for-like comparison.
+description: "Run the administrative side of an energy tender: data pack, bids log, and like-for-like comparison."
 license: MIT
 ---
 

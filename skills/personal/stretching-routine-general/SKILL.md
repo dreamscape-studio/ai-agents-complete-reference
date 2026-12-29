@@ -1,6 +1,7 @@
 ---
 name: stretching-routine-general
 description: "Use when building a gentle stretching routine for flexibility and desk breaks."
+license: MIT
 ---
 
 # General Stretching Routine

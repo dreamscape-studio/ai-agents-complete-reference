@@ -38,3 +38,5 @@ Shopping help ranges from finding and comparing products to completing a purchas
 ---
 
 [Back to the capabilities index](README.md)
+
+Page checked 2026-12-29. Unofficial community reference; availability varies by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page.

@@ -1,6 +1,7 @@
 ---
 name: learning-new-hobby-plan
 description: "Use when starting a hobby with starter gear, first projects, and practice rhythm."
+license: MIT
 ---
 
 # Learning a New Hobby Plan

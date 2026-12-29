@@ -1,6 +1,6 @@
 ---
 name: parenting-homework-routine-design
-description: Design a homework routine: time, place, breaks, and parent help boundaries.
+description: "Design a homework routine: time, place, breaks, and parent help boundaries."
 license: MIT
 ---
 

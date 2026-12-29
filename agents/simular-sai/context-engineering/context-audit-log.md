@@ -1,0 +1,35 @@
+# Simular Sai — Context audit log (context-engineering)
+
+[Simular Sai overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+## Why this matters for Simular Sai
+
+Simular Sai is hosted computer-use agent / autonomous computer, plus Sai API for developers. This context-engineering guide is written for that shape and ties directly to your inbox triage digest work: use the documented surface, not a demo. Checked 2026-12-29; unconfirmed product claims are marked NOT VERIFIED.
+
+## Inputs
+
+- Your current inbox triage digest setup and one recent real example
+- The outcome you want, with a date and a cost or time ceiling
+- What must never happen without your explicit approval
+
+## Steps
+
+1. Log what context was sent, to which model, when.
+2. Keep logs free of secrets; hash sensitive payloads.
+3. Review a sample weekly for surprise inclusions.
+4. Set a retention limit and delete on schedule.
+
+## Approval gate
+
+Spending, sending in your name, deleting data or changing accounts waits for your explicit yes. Specific caution: unconfirmed claims are marked NOT VERIFIED.
+
+## Evidence of done
+
+- The context audit log artefact itself (list, table, log or test result), saved and dated
+- Numbers measured on your own setup, not copied from a demo
+- Open questions and NOT VERIFIED items named, with a review owner and date
+
+## Limits
+
+- unconfirmed claims are marked NOT VERIFIED
+- Vendor claims are documented claims, not independent tests.

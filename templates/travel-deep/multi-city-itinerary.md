@@ -45,13 +45,13 @@ Plan a trip across several cities with transport legs and nights per stop.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Leg
@@ -70,13 +70,13 @@ Plan a trip across several cities with transport legs and nights per stop.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]
@@ -99,13 +99,13 @@ Plan a trip across several cities with transport legs and nights per stop.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; City
@@ -124,13 +124,13 @@ Plan a trip across several cities with transport legs and nights per stop.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

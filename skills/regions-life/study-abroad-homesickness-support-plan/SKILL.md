@@ -1,6 +1,6 @@
 ---
 name: study-abroad-homesickness-support-plan
-description: Plan support for homesickness: routines, contact rhythm, and campus resources.
+description: "Plan support for homesickness: routines, contact rhythm, and campus resources."
 license: MIT
 ---
 

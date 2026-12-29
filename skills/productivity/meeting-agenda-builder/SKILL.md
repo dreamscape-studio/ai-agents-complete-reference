@@ -1,6 +1,7 @@
 ---
 name: meeting-agenda-builder
 description: "Use to build an agenda that makes a meeting decide something."
+license: MIT
 ---
 
 # Meeting Agenda Builder

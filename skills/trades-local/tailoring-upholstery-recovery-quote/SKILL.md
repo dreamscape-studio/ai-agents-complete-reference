@@ -1,6 +1,6 @@
 ---
 name: tailoring-upholstery-recovery-quote
-description: Quote furniture reupholstery: fabric, foam, frame repairs, collection.
+description: "Quote furniture reupholstery: fabric, foam, frame repairs, collection."
 license: MIT
 ---
 

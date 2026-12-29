@@ -1,6 +1,6 @@
 ---
 name: hark-pro-event-planning-project
-description: Plan an event as a Project: venue, catering, invitations, budget, run sheet.
+description: "Plan an event as a Project: venue, catering, invitations, budget, run sheet."
 ---
 
 # Event Planning Project (Hark Pro skill)

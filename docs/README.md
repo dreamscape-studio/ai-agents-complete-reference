@@ -2,6 +2,8 @@
 
 [Repository home](../README.md)
 
+Checked 2026-12-29 (v18.0.0). The numbered guides below explain Muse; this repository is also a reference for 46 personal agents besides Muse, with a searchable catalog of 44,731 items. Start with [agents/](../agents/README.md) or the [choose-agent guides](../guides/choose-agent/README.md) to compare them.
+
 - [01 — What is Muse?](01-what-is-muse.md)
 - [02 — The complete capabilities map](02-capabilities-map.md)
 - [03 — Skills](03-skills.md)
@@ -31,3 +33,5 @@
 - [Price-change alerts](price-alerts.md)
 - [Connectors](connectors/README.md)
 - [Ecosystem references](ecosystem/README.md)
+- [Capability pages](capabilities/README.md) — 78 pages, one per capability
+- [Frameworks](frameworks/README.md)

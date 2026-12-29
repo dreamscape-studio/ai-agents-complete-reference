@@ -1,6 +1,7 @@
 ---
 name: ui-design-screenshots
 description: Design and review interfaces with real screenshots at device size, simple surface over deep features. Use for any screen a user will see.
+license: MIT
 ---
 
 # UI Design with Screenshots

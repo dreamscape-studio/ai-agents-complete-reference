@@ -1,6 +1,7 @@
 ---
 name: voiceover-recording
 description: "Use when recording voiceover for videos, courses, or announcements."
+license: MIT
 ---
 
 # Voiceover Recording

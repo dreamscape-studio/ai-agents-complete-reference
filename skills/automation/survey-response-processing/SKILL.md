@@ -1,6 +1,7 @@
 ---
 name: survey-response-processing
 description: "Use when cleaning, coding, and summarising survey responses automatically."
+license: MIT
 ---
 
 # Survey Response Processing

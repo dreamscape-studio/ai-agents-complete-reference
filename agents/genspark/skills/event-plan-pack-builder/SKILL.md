@@ -1,6 +1,6 @@
 ---
 name: genspark-event-plan-pack-builder
-description: Build an event plan pack: venue, budget, run sheet, and communications drafts. Use with Genspark via Super Agent or the named Genspark tool.
+description: "Build an event plan pack: venue, budget, run sheet, and communications drafts. Use with Genspark via Super Agent or the named Genspark tool."
 ---
 
 # Event plan pack builder — Genspark

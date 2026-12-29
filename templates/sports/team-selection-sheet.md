@@ -33,7 +33,7 @@ Name a starting lineup, substitutes, and roles for a match.
 
 - [
 
-## 
+##
 
 
 ## ]; Position
@@ -46,7 +46,7 @@ Name a starting lineup, substitutes, and roles for a match.
 
 - [
 
-## 
+##
 
 
 ## ]; Position
@@ -59,7 +59,7 @@ Name a starting lineup, substitutes, and roles for a match.
 
 - [
 
-## 
+##
 
 
 ## ]

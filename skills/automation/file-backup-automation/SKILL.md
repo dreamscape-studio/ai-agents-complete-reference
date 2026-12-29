@@ -1,6 +1,7 @@
 ---
 name: file-backup-automation
 description: "Use when scheduling automatic backups of important folders to local or cloud storage."
+license: MIT
 ---
 
 # File Backup Automation

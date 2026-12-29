@@ -40,3 +40,16 @@ For Khoj specifically: maintenance mode: only bug fixes and targeted high-value 
 - AGPL-3.0 copyleft: network-facing modified deployments must offer source; unsuitable for closed embedding without advice
 - Vendor capability claims are documented claims, not independent tests;
   verify on low-stakes work first. NOT VERIFIED where marked.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | docker self hosting |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

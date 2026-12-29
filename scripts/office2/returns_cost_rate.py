@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     returns=a.orders*a.return_percent/100
     loss_per=a.handling_cost+a.item_value*(1-a.recovery_percent/100)
-    return f"returns: {returns:.0f}\nloss per return: {loss_per:.2f}\ntotal return cost: {returns*loss_per:.2f}" 
+    return f"returns: {returns:.0f}\nloss per return: {loss_per:.2f}\ntotal return cost: {returns*loss_per:.2f}"
 
 
 def main():

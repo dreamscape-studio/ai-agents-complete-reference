@@ -1,6 +1,7 @@
 ---
 name: food-photography-styling
 description: "Use when styling and shooting food so it looks appetising and true to the dish."
+license: MIT
 ---
 
 # Food Photography Styling

@@ -1,6 +1,7 @@
 ---
 name: pension-basics-explainer
 description: "Use to explain pension types and questions to ask a provider or employer."
+license: MIT
 ---
 
 # Pension Basics Explainer

@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: writing-for-agents
-description: Instructions without guessing: goal, constraints, examples, limits, tested on a fresh reader.
+description: "Instructions without guessing: goal, constraints, examples, limits, tested on a fresh reader."
 ---
 
 # Writing for Agents

@@ -1,6 +1,6 @@
 ---
 name: coaching-goalkeeper-training-plan
-description: Train goalkeepers: handling, footwork, distribution, and positioning.
+description: "Train goalkeepers: handling, footwork, distribution, and positioning."
 license: MIT
 ---
 

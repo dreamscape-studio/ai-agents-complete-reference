@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     period=2*math.pi*math.sqrt(a.length_m/a.gravity)
     h=a.length_m*(1-math.cos(math.radians(a.angle_deg)))
-    return f"period s: {period:.6f}\nfrequency Hz: {1/period:.6f}\ndrop height m: {h:.6f}\nmax speed m/s: {math.sqrt(2*a.gravity*h):.6f}" 
+    return f"period s: {period:.6f}\nfrequency Hz: {1/period:.6f}\ndrop height m: {h:.6f}\nmax speed m/s: {math.sqrt(2*a.gravity*h):.6f}"
 
 
 def main():

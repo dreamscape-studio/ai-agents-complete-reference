@@ -1,6 +1,6 @@
 ---
 name: film-history-movement-study
-description: Study film movements: expressionism, neorealism, new waves, and beyond.
+description: "Study film movements: expressionism, neorealism, new waves, and beyond."
 license: MIT
 ---
 

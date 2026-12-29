@@ -1,6 +1,6 @@
 ---
 name: university-grant-application-admin
-description: Administer a research grant application: eligibility, budget, and internal approvals.
+description: "Administer a research grant application: eligibility, budget, and internal approvals."
 license: MIT
 ---
 

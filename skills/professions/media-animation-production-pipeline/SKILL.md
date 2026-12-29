@@ -1,6 +1,6 @@
 ---
 name: media-animation-production-pipeline
-description: Plan animation production: storyboard, animatic, assets, and render schedule.
+description: "Plan animation production: storyboard, animatic, assets, and render schedule."
 license: MIT
 ---
 

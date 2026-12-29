@@ -1,6 +1,6 @@
 ---
 name: trades-bathroom-installation-plan
-description: Plan bathroom refits: layout, plumbing, waterproofing, electrics, and tiling sequence.
+description: "Plan bathroom refits: layout, plumbing, waterproofing, electrics, and tiling sequence."
 license: MIT
 ---
 

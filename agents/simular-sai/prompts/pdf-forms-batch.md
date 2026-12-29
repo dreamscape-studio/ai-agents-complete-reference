@@ -20,3 +20,15 @@ Fill PDF forms from spreadsheet rows. Work on [machine name]. Steps: map fields 
 
 ## Reviewing the result
 Unverified items are marked as such in the output; Sai queues blockers instead of guessing owners, amounts or dates. Refine in the task Chat, then consider Set as recurring only after a correct watched run.
+
+## Copy-ready prompt
+
+```text
+Help me with pdf forms batch.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

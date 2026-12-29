@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     eoq=math.sqrt(2*a.annual_demand*a.order_cost/a.holding_cost)
     orders=a.annual_demand/eoq
-    return f"EOQ: {eoq:.2f} units\norders per year: {orders:.2f}\nannual ordering+holding cost: {orders*a.order_cost+eoq/2*a.holding_cost:.2f}" 
+    return f"EOQ: {eoq:.2f} units\norders per year: {orders:.2f}\nannual ordering+holding cost: {orders*a.order_cost+eoq/2*a.holding_cost:.2f}"
 
 
 def main():

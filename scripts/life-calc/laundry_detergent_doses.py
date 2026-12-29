@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     doses=a.bottle_ml/a.dose_ml
-    return f"doses per bottle: {doses:.1f}\ncost per wash: {a.bottle_price/doses:.3f}\nweeks per bottle: {doses/a.washes_per_week:.2f}" 
+    return f"doses per bottle: {doses:.1f}\ncost per wash: {a.bottle_price/doses:.3f}\nweeks per bottle: {doses/a.washes_per_week:.2f}"
 
 
 def main():

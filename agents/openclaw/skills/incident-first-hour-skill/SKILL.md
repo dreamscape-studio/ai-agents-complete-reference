@@ -1,6 +1,6 @@
 ---
 name: incident-first-hour-skill
-description: Skill: incident response first hour for OpenClaw — containing a compromised or misbehaving agent. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: incident response first hour for OpenClaw — containing a compromised or misbehaving agent. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: incident response first hour — OpenClaw

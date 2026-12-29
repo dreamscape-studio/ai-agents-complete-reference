@@ -1,6 +1,7 @@
 ---
 name: launch-readiness-checklist
 description: "Use to verify a product launch is ready across product, support, and marketing."
+license: MIT
 ---
 
 # Launch Readiness Checklist

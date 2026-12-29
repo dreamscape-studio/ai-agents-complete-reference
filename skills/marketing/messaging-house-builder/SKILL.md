@@ -1,6 +1,7 @@
 ---
 name: messaging-house-builder
 description: "Use to build a messaging house: roof promise, pillars, and proof points."
+license: MIT
 ---
 
 # Messaging House Builder

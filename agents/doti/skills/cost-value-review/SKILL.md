@@ -1,6 +1,6 @@
 ---
 name: doti-cost-value-review
-description: Cost Value Review with Doti, the texting AI assistant. Use when: You are deciding whether Doti earns its starting price.
+description: "Cost Value Review with Doti, the texting AI assistant. Use when: You are deciding whether Doti earns its starting price."
 ---
 
 # Cost Value Review (Doti)

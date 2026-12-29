@@ -1,6 +1,7 @@
 ---
 name: internal-link-architecture-planner
 description: "Use to plan internal links that help readers and search engines find key pages."
+license: MIT
 ---
 
 # Internal Link Architecture Planner

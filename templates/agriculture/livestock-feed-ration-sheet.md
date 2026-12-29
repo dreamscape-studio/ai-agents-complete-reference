@@ -32,7 +32,7 @@ Set a daily ration per head with ingredients, amounts, and cost.
 
 - [
 
-## 
+##
 
 
 ## ]; Ingredient
@@ -45,7 +45,7 @@ Set a daily ration per head with ingredients, amounts, and cost.
 
 - [
 
-## 
+##
 
 
 ## ]; Ingredient
@@ -58,7 +58,7 @@ Set a daily ration per head with ingredients, amounts, and cost.
 
 - [
 
-## 
+##
 
 
 ## ]

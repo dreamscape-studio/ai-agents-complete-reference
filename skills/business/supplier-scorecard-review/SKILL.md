@@ -1,6 +1,7 @@
 ---
 name: supplier-scorecard-review
 description: "Use to review supplier performance on quality, delivery, and cost."
+license: MIT
 ---
 
 # Supplier Scorecard Review

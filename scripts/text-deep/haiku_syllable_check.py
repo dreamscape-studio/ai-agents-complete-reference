@@ -25,7 +25,7 @@ def run(a):
             total+=max(1,groups)
         return total
     counts=[syl(l) for l in a.lines.split(";")]
-    return f"syllable counts: {counts}\n5-7-5: {counts==[5,7,5]}" 
+    return f"syllable counts: {counts}\n5-7-5: {counts==[5,7,5]}"
 
 
 def main():

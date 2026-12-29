@@ -1,6 +1,6 @@
 ---
 name: parenting-child-safety-home-audit
-description: Audit home safety by child age: choking, falls, poisons, water, and windows.
+description: "Audit home safety by child age: choking, falls, poisons, water, and windows."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: genspark-board-update-pack
-description: Use Genspark to produce a board update pack: one-page summary, metrics sheet and appendix, with credit budgeting and source checking built in.
+description: "Use Genspark to produce a board update pack: one-page summary, metrics sheet and appendix, with credit budgeting and source checking built in."
 ---
 
 # Board Update Pack with Genspark

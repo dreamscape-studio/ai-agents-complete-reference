@@ -35,29 +35,10 @@ Authorise named adults to collect a child from school.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Name
-
-
-## Relationship
-
-
-## Phone
-
-
-## ID type
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Name
@@ -73,10 +54,29 @@ Authorise named adults to collect a child from school.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Name
+
+
+## Relationship
+
+
+## Phone
+
+
+## ID type
+
+- [
+
+##
+
+
+##
 
 
 ## ]

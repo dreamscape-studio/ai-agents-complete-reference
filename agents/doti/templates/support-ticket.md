@@ -19,3 +19,16 @@ Never include: passwords or one-time codes
 
 ## Note
 Support is support@heydoti.co; privacy is privacy@heydoti.co.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | support ticket |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

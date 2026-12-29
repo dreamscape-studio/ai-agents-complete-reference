@@ -1,6 +1,6 @@
 ---
 name: baking-bread-subscription-service
-description: Run a weekly bread subscription: bake list, routes, payments, pauses.
+description: "Run a weekly bread subscription: bake list, routes, payments, pauses."
 license: MIT
 ---
 

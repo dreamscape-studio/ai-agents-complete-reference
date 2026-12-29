@@ -1,6 +1,7 @@
 ---
 name: large-format-print-prep
 description: "Use when preparing banners, posters, and signage for large-format printing."
+license: MIT
 ---
 
 # Large Format Print Prep

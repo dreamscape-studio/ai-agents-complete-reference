@@ -1,6 +1,7 @@
 ---
 name: sitemap-generation
 description: "Use when generating and maintaining XML sitemaps that reflect real site structure."
+license: MIT
 ---
 
 # Sitemap Generation

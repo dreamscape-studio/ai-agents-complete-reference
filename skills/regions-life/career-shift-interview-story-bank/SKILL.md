@@ -1,6 +1,6 @@
 ---
 name: career-shift-interview-story-bank
-description: Build an interview story bank: structured stories mapped to competencies and results.
+description: "Build an interview story bank: structured stories mapped to competencies and results."
 license: MIT
 ---
 

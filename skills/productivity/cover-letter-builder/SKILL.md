@@ -1,6 +1,7 @@
 ---
 name: cover-letter-builder
 description: "Use to write a cover letter that connects your proof to their problem."
+license: MIT
 ---
 
 # Cover Letter Builder

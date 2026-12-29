@@ -1,6 +1,7 @@
 ---
 name: calendar-event-creation-flow
 description: "Use when turning requests, forms, or messages into correctly detailed calendar events."
+license: MIT
 ---
 
 # Calendar Event Creation Flow

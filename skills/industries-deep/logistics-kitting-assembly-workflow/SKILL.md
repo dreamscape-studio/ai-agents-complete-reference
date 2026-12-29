@@ -1,6 +1,6 @@
 ---
 name: logistics-kitting-assembly-workflow
-description: Design kitting workflow: component staging, quality checks, and kit completeness.
+description: "Design kitting workflow: component staging, quality checks, and kit completeness."
 license: MIT
 ---
 

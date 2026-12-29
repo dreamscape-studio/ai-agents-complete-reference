@@ -1,6 +1,6 @@
 ---
 name: music-singing-voice-training-plan
-description: Train singing: breath, range, registers, repertoire, vocal health.
+description: "Train singing: breath, range, registers, repertoire, vocal health."
 license: MIT
 ---
 

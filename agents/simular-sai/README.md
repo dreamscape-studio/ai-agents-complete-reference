@@ -4,7 +4,7 @@
 
 **Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Simular Inc. or Sai. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. Vendor benchmark and efficiency figures are labelled vendor-reported.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Simular Inc. or Sai. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date. Vendor benchmark and efficiency figures are labelled vendor-reported.
 
 ## What it is
 
@@ -16,8 +16,8 @@ Sai, by Simular Inc., is a computer-use agent (vendor term: "robosecretary") tha
 | Type | Hosted computer-use agent / autonomous computer, plus Sai API for developers |
 | Runs on | Dedicated Windows or Linux cloud computer, or your own Mac or Windows device (BYOD); no macOS cloud computer documented |
 | Control | Live VM View, task-card plan approval, approval queue ("Sai Needs You"), approvals/results by iMessage, SMS or Telegram |
-| GitHub | No official public Sai product repository found; Simular's related open-source framework Agent S is public (13,338 stars, Apache-2.0, checked 2026-12-25) — that is not the Sai product |
-| Checked | 2026-12-25 |
+| GitHub | No official public Sai product repository found; Simular's related open-source framework Agent S is public (13,338 stars, Apache-2.0, checked 2026-12-29) — that is not the Sai product |
+| Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
 
@@ -84,3 +84,5 @@ Simular reports OSWorld 2.1 partial score 77.3% on a single run (79.38%/79.4% co
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Simular Sai's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

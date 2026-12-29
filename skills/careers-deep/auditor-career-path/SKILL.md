@@ -1,6 +1,6 @@
 ---
 name: auditor-career-path
-description: "Plan entry and progression as a external auditor, covering the entry route, core tools, and audit evidence, sampling, and opinion formation."
+description: "Plan entry and progression as an external auditor, covering the entry route, core tools, and audit evidence, sampling, and opinion formation."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / finance
 
 ## When to use
 
-You are entering, retraining into, or progressing as a External Auditor in finance, especially around audit evidence, sampling, and opinion formation. Use it to turn the entry route (accountancy qualification plus audit registration) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an External Auditor in finance, especially around audit evidence, sampling, and opinion formation. Use it to turn the entry route (accountancy qualification plus audit registration) into dated milestones with supervised evidence.
 
 ## Inputs
 

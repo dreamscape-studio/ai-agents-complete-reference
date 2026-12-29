@@ -1,6 +1,6 @@
 ---
 name: instinct-pharmacy-refill-admin
-description: Pharmacy refill admin with Instinct: coordinating prescription refill reminders and pickup.
+description: "Pharmacy refill admin with Instinct: coordinating prescription refill reminders and pickup."
 ---
 
 # Pharmacy refill admin — Instinct skill

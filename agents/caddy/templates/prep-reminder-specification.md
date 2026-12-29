@@ -21,3 +21,16 @@ Acting on an ambiguous reading of prep reminder specification — template witho
 ## Refinement loop
 
 After the first run, tell Caddy what was noise and what was missing. Proactive help only stays welcome if its thresholds match your life.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | prep reminder specification |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

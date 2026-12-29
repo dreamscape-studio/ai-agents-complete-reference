@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     total=a.bill*(1+a.tip_percent/100); each=total/a.people; rounded=math.ceil(each)
-    return f"total with tip: {total:.2f}\nexact each: {each:.2f}\nrounded up each: {rounded:.2f} (collects {rounded*a.people:.2f})" 
+    return f"total with tip: {total:.2f}\nexact each: {each:.2f}\nrounded up each: {rounded:.2f} (collects {rounded*a.people:.2f})"
 
 
 def main():

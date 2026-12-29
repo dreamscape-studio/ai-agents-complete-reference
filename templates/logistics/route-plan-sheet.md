@@ -38,13 +38,13 @@ Plan a multi-stop delivery route with windows, loads, and driver hours.
 
 - [1
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Stop
@@ -63,13 +63,13 @@ Plan a multi-stop delivery route with windows, loads, and driver hours.
 
 - [2
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Stop
@@ -88,13 +88,13 @@ Plan a multi-stop delivery route with windows, loads, and driver hours.
 
 - [3
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

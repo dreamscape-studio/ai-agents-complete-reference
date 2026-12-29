@@ -11,10 +11,10 @@ Call Errand Script
 Purpose: Script for a delegated phone call.
 Fields: Number, questions, banned commitments, capture fields
 
-- Questions prioritised: 
-- Commitments banned by name: 
-- Verbatim capture fields: 
-- Summary format defined: 
+- Questions prioritised:
+- Commitments banned by name:
+- Verbatim capture fields:
+- Summary format defined:
 Guardrail: No identity-verification calls delegated.
 Result wanted: Trustworthy call reports
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | call errand script |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

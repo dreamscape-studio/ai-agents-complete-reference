@@ -20,7 +20,7 @@ def run(a):
     x,y=a.semi_major,a.semi_minor; area=math.pi*x*y
     h=((x-y)/(x+y))**2; per=math.pi*(x+y)*(1+3*h/(10+math.sqrt(4-3*h)))
     ecc=math.sqrt(1-(min(x,y)/max(x,y))**2)
-    return f"area: {area:.6f}\nperimeter approx: {per:.6f}\neccentricity: {ecc:.6f}" 
+    return f"area: {area:.6f}\nperimeter approx: {per:.6f}\neccentricity: {ecc:.6f}"
 
 
 def main():

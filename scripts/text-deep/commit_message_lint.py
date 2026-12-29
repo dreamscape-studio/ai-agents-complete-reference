@@ -22,7 +22,7 @@ def run(a):
     if msg.endswith("."): issues.append("trailing period")
     if msg and not msg[0].isupper(): issues.append("not capitalised")
     if re.match(r"(?i)(added|adds|adding|fixed|fixes|changed)\b",msg): issues.append("prefer imperative mood")
-    return f"subject: {msg}\nlength: {len(msg)}\nissues: {issues or 'none'}" 
+    return f"subject: {msg}\nlength: {len(msg)}\nissues: {issues or 'none'}"
 
 
 def main():

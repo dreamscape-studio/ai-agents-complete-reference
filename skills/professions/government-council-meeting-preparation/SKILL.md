@@ -1,6 +1,6 @@
 ---
 name: government-council-meeting-preparation
-description: Prepare for public meetings: agenda, papers, questions, and speaking notes.
+description: "Prepare for public meetings: agenda, papers, questions, and speaking notes."
 license: MIT
 ---
 

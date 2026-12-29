@@ -17,3 +17,16 @@ Urgent breaks quiet hours only if: [definition]
 
 ## Note
 Batching protects attention; urgency definition protects safety.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | digest format |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

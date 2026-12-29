@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: throwaway-prototype
-description: A throwaway prototype answering one design question, then deleted: cheapest certainty before real building.
+description: "A throwaway prototype answering one design question, then deleted: cheapest certainty before real building."
 ---
 
 # Throwaway Prototype

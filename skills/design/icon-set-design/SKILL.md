@@ -1,6 +1,7 @@
 ---
 name: icon-set-design
 description: "Use when designing a consistent icon set with one grid, stroke, and metaphor language."
+license: MIT
 ---
 
 # Icon Set Design

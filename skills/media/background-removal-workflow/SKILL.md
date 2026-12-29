@@ -1,6 +1,7 @@
 ---
 name: background-removal-workflow
 description: "Use when cutting out subjects cleanly for product shots, composites, or design."
+license: MIT
 ---
 
 # Background Removal Workflow

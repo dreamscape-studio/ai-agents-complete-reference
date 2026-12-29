@@ -1,6 +1,6 @@
 ---
 name: hark-pro-volunteering-rota
-description: Volunteering rota with Hark Pro: coordinating a volunteering rota with shift swaps and reminders.
+description: "Volunteering rota with Hark Pro: coordinating a volunteering rota with shift swaps and reminders."
 ---
 
 # Volunteering rota — Hark Pro skill

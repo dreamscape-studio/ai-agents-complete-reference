@@ -1,6 +1,7 @@
 ---
 name: customer-case-study-builder
 description: "Use to write a customer case study with challenge, solution, and measured results."
+license: MIT
 ---
 
 # Customer Case Study Builder

@@ -1,6 +1,7 @@
 ---
 name: ad-copy-variant-generator
 description: "Use to generate ad copy variants for testing angles systematically."
+license: MIT
 ---
 
 # Ad Copy Variant Generator

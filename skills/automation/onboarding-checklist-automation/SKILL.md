@@ -1,6 +1,7 @@
 ---
 name: onboarding-checklist-automation
 description: "Use when automating new-hire tasks across IT, HR, and managers."
+license: MIT
 ---
 
 # Employee Onboarding Checklist Automation

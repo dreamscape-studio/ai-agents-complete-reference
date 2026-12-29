@@ -64,7 +64,7 @@
 | [Approval Escalation Flow](automation/approval-escalation-flow/SKILL.md) | Use when escalating stalled approvals through management levels automatically. |
 | [Archive Old Files Policy](automation/archive-old-files-policy/SKILL.md) | Use when defining rules to archive stale project files out of active storage. |
 | [Audio Transcription Pipeline](automation/audio-transcription-pipeline/SKILL.md) | Use when transcribing recordings automatically with speaker labels and review steps. |
-| [Automation Architect](automation/automation-ai-automation-architect/SKILL.md) | Use when: Designing reliable workflows that mix APIs, events, agents, and human approval (for example n8n or Z |
+| [Automation Architect](automation/automation-ai-automation-architect/SKILL.md) | Use when: Designing reliable workflows that mix APIs, events, agents, and human approval (for example n8n or Zapier style automation). |
 | [Backup Verification Checks](automation/backup-verification-checks/SKILL.md) | Use when automatically verifying backups completed, are intact, and can restore. |
 | [Broken Link Checker](automation/broken-link-checker/SKILL.md) | Use when scanning sites and documents for dead links on a schedule. |
 | [Calendar Event Creation Flow](automation/calendar-event-creation-flow/SKILL.md) | Use when turning requests, forms, or messages into correctly detailed calendar events. |
@@ -221,212 +221,212 @@
 
 | Item | Description |
 |---|---|
-| [Accountant Career Path](careers-deep/accountant-career-path/SKILL.md) | Plan entry and progression as a accountant, covering the entry route, core tools, and financial statements, ta |
-| [Actuary Career Path](careers-deep/actuary-career-path/SKILL.md) | Plan entry and progression as a actuary, covering the entry route, core tools, and reserving, pricing models,  |
-| [Admissions Officer Career Path](careers-deep/admissions-officer-career-path/SKILL.md) | Plan entry and progression as a admissions officer, covering the entry route, core tools, and application proc |
-| [Aerospace Engineer Career Path](careers-deep/aerospace-engineer-career-path/SKILL.md) | Plan entry and progression as a aerospace engineer, covering the entry route, core tools, and airframe, propul |
-| [Air Traffic Controller Career Path](careers-deep/air-traffic-controller-career-path/SKILL.md) | Plan entry and progression as a air traffic controller, covering the entry route, core tools, and separation o |
-| [Aircraft Maintenance Engineer Career Path](careers-deep/aircraft-maintenance-engineer-career-path/SKILL.md) | Plan entry and progression as a aircraft maintenance engineer, covering the entry route, core tools, and line  |
-| [Airline Pilot Career Path](careers-deep/airline-pilot-career-path/SKILL.md) | Plan entry and progression as a airline pilot, covering the entry route, core tools, and flight operation, che |
-| [Ambulance Technician Career Path](careers-deep/ambulance-technician-career-path/SKILL.md) | Plan entry and progression as a ambulance technician, covering the entry route, core tools, and patient assess |
-| [Animator Career Path](careers-deep/animator-career-path/SKILL.md) | Plan entry and progression as a animator, covering the entry route, core tools, and character animation and mo |
-| [Aquaculturist Career Path](careers-deep/aquaculturist-career-path/SKILL.md) | Plan entry and progression as a aquaculturist, covering the entry route, core tools, and fish farming, water q |
-| [Arborist Career Path](careers-deep/arborist-career-path/SKILL.md) | Plan entry and progression as a arborist, covering the entry route, core tools, and tree climbing, pruning, an |
-| [Architect Career Path](careers-deep/architect-career-path/SKILL.md) | Plan entry and progression as a architect, covering the entry route, core tools, and concept design, planning, |
-| [Archivist Career Path](careers-deep/archivist-career-path/SKILL.md) | Plan entry and progression as a archivist, covering the entry route, core tools, and appraisal, cataloguing, a |
-| [Audiologist Career Path](careers-deep/audiologist-career-path/SKILL.md) | Plan entry and progression as a audiologist, covering the entry route, core tools, and hearing assessment and  |
-| [External Auditor Career Path](careers-deep/auditor-career-path/SKILL.md) | Plan entry and progression as a external auditor, covering the entry route, core tools, and audit evidence, sa |
-| [Auto Electrician Career Path](careers-deep/auto-electrician-career-path/SKILL.md) | Plan entry and progression as a auto electrician, covering the entry route, core tools, and wiring faults, cha |
-| [Baker Career Path](careers-deep/baker-career-path/SKILL.md) | Plan entry and progression as a baker, covering the entry route, core tools, and bread production schedules an |
-| [Barista Career Path](careers-deep/barista-career-path/SKILL.md) | Plan entry and progression as a barista, covering the entry route, core tools, and espresso extraction, milk t |
-| [Barrister Career Path](careers-deep/barrister-career-path/SKILL.md) | Plan entry and progression as a barrister, covering the entry route, core tools, and advocacy, opinions, and c |
-| [Benefits Adviser Career Path](careers-deep/benefits-adviser-career-path/SKILL.md) | Plan entry and progression as a benefits adviser, covering the entry route, core tools, and welfare benefits c |
-| [BIM Coordinator Career Path](careers-deep/bim-coordinator-career-path/SKILL.md) | Plan entry and progression as a bim coordinator, covering the entry route, core tools, and model federation, c |
-| [Biomedical Engineer Career Path](careers-deep/biomedical-engineer-career-path/SKILL.md) | Plan entry and progression as a biomedical engineer, covering the entry route, core tools, and medical device  |
-| [Blacksmith Career Path](careers-deep/blacksmith-career-path/SKILL.md) | Plan entry and progression as a blacksmith, covering the entry route, core tools, and forging, heat treatment, |
-| [Bookkeeper Career Path](careers-deep/bookkeeper-career-path/SKILL.md) | Plan entry and progression as a bookkeeper, covering the entry route, core tools, and ledgers, reconciliations |
-| [Border Force Officer Career Path](careers-deep/border-force-officer-career-path/SKILL.md) | Plan entry and progression as a border force officer, covering the entry route, core tools, and passport contr |
-| [Bricklayer Career Path](careers-deep/bricklayer-career-path/SKILL.md) | Plan entry and progression as a bricklayer, covering the entry route, core tools, and brick and blockwork to l |
-| [Building Surveyor Career Path](careers-deep/building-surveyor-career-path/SKILL.md) | Plan entry and progression as a building surveyor, covering the entry route, core tools, and defect diagnosis  |
-| [Bus Driver Career Path](careers-deep/bus-driver-career-path/SKILL.md) | Plan entry and progression as a bus driver, covering the entry route, core tools, and safe driving, passenger  |
-| [Butcher Career Path](careers-deep/butcher-career-path/SKILL.md) | Plan entry and progression as a butcher, covering the entry route, core tools, and carcass breakdown, retail c |
-| [Cabin Crew Career Path](careers-deep/cabin-crew-career-path/SKILL.md) | Plan entry and progression as a cabin crew, covering the entry route, core tools, and safety demonstrations, c |
-| [CAD Technician Career Path](careers-deep/cad-technician-career-path/SKILL.md) | Plan entry and progression as a cad technician, covering the entry route, core tools, and production drawings  |
-| [Emergency Call Handler Career Path](careers-deep/call-handler-emergency-career-path/SKILL.md) | Plan entry and progression as a emergency call handler, covering the entry route, core tools, and 999 call tri |
-| [Careers Adviser Career Path](careers-deep/careers-adviser-career-path/SKILL.md) | Plan entry and progression as a careers adviser, covering the entry route, core tools, and impartial guidance  |
-| [Carpenter Career Path](careers-deep/carpenter-career-path/SKILL.md) | Plan entry and progression as a carpenter, covering the entry route, core tools, and first and second fix join |
-| [Chef Career Path](careers-deep/chef-career-path/SKILL.md) | Plan entry and progression as a chef, covering the entry route, core tools, and menu execution, kitchen brigad |
-| [Chemical Engineer Career Path](careers-deep/chemical-engineer-career-path/SKILL.md) | Plan entry and progression as a chemical engineer, covering the entry route, core tools, and process design, H |
-| [Chimney Sweep Career Path](careers-deep/chimney-sweep-career-path/SKILL.md) | Plan entry and progression as a chimney sweep, covering the entry route, core tools, and flue sweeping, CCTV i |
-| [Civil Engineer Career Path](careers-deep/civil-engineer-career-path/SKILL.md) | Plan entry and progression as a civil engineer, covering the entry route, core tools, and drainage, highways,  |
-| [Insurance Claims Handler Career Path](careers-deep/claims-handler-career-path/SKILL.md) | Plan entry and progression as a insurance claims handler, covering the entry route, core tools, and first noti |
-| [Clinical Psychologist Career Path](careers-deep/clinical-psychologist-career-path/SKILL.md) | Plan entry and progression as a clinical psychologist, covering the entry route, core tools, and psychological |
-| [Cloud Architect Career Path](careers-deep/cloud-architect-career-path/SKILL.md) | Plan entry and progression as a cloud architect, covering the entry route, core tools, and landing zones, cost |
-| [CNC Machinist Career Path](careers-deep/cnc-machinist-career-path/SKILL.md) | Plan entry and progression as a cnc machinist, covering the entry route, core tools, and setting, programming, |
-| [Coastguard Officer Career Path](careers-deep/coastguard-officer-career-path/SKILL.md) | Plan entry and progression as a coastguard officer, covering the entry route, core tools, and maritime search- |
-| [Commercial Beekeeper Career Path](careers-deep/commercial-beekeeper-career-path/SKILL.md) | Plan entry and progression as a commercial beekeeper, covering the entry route, core tools, and apiary managem |
-| [Compliance Officer Career Path](careers-deep/compliance-officer-career-path/SKILL.md) | Plan entry and progression as a compliance officer, covering the entry route, core tools, and regulatory monit |
-| [Hotel Concierge Career Path](careers-deep/concierge-career-path/SKILL.md) | Plan entry and progression as a hotel concierge, covering the entry route, core tools, and guest requests, loc |
-| [Concrete Finisher Career Path](careers-deep/concrete-finisher-career-path/SKILL.md) | Plan entry and progression as a concrete finisher, covering the entry route, core tools, and placing, levellin |
-| [Conservation Officer Career Path](careers-deep/conservation-officer-career-path/SKILL.md) | Plan entry and progression as a conservation officer, covering the entry route, core tools, and reserve manage |
-| [Conveyancer Career Path](careers-deep/conveyancer-career-path/SKILL.md) | Plan entry and progression as a conveyancer, covering the entry route, core tools, and residential property tr |
-| [Copywriter Career Path](careers-deep/copywriter-career-path/SKILL.md) | Plan entry and progression as a copywriter, covering the entry route, core tools, and advertising, web, and br |
-| [Counsellor Career Path](careers-deep/counsellor-career-path/SKILL.md) | Plan entry and progression as a counsellor, covering the entry route, core tools, and contracted talking-thera |
-| [Crime Scene Investigator Career Path](careers-deep/crime-scene-investigator-career-path/SKILL.md) | Plan entry and progression as a crime scene investigator, covering the entry route, core tools, and scene exam |
-| [Customer Success Manager Career Path](careers-deep/customer-success-manager-career-path/SKILL.md) | Plan entry and progression as a customer success manager, covering the entry route, core tools, and onboarding |
-| [Customs Officer Career Path](careers-deep/customs-officer-career-path/SKILL.md) | Plan entry and progression as a customs officer, covering the entry route, core tools, and import controls, ex |
-| [Cybersecurity Analyst Career Path](careers-deep/cybersecurity-analyst-career-path/SKILL.md) | Plan entry and progression as a cybersecurity analyst, covering the entry route, core tools, and alert triage, |
-| [Data Analyst Career Path](careers-deep/data-analyst-career-path/SKILL.md) | Plan entry and progression as a data analyst, covering the entry route, core tools, and dashboards, cohort ana |
-| [Demolition Operative Career Path](careers-deep/demolition-operative-career-path/SKILL.md) | Plan entry and progression as a demolition operative, covering the entry route, core tools, and soft strip and |
-| [Dental Hygienist Career Path](careers-deep/dental-hygienist-career-path/SKILL.md) | Plan entry and progression as a dental hygienist, covering the entry route, core tools, and periodontal therap |
-| [Dentist Career Path](careers-deep/dentist-career-path/SKILL.md) | Plan entry and progression as a dentist, covering the entry route, core tools, and diagnosis, restorative trea |
-| [Detective Career Path](careers-deep/detective-career-path/SKILL.md) | Plan entry and progression as a detective, covering the entry route, core tools, and serious-crime investigati |
-| [DevOps Engineer Career Path](careers-deep/devops-engineer-career-path/SKILL.md) | Plan entry and progression as a devops engineer, covering the entry route, core tools, and CI/CD pipelines and |
-| [Dietitian Career Path](careers-deep/dietitian-career-path/SKILL.md) | Plan entry and progression as a dietitian, covering the entry route, core tools, and medical nutrition therapy |
-| [Dog Groomer Career Path](careers-deep/dog-groomer-career-path/SKILL.md) | Plan entry and progression as a dog groomer, covering the entry route, core tools, and coat care, bathing, and |
-| [Early Years Practitioner Career Path](careers-deep/early-years-practitioner-career-path/SKILL.md) | Plan entry and progression as a early years practitioner, covering the entry route, core tools, and play-based |
-| [Ecologist Career Path](careers-deep/ecologist-career-path/SKILL.md) | Plan entry and progression as a ecologist, covering the entry route, core tools, and habitat surveys and prote |
-| [E-Learning Developer Career Path](careers-deep/elearning-developer-career-path/SKILL.md) | Plan entry and progression as a e-learning developer, covering the entry route, core tools, and interactive mo |
-| [Electoral Services Officer Career Path](careers-deep/electoral-services-officer-career-path/SKILL.md) | Plan entry and progression as a electoral services officer, covering the entry route, core tools, and voter re |
-| [Electrical Engineer Career Path](careers-deep/electrical-engineer-career-path/SKILL.md) | Plan entry and progression as a electrical engineer, covering the entry route, core tools, and power distribut |
-| [Electrician Career Path](careers-deep/electrician-career-path/SKILL.md) | Plan entry and progression as a electrician, covering the entry route, core tools, and installation, testing,  |
-| [Energy Adviser Career Path](careers-deep/energy-adviser-career-path/SKILL.md) | Plan entry and progression as a energy adviser, covering the entry route, core tools, and home energy advice a |
-| [Environmental Engineer Career Path](careers-deep/environmental-engineer-career-path/SKILL.md) | Plan entry and progression as a environmental engineer, covering the entry route, core tools, and water treatm |
-| [Environmental Health Officer Career Path](careers-deep/environmental-health-officer-career-path/SKILL.md) | Plan entry and progression as a environmental health officer, covering the entry route, core tools, and food h |
-| [Event Manager Career Path](careers-deep/event-manager-career-path/SKILL.md) | Plan entry and progression as a event manager, covering the entry route, core tools, and event planning, suppl |
-| [Executive Assistant Career Path](careers-deep/executive-assistant-career-path/SKILL.md) | Plan entry and progression as a executive assistant, covering the entry route, core tools, and diary, travel,  |
-| [Metal Fabricator Career Path](careers-deep/fabricator-career-path/SKILL.md) | Plan entry and progression as a metal fabricator, covering the entry route, core tools, and marking out, cutti |
-| [Farmer Career Path](careers-deep/farmer-career-path/SKILL.md) | Plan entry and progression as a farmer, covering the entry route, core tools, and crop and livestock productio |
-| [Farrier Career Path](careers-deep/farrier-career-path/SKILL.md) | Plan entry and progression as a farrier, covering the entry route, core tools, and hoof trimming and shoeing o |
-| [Financial Adviser Career Path](careers-deep/financial-adviser-career-path/SKILL.md) | Plan entry and progression as a financial adviser, covering the entry route, core tools, and regulated investm |
-| [Firefighter Career Path](careers-deep/firefighter-career-path/SKILL.md) | Plan entry and progression as a firefighter, covering the entry route, core tools, and firefighting, rescue, a |
-| [Floor Layer Career Path](careers-deep/floor-layer-career-path/SKILL.md) | Plan entry and progression as a floor layer, covering the entry route, core tools, and vinyl, laminate, and ti |
-| [Forensic Scientist Career Path](careers-deep/forensic-scientist-career-path/SKILL.md) | Plan entry and progression as a forensic scientist, covering the entry route, core tools, and laboratory analy |
-| [Forester Career Path](careers-deep/forester-career-path/SKILL.md) | Plan entry and progression as a forester, covering the entry route, core tools, and woodland management, thinn |
-| [Further Education Lecturer Career Path](careers-deep/further-education-lecturer-career-path/SKILL.md) | Plan entry and progression as a further education lecturer, covering the entry route, core tools, and vocation |
-| [Gas Engineer Career Path](careers-deep/gas-engineer-career-path/SKILL.md) | Plan entry and progression as a gas engineer, covering the entry route, core tools, and boiler servicing and g |
-| [Geotechnical Engineer Career Path](careers-deep/geotechnical-engineer-career-path/SKILL.md) | Plan entry and progression as a geotechnical engineer, covering the entry route, core tools, and ground invest |
-| [GIS Analyst Career Path](careers-deep/gis-analyst-career-path/SKILL.md) | Plan entry and progression as a gis analyst, covering the entry route, core tools, and spatial analysis and ma |
-| [Glazier Career Path](careers-deep/glazier-career-path/SKILL.md) | Plan entry and progression as a glazier, covering the entry route, core tools, and glass measurement, cutting, |
-| [Graphic Designer Career Path](careers-deep/graphic-designer-career-path/SKILL.md) | Plan entry and progression as a graphic designer, covering the entry route, core tools, and brand, print, and  |
-| [Groundworker Career Path](careers-deep/groundworker-career-path/SKILL.md) | Plan entry and progression as a groundworker, covering the entry route, core tools, and excavation, drainage,  |
-| [Health Social Worker Career Path](careers-deep/health-social-worker-career-path/SKILL.md) | Plan entry and progression as a health social worker, covering the entry route, core tools, and hospital disch |
-| [Health Visitor Career Path](careers-deep/health-visitor-career-path/SKILL.md) | Plan entry and progression as a health visitor, covering the entry route, core tools, and universal child heal |
-| [HGV Driver Career Path](careers-deep/hgv-driver-career-path/SKILL.md) | Plan entry and progression as a hgv driver, covering the entry route, core tools, and long-haul driving, load  |
-| [Horticulturist Career Path](careers-deep/horticulturist-career-path/SKILL.md) | Plan entry and progression as a horticulturist, covering the entry route, core tools, and plant production, pr |
-| [Hotel Manager Career Path](careers-deep/hotel-manager-career-path/SKILL.md) | Plan entry and progression as a hotel manager, covering the entry route, core tools, and rooms, revenue, and g |
-| [Housing Officer Career Path](careers-deep/housing-officer-career-path/SKILL.md) | Plan entry and progression as a housing officer, covering the entry route, core tools, and tenancy management, |
-| [HR Adviser Career Path](careers-deep/hr-adviser-career-path/SKILL.md) | Plan entry and progression as a hr adviser, covering the entry route, core tools, and employee relations cases |
-| [HVAC Technician Career Path](careers-deep/hvac-technician-career-path/SKILL.md) | Plan entry and progression as a hvac technician, covering the entry route, core tools, and air-conditioning an |
-| [Hydrographic Surveyor Career Path](careers-deep/hydrographic-surveyor-career-path/SKILL.md) | Plan entry and progression as a hydrographic surveyor, covering the entry route, core tools, and seabed mappin |
-| [Illustrator Career Path](careers-deep/illustrator-career-path/SKILL.md) | Plan entry and progression as a illustrator, covering the entry route, core tools, and editorial and publishin |
-| [Instructional Designer Career Path](careers-deep/instructional-designer-career-path/SKILL.md) | Plan entry and progression as a instructional designer, covering the entry route, core tools, and learning obj |
-| [Instrumental Music Teacher Career Path](careers-deep/instrumental-music-teacher-career-path/SKILL.md) | Plan entry and progression as a instrumental music teacher, covering the entry route, core tools, and one-to-o |
-| [Insurance Underwriter Career Path](careers-deep/insurance-underwriter-career-path/SKILL.md) | Plan entry and progression as a insurance underwriter, covering the entry route, core tools, and risk selectio |
-| [Interpreter Career Path](careers-deep/interpreter-career-path/SKILL.md) | Plan entry and progression as a interpreter, covering the entry route, core tools, and consecutive and simulta |
-| [IT Support Technician Career Path](careers-deep/it-support-technician-career-path/SKILL.md) | Plan entry and progression as a it support technician, covering the entry route, core tools, and helpdesk tria |
-| [Land Surveyor Career Path](careers-deep/land-surveyor-career-path/SKILL.md) | Plan entry and progression as a land surveyor, covering the entry route, core tools, and topographic, boundary |
-| [Landscape Architect Career Path](careers-deep/landscape-architect-career-path/SKILL.md) | Plan entry and progression as a landscape architect, covering the entry route, core tools, and public realm, p |
-| [Public Librarian Career Path](careers-deep/librarian-career-path/SKILL.md) | Plan entry and progression as a public librarian, covering the entry route, core tools, and reader development |
-| [Lifeguard Career Path](careers-deep/lifeguard-career-path/SKILL.md) | Plan entry and progression as a lifeguard, covering the entry route, core tools, and pool supervision, rescue, |
-| [Lift Engineer Career Path](careers-deep/lift-engineer-career-path/SKILL.md) | Plan entry and progression as a lift engineer, covering the entry route, core tools, and lift installation, ma |
-| [Lighting Technician Career Path](careers-deep/lighting-technician-career-path/SKILL.md) | Plan entry and progression as a lighting technician, covering the entry route, core tools, and rigging, focusi |
-| [Locksmith Career Path](careers-deep/locksmith-career-path/SKILL.md) | Plan entry and progression as a locksmith, covering the entry route, core tools, and non-destructive entry, lo |
-| [Logistics Manager Career Path](careers-deep/logistics-manager-career-path/SKILL.md) | Plan entry and progression as a logistics manager, covering the entry route, core tools, and transport plannin |
-| [Marine Engineer Career Path](careers-deep/marine-engineer-career-path/SKILL.md) | Plan entry and progression as a marine engineer, covering the entry route, core tools, and ship propulsion, au |
-| [Marketing Executive Career Path](careers-deep/marketing-executive-career-path/SKILL.md) | Plan entry and progression as a marketing executive, covering the entry route, core tools, and campaign planni |
-| [Mechanical Engineer Career Path](careers-deep/mechanical-engineer-career-path/SKILL.md) | Plan entry and progression as a mechanical engineer, covering the entry route, core tools, and machinery, HVAC |
-| [Medical Laboratory Scientist Career Path](careers-deep/medical-laboratory-scientist-career-path/SKILL.md) | Plan entry and progression as a medical laboratory scientist, covering the entry route, core tools, and haemat |
-| [Retail Merchandiser Career Path](careers-deep/merchandiser-career-path/SKILL.md) | Plan entry and progression as a retail merchandiser, covering the entry route, core tools, and range planning, |
-| [Midwife Career Path](careers-deep/midwife-career-path/SKILL.md) | Plan entry and progression as a midwife, covering the entry route, core tools, and continuity-of-carer antenat |
-| [Mortgage Adviser Career Path](careers-deep/mortgage-adviser-career-path/SKILL.md) | Plan entry and progression as a mortgage adviser, covering the entry route, core tools, and affordability asse |
-| [Museum Curator Career Path](careers-deep/museum-curator-career-path/SKILL.md) | Plan entry and progression as a museum curator, covering the entry route, core tools, and collection research, |
-| [Museum Educator Career Path](careers-deep/museum-educator-career-path/SKILL.md) | Plan entry and progression as a museum educator, covering the entry route, core tools, and school workshops an |
-| [Network Engineer Career Path](careers-deep/network-engineer-career-path/SKILL.md) | Plan entry and progression as a network engineer, covering the entry route, core tools, and routing, switching |
-| [Occupational Therapist Career Path](careers-deep/occupational-therapist-career-path/SKILL.md) | Plan entry and progression as a occupational therapist, covering the entry route, core tools, and home and wor |
-| [Office Manager Career Path](careers-deep/office-manager-career-path/SKILL.md) | Plan entry and progression as a office manager, covering the entry route, core tools, and facilities, supplier |
-| [Operating Department Practitioner Career Path](careers-deep/operating-department-practitioner-career-path/SKILL.md) | Plan entry and progression as a operating department practitioner, covering the entry route, core tools, and a |
-| [Optometrist Career Path](careers-deep/optometrist-career-path/SKILL.md) | Plan entry and progression as a optometrist, covering the entry route, core tools, and refraction and ocular h |
-| [Painter and Decorator Career Path](careers-deep/painter-decorator-career-path/SKILL.md) | Plan entry and progression as a painter and decorator, covering the entry route, core tools, and surface prepa |
-| [Paralegal Career Path](careers-deep/paralegal-career-path/SKILL.md) | Plan entry and progression as a paralegal, covering the entry route, core tools, and disclosure, bundles, and  |
-| [Paramedic Career Path](careers-deep/paramedic-career-path/SKILL.md) | Plan entry and progression as a paramedic, covering the entry route, core tools, and scene assessment and time |
-| [Pastry Chef Career Path](careers-deep/pastry-chef-career-path/SKILL.md) | Plan entry and progression as a pastry chef, covering the entry route, core tools, and desserts, breads, and c |
-| [Payroll Officer Career Path](careers-deep/payroll-officer-career-path/SKILL.md) | Plan entry and progression as a payroll officer, covering the entry route, core tools, and pay runs, statutory |
-| [Pharmacist Career Path](careers-deep/pharmacist-career-path/SKILL.md) | Plan entry and progression as a pharmacist, covering the entry route, core tools, and clinical checking of pre |
-| [Pharmacy Technician Career Path](careers-deep/pharmacy-technician-career-path/SKILL.md) | Plan entry and progression as a pharmacy technician, covering the entry route, core tools, and dispensing accu |
-| [Photographer Career Path](careers-deep/photographer-career-path/SKILL.md) | Plan entry and progression as a photographer, covering the entry route, core tools, and commercial shoots, lig |
-| [Physician Associate Career Path](careers-deep/physician-associate-career-path/SKILL.md) | Plan entry and progression as a physician associate, covering the entry route, core tools, and supervised hist |
-| [Physiotherapist Career Path](careers-deep/physiotherapist-career-path/SKILL.md) | Plan entry and progression as a physiotherapist, covering the entry route, core tools, and rehabilitation exer |
-| [Plasterer Career Path](careers-deep/plasterer-career-path/SKILL.md) | Plan entry and progression as a plasterer, covering the entry route, core tools, and skimming, rendering, and  |
-| [Plumber Career Path](careers-deep/plumber-career-path/SKILL.md) | Plan entry and progression as a plumber, covering the entry route, core tools, and water, heating, and drainag |
-| [Podiatrist Career Path](careers-deep/podiatrist-career-path/SKILL.md) | Plan entry and progression as a podiatrist, covering the entry route, core tools, and diabetic foot risk asses |
-| [Police Officer Career Path](careers-deep/police-officer-career-path/SKILL.md) | Plan entry and progression as a police officer, covering the entry route, core tools, and response policing, e |
-| [Public Relations Officer Career Path](careers-deep/pr-officer-career-path/SKILL.md) | Plan entry and progression as a public relations officer, covering the entry route, core tools, and media rela |
-| [Primary School Teacher Career Path](careers-deep/primary-school-teacher-career-path/SKILL.md) | Plan entry and progression as a primary school teacher, covering the entry route, core tools, and phonics, num |
-| [Prison Officer Career Path](careers-deep/prison-officer-career-path/SKILL.md) | Plan entry and progression as a prison officer, covering the entry route, core tools, and custody, rehabilitat |
-| [Probation Officer Career Path](careers-deep/probation-officer-career-path/SKILL.md) | Plan entry and progression as a probation officer, covering the entry route, core tools, and offender supervis |
-| [Procurement Officer Career Path](careers-deep/procurement-officer-career-path/SKILL.md) | Plan entry and progression as a procurement officer, covering the entry route, core tools, and tendering, supp |
-| [Product Manager Career Path](careers-deep/product-manager-career-path/SKILL.md) | Plan entry and progression as a product manager, covering the entry route, core tools, and roadmaps, discovery |
-| [Prosthetist and Orthotist Career Path](careers-deep/prosthetist-orthotist-career-path/SKILL.md) | Plan entry and progression as a prosthetist and orthotist, covering the entry route, core tools, and prostheti |
-| [Public Health Practitioner Career Path](careers-deep/public-health-practitioner-career-path/SKILL.md) | Plan entry and progression as a public health practitioner, covering the entry route, core tools, and health n |
-| [QA Engineer Career Path](careers-deep/qa-engineer-career-path/SKILL.md) | Plan entry and progression as a qa engineer, covering the entry route, core tools, and test strategy, automati |
-| [Quantity Surveyor Career Path](careers-deep/quantity-surveyor-career-path/SKILL.md) | Plan entry and progression as a quantity surveyor, covering the entry route, core tools, and cost plans, valua |
-| [Radiographer Career Path](careers-deep/radiographer-career-path/SKILL.md) | Plan entry and progression as a radiographer, covering the entry route, core tools, and diagnostic imaging wit |
-| [Rail Signaller Career Path](careers-deep/rail-signaller-career-path/SKILL.md) | Plan entry and progression as a rail signaller, covering the entry route, core tools, and signalling panels, b |
-| [Recruiter Career Path](careers-deep/recruiter-career-path/SKILL.md) | Plan entry and progression as a recruiter, covering the entry route, core tools, and sourcing, screening, and  |
-| [Refrigeration Technician Career Path](careers-deep/refrigeration-technician-career-path/SKILL.md) | Plan entry and progression as a refrigeration technician, covering the entry route, core tools, and commercial |
-| [Registered Nurse Career Path](careers-deep/registered-nurse-career-path/SKILL.md) | Plan entry and progression as a registered nurse, covering the entry route, core tools, and safe medication ro |
-| [Registrar of Births Deaths and Marriages Career Path](careers-deep/registrar-career-path/SKILL.md) | Plan entry and progression as a registrar of births deaths and marriages, covering the entry route, core tools |
-| [Retail Manager Career Path](careers-deep/retail-manager-career-path/SKILL.md) | Plan entry and progression as a retail manager, covering the entry route, core tools, and store operations, sh |
-| [Risk Analyst Career Path](careers-deep/risk-analyst-career-path/SKILL.md) | Plan entry and progression as a risk analyst, covering the entry route, core tools, and risk registers, contro |
-| [Roofer Career Path](careers-deep/roofer-career-path/SKILL.md) | Plan entry and progression as a roofer, covering the entry route, core tools, and pitched and flat roof repair |
-| [Sales Representative Career Path](careers-deep/sales-representative-career-path/SKILL.md) | Plan entry and progression as a sales representative, covering the entry route, core tools, and territory plan |
-| [Scaffolder Career Path](careers-deep/scaffolder-career-path/SKILL.md) | Plan entry and progression as a scaffolder, covering the entry route, core tools, and tube-and-fitting and sys |
-| [Secondary Mathematics Teacher Career Path](careers-deep/secondary-maths-teacher-career-path/SKILL.md) | Plan entry and progression as a secondary mathematics teacher, covering the entry route, core tools, and algeb |
-| [Security Officer Career Path](careers-deep/security-officer-career-path/SKILL.md) | Plan entry and progression as a security officer, covering the entry route, core tools, and patrols, access co |
-| [Special Educational Needs Teacher Career Path](careers-deep/send-teacher-career-path/SKILL.md) | Plan entry and progression as a special educational needs teacher, covering the entry route, core tools, and i |
-| [SEO Specialist Career Path](careers-deep/seo-specialist-career-path/SKILL.md) | Plan entry and progression as a seo specialist, covering the entry route, core tools, and technical audits, ke |
-| [Solicitor Career Path](careers-deep/solicitor-career-path/SKILL.md) | Plan entry and progression as a solicitor, covering the entry route, core tools, and client advice, drafting,  |
-| [Sommelier Career Path](careers-deep/sommelier-career-path/SKILL.md) | Plan entry and progression as a sommelier, covering the entry route, core tools, and wine list curation and ta |
-| [Sonographer Career Path](careers-deep/sonographer-career-path/SKILL.md) | Plan entry and progression as a sonographer, covering the entry route, core tools, and obstetric and abdominal |
-| [Sound Engineer Career Path](careers-deep/sound-engineer-career-path/SKILL.md) | Plan entry and progression as a sound engineer, covering the entry route, core tools, and live sound, recordin |
-| [Speech and Language Therapist Career Path](careers-deep/speech-language-therapist-career-path/SKILL.md) | Plan entry and progression as a speech and language therapist, covering the entry route, core tools, and swall |
-| [Sports Coach Career Path](careers-deep/sports-coach-career-path/SKILL.md) | Plan entry and progression as a sports coach, covering the entry route, core tools, and session planning and a |
-| [Stage Manager Career Path](careers-deep/stage-manager-career-path/SKILL.md) | Plan entry and progression as a stage manager, covering the entry route, core tools, and rehearsal reports, cu |
-| [Steel Fixer Career Path](careers-deep/steel-fixer-career-path/SKILL.md) | Plan entry and progression as a steel fixer, covering the entry route, core tools, and reinforcement cutting,  |
-| [Stonemason Career Path](careers-deep/stonemason-career-path/SKILL.md) | Plan entry and progression as a stonemason, covering the entry route, core tools, and banker masonry, fixing,  |
-| [Structural Engineer Career Path](careers-deep/structural-engineer-career-path/SKILL.md) | Plan entry and progression as a structural engineer, covering the entry route, core tools, and load paths, fou |
-| [Supply Chain Planner Career Path](careers-deep/supply-chain-planner-career-path/SKILL.md) | Plan entry and progression as a supply chain planner, covering the entry route, core tools, and demand forecas |
-| [Tax Adviser Career Path](careers-deep/tax-adviser-career-path/SKILL.md) | Plan entry and progression as a tax adviser, covering the entry route, core tools, and personal and business t |
-| [Teaching Assistant Career Path](careers-deep/teaching-assistant-career-path/SKILL.md) | Plan entry and progression as a teaching assistant, covering the entry route, core tools, and small-group inte |
-| [Technical Writer Career Path](careers-deep/technical-writer-career-path/SKILL.md) | Plan entry and progression as a technical writer, covering the entry route, core tools, and user guides, API r |
-| [Tiler Career Path](careers-deep/tiler-career-path/SKILL.md) | Plan entry and progression as a tiler, covering the entry route, core tools, and wall and floor tiling with wa |
-| [Tour Guide Career Path](careers-deep/tour-guide-career-path/SKILL.md) | Plan entry and progression as a tour guide, covering the entry route, core tools, and guided walks, storytelli |
-| [Trading Standards Officer Career Path](careers-deep/trading-standards-officer-career-path/SKILL.md) | Plan entry and progression as a trading standards officer, covering the entry route, core tools, and consumer  |
-| [Train Driver Career Path](careers-deep/train-driver-career-path/SKILL.md) | Plan entry and progression as a train driver, covering the entry route, core tools, and route knowledge, signa |
-| [Translator Career Path](careers-deep/translator-career-path/SKILL.md) | Plan entry and progression as a translator, covering the entry route, core tools, and written translation with |
-| [Travel Agent Career Path](careers-deep/travel-agent-career-path/SKILL.md) | Plan entry and progression as a travel agent, covering the entry route, core tools, and holiday sales, protect |
-| [University Lecturer Career Path](careers-deep/university-lecturer-career-path/SKILL.md) | Plan entry and progression as a university lecturer, covering the entry route, core tools, and teaching, resea |
-| [Urban Planner Career Path](careers-deep/urban-planner-career-path/SKILL.md) | Plan entry and progression as a urban planner, covering the entry route, core tools, and development managemen |
-| [UX Designer Career Path](careers-deep/ux-designer-career-path/SKILL.md) | Plan entry and progression as a ux designer, covering the entry route, core tools, and research, wireframes, a |
-| [Vehicle Mechanic Career Path](careers-deep/vehicle-mechanic-career-path/SKILL.md) | Plan entry and progression as a vehicle mechanic, covering the entry route, core tools, and diagnosis, servici |
-| [Veterinary Nurse Career Path](careers-deep/veterinary-nurse-career-path/SKILL.md) | Plan entry and progression as a veterinary nurse, covering the entry route, core tools, and anaesthesia monito |
-| [Veterinary Surgeon Career Path](careers-deep/veterinary-surgeon-career-path/SKILL.md) | Plan entry and progression as a veterinary surgeon, covering the entry route, core tools, and diagnosis, surge |
-| [Videographer Career Path](careers-deep/videographer-career-path/SKILL.md) | Plan entry and progression as a videographer, covering the entry route, core tools, and filming, sound, and ed |
-| [Voice Artist Career Path](careers-deep/voice-artist-career-path/SKILL.md) | Plan entry and progression as a voice artist, covering the entry route, core tools, and commercial, narration, |
-| [Warehouse Supervisor Career Path](careers-deep/warehouse-supervisor-career-path/SKILL.md) | Plan entry and progression as a warehouse supervisor, covering the entry route, core tools, and shift planning |
-| [Waste and Recycling Officer Career Path](careers-deep/waste-officer-career-path/SKILL.md) | Plan entry and progression as a waste and recycling officer, covering the entry route, core tools, and collect |
-| [Water Treatment Operator Career Path](careers-deep/water-treatment-operator-career-path/SKILL.md) | Plan entry and progression as a water treatment operator, covering the entry route, core tools, and drinking-w |
-| [Wedding Planner Career Path](careers-deep/wedding-planner-career-path/SKILL.md) | Plan entry and progression as a wedding planner, covering the entry route, core tools, and supplier coordinati |
-| [Welder Career Path](careers-deep/welder-career-path/SKILL.md) | Plan entry and progression as a welder, covering the entry route, core tools, and MIG, TIG, and MMA welding to |
-| [Youth Worker Career Path](careers-deep/youth-worker-career-path/SKILL.md) | Plan entry and progression as a youth worker, covering the entry route, core tools, and detached and centre-ba |
-| [Zookeeper Career Path](careers-deep/zookeeper-career-path/SKILL.md) | Plan entry and progression as a zookeeper, covering the entry route, core tools, and animal husbandry, enrichm |
+| [Accountant Career Path](careers-deep/accountant-career-path/SKILL.md) | Plan entry and progression as an accountant, covering the entry route, core tools, and financial statements, tax returns, and management accounts. |
+| [Actuary Career Path](careers-deep/actuary-career-path/SKILL.md) | Plan entry and progression as an actuary, covering the entry route, core tools, and reserving, pricing models, and capital calculations. |
+| [Admissions Officer Career Path](careers-deep/admissions-officer-career-path/SKILL.md) | Plan entry and progression as an admissions officer, covering the entry route, core tools, and application processing and offer decisions. |
+| [Aerospace Engineer Career Path](careers-deep/aerospace-engineer-career-path/SKILL.md) | Plan entry and progression as an aerospace engineer, covering the entry route, core tools, and airframe, propulsion, and systems certification evidence. |
+| [Air Traffic Controller Career Path](careers-deep/air-traffic-controller-career-path/SKILL.md) | Plan entry and progression as an air traffic controller, covering the entry route, core tools, and separation of aircraft and aerodrome control. |
+| [Aircraft Maintenance Engineer Career Path](careers-deep/aircraft-maintenance-engineer-career-path/SKILL.md) | Plan entry and progression as an aircraft maintenance engineer, covering the entry route, core tools, and line and base maintenance with certified release. |
+| [Airline Pilot Career Path](careers-deep/airline-pilot-career-path/SKILL.md) | Plan entry and progression as an airline pilot, covering the entry route, core tools, and flight operation, checks, and crew resource management. |
+| [Ambulance Technician Career Path](careers-deep/ambulance-technician-career-path/SKILL.md) | Plan entry and progression as an ambulance technician, covering the entry route, core tools, and patient assessment support and safe transport. |
+| [Animator Career Path](careers-deep/animator-career-path/SKILL.md) | Plan entry and progression as an animator, covering the entry route, core tools, and character animation and motion design. |
+| [Aquaculturist Career Path](careers-deep/aquaculturist-career-path/SKILL.md) | Plan entry and progression as an aquaculturist, covering the entry route, core tools, and fish farming, water quality, and stock health. |
+| [Arborist Career Path](careers-deep/arborist-career-path/SKILL.md) | Plan entry and progression as an arborist, covering the entry route, core tools, and tree climbing, pruning, and dismantling. |
+| [Architect Career Path](careers-deep/architect-career-path/SKILL.md) | Plan entry and progression as an architect, covering the entry route, core tools, and concept design, planning, and technical detailing. |
+| [Archivist Career Path](careers-deep/archivist-career-path/SKILL.md) | Plan entry and progression as an archivist, covering the entry route, core tools, and appraisal, cataloguing, and preservation of records. |
+| [Audiologist Career Path](careers-deep/audiologist-career-path/SKILL.md) | Plan entry and progression as an audiologist, covering the entry route, core tools, and hearing assessment and hearing-aid fitting. |
+| [External Auditor Career Path](careers-deep/auditor-career-path/SKILL.md) | Plan entry and progression as an external auditor, covering the entry route, core tools, and audit evidence, sampling, and opinion formation. |
+| [Auto Electrician Career Path](careers-deep/auto-electrician-career-path/SKILL.md) | Plan entry and progression as an auto electrician, covering the entry route, core tools, and wiring faults, charging systems, and ADAS calibration. |
+| [Baker Career Path](careers-deep/baker-career-path/SKILL.md) | Plan entry and progression as a baker, covering the entry route, core tools, and bread production schedules and fermentation control. |
+| [Barista Career Path](careers-deep/barista-career-path/SKILL.md) | Plan entry and progression as a barista, covering the entry route, core tools, and espresso extraction, milk texturing, and cafe service. |
+| [Barrister Career Path](careers-deep/barrister-career-path/SKILL.md) | Plan entry and progression as a barrister, covering the entry route, core tools, and advocacy, opinions, and cross-examination. |
+| [Benefits Adviser Career Path](careers-deep/benefits-adviser-career-path/SKILL.md) | Plan entry and progression as a benefits adviser, covering the entry route, core tools, and welfare benefits checks and appeal support. |
+| [BIM Coordinator Career Path](careers-deep/bim-coordinator-career-path/SKILL.md) | Plan entry and progression as a bim coordinator, covering the entry route, core tools, and model federation, clash detection, and information requirements. |
+| [Biomedical Engineer Career Path](careers-deep/biomedical-engineer-career-path/SKILL.md) | Plan entry and progression as a biomedical engineer, covering the entry route, core tools, and medical device design and clinical engineering support. |
+| [Blacksmith Career Path](careers-deep/blacksmith-career-path/SKILL.md) | Plan entry and progression as a blacksmith, covering the entry route, core tools, and forging, heat treatment, and architectural ironwork. |
+| [Bookkeeper Career Path](careers-deep/bookkeeper-career-path/SKILL.md) | Plan entry and progression as a bookkeeper, covering the entry route, core tools, and ledgers, reconciliations, and VAT records. |
+| [Border Force Officer Career Path](careers-deep/border-force-officer-career-path/SKILL.md) | Plan entry and progression as a border force officer, covering the entry route, core tools, and passport control, customs checks, and safeguarding referrals. |
+| [Bricklayer Career Path](careers-deep/bricklayer-career-path/SKILL.md) | Plan entry and progression as a bricklayer, covering the entry route, core tools, and brick and blockwork to line, level, and gauge. |
+| [Building Surveyor Career Path](careers-deep/building-surveyor-career-path/SKILL.md) | Plan entry and progression as a building surveyor, covering the entry route, core tools, and defect diagnosis and condition surveys. |
+| [Bus Driver Career Path](careers-deep/bus-driver-career-path/SKILL.md) | Plan entry and progression as a bus driver, covering the entry route, core tools, and safe driving, passenger assistance, and fare systems. |
+| [Butcher Career Path](careers-deep/butcher-career-path/SKILL.md) | Plan entry and progression as a butcher, covering the entry route, core tools, and carcass breakdown, retail cuts, and traceability. |
+| [Cabin Crew Career Path](careers-deep/cabin-crew-career-path/SKILL.md) | Plan entry and progression as a cabin crew, covering the entry route, core tools, and safety demonstrations, cabin service, and emergency procedures. |
+| [CAD Technician Career Path](careers-deep/cad-technician-career-path/SKILL.md) | Plan entry and progression as a cad technician, covering the entry route, core tools, and production drawings and drawing-office standards. |
+| [Emergency Call Handler Career Path](careers-deep/call-handler-emergency-career-path/SKILL.md) | Plan entry and progression as an emergency call handler, covering the entry route, core tools, and 999 call triage and dispatch support. |
+| [Careers Adviser Career Path](careers-deep/careers-adviser-career-path/SKILL.md) | Plan entry and progression as a careers adviser, covering the entry route, core tools, and impartial guidance interviews and action plans. |
+| [Carpenter Career Path](careers-deep/carpenter-career-path/SKILL.md) | Plan entry and progression as a carpenter, covering the entry route, core tools, and first and second fix joinery on site. |
+| [Chef Career Path](careers-deep/chef-career-path/SKILL.md) | Plan entry and progression as a chef, covering the entry route, core tools, and menu execution, kitchen brigade, and food safety. |
+| [Chemical Engineer Career Path](careers-deep/chemical-engineer-career-path/SKILL.md) | Plan entry and progression as a chemical engineer, covering the entry route, core tools, and process design, HAZOP, and scale-up safety. |
+| [Chimney Sweep Career Path](careers-deep/chimney-sweep-career-path/SKILL.md) | Plan entry and progression as a chimney sweep, covering the entry route, core tools, and flue sweeping, CCTV inspection, and stove safety advice. |
+| [Civil Engineer Career Path](careers-deep/civil-engineer-career-path/SKILL.md) | Plan entry and progression as a civil engineer, covering the entry route, core tools, and drainage, highways, and earthworks design. |
+| [Insurance Claims Handler Career Path](careers-deep/claims-handler-career-path/SKILL.md) | Plan entry and progression as an insurance claims handler, covering the entry route, core tools, and first notification, reserving, and settlement negotiation. |
+| [Clinical Psychologist Career Path](careers-deep/clinical-psychologist-career-path/SKILL.md) | Plan entry and progression as a clinical psychologist, covering the entry route, core tools, and psychological assessment and evidence-based therapy. |
+| [Cloud Architect Career Path](careers-deep/cloud-architect-career-path/SKILL.md) | Plan entry and progression as a cloud architect, covering the entry route, core tools, and landing zones, cost governance, and migration design. |
+| [CNC Machinist Career Path](careers-deep/cnc-machinist-career-path/SKILL.md) | Plan entry and progression as a cnc machinist, covering the entry route, core tools, and setting, programming, and proving CNC machine tools. |
+| [Coastguard Officer Career Path](careers-deep/coastguard-officer-career-path/SKILL.md) | Plan entry and progression as a coastguard officer, covering the entry route, core tools, and maritime search-and-rescue coordination. |
+| [Commercial Beekeeper Career Path](careers-deep/commercial-beekeeper-career-path/SKILL.md) | Plan entry and progression as a commercial beekeeper, covering the entry route, core tools, and apiary management, honey production, and pollination contracts. |
+| [Compliance Officer Career Path](careers-deep/compliance-officer-career-path/SKILL.md) | Plan entry and progression as a compliance officer, covering the entry route, core tools, and regulatory monitoring and breach reporting. |
+| [Hotel Concierge Career Path](careers-deep/concierge-career-path/SKILL.md) | Plan entry and progression as a hotel concierge, covering the entry route, core tools, and guest requests, local knowledge, and supplier network. |
+| [Concrete Finisher Career Path](careers-deep/concrete-finisher-career-path/SKILL.md) | Plan entry and progression as a concrete finisher, covering the entry route, core tools, and placing, levelling, and power-floating concrete slabs. |
+| [Conservation Officer Career Path](careers-deep/conservation-officer-career-path/SKILL.md) | Plan entry and progression as a conservation officer, covering the entry route, core tools, and reserve management and volunteer coordination. |
+| [Conveyancer Career Path](careers-deep/conveyancer-career-path/SKILL.md) | Plan entry and progression as a conveyancer, covering the entry route, core tools, and residential property transfers and title checks. |
+| [Copywriter Career Path](careers-deep/copywriter-career-path/SKILL.md) | Plan entry and progression as a copywriter, covering the entry route, core tools, and advertising, web, and brand copy that converts. |
+| [Counsellor Career Path](careers-deep/counsellor-career-path/SKILL.md) | Plan entry and progression as a counsellor, covering the entry route, core tools, and contracted talking-therapy sessions. |
+| [Crime Scene Investigator Career Path](careers-deep/crime-scene-investigator-career-path/SKILL.md) | Plan entry and progression as a crime scene investigator, covering the entry route, core tools, and scene examination, photography, and exhibit recovery. |
+| [Customer Success Manager Career Path](careers-deep/customer-success-manager-career-path/SKILL.md) | Plan entry and progression as a customer success manager, covering the entry route, core tools, and onboarding, adoption, and renewal risk management. |
+| [Customs Officer Career Path](careers-deep/customs-officer-career-path/SKILL.md) | Plan entry and progression as a customs officer, covering the entry route, core tools, and import controls, excise checks, and seizure procedures. |
+| [Cybersecurity Analyst Career Path](careers-deep/cybersecurity-analyst-career-path/SKILL.md) | Plan entry and progression as a cybersecurity analyst, covering the entry route, core tools, and alert triage, threat hunting, and incident response. |
+| [Data Analyst Career Path](careers-deep/data-analyst-career-path/SKILL.md) | Plan entry and progression as a data analyst, covering the entry route, core tools, and dashboards, cohort analysis, and data-quality checks. |
+| [Demolition Operative Career Path](careers-deep/demolition-operative-career-path/SKILL.md) | Plan entry and progression as a demolition operative, covering the entry route, core tools, and soft strip and controlled demolition support. |
+| [Dental Hygienist Career Path](careers-deep/dental-hygienist-career-path/SKILL.md) | Plan entry and progression as a dental hygienist, covering the entry route, core tools, and periodontal therapy and prevention clinics. |
+| [Dentist Career Path](careers-deep/dentist-career-path/SKILL.md) | Plan entry and progression as a dentist, covering the entry route, core tools, and diagnosis, restorative treatment, and oral surgery planning. |
+| [Detective Career Path](careers-deep/detective-career-path/SKILL.md) | Plan entry and progression as a detective, covering the entry route, core tools, and serious-crime investigation and case building. |
+| [DevOps Engineer Career Path](careers-deep/devops-engineer-career-path/SKILL.md) | Plan entry and progression as a devops engineer, covering the entry route, core tools, and CI/CD pipelines and observability for services. |
+| [Dietitian Career Path](careers-deep/dietitian-career-path/SKILL.md) | Plan entry and progression as a dietitian, covering the entry route, core tools, and medical nutrition therapy for diabetes and renal diets. |
+| [Dog Groomer Career Path](careers-deep/dog-groomer-career-path/SKILL.md) | Plan entry and progression as a dog groomer, covering the entry route, core tools, and coat care, bathing, and breed-standard grooming. |
+| [Early Years Practitioner Career Path](careers-deep/early-years-practitioner-career-path/SKILL.md) | Plan entry and progression as an early years practitioner, covering the entry route, core tools, and play-based learning and observation of under-fives. |
+| [Ecologist Career Path](careers-deep/ecologist-career-path/SKILL.md) | Plan entry and progression as an ecologist, covering the entry route, core tools, and habitat surveys and protected-species assessment. |
+| [E-Learning Developer Career Path](careers-deep/elearning-developer-career-path/SKILL.md) | Plan entry and progression as an e-learning developer, covering the entry route, core tools, and interactive modules and SCORM or xAPI packaging. |
+| [Electoral Services Officer Career Path](careers-deep/electoral-services-officer-career-path/SKILL.md) | Plan entry and progression as an electoral services officer, covering the entry route, core tools, and voter registration, nominations, and count administration. |
+| [Electrical Engineer Career Path](careers-deep/electrical-engineer-career-path/SKILL.md) | Plan entry and progression as an electrical engineer, covering the entry route, core tools, and power distribution and protection coordination. |
+| [Electrician Career Path](careers-deep/electrician-career-path/SKILL.md) | Plan entry and progression as an electrician, covering the entry route, core tools, and installation, testing, and fault-finding on low-voltage systems. |
+| [Energy Adviser Career Path](careers-deep/energy-adviser-career-path/SKILL.md) | Plan entry and progression as an energy adviser, covering the entry route, core tools, and home energy advice and retrofit referrals. |
+| [Environmental Engineer Career Path](careers-deep/environmental-engineer-career-path/SKILL.md) | Plan entry and progression as an environmental engineer, covering the entry route, core tools, and water treatment, remediation, and emissions control. |
+| [Environmental Health Officer Career Path](careers-deep/environmental-health-officer-career-path/SKILL.md) | Plan entry and progression as an environmental health officer, covering the entry route, core tools, and food hygiene, housing standards, and nuisance investigation. |
+| [Event Manager Career Path](careers-deep/event-manager-career-path/SKILL.md) | Plan entry and progression as an event manager, covering the entry route, core tools, and event planning, suppliers, and show-day control. |
+| [Executive Assistant Career Path](careers-deep/executive-assistant-career-path/SKILL.md) | Plan entry and progression as an executive assistant, covering the entry route, core tools, and diary, travel, and board-meeting support. |
+| [Metal Fabricator Career Path](careers-deep/fabricator-career-path/SKILL.md) | Plan entry and progression as a metal fabricator, covering the entry route, core tools, and marking out, cutting, and assembling steelwork. |
+| [Farmer Career Path](careers-deep/farmer-career-path/SKILL.md) | Plan entry and progression as a farmer, covering the entry route, core tools, and crop and livestock production across seasons. |
+| [Farrier Career Path](careers-deep/farrier-career-path/SKILL.md) | Plan entry and progression as a farrier, covering the entry route, core tools, and hoof trimming and shoeing of horses. |
+| [Financial Adviser Career Path](careers-deep/financial-adviser-career-path/SKILL.md) | Plan entry and progression as a financial adviser, covering the entry route, core tools, and regulated investment and pension advice. |
+| [Firefighter Career Path](careers-deep/firefighter-career-path/SKILL.md) | Plan entry and progression as a firefighter, covering the entry route, core tools, and firefighting, rescue, and prevention visits. |
+| [Floor Layer Career Path](careers-deep/floor-layer-career-path/SKILL.md) | Plan entry and progression as a floor layer, covering the entry route, core tools, and vinyl, laminate, and timber floor installation. |
+| [Forensic Scientist Career Path](careers-deep/forensic-scientist-career-path/SKILL.md) | Plan entry and progression as a forensic scientist, covering the entry route, core tools, and laboratory analysis and expert court reporting. |
+| [Forester Career Path](careers-deep/forester-career-path/SKILL.md) | Plan entry and progression as a forester, covering the entry route, core tools, and woodland management, thinning, and restocking. |
+| [Further Education Lecturer Career Path](careers-deep/further-education-lecturer-career-path/SKILL.md) | Plan entry and progression as a further education lecturer, covering the entry route, core tools, and vocational courses for post-16 learners. |
+| [Gas Engineer Career Path](careers-deep/gas-engineer-career-path/SKILL.md) | Plan entry and progression as a gas engineer, covering the entry route, core tools, and boiler servicing and gas safety checks. |
+| [Geotechnical Engineer Career Path](careers-deep/geotechnical-engineer-career-path/SKILL.md) | Plan entry and progression as a geotechnical engineer, covering the entry route, core tools, and ground investigation and foundation recommendations. |
+| [GIS Analyst Career Path](careers-deep/gis-analyst-career-path/SKILL.md) | Plan entry and progression as a gis analyst, covering the entry route, core tools, and spatial analysis and map production for decisions. |
+| [Glazier Career Path](careers-deep/glazier-career-path/SKILL.md) | Plan entry and progression as a glazier, covering the entry route, core tools, and glass measurement, cutting, and safe installation. |
+| [Graphic Designer Career Path](careers-deep/graphic-designer-career-path/SKILL.md) | Plan entry and progression as a graphic designer, covering the entry route, core tools, and brand, print, and digital design systems. |
+| [Groundworker Career Path](careers-deep/groundworker-career-path/SKILL.md) | Plan entry and progression as a groundworker, covering the entry route, core tools, and excavation, drainage, and foundation preparation. |
+| [Health Social Worker Career Path](careers-deep/health-social-worker-career-path/SKILL.md) | Plan entry and progression as a health social worker, covering the entry route, core tools, and hospital discharge and safeguarding assessments. |
+| [Health Visitor Career Path](careers-deep/health-visitor-career-path/SKILL.md) | Plan entry and progression as a health visitor, covering the entry route, core tools, and universal child health reviews in family homes. |
+| [HGV Driver Career Path](careers-deep/hgv-driver-career-path/SKILL.md) | Plan entry and progression as a hgv driver, covering the entry route, core tools, and long-haul driving, load security, and tachograph compliance. |
+| [Horticulturist Career Path](careers-deep/horticulturist-career-path/SKILL.md) | Plan entry and progression as a horticulturist, covering the entry route, core tools, and plant production, pruning, and grounds care. |
+| [Hotel Manager Career Path](careers-deep/hotel-manager-career-path/SKILL.md) | Plan entry and progression as a hotel manager, covering the entry route, core tools, and rooms, revenue, and guest-experience operations. |
+| [Housing Officer Career Path](careers-deep/housing-officer-career-path/SKILL.md) | Plan entry and progression as a housing officer, covering the entry route, core tools, and tenancy management, arrears, and anti-social behaviour cases. |
+| [HR Adviser Career Path](careers-deep/hr-adviser-career-path/SKILL.md) | Plan entry and progression as a hr adviser, covering the entry route, core tools, and employee relations cases and policy advice. |
+| [HVAC Technician Career Path](careers-deep/hvac-technician-career-path/SKILL.md) | Plan entry and progression as a hvac technician, covering the entry route, core tools, and air-conditioning and ventilation commissioning. |
+| [Hydrographic Surveyor Career Path](careers-deep/hydrographic-surveyor-career-path/SKILL.md) | Plan entry and progression as a hydrographic surveyor, covering the entry route, core tools, and seabed mapping and navigation-safety surveys. |
+| [Illustrator Career Path](careers-deep/illustrator-career-path/SKILL.md) | Plan entry and progression as an illustrator, covering the entry route, core tools, and editorial and publishing illustration commissions. |
+| [Instructional Designer Career Path](careers-deep/instructional-designer-career-path/SKILL.md) | Plan entry and progression as an instructional designer, covering the entry route, core tools, and learning objectives, storyboards, and assessment design. |
+| [Instrumental Music Teacher Career Path](careers-deep/instrumental-music-teacher-career-path/SKILL.md) | Plan entry and progression as an instrumental music teacher, covering the entry route, core tools, and one-to-one lessons and graded exam preparation. |
+| [Insurance Underwriter Career Path](careers-deep/insurance-underwriter-career-path/SKILL.md) | Plan entry and progression as an insurance underwriter, covering the entry route, core tools, and risk selection, pricing, and policy wording. |
+| [Interpreter Career Path](careers-deep/interpreter-career-path/SKILL.md) | Plan entry and progression as an interpreter, covering the entry route, core tools, and consecutive and simultaneous interpreting assignments. |
+| [IT Support Technician Career Path](careers-deep/it-support-technician-career-path/SKILL.md) | Plan entry and progression as an it support technician, covering the entry route, core tools, and helpdesk triage, imaging, and account support. |
+| [Land Surveyor Career Path](careers-deep/land-surveyor-career-path/SKILL.md) | Plan entry and progression as a land surveyor, covering the entry route, core tools, and topographic, boundary, and setting-out surveys. |
+| [Landscape Architect Career Path](careers-deep/landscape-architect-career-path/SKILL.md) | Plan entry and progression as a landscape architect, covering the entry route, core tools, and public realm, planting, and sustainable drainage design. |
+| [Public Librarian Career Path](careers-deep/librarian-career-path/SKILL.md) | Plan entry and progression as a public librarian, covering the entry route, core tools, and reader development and digital inclusion help. |
+| [Lifeguard Career Path](careers-deep/lifeguard-career-path/SKILL.md) | Plan entry and progression as a lifeguard, covering the entry route, core tools, and pool supervision, rescue, and first aid. |
+| [Lift Engineer Career Path](careers-deep/lift-engineer-career-path/SKILL.md) | Plan entry and progression as a lift engineer, covering the entry route, core tools, and lift installation, maintenance, and rescue procedures. |
+| [Lighting Technician Career Path](careers-deep/lighting-technician-career-path/SKILL.md) | Plan entry and progression as a lighting technician, covering the entry route, core tools, and rigging, focusing, and operating stage lighting. |
+| [Locksmith Career Path](careers-deep/locksmith-career-path/SKILL.md) | Plan entry and progression as a locksmith, covering the entry route, core tools, and non-destructive entry, lock fitting, and key systems. |
+| [Logistics Manager Career Path](careers-deep/logistics-manager-career-path/SKILL.md) | Plan entry and progression as a logistics manager, covering the entry route, core tools, and transport planning, warehousing, and carrier management. |
+| [Marine Engineer Career Path](careers-deep/marine-engineer-career-path/SKILL.md) | Plan entry and progression as a marine engineer, covering the entry route, core tools, and ship propulsion, auxiliary systems, and dry-dock work. |
+| [Marketing Executive Career Path](careers-deep/marketing-executive-career-path/SKILL.md) | Plan entry and progression as a marketing executive, covering the entry route, core tools, and campaign planning and performance reporting. |
+| [Mechanical Engineer Career Path](careers-deep/mechanical-engineer-career-path/SKILL.md) | Plan entry and progression as a mechanical engineer, covering the entry route, core tools, and machinery, HVAC, and rotating-equipment design. |
+| [Medical Laboratory Scientist Career Path](careers-deep/medical-laboratory-scientist-career-path/SKILL.md) | Plan entry and progression as a medical laboratory scientist, covering the entry route, core tools, and haematology and biochemistry result validation. |
+| [Retail Merchandiser Career Path](careers-deep/merchandiser-career-path/SKILL.md) | Plan entry and progression as a retail merchandiser, covering the entry route, core tools, and range planning, allocation, and markdown strategy. |
+| [Midwife Career Path](careers-deep/midwife-career-path/SKILL.md) | Plan entry and progression as a midwife, covering the entry route, core tools, and continuity-of-carer antenatal and birth planning. |
+| [Mortgage Adviser Career Path](careers-deep/mortgage-adviser-career-path/SKILL.md) | Plan entry and progression as a mortgage adviser, covering the entry route, core tools, and affordability assessment and lender sourcing. |
+| [Museum Curator Career Path](careers-deep/museum-curator-career-path/SKILL.md) | Plan entry and progression as a museum curator, covering the entry route, core tools, and collection research, loans, and exhibition content. |
+| [Museum Educator Career Path](careers-deep/museum-educator-career-path/SKILL.md) | Plan entry and progression as a museum educator, covering the entry route, core tools, and school workshops and family learning programmes. |
+| [Network Engineer Career Path](careers-deep/network-engineer-career-path/SKILL.md) | Plan entry and progression as a network engineer, covering the entry route, core tools, and routing, switching, and resilient network design. |
+| [Occupational Therapist Career Path](careers-deep/occupational-therapist-career-path/SKILL.md) | Plan entry and progression as an occupational therapist, covering the entry route, core tools, and home and work activity adaptation after illness. |
+| [Office Manager Career Path](careers-deep/office-manager-career-path/SKILL.md) | Plan entry and progression as an office manager, covering the entry route, core tools, and facilities, suppliers, and workplace operations. |
+| [Operating Department Practitioner Career Path](careers-deep/operating-department-practitioner-career-path/SKILL.md) | Plan entry and progression as an operating department practitioner, covering the entry route, core tools, and anaesthetic, scrub, and recovery roles in theatre. |
+| [Optometrist Career Path](careers-deep/optometrist-career-path/SKILL.md) | Plan entry and progression as an optometrist, covering the entry route, core tools, and refraction and ocular health screening. |
+| [Painter and Decorator Career Path](careers-deep/painter-decorator-career-path/SKILL.md) | Plan entry and progression as a painter and decorator, covering the entry route, core tools, and surface preparation, painting, and wallpapering. |
+| [Paralegal Career Path](careers-deep/paralegal-career-path/SKILL.md) | Plan entry and progression as a paralegal, covering the entry route, core tools, and disclosure, bundles, and legal research support. |
+| [Paramedic Career Path](careers-deep/paramedic-career-path/SKILL.md) | Plan entry and progression as a paramedic, covering the entry route, core tools, and scene assessment and time-critical treatment. |
+| [Pastry Chef Career Path](careers-deep/pastry-chef-career-path/SKILL.md) | Plan entry and progression as a pastry chef, covering the entry route, core tools, and desserts, breads, and chocolate work to specification. |
+| [Payroll Officer Career Path](careers-deep/payroll-officer-career-path/SKILL.md) | Plan entry and progression as a payroll officer, covering the entry route, core tools, and pay runs, statutory deductions, and pension uploads. |
+| [Pharmacist Career Path](careers-deep/pharmacist-career-path/SKILL.md) | Plan entry and progression as a pharmacist, covering the entry route, core tools, and clinical checking of prescriptions and counselling. |
+| [Pharmacy Technician Career Path](careers-deep/pharmacy-technician-career-path/SKILL.md) | Plan entry and progression as a pharmacy technician, covering the entry route, core tools, and dispensing accuracy and medicines optimisation support. |
+| [Photographer Career Path](careers-deep/photographer-career-path/SKILL.md) | Plan entry and progression as a photographer, covering the entry route, core tools, and commercial shoots, lighting, and image delivery. |
+| [Physician Associate Career Path](careers-deep/physician-associate-career-path/SKILL.md) | Plan entry and progression as a physician associate, covering the entry route, core tools, and supervised history-taking, examination, and management plans. |
+| [Physiotherapist Career Path](careers-deep/physiotherapist-career-path/SKILL.md) | Plan entry and progression as a physiotherapist, covering the entry route, core tools, and rehabilitation exercise prescription after injury. |
+| [Plasterer Career Path](careers-deep/plasterer-career-path/SKILL.md) | Plan entry and progression as a plasterer, covering the entry route, core tools, and skimming, rendering, and dry-lining systems. |
+| [Plumber Career Path](careers-deep/plumber-career-path/SKILL.md) | Plan entry and progression as a plumber, covering the entry route, core tools, and water, heating, and drainage installation and repair. |
+| [Podiatrist Career Path](careers-deep/podiatrist-career-path/SKILL.md) | Plan entry and progression as a podiatrist, covering the entry route, core tools, and diabetic foot risk assessment and nail surgery. |
+| [Police Officer Career Path](careers-deep/police-officer-career-path/SKILL.md) | Plan entry and progression as a police officer, covering the entry route, core tools, and response policing, evidence gathering, and victim care. |
+| [Public Relations Officer Career Path](careers-deep/pr-officer-career-path/SKILL.md) | Plan entry and progression as a public relations officer, covering the entry route, core tools, and media relations, statements, and crisis response. |
+| [Primary School Teacher Career Path](careers-deep/primary-school-teacher-career-path/SKILL.md) | Plan entry and progression as a primary school teacher, covering the entry route, core tools, and phonics, numeracy, and classroom routines for young children. |
+| [Prison Officer Career Path](careers-deep/prison-officer-career-path/SKILL.md) | Plan entry and progression as a prison officer, covering the entry route, core tools, and custody, rehabilitation support, and incident response. |
+| [Probation Officer Career Path](careers-deep/probation-officer-career-path/SKILL.md) | Plan entry and progression as a probation officer, covering the entry route, core tools, and offender supervision, risk assessment, and court reports. |
+| [Procurement Officer Career Path](careers-deep/procurement-officer-career-path/SKILL.md) | Plan entry and progression as a procurement officer, covering the entry route, core tools, and tendering, supplier evaluation, and contract award. |
+| [Product Manager Career Path](careers-deep/product-manager-career-path/SKILL.md) | Plan entry and progression as a product manager, covering the entry route, core tools, and roadmaps, discovery, and outcome metrics. |
+| [Prosthetist and Orthotist Career Path](careers-deep/prosthetist-orthotist-career-path/SKILL.md) | Plan entry and progression as a prosthetist and orthotist, covering the entry route, core tools, and prosthetic limb and orthotic device fitting. |
+| [Public Health Practitioner Career Path](careers-deep/public-health-practitioner-career-path/SKILL.md) | Plan entry and progression as a public health practitioner, covering the entry route, core tools, and health needs assessment and prevention programmes. |
+| [QA Engineer Career Path](careers-deep/qa-engineer-career-path/SKILL.md) | Plan entry and progression as a qa engineer, covering the entry route, core tools, and test strategy, automation, and release quality gates. |
+| [Quantity Surveyor Career Path](careers-deep/quantity-surveyor-career-path/SKILL.md) | Plan entry and progression as a quantity surveyor, covering the entry route, core tools, and cost plans, valuations, and final accounts. |
+| [Radiographer Career Path](careers-deep/radiographer-career-path/SKILL.md) | Plan entry and progression as a radiographer, covering the entry route, core tools, and diagnostic imaging with radiation protection. |
+| [Rail Signaller Career Path](careers-deep/rail-signaller-career-path/SKILL.md) | Plan entry and progression as a rail signaller, covering the entry route, core tools, and signalling panels, block working, and incident response. |
+| [Recruiter Career Path](careers-deep/recruiter-career-path/SKILL.md) | Plan entry and progression as a recruiter, covering the entry route, core tools, and sourcing, screening, and offer management. |
+| [Refrigeration Technician Career Path](careers-deep/refrigeration-technician-career-path/SKILL.md) | Plan entry and progression as a refrigeration technician, covering the entry route, core tools, and commercial cold rooms and display cabinets. |
+| [Registered Nurse Career Path](careers-deep/registered-nurse-career-path/SKILL.md) | Plan entry and progression as a registered nurse, covering the entry route, core tools, and safe medication rounds and deteriorating-patient escalation. |
+| [Registrar of Births Deaths and Marriages Career Path](careers-deep/registrar-career-path/SKILL.md) | Plan entry and progression as a registrar of births deaths and marriages, covering the entry route, core tools, and registration appointments and ceremony conduct. |
+| [Retail Manager Career Path](careers-deep/retail-manager-career-path/SKILL.md) | Plan entry and progression as a retail manager, covering the entry route, core tools, and store operations, shrinkage, and team rotas. |
+| [Risk Analyst Career Path](careers-deep/risk-analyst-career-path/SKILL.md) | Plan entry and progression as a risk analyst, covering the entry route, core tools, and risk registers, controls testing, and reporting. |
+| [Roofer Career Path](careers-deep/roofer-career-path/SKILL.md) | Plan entry and progression as a roofer, covering the entry route, core tools, and pitched and flat roof repair and replacement. |
+| [Sales Representative Career Path](careers-deep/sales-representative-career-path/SKILL.md) | Plan entry and progression as a sales representative, covering the entry route, core tools, and territory planning, discovery, and pipeline management. |
+| [Scaffolder Career Path](careers-deep/scaffolder-career-path/SKILL.md) | Plan entry and progression as a scaffolder, covering the entry route, core tools, and tube-and-fitting and system scaffold erection. |
+| [Secondary Mathematics Teacher Career Path](careers-deep/secondary-maths-teacher-career-path/SKILL.md) | Plan entry and progression as a secondary mathematics teacher, covering the entry route, core tools, and algebra and problem-solving lessons for teenagers. |
+| [Security Officer Career Path](careers-deep/security-officer-career-path/SKILL.md) | Plan entry and progression as a security officer, covering the entry route, core tools, and patrols, access control, and incident reporting. |
+| [Special Educational Needs Teacher Career Path](careers-deep/send-teacher-career-path/SKILL.md) | Plan entry and progression as a special educational needs teacher, covering the entry route, core tools, and individual education plans and inclusive teaching. |
+| [SEO Specialist Career Path](careers-deep/seo-specialist-career-path/SKILL.md) | Plan entry and progression as a seo specialist, covering the entry route, core tools, and technical audits, keyword research, and content briefs. |
+| [Solicitor Career Path](careers-deep/solicitor-career-path/SKILL.md) | Plan entry and progression as a solicitor, covering the entry route, core tools, and client advice, drafting, and case conduct. |
+| [Sommelier Career Path](careers-deep/sommelier-career-path/SKILL.md) | Plan entry and progression as a sommelier, covering the entry route, core tools, and wine list curation and tableside service. |
+| [Sonographer Career Path](careers-deep/sonographer-career-path/SKILL.md) | Plan entry and progression as a sonographer, covering the entry route, core tools, and obstetric and abdominal ultrasound reporting. |
+| [Sound Engineer Career Path](careers-deep/sound-engineer-career-path/SKILL.md) | Plan entry and progression as a sound engineer, covering the entry route, core tools, and live sound, recording, and mixing. |
+| [Speech and Language Therapist Career Path](careers-deep/speech-language-therapist-career-path/SKILL.md) | Plan entry and progression as a speech and language therapist, covering the entry route, core tools, and swallowing assessment and communication therapy. |
+| [Sports Coach Career Path](careers-deep/sports-coach-career-path/SKILL.md) | Plan entry and progression as a sports coach, covering the entry route, core tools, and session planning and athlete development pathways. |
+| [Stage Manager Career Path](careers-deep/stage-manager-career-path/SKILL.md) | Plan entry and progression as a stage manager, covering the entry route, core tools, and rehearsal reports, cueing, and company coordination. |
+| [Steel Fixer Career Path](careers-deep/steel-fixer-career-path/SKILL.md) | Plan entry and progression as a steel fixer, covering the entry route, core tools, and reinforcement cutting, bending, and fixing to drawings. |
+| [Stonemason Career Path](careers-deep/stonemason-career-path/SKILL.md) | Plan entry and progression as a stonemason, covering the entry route, core tools, and banker masonry, fixing, and heritage stone repair. |
+| [Structural Engineer Career Path](careers-deep/structural-engineer-career-path/SKILL.md) | Plan entry and progression as a structural engineer, covering the entry route, core tools, and load paths, foundations, and building frame design. |
+| [Supply Chain Planner Career Path](careers-deep/supply-chain-planner-career-path/SKILL.md) | Plan entry and progression as a supply chain planner, covering the entry route, core tools, and demand forecasting and inventory optimisation. |
+| [Tax Adviser Career Path](careers-deep/tax-adviser-career-path/SKILL.md) | Plan entry and progression as a tax adviser, covering the entry route, core tools, and personal and business tax planning within the law. |
+| [Teaching Assistant Career Path](careers-deep/teaching-assistant-career-path/SKILL.md) | Plan entry and progression as a teaching assistant, covering the entry route, core tools, and small-group intervention and classroom support. |
+| [Technical Writer Career Path](careers-deep/technical-writer-career-path/SKILL.md) | Plan entry and progression as a technical writer, covering the entry route, core tools, and user guides, API references, and release notes. |
+| [Tiler Career Path](careers-deep/tiler-career-path/SKILL.md) | Plan entry and progression as a tiler, covering the entry route, core tools, and wall and floor tiling with waterproofing systems. |
+| [Tour Guide Career Path](careers-deep/tour-guide-career-path/SKILL.md) | Plan entry and progression as a tour guide, covering the entry route, core tools, and guided walks, storytelling, and group safety. |
+| [Trading Standards Officer Career Path](careers-deep/trading-standards-officer-career-path/SKILL.md) | Plan entry and progression as a trading standards officer, covering the entry route, core tools, and consumer protection, weights and measures, and product safety. |
+| [Train Driver Career Path](careers-deep/train-driver-career-path/SKILL.md) | Plan entry and progression as a train driver, covering the entry route, core tools, and route knowledge, signalling, and degraded-mode operation. |
+| [Translator Career Path](careers-deep/translator-career-path/SKILL.md) | Plan entry and progression as a translator, covering the entry route, core tools, and written translation with terminology management. |
+| [Travel Agent Career Path](careers-deep/travel-agent-career-path/SKILL.md) | Plan entry and progression as a travel agent, covering the entry route, core tools, and holiday sales, protection schemes, and itinerary building. |
+| [University Lecturer Career Path](careers-deep/university-lecturer-career-path/SKILL.md) | Plan entry and progression as an university lecturer, covering the entry route, core tools, and teaching, research, and doctoral supervision. |
+| [Urban Planner Career Path](careers-deep/urban-planner-career-path/SKILL.md) | Plan entry and progression as an urban planner, covering the entry route, core tools, and development management and local plan policy. |
+| [UX Designer Career Path](careers-deep/ux-designer-career-path/SKILL.md) | Plan entry and progression as an ux designer, covering the entry route, core tools, and research, wireframes, and usability testing. |
+| [Vehicle Mechanic Career Path](careers-deep/vehicle-mechanic-career-path/SKILL.md) | Plan entry and progression as a vehicle mechanic, covering the entry route, core tools, and diagnosis, servicing, and repair of cars and vans. |
+| [Veterinary Nurse Career Path](careers-deep/veterinary-nurse-career-path/SKILL.md) | Plan entry and progression as a veterinary nurse, covering the entry route, core tools, and anaesthesia monitoring and inpatient nursing care. |
+| [Veterinary Surgeon Career Path](careers-deep/veterinary-surgeon-career-path/SKILL.md) | Plan entry and progression as a veterinary surgeon, covering the entry route, core tools, and diagnosis, surgery, and herd or companion-animal medicine. |
+| [Videographer Career Path](careers-deep/videographer-career-path/SKILL.md) | Plan entry and progression as a videographer, covering the entry route, core tools, and filming, sound, and edit delivery for clients. |
+| [Voice Artist Career Path](careers-deep/voice-artist-career-path/SKILL.md) | Plan entry and progression as a voice artist, covering the entry route, core tools, and commercial, narration, and character voice work. |
+| [Warehouse Supervisor Career Path](careers-deep/warehouse-supervisor-career-path/SKILL.md) | Plan entry and progression as a warehouse supervisor, covering the entry route, core tools, and shift planning, pick accuracy, and safety briefings. |
+| [Waste and Recycling Officer Career Path](careers-deep/waste-officer-career-path/SKILL.md) | Plan entry and progression as a waste and recycling officer, covering the entry route, core tools, and collection rounds, contamination, and recycling education. |
+| [Water Treatment Operator Career Path](careers-deep/water-treatment-operator-career-path/SKILL.md) | Plan entry and progression as a water treatment operator, covering the entry route, core tools, and drinking-water treatment and quality sampling. |
+| [Wedding Planner Career Path](careers-deep/wedding-planner-career-path/SKILL.md) | Plan entry and progression as a wedding planner, covering the entry route, core tools, and supplier coordination and wedding-day timelines. |
+| [Welder Career Path](careers-deep/welder-career-path/SKILL.md) | Plan entry and progression as a welder, covering the entry route, core tools, and MIG, TIG, and MMA welding to coded procedures. |
+| [Youth Worker Career Path](careers-deep/youth-worker-career-path/SKILL.md) | Plan entry and progression as a youth worker, covering the entry route, core tools, and detached and centre-based work with teenagers. |
+| [Zookeeper Career Path](careers-deep/zookeeper-career-path/SKILL.md) | Plan entry and progression as a zookeeper, covering the entry route, core tools, and animal husbandry, enrichment, and enclosure safety. |
 
 ## code-review (1)
 
 | Item | Description |
 |---|---|
-| [Code Review](code-review/SKILL.md) | Review code or a patch for correctness, security, and maintainability with numbered, checkable findings. Use b |
+| [Code Review](code-review/SKILL.md) | Review code or a patch for correctness, security, and maintainability with numbered, checkable findings. Use before merging or shipping code you did not write, or your own earlier code. |
 
 ## collected (18)
 
@@ -435,17 +435,17 @@
 | [Accessibility Audit Websites](collected/accessibility-audit-websites/SKILL.md) | Audit semantic and keyboard accessibility so polished visuals do not hide broken interaction. |
 | [Ai Safety Evaluation](collected/ai-safety-evaluation/SKILL.md) | Design and review bounded AI safety evaluations: harm models, safeguards, refusal quality, oversight. |
 | [Code Change Safety Checkpoint](collected/code-change-safety-checkpoint/SKILL.md) | Preserve a credible rollback path before materially risky edits. |
-| [Create Prd](collected/create-prd/SKILL.md) | Generate or update a product requirements document through an adaptive interview that fills only consequential |
+| [Create Prd](collected/create-prd/SKILL.md) | Generate or update a product requirements document through an adaptive interview that fills only consequential gaps. |
 | [Create Tdd](collected/create-tdd/SKILL.md) | Generate a technical design document from a PRD and TRD, with grounded alternatives and tradeoffs. |
 | [Dataset Quality Audit](collected/dataset-quality-audit/SKILL.md) | Audit an AI dataset's provenance, rights, quality, leakage, bias, and documentation before use. |
 | [Deep Documentation](collected/deep-documentation/SKILL.md) | Create and maintain deep repository documentation that humans and LLMs can both navigate and trust. |
 | [Evidence Reconciliation](collected/evidence-reconciliation/SKILL.md) | Resolve conflicting sources, stale facts, and authority ambiguity before relying on them. |
-| [Good Readme](collected/good-readme/SKILL.md) | Write or improve a README for an open-source project so a new reader quickly sees why it matters and how to st |
+| [Good Readme](collected/good-readme/SKILL.md) | Write or improve a README for an open-source project so a new reader quickly sees why it matters and how to start. |
 | [Llms Visibility](collected/llms-visibility/SKILL.md) | Make a website readable and discoverable by LLMs and AI agents using standard HTTP and Markdown routes. |
 | [Model Documentation Review](collected/model-documentation-review/SKILL.md) | Review model cards and governance documentation for completeness, accuracy, and traceability. |
 | [Prompt Enhancer](collected/prompt-enhancer/SKILL.md) | Turn a weak draft prompt into a structured, production-grade instruction with an acceptance check. |
 | [Rag System Review](collected/rag-system-review/SKILL.md) | Review a retrieval-augmented generation system from corpus provenance to grounded, cited answers. |
-| [Secure Npm Package](collected/secure-npm-package/SKILL.md) | Set up an npm release process with no long-lived token to steal: trusted publishing, provenance, and manual ap |
+| [Secure Npm Package](collected/secure-npm-package/SKILL.md) | Set up an npm release process with no long-lived token to steal: trusted publishing, provenance, and manual approval. |
 | [Skill Security Check](collected/skill-security-check/SKILL.md) | Static, read-only security review of a third-party agent skill before installing or updating it. |
 | [Technical Writing](collected/technical-writing/SKILL.md) | Draft, proofread, revise, or review English technical and general writing while preserving meaning and voice. |
 | [Truthful Coder](collected/truthful-coder/SKILL.md) | Enforce strict change transparency while editing code, notebooks, configs, or running commands. |
@@ -475,7 +475,7 @@
 | [Content Gap Analyst](content/content-gap-analyst/SKILL.md) | Use when a content library needs finding missing topics the audience actually needs. |
 | [Content Repurposer](content/content-repurposer/SKILL.md) | Use when one strong piece should become several native pieces for other channels. |
 | [Content Strategy](content/content-strategy/SKILL.md) | Use when deciding what content to create, including topics, clusters, and a blog or content plan. |
-| [Content Writing En](content/content-writing-en/SKILL.md) | Use when turning real product work, experience, decisions, failures, or experiments into clear persuasive Engl |
+| [Content Writing En](content/content-writing-en/SKILL.md) | Use when turning real product work, experience, decisions, failures, or experiments into clear persuasive English content. |
 | [Copy Editor](content/copy-editor/SKILL.md) | Use when a near-final text needs consistency in spelling, punctuation, numbers, and terms. |
 | [Copywriting](content/copywriting/SKILL.md) | Use for headlines, taglines, calls to action, landing, pricing, or about-page copy. |
 | [Cover Letter Writer](content/cover-letter-writer/SKILL.md) | Use when an application needs a letter connecting real experience to one specific employer. |
@@ -533,7 +533,7 @@
 | [Satire Writer](content/satire-writer/SKILL.md) | Use when a satirical piece must land its target clearly without being mistaken for news. |
 | [Scene Writer](content/scene-writer/SKILL.md) | Use when a single scene must advance plot or character with clear entry and exit change. |
 | [Screenplay Formatter](content/screenplay-formatter/SKILL.md) | Use when a script draft needs standard screenplay formatting and scene headings. |
-| [Seo](content/seo/SKILL.md) | Use when setting, reviewing, or preserving crawlability, metadata, structured data, sitemaps, redirects, and i |
+| [Seo](content/seo/SKILL.md) | Use when setting, reviewing, or preserving crawlability, metadata, structured data, sitemaps, redirects, and internal linking. |
 | [Social Caption Writer](content/social-caption-writer/SKILL.md) | Use when social posts need captions matched to platform and purpose. |
 | [Social Content](content/social-content/SKILL.md) | Use when planning or creating social media content, hooks, pillars, and repurposing systems. |
 | [Song Lyric Writer](content/song-lyric-writer/SKILL.md) | Use when lyrics are needed for a melody, genre, or theme. |
@@ -556,7 +556,7 @@
 
 | Item | Description |
 |---|---|
-| [Content Writing](content-writing/SKILL.md) | Write publishable content (posts, scripts, articles, captions) in a defined voice with required disclosures. U |
+| [Content Writing](content-writing/SKILL.md) | Write publishable content (posts, scripts, articles, captions) in a defined voice with required disclosures. Use for any text meant for an audience. |
 
 ## creative-deep (200)
 
@@ -813,7 +813,7 @@
 | [Data Sharing Agreement Checklist](data/data-sharing-agreement-checklist/SKILL.md) | Use when: External data sharing needs terms before files move. |
 | [Data Storytelling Report](data/data-storytelling-report/SKILL.md) | Use when: Analysis must persuade decision-makers, not dump findings. |
 | [Data Visualization Designer](data/data-visualization-designer/SKILL.md) | Use when: Choosing and building honest, accessible charts for a dataset and audience. |
-| [Data Wrangling and Profiling](data/data-wrangling-profiler/SKILL.md) | Use when: Cleaning, profiling, reshaping, or validating messy tabular data before analysis, dashboard, or mode |
+| [Data Wrangling and Profiling](data/data-wrangling-profiler/SKILL.md) | Use when: Cleaning, profiling, reshaping, or validating messy tabular data before analysis, dashboard, or modeling. |
 | [Database Audit](data/database-audit/SKILL.md) | Use when: Auditing schema anti-patterns, query/index fit, integrity, concurrency, migrations, and tenancy. |
 | [Database Backup Verification](data/database-backup-verification/SKILL.md) | Use when: Backups must be proven restorable, complete, and timely. |
 | [Database and Data Engineer](data/database-data-engineer/SKILL.md) | Use when: Designing schemas, migrations, query tuning, and reliable analytical pipelines. |
@@ -890,7 +890,7 @@
 | [SQL Query Optimization](data/sql-query-optimization/SKILL.md) | Use when: Slow SQL needs optimization grounded in execution plans. |
 | [Statistical Significance Review](data/statistical-significance-review/SKILL.md) | Use when: Claims of significance need checking for test misuse. |
 | [Stored Procedure Review](data/stored-procedure-review/SKILL.md) | Use when: Stored procedures hide logic, errors, and performance traps. |
-| [Supabase Developer](data/supabase-developer/SKILL.md) | Use when: Building with Supabase: PostgreSQL, authentication, Row Level Security, Storage, Edge Functions, and |
+| [Supabase Developer](data/supabase-developer/SKILL.md) | Use when: Building with Supabase: PostgreSQL, authentication, Row Level Security, Storage, Edge Functions, and Realtime. |
 | [Survey Data Cleaning](data/survey-data-cleaning/SKILL.md) | Use when: Survey responses include speeders, straight-liners, and partials. |
 | [Synthetic Data Generation](data/synthetic-data-generation/SKILL.md) | Use when: Realistic fake data needed for testing/sharing without privacy risk. |
 | [Table Partitioning Strategy](data/table-partitioning-strategy/SKILL.md) | Use when: Huge table needs partitioning for pruning and maintenance. |
@@ -914,13 +914,13 @@
 
 | Item | Description |
 |---|---|
-| [Data Analysis](data-analysis/SKILL.md) | Analyze data files or exports into reconciled numbers with stated denominators and reproducible steps. Use for |
+| [Data Analysis](data-analysis/SKILL.md) | Analyze data files or exports into reconciled numbers with stated denominators and reproducible steps. Use for spreadsheets, logs, and metrics questions. |
 
 ## delivery-gate-review (1)
 
 | Item | Description |
 |---|---|
-| [Delivery Gate Review](delivery-gate-review/SKILL.md) | Review any delivery (code, document, design) through evidence gates before accepting it. Use when accepting wo |
+| [Delivery Gate Review](delivery-gate-review/SKILL.md) | Review any delivery (code, document, design) through evidence gates before accepting it. Use when accepting work from an agent, a contractor, or your own earlier draft. |
 
 ## design (73)
 
@@ -949,7 +949,7 @@
 | [Dashboard UI Design](design/dashboard-ui-design/SKILL.md) | Use when designing a data dashboard that answers questions at a glance. |
 | [Design Accessibility Audit](design/design-accessibility-audit/SKILL.md) | Use when reviewing a design for accessibility barriers before development or release. |
 | [Design Critique Session](design/design-critique-session/SKILL.md) | Use when running a structured critique that produces decisions instead of opinions. |
-| [Design System](design/design-system/SKILL.md) | Use when preserving or polishing interfaces through semantic tokens, shared components, and visual verificatio |
+| [Design System](design/design-system/SKILL.md) | Use when preserving or polishing interfaces through semantic tokens, shared components, and visual verification. |
 | [Email Template Design](design/email-template-design/SKILL.md) | Use when designing HTML email templates that render across mail clients. |
 | [Empty State Design](design/empty-state-design/SKILL.md) | Use when designing empty, zero-result, and first-use screens that guide the next action. |
 | [Error Page Design](design/error-page-design/SKILL.md) | Use when designing 404, 500, and maintenance pages that help users recover. |
@@ -1008,7 +1008,7 @@
 | [ADR Writing](development/adr-writing/SKILL.md) | Use when: Architecture decisions are relitigated because rationale was never recorded. |
 | [Alert Rule Design](development/alert-rule-design/SKILL.md) | Use when: Alerts are noisy, missing, or fire after users complain. |
 | [API Client Sdk Design](development/api-client-sdk-design/SKILL.md) | Use when: Public API needs client SDK developers enjoy and trust. |
-| [API Design Engineer](development/api-design-engineer/SKILL.md) | Use when: Designing or reviewing an HTTP API, OpenAPI contract, error format, pagination, idempotency, version |
+| [API Design Engineer](development/api-design-engineer/SKILL.md) | Use when: Designing or reviewing an HTTP API, OpenAPI contract, error format, pagination, idempotency, versioning, or REST/GraphQL/gRPC choice. |
 | [API Error Format Design](development/api-error-format-design/SKILL.md) | Use when: Clients cannot programmatically handle inconsistent error responses. |
 | [API Pagination Design](development/api-pagination-design/SKILL.md) | Use when: List endpoints need stable paging over changing data. |
 | [API Rate Limiting Design](development/api-rate-limiting-design/SKILL.md) | Use when: Abuse or noisy clients threaten shared capacity. |
@@ -1053,7 +1053,7 @@
 | [Dev Onboarding Guide](development/dev-onboarding-guide/SKILL.md) | Use when: New developers take weeks to become productive. |
 | [Disaster Recovery Plan](development/disaster-recovery-plan/SKILL.md) | Use when: Region/provider failure needs a decided response, not improvisation. |
 | [Distributed Tracing Setup](development/distributed-tracing-setup/SKILL.md) | Use when: Requests cross services and latency ownership is disputed. |
-| [Docker](development/docker/SKILL.md) | Use when: Building, running, debugging, or managing Docker containers, Compose files, networking, and registri |
+| [Docker](development/docker/SKILL.md) | Use when: Building, running, debugging, or managing Docker containers, Compose files, networking, and registries. |
 | [Domain Modeling Session](development/domain-modeling-session/SKILL.md) | Use when: Business rules are scattered; domain language differs per team. |
 | [Duplicate Code Consolidation](development/duplicate-code-consolidation/SKILL.md) | Use when: Same logic in several places; fixes land in only some copies. |
 | [E2e Test Design](development/e2e-test-design/SKILL.md) | Use when: Critical user journeys need proof through the real interface. |
@@ -1076,7 +1076,7 @@
 | [Graceful Shutdown Design](development/graceful-shutdown-design/SKILL.md) | Use when: Deploys drop in-flight requests and corrupt job state. |
 | [Graphql Schema Design](development/graphql-schema-design/SKILL.md) | Use when: GraphQL schema risks N+1 queries, over-fetching, or breaking changes. |
 | [gRPC Service Design](development/grpc-service-design/SKILL.md) | Use when: Internal service RPC needs contract-first design with streaming options. |
-| [Production Hardening Audit](development/hardening/SKILL.md) | Use when: Auditing production readiness across correctness, security, resilience, performance, and observabili |
+| [Production Hardening Audit](development/hardening/SKILL.md) | Use when: Auditing production readiness across correctness, security, resilience, performance, and observability. |
 | [Health Check Endpoint Design](development/health-check-endpoint-design/SKILL.md) | Use when: Load balancers/orchestrators need meaningful health signals. |
 | [Heisenbug Reproduction](development/heisenbug-reproduction/SKILL.md) | Use when: Bug vanishes under debugger or logging; reproduction is elusive. |
 | [i18n Setup](development/i18n-setup/SKILL.md) | Use when: App must support multiple languages without string chaos. |
@@ -1138,7 +1138,7 @@
 | [Static Analysis Triage](development/static-analysis-triage/SKILL.md) | Use when: Analyzer reports hundreds of findings; priorities unclear. |
 | [Store Release Checklist](development/store-release-checklist/SKILL.md) | Use when: App store submission fails on metadata, privacy, or build issues. |
 | [Strangler Fig Migration Plan](development/strangler-fig-migration-plan/SKILL.md) | Use when: Legacy system needs incremental replacement, not big-bang rewrite. |
-| [Systematic Debugger](development/systematic-debugger/SKILL.md) | Use when: A bug, crash, flaky test, regression, memory leak, or 'works on my machine' failure needs a proven r |
+| [Systematic Debugger](development/systematic-debugger/SKILL.md) | Use when: A bug, crash, flaky test, regression, memory leak, or 'works on my machine' failure needs a proven root cause. |
 | [Tech Stack Evaluation](development/tech-stack-evaluation/SKILL.md) | Use when: Choosing framework/language/database for a new system. |
 | [Technical Debt Inventory](development/technical-debt-inventory/SKILL.md) | Use when: Debt is anecdotal and never prioritized against features. |
 | [Test Data Factory Design](development/test-data-factory-design/SKILL.md) | Use when: Hand-built fixtures break whenever schema evolves. |
@@ -1512,7 +1512,7 @@
 | [Essay Exam Planner](education/essay-exam-planner/SKILL.md) | Use when timed essay exams need planning under pressure. |
 | [Essay Structure Coach](education/essay-structure-coach/SKILL.md) | Use when an essay needs planning: thesis, paragraphs, evidence, conclusion. |
 | [Exam Prep Guide Builder](education/exam-prep-guide-builder/SKILL.md) | Use when turning past exam PDFs and lecture material into a structured, figure-rich study guide. |
-| [Exam Ready](education/exam-ready/SKILL.md) | Use when a student provides study material and a syllabus and wants exam-ready definitions, points, and practi |
+| [Exam Ready](education/exam-ready/SKILL.md) | Use when a student provides study material and a syllabus and wants exam-ready definitions, points, and practice questions. |
 | [Feynman Technique Coach](education/feynman-technique-coach/SKILL.md) | Use when a learner wants to test real understanding by teaching a concept simply. |
 | [Financial Literacy Tutor](education/financial-literacy-tutor/SKILL.md) | Use when personal finance concepts need clear, practical teaching. |
 | [Flashcard Builder](education/flashcard-builder/SKILL.md) | Use when study material needs turning into effective recall cards. |
@@ -1582,13 +1582,13 @@
 
 | Item | Description |
 |---|---|
-| [Email Management](email-management/SKILL.md) | Triage, summarize, draft, and send email from the right mailbox with exact recipients and approval. Use for in |
+| [Email Management](email-management/SKILL.md) | Triage, summarize, draft, and send email from the right mailbox with exact recipients and approval. Use for inbox work of any size. |
 
 ## external-tool-licence-eval (1)
 
 | Item | Description |
 |---|---|
-| [External Tool & Licence Evaluation](external-tool-licence-eval/SKILL.md) | Evaluate any external tool, model, library, or asset before adopting it — licence first, then capability, cost |
+| [External Tool & Licence Evaluation](external-tool-licence-eval/SKILL.md) | Evaluate any external tool, model, library, or asset before adopting it — licence first, then capability, cost, and a staging test. Use whenever someone sends a link or you find a promising resource. |
 
 ## finance (70)
 
@@ -1669,124 +1669,124 @@
 
 | Item | Description |
 |---|---|
-| [Household Support Through Addiction](home-family-deep/home-life-addiction-household-support/SKILL.md) | Household plan for household support through addiction: agree roles, prepare the kit, run a one-week trial, an |
-| [Household Systems With ADHD](home-family-deep/home-life-adhd-household-systems/SKILL.md) | Household plan for household systems with adhd: agree roles, prepare the kit, run a one-week trial, and review |
-| [Adoption Family Preparation](home-family-deep/home-life-adoption-family-preparation/SKILL.md) | Household plan for adoption family preparation: agree roles, prepare the kit, run a one-week trial, and review |
-| [Advance Care Wishes Conversations](home-family-deep/home-life-advance-care-wishes/SKILL.md) | Household plan for advance care wishes conversations: agree roles, prepare the kit, run a one-week trial, and  |
+| [Household Support Through Addiction](home-family-deep/home-life-addiction-household-support/SKILL.md) | Household plan for household support through addiction: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Household Systems With ADHD](home-family-deep/home-life-adhd-household-systems/SKILL.md) | Household plan for household systems with adhd: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Adoption Family Preparation](home-family-deep/home-life-adoption-family-preparation/SKILL.md) | Household plan for adoption family preparation: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Advance Care Wishes Conversations](home-family-deep/home-life-advance-care-wishes/SKILL.md) | Household plan for advance care wishes conversations: agree roles, prepare the kit, run a one-week trial, and review. |
 | [After-School Clubs Balance](home-family-deep/home-life-after-school-clubs-balance/SKILL.md) | Household plan for after-school clubs balance: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Severe Allergy Management at Home](home-family-deep/home-life-allergy-home-management/SKILL.md) | Household plan for severe allergy management at home: agree roles, prepare the kit, run a one-week trial, and  |
+| [Severe Allergy Management at Home](home-family-deep/home-life-allergy-home-management/SKILL.md) | Household plan for severe allergy management at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Pet Allergy in the Home](home-family-deep/home-life-allergy-pet-home/SKILL.md) | Household plan for pet allergy in the home: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Apology and Repair in Family](home-family-deep/home-life-apology-repair-family/SKILL.md) | Household plan for apology and repair in family: agree roles, prepare the kit, run a one-week trial, and revie |
-| [Asthma Plan for the Household](home-family-deep/home-life-asthma-home-plan/SKILL.md) | Household plan for asthma plan for the household: agree roles, prepare the kit, run a one-week trial, and revi |
-| [Home Routines for an Autistic Child](home-family-deep/home-life-autistic-child-home-routines/SKILL.md) | Household plan for home routines for an autistic child: agree roles, prepare the kit, run a one-week trial, an |
-| [Baby-Proofing for a Crawler](home-family-deep/home-life-baby-proofing-crawling/SKILL.md) | Household plan for baby-proofing for a crawler: agree roles, prepare the kit, run a one-week trial, and review |
+| [Apology and Repair in Family](home-family-deep/home-life-apology-repair-family/SKILL.md) | Household plan for apology and repair in family: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Asthma Plan for the Household](home-family-deep/home-life-asthma-home-plan/SKILL.md) | Household plan for asthma plan for the household: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Home Routines for an Autistic Child](home-family-deep/home-life-autistic-child-home-routines/SKILL.md) | Household plan for home routines for an autistic child: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Baby-Proofing for a Crawler](home-family-deep/home-life-baby-proofing-crawling/SKILL.md) | Household plan for baby-proofing for a crawler: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Baby Sleep Regressions](home-family-deep/home-life-baby-sleep-regressions/SKILL.md) | Household plan for baby sleep regressions: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Batch Cooking and Freezer System](home-family-deep/home-life-batch-cooking-freezer/SKILL.md) | Household plan for batch cooking and freezer system: agree roles, prepare the kit, run a one-week trial, and r |
+| [Batch Cooking and Freezer System](home-family-deep/home-life-batch-cooking-freezer/SKILL.md) | Household plan for batch cooking and freezer system: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Bathroom Cleaning System](home-family-deep/home-life-bathroom-cleaning-system/SKILL.md) | Household plan for bathroom cleaning system: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Bedwetting in an Older Child](home-family-deep/home-life-bedwetting-older-child/SKILL.md) | Household plan for bedwetting in an older child: agree roles, prepare the kit, run a one-week trial, and revie |
+| [Bedwetting in an Older Child](home-family-deep/home-life-bedwetting-older-child/SKILL.md) | Household plan for bedwetting in an older child: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Household Benefits Check](home-family-deep/home-life-benefits-check-household/SKILL.md) | Household plan for household benefits check: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Bereaved Children at Home](home-family-deep/home-life-bereaved-children-home/SKILL.md) | Household plan for bereaved children at home: agree roles, prepare the kit, run a one-week trial, and review. |
-| [First Month After Bereavement](home-family-deep/home-life-bereavement-first-month/SKILL.md) | Household plan for first month after bereavement: agree roles, prepare the kit, run a one-week trial, and revi |
+| [First Month After Bereavement](home-family-deep/home-life-bereavement-first-month/SKILL.md) | Household plan for first month after bereavement: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Blended Family House Rules](home-family-deep/home-life-blended-family-rules/SKILL.md) | Household plan for blended family house rules: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Blocked Drain at Home](home-family-deep/home-life-blocked-drain-home/SKILL.md) | Household plan for blocked drain at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Boiler Breakdown in Winter](home-family-deep/home-life-boiler-breakdown-winter/SKILL.md) | Household plan for boiler breakdown in winter: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Bottle-Feeding Safely and Calmly](home-family-deep/home-life-bottle-feeding-safely/SKILL.md) | Household plan for bottle-feeding safely and calmly: agree roles, prepare the kit, run a one-week trial, and r |
+| [Bottle-Feeding Safely and Calmly](home-family-deep/home-life-bottle-feeding-safely/SKILL.md) | Household plan for bottle-feeding safely and calmly: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Boundary and Fence Dispute](home-family-deep/home-life-boundary-fence-dispute/SKILL.md) | Household plan for boundary and fence dispute: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Breastfeeding the Early Days](home-family-deep/home-life-breastfeeding-early-days/SKILL.md) | Household plan for breastfeeding the early days: agree roles, prepare the kit, run a one-week trial, and revie |
+| [Breastfeeding the Early Days](home-family-deep/home-life-breastfeeding-early-days/SKILL.md) | Household plan for breastfeeding the early days: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Home Broadband Dead Zones](home-family-deep/home-life-broadband-dead-zones/SKILL.md) | Household plan for home broadband dead zones: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Burst Pipe Response](home-family-deep/home-life-burst-pipe-response/SKILL.md) | Household plan for burst pipe response: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Buying a First Home Checks](home-family-deep/home-life-buying-first-home-checks/SKILL.md) | Household plan for buying a first home checks: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Family Camping First Trip](home-family-deep/home-life-camping-family-first-trip/SKILL.md) | Household plan for family camping first trip: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Family Car Interior Reset](home-family-deep/home-life-car-interior-family/SKILL.md) | Household plan for family car interior reset: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Carbon Monoxide Safety at Home](home-family-deep/home-life-carbon-monoxide-safety/SKILL.md) | Household plan for carbon monoxide safety at home: agree roles, prepare the kit, run a one-week trial, and rev |
+| [Carbon Monoxide Safety at Home](home-family-deep/home-life-carbon-monoxide-safety/SKILL.md) | Household plan for carbon monoxide safety at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Choosing a Care Home](home-family-deep/home-life-care-home-choice/SKILL.md) | Household plan for choosing a care home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Carer Burnout at Home](home-family-deep/home-life-carer-burnout-signs/SKILL.md) | Household plan for carer burnout at home: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Caring for a Parent From a Distance](home-family-deep/home-life-caring-from-distance/SKILL.md) | Household plan for caring for a parent from a distance: agree roles, prepare the kit, run a one-week trial, an |
-| [Chickenpox in the Household](home-family-deep/home-life-chickenpox-household/SKILL.md) | Household plan for chickenpox in the household: agree roles, prepare the kit, run a one-week trial, and review |
+| [Caring for a Parent From a Distance](home-family-deep/home-life-caring-from-distance/SKILL.md) | Household plan for caring for a parent from a distance: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Chickenpox in the Household](home-family-deep/home-life-chickenpox-household/SKILL.md) | Household plan for chickenpox in the household: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Child Anger Outbursts](home-family-deep/home-life-child-anger-outbursts/SKILL.md) | Household plan for child anger outbursts: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Anxious School Mornings](home-family-deep/home-life-child-anxiety-school-mornings/SKILL.md) | Household plan for anxious school mornings: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Child Dental Care at Home](home-family-deep/home-life-child-dental-home/SKILL.md) | Household plan for child dental care at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Child Fear of the Dark](home-family-deep/home-life-child-fear-of-dark/SKILL.md) | Household plan for child fear of the dark: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Child Friendship Fallout](home-family-deep/home-life-child-friendship-fallout/SKILL.md) | Household plan for child friendship fallout: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Child Grief When a Pet Dies](home-family-deep/home-life-child-grief-pet-death/SKILL.md) | Household plan for child grief when a pet dies: agree roles, prepare the kit, run a one-week trial, and review |
-| [Child Night Terrors and Nightmares](home-family-deep/home-life-child-night-terrors/SKILL.md) | Household plan for child night terrors and nightmares: agree roles, prepare the kit, run a one-week trial, and |
+| [Child Grief When a Pet Dies](home-family-deep/home-life-child-grief-pet-death/SKILL.md) | Household plan for child grief when a pet dies: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Child Night Terrors and Nightmares](home-family-deep/home-life-child-night-terrors/SKILL.md) | Household plan for child night terrors and nightmares: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Child Online Gaming Safety](home-family-deep/home-life-child-online-gaming-safety/SKILL.md) | Household plan for child online gaming safety: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Pocket Money and First Budgeting](home-family-deep/home-life-child-pocket-money/SKILL.md) | Household plan for pocket money and first budgeting: agree roles, prepare the kit, run a one-week trial, and r |
-| [Childcare Illness and Exclusion Rules](home-family-deep/home-life-childcare-illness-rules/SKILL.md) | Household plan for childcare illness and exclusion rules: agree roles, prepare the kit, run a one-week trial,  |
+| [Pocket Money and First Budgeting](home-family-deep/home-life-child-pocket-money/SKILL.md) | Household plan for pocket money and first budgeting: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Childcare Illness and Exclusion Rules](home-family-deep/home-life-childcare-illness-rules/SKILL.md) | Household plan for childcare illness and exclusion rules: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Age-Appropriate Chores](home-family-deep/home-life-children-and-chores-age/SKILL.md) | Household plan for age-appropriate chores: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Planning the Real Costs of Children](home-family-deep/home-life-children-costs-planning/SKILL.md) | Household plan for planning the real costs of children: agree roles, prepare the kit, run a one-week trial, an |
-| [Christmas Household Planning](home-family-deep/home-life-christmas-household-planning/SKILL.md) | Household plan for christmas household planning: agree roles, prepare the kit, run a one-week trial, and revie |
-| [Household Life With Chronic Illness](home-family-deep/home-life-chronic-illness-household/SKILL.md) | Household plan for household life with chronic illness: agree roles, prepare the kit, run a one-week trial, an |
-| [Cleaning Rota That Feels Fair](home-family-deep/home-life-cleaning-rota-fair-share/SKILL.md) | Household plan for cleaning rota that feels fair: agree roles, prepare the kit, run a one-week trial, and revi |
-| [Family Volunteering Together](home-family-deep/home-life-community-volunteering-family/SKILL.md) | Household plan for family volunteering together: agree roles, prepare the kit, run a one-week trial, and revie |
-| [Cooking With Children Safely](home-family-deep/home-life-cooking-with-children/SKILL.md) | Household plan for cooking with children safely: agree roles, prepare the kit, run a one-week trial, and revie |
-| [Fair Chore Division for Couples](home-family-deep/home-life-couple-chore-division/SKILL.md) | Household plan for fair chore division for couples: agree roles, prepare the kit, run a one-week trial, and re |
+| [Planning the Real Costs of Children](home-family-deep/home-life-children-costs-planning/SKILL.md) | Household plan for planning the real costs of children: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Christmas Household Planning](home-family-deep/home-life-christmas-household-planning/SKILL.md) | Household plan for christmas household planning: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Household Life With Chronic Illness](home-family-deep/home-life-chronic-illness-household/SKILL.md) | Household plan for household life with chronic illness: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Cleaning Rota That Feels Fair](home-family-deep/home-life-cleaning-rota-fair-share/SKILL.md) | Household plan for cleaning rota that feels fair: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Family Volunteering Together](home-family-deep/home-life-community-volunteering-family/SKILL.md) | Household plan for family volunteering together: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Cooking With Children Safely](home-family-deep/home-life-cooking-with-children/SKILL.md) | Household plan for cooking with children safely: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Fair Chore Division for Couples](home-family-deep/home-life-couple-chore-division/SKILL.md) | Household plan for fair chore division for couples: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Couple Money Meetings](home-family-deep/home-life-couple-money-meetings/SKILL.md) | Household plan for couple money meetings: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Damp and Mould at Home](home-family-deep/home-life-damp-mould-home/SKILL.md) | Household plan for damp and mould at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Debt Letters at Home](home-family-deep/home-life-debt-letters-household/SKILL.md) | Household plan for debt letters at home: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Decluttering Sentimental Items](home-family-deep/home-life-decluttering-sentimental/SKILL.md) | Household plan for decluttering sentimental items: agree roles, prepare the kit, run a one-week trial, and rev |
+| [Decluttering Sentimental Items](home-family-deep/home-life-decluttering-sentimental/SKILL.md) | Household plan for decluttering sentimental items: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Deep Clean Before Guests](home-family-deep/home-life-deep-clean-before-guests/SKILL.md) | Household plan for deep clean before guests: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Dementia-Friendly Home Routines](home-family-deep/home-life-dementia-home-routines/SKILL.md) | Household plan for dementia-friendly home routines: agree roles, prepare the kit, run a one-week trial, and re |
+| [Dementia-Friendly Home Routines](home-family-deep/home-life-dementia-home-routines/SKILL.md) | Household plan for dementia-friendly home routines: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Family Digital Legacy](home-family-deep/home-life-digital-legacy-family/SKILL.md) | Household plan for family digital legacy: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Disability Home Adaptations](home-family-deep/home-life-disability-home-adaptations/SKILL.md) | Household plan for disability home adaptations: agree roles, prepare the kit, run a one-week trial, and review |
-| [Telling Children About Separation](home-family-deep/home-life-divorce-telling-children/SKILL.md) | Household plan for telling children about separation: agree roles, prepare the kit, run a one-week trial, and  |
-| [Domestic Abuse Safety at Home](home-family-deep/home-life-domestic-abuse-safety-home/SKILL.md) | Household plan for domestic abuse safety at home: agree roles, prepare the kit, run a one-week trial, and revi |
+| [Disability Home Adaptations](home-family-deep/home-life-disability-home-adaptations/SKILL.md) | Household plan for disability home adaptations: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Telling Children About Separation](home-family-deep/home-life-divorce-telling-children/SKILL.md) | Household plan for telling children about separation: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Domestic Abuse Safety at Home](home-family-deep/home-life-domestic-abuse-safety-home/SKILL.md) | Household plan for domestic abuse safety at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Downsizing the Family Home](home-family-deep/home-life-downsizing-family-home/SKILL.md) | Household plan for downsizing the family home: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Elder Abuse Concerns in Family](home-family-deep/home-life-elder-abuse-concerns/SKILL.md) | Household plan for elder abuse concerns in family: agree roles, prepare the kit, run a one-week trial, and rev |
-| [Elderly Loneliness and Connection](home-family-deep/home-life-elderly-loneliness/SKILL.md) | Household plan for elderly loneliness and connection: agree roles, prepare the kit, run a one-week trial, and  |
-| [Elderly Parent Driving Concerns](home-family-deep/home-life-elderly-parent-driving/SKILL.md) | Household plan for elderly parent driving concerns: agree roles, prepare the kit, run a one-week trial, and re |
-| [Preventing Falls at a Parent's Home](home-family-deep/home-life-elderly-parent-falls/SKILL.md) | Household plan for preventing falls at a parent's home: agree roles, prepare the kit, run a one-week trial, an |
-| [Protecting an Elderly Parent From Scams](home-family-deep/home-life-elderly-parent-scams/SKILL.md) | Household plan for protecting an elderly parent from scams: agree roles, prepare the kit, run a one-week trial |
-| [Home Electrical Safety Checks](home-family-deep/home-life-electrical-safety-home/SKILL.md) | Household plan for home electrical safety checks: agree roles, prepare the kit, run a one-week trial, and revi |
+| [Elder Abuse Concerns in Family](home-family-deep/home-life-elder-abuse-concerns/SKILL.md) | Household plan for elder abuse concerns in family: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Elderly Loneliness and Connection](home-family-deep/home-life-elderly-loneliness/SKILL.md) | Household plan for elderly loneliness and connection: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Elderly Parent Driving Concerns](home-family-deep/home-life-elderly-parent-driving/SKILL.md) | Household plan for elderly parent driving concerns: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Preventing Falls at a Parent's Home](home-family-deep/home-life-elderly-parent-falls/SKILL.md) | Household plan for preventing falls at a parent's home: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Protecting an Elderly Parent From Scams](home-family-deep/home-life-elderly-parent-scams/SKILL.md) | Household plan for protecting an elderly parent from scams: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Home Electrical Safety Checks](home-family-deep/home-life-electrical-safety-home/SKILL.md) | Household plan for home electrical safety checks: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Empty Nest Household Reset](home-family-deep/home-life-empty-nest-household/SKILL.md) | Household plan for empty nest household reset: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Family Emergency Contacts System](home-family-deep/home-life-family-emergency-contacts/SKILL.md) | Household plan for family emergency contacts system: agree roles, prepare the kit, run a one-week trial, and r |
-| [Family First Aid Kit and Skills](home-family-deep/home-life-family-first-aid-kit/SKILL.md) | Household plan for family first aid kit and skills: agree roles, prepare the kit, run a one-week trial, and re |
-| [Telling Family About Serious Illness](home-family-deep/home-life-family-illness-communication/SKILL.md) | Household plan for telling family about serious illness: agree roles, prepare the kit, run a one-week trial, a |
-| [Weekly Family Meeting System](home-family-deep/home-life-family-meeting-system/SKILL.md) | Household plan for weekly family meeting system: agree roles, prepare the kit, run a one-week trial, and revie |
+| [Family Emergency Contacts System](home-family-deep/home-life-family-emergency-contacts/SKILL.md) | Household plan for family emergency contacts system: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Family First Aid Kit and Skills](home-family-deep/home-life-family-first-aid-kit/SKILL.md) | Household plan for family first aid kit and skills: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Telling Family About Serious Illness](home-family-deep/home-life-family-illness-communication/SKILL.md) | Household plan for telling family about serious illness: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Weekly Family Meeting System](home-family-deep/home-life-family-meeting-system/SKILL.md) | Household plan for weekly family meeting system: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Family Photo Archive](home-family-deep/home-life-family-photo-archive/SKILL.md) | Household plan for family photo archive: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Flu Season Household Plan](home-family-deep/home-life-flu-season-household/SKILL.md) | Household plan for flu season household plan: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Cooking for Food Allergies at Home](home-family-deep/home-life-food-allergy-cooking-home/SKILL.md) | Household plan for cooking for food allergies at home: agree roles, prepare the kit, run a one-week trial, and |
-| [Fostering Household Readiness](home-family-deep/home-life-fostering-household-readiness/SKILL.md) | Household plan for fostering household readiness: agree roles, prepare the kit, run a one-week trial, and revi |
-| [Fridge Organisation and Safety](home-family-deep/home-life-fridge-organisation-safety/SKILL.md) | Household plan for fridge organisation and safety: agree roles, prepare the kit, run a one-week trial, and rev |
-| [Gambling Harm in the Household](home-family-deep/home-life-gambling-harm-household/SKILL.md) | Household plan for gambling harm in the household: agree roles, prepare the kit, run a one-week trial, and rev |
+| [Cooking for Food Allergies at Home](home-family-deep/home-life-food-allergy-cooking-home/SKILL.md) | Household plan for cooking for food allergies at home: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Fostering Household Readiness](home-family-deep/home-life-fostering-household-readiness/SKILL.md) | Household plan for fostering household readiness: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Fridge Organisation and Safety](home-family-deep/home-life-fridge-organisation-safety/SKILL.md) | Household plan for fridge organisation and safety: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Gambling Harm in the Household](home-family-deep/home-life-gambling-harm-household/SKILL.md) | Household plan for gambling harm in the household: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Garden Maintenance Rhythm](home-family-deep/home-life-garden-maintenance-rhythm/SKILL.md) | Household plan for garden maintenance rhythm: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Garden Safety for Children](home-family-deep/home-life-garden-safety-children/SKILL.md) | Household plan for garden safety for children: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Grandparent Childcare Limits](home-family-deep/home-life-grandparent-childcare-limits/SKILL.md) | Household plan for grandparent childcare limits: agree roles, prepare the kit, run a one-week trial, and revie |
+| [Grandparent Childcare Limits](home-family-deep/home-life-grandparent-childcare-limits/SKILL.md) | Household plan for grandparent childcare limits: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Grandparents as Childcare](home-family-deep/home-life-grandparents-childcare-boundaries/SKILL.md) | Household plan for grandparents as childcare: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Stretching the Grocery Budget](home-family-deep/home-life-grocery-budget-stretch/SKILL.md) | Household plan for stretching the grocery budget: agree roles, prepare the kit, run a one-week trial, and revi |
+| [Stretching the Grocery Budget](home-family-deep/home-life-grocery-budget-stretch/SKILL.md) | Household plan for stretching the grocery budget: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Hay Fever Season at Home](home-family-deep/home-life-hay-fever-home/SKILL.md) | Household plan for hay fever season at home: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Head Lice Household Response](home-family-deep/home-life-head-lice-household/SKILL.md) | Household plan for head lice household response: agree roles, prepare the kit, run a one-week trial, and revie |
-| [Hearing Loss in the Household](home-family-deep/home-life-hearing-loss-household/SKILL.md) | Household plan for hearing loss in the household: agree roles, prepare the kit, run a one-week trial, and revi |
+| [Head Lice Household Response](home-family-deep/home-life-head-lice-household/SKILL.md) | Household plan for head lice household response: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Hearing Loss in the Household](home-family-deep/home-life-hearing-loss-household/SKILL.md) | Household plan for hearing loss in the household: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Holiday Home Security](home-family-deep/home-life-holiday-home-security/SKILL.md) | Household plan for holiday home security: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Supporting Home Dialysis Routines](home-family-deep/home-life-home-dialysis-support/SKILL.md) | Household plan for supporting home dialysis routines: agree roles, prepare the kit, run a one-week trial, and  |
+| [Supporting Home Dialysis Routines](home-family-deep/home-life-home-dialysis-support/SKILL.md) | Household plan for supporting home dialysis routines: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Family Fire Escape Plan](home-family-deep/home-life-home-fire-escape-plan/SKILL.md) | Household plan for family fire escape plan: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Home Contents Inventory](home-family-deep/home-life-home-insurance-inventory/SKILL.md) | Household plan for home contents inventory: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Shared Home Office Space](home-family-deep/home-life-home-office-shared-space/SKILL.md) | Household plan for shared home office space: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Home Security After a Burglary](home-family-deep/home-life-home-security-burglary/SKILL.md) | Household plan for home security after a burglary: agree roles, prepare the kit, run a one-week trial, and rev |
-| [Home Workshop Safety With Family Around](home-family-deep/home-life-home-workshop-safety-family/SKILL.md) | Household plan for home workshop safety with family around: agree roles, prepare the kit, run a one-week trial |
+| [Home Security After a Burglary](home-family-deep/home-life-home-security-burglary/SKILL.md) | Household plan for home security after a burglary: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Home Workshop Safety With Family Around](home-family-deep/home-life-home-workshop-safety-family/SKILL.md) | Household plan for home workshop safety with family around: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Primary Homework Battles](home-family-deep/home-life-homework-battles-primary/SKILL.md) | Household plan for primary homework battles: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Long-Stay House Guests](home-family-deep/home-life-house-guests-long-stay/SKILL.md) | Household plan for long-stay house guests: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Household Budget Reset](home-family-deep/home-life-household-budget-reset/SKILL.md) | Household plan for household budget reset: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Housemates Shared Home Systems](home-family-deep/home-life-housemates-shared-home/SKILL.md) | Household plan for housemates shared home systems: agree roles, prepare the kit, run a one-week trial, and rev |
+| [Housemates Shared Home Systems](home-family-deep/home-life-housemates-shared-home/SKILL.md) | Household plan for housemates shared home systems: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Houseplant Care Rota](home-family-deep/home-life-houseplant-care-rota/SKILL.md) | Household plan for houseplant care rota: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Housewarming and New Neighbours](home-family-deep/home-life-housewarming-new-neighbours/SKILL.md) | Household plan for housewarming and new neighbours: agree roles, prepare the kit, run a one-week trial, and re |
-| [Important Documents at Home](home-family-deep/home-life-important-documents-home/SKILL.md) | Household plan for important documents at home: agree roles, prepare the kit, run a one-week trial, and review |
-| [In-Law Boundaries With Kindness](home-family-deep/home-life-in-laws-boundaries/SKILL.md) | Household plan for in-law boundaries with kindness: agree roles, prepare the kit, run a one-week trial, and re |
-| [Family Insulin Routine Support](home-family-deep/home-life-insulin-routine-family/SKILL.md) | Household plan for family insulin routine support: agree roles, prepare the kit, run a one-week trial, and rev |
-| [Household Budget on Irregular Income](home-family-deep/home-life-irregular-income-household/SKILL.md) | Household plan for household budget on irregular income: agree roles, prepare the kit, run a one-week trial, a |
+| [Housewarming and New Neighbours](home-family-deep/home-life-housewarming-new-neighbours/SKILL.md) | Household plan for housewarming and new neighbours: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Important Documents at Home](home-family-deep/home-life-important-documents-home/SKILL.md) | Household plan for important documents at home: agree roles, prepare the kit, run a one-week trial, and review. |
+| [In-Law Boundaries With Kindness](home-family-deep/home-life-in-laws-boundaries/SKILL.md) | Household plan for in-law boundaries with kindness: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Family Insulin Routine Support](home-family-deep/home-life-insulin-routine-family/SKILL.md) | Household plan for family insulin routine support: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Household Budget on Irregular Income](home-family-deep/home-life-irregular-income-household/SKILL.md) | Household plan for household budget on irregular income: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Joint Account Fairness](home-family-deep/home-life-joint-account-fairness/SKILL.md) | Household plan for joint account fairness: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Key Safe and Carer Access](home-family-deep/home-life-key-safe-carers/SKILL.md) | Household plan for key safe and carer access: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Kitchen Knife Skills and Safety](home-family-deep/home-life-kitchen-knife-skills-home/SKILL.md) | Household plan for kitchen knife skills and safety: agree roles, prepare the kit, run a one-week trial, and re |
+| [Kitchen Knife Skills and Safety](home-family-deep/home-life-kitchen-knife-skills-home/SKILL.md) | Household plan for kitchen knife skills and safety: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Ladder Safety for Home DIY](home-family-deep/home-life-ladder-safety-diy/SKILL.md) | Household plan for ladder safety for home diy: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Home Language and Children](home-family-deep/home-life-language-at-home-children/SKILL.md) | Household plan for home language and children: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Laundry Mountain System](home-family-deep/home-life-laundry-mountain-system/SKILL.md) | Household plan for laundry mountain system: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Taking a Lodger Into the Family Home](home-family-deep/home-life-lodger-in-family-home/SKILL.md) | Household plan for taking a lodger into the family home: agree roles, prepare the kit, run a one-week trial, a |
-| [Pacing Household Life With Long Covid](home-family-deep/home-life-long-covid-household-pacing/SKILL.md) | Household plan for pacing household life with long covid: agree roles, prepare the kit, run a one-week trial,  |
+| [Taking a Lodger Into the Family Home](home-family-deep/home-life-lodger-in-family-home/SKILL.md) | Household plan for taking a lodger into the family home: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Pacing Household Life With Long Covid](home-family-deep/home-life-long-covid-household-pacing/SKILL.md) | Household plan for pacing household life with long covid: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Long-Distance Family Calls](home-family-deep/home-life-long-distance-family-calls/SKILL.md) | Household plan for long-distance family calls: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Meal Planning for Busy Weeks](home-family-deep/home-life-meal-planning-busy-week/SKILL.md) | Household plan for meal planning for busy weeks: agree roles, prepare the kit, run a one-week trial, and revie |
+| [Meal Planning for Busy Weeks](home-family-deep/home-life-meal-planning-busy-week/SKILL.md) | Household plan for meal planning for busy weeks: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Medicine Cabinet Safety](home-family-deep/home-life-medicine-cabinet-safety/SKILL.md) | Household plan for medicine cabinet safety: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Menopause Support at Home](home-family-deep/home-life-menopause-household-support/SKILL.md) | Household plan for menopause support at home: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Mental Health Crisis at Home](home-family-deep/home-life-mental-health-crisis-home/SKILL.md) | Household plan for mental health crisis at home: agree roles, prepare the kit, run a one-week trial, and revie |
+| [Mental Health Crisis at Home](home-family-deep/home-life-mental-health-crisis-home/SKILL.md) | Household plan for mental health crisis at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Mixed-Faith Household Life](home-family-deep/home-life-mixed-faith-household/SKILL.md) | Household plan for mixed-faith household life: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Mice in the Kitchen](home-family-deep/home-life-mouse-infestation-kitchen/SKILL.md) | Household plan for mice in the kitchen: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Moving Home Packing System](home-family-deep/home-life-moving-home-packing-system/SKILL.md) | Household plan for moving home packing system: agree roles, prepare the kit, run a one-week trial, and review. |
@@ -1795,56 +1795,56 @@
 | [Neighbour Noise Dispute](home-family-deep/home-life-neighbour-noise-dispute/SKILL.md) | Household plan for neighbour noise dispute: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Relationship After a Baby](home-family-deep/home-life-new-parent-relationship/SKILL.md) | Household plan for relationship after a baby: agree roles, prepare the kit, run a one-week trial, and review. |
 | [New Puppy First Month](home-family-deep/home-life-new-puppy-first-month/SKILL.md) | Household plan for new puppy first month: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Preparing a Child for a New Sibling](home-family-deep/home-life-new-sibling-arrival/SKILL.md) | Household plan for preparing a child for a new sibling: agree roles, prepare the kit, run a one-week trial, an |
+| [Preparing a Child for a New Sibling](home-family-deep/home-life-new-sibling-arrival/SKILL.md) | Household plan for preparing a child for a new sibling: agree roles, prepare the kit, run a one-week trial, and review. |
 | [New Year Household Reset](home-family-deep/home-life-new-year-household-reset/SKILL.md) | Household plan for new year household reset: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Newborn First Week at Home](home-family-deep/home-life-newborn-first-week/SKILL.md) | Household plan for newborn first week at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Shift-Worker Packed Meals](home-family-deep/home-life-packed-dinners-shift-work/SKILL.md) | Household plan for shift-worker packed meals: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Packed Lunch Systems Children Eat](home-family-deep/home-life-packed-lunch-systems/SKILL.md) | Household plan for packed lunch systems children eat: agree roles, prepare the kit, run a one-week trial, and  |
-| [Pantry Organisation and Expiry](home-family-deep/home-life-pantry-organisation-expiry/SKILL.md) | Household plan for pantry organisation and expiry: agree roles, prepare the kit, run a one-week trial, and rev |
-| [Household Paperwork In-Tray](home-family-deep/home-life-paperwork-in-tray/SKILL.md) | Household plan for household paperwork in-tray: agree roles, prepare the kit, run a one-week trial, and review |
-| [Early Dementia Signs in a Parent](home-family-deep/home-life-parent-dementia-early-signs/SKILL.md) | Household plan for early dementia signs in a parent: agree roles, prepare the kit, run a one-week trial, and r |
-| [Parent Hoarding and Home Safety](home-family-deep/home-life-parent-hoarding-home/SKILL.md) | Household plan for parent hoarding and home safety: agree roles, prepare the kit, run a one-week trial, and re |
-| [Parent Hospital Discharge Home](home-family-deep/home-life-parent-hospital-discharge/SKILL.md) | Household plan for parent hospital discharge home: agree roles, prepare the kit, run a one-week trial, and rev |
-| [Organising a Parent's Medicines](home-family-deep/home-life-parent-medication-organisation/SKILL.md) | Household plan for organising a parent's medicines: agree roles, prepare the kit, run a one-week trial, and re |
-| [Parent Moving Into Your Home](home-family-deep/home-life-parent-moving-in/SKILL.md) | Household plan for parent moving into your home: agree roles, prepare the kit, run a one-week trial, and revie |
+| [Packed Lunch Systems Children Eat](home-family-deep/home-life-packed-lunch-systems/SKILL.md) | Household plan for packed lunch systems children eat: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Pantry Organisation and Expiry](home-family-deep/home-life-pantry-organisation-expiry/SKILL.md) | Household plan for pantry organisation and expiry: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Household Paperwork In-Tray](home-family-deep/home-life-paperwork-in-tray/SKILL.md) | Household plan for household paperwork in-tray: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Early Dementia Signs in a Parent](home-family-deep/home-life-parent-dementia-early-signs/SKILL.md) | Household plan for early dementia signs in a parent: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Parent Hoarding and Home Safety](home-family-deep/home-life-parent-hoarding-home/SKILL.md) | Household plan for parent hoarding and home safety: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Parent Hospital Discharge Home](home-family-deep/home-life-parent-hospital-discharge/SKILL.md) | Household plan for parent hospital discharge home: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Organising a Parent's Medicines](home-family-deep/home-life-parent-medication-organisation/SKILL.md) | Household plan for organising a parent's medicines: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Parent Moving Into Your Home](home-family-deep/home-life-parent-moving-in/SKILL.md) | Household plan for parent moving into your home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Pension Statements Review](home-family-deep/home-life-pension-statements-review/SKILL.md) | Household plan for pension statements review: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Indoor Cat Life at Home](home-family-deep/home-life-pet-cat-indoor-life/SKILL.md) | Household plan for indoor cat life at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Family Dog Routine](home-family-deep/home-life-pet-dog-routine-family/SKILL.md) | Household plan for family dog routine: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Pet Loss at Home With Children](home-family-deep/home-life-pet-loss-children-home/SKILL.md) | Household plan for pet loss at home with children: agree roles, prepare the kit, run a one-week trial, and rev |
-| [Family Meals With a Picky Eater](home-family-deep/home-life-picky-eater-family-meals/SKILL.md) | Household plan for family meals with a picky eater: agree roles, prepare the kit, run a one-week trial, and re |
-| [Postpartum Recovery at Home](home-family-deep/home-life-postpartum-recovery-home/SKILL.md) | Household plan for postpartum recovery at home: agree roles, prepare the kit, run a one-week trial, and review |
-| [Potty Training Without Battles](home-family-deep/home-life-potty-training-readiness/SKILL.md) | Household plan for potty training without battles: agree roles, prepare the kit, run a one-week trial, and rev |
+| [Pet Loss at Home With Children](home-family-deep/home-life-pet-loss-children-home/SKILL.md) | Household plan for pet loss at home with children: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Family Meals With a Picky Eater](home-family-deep/home-life-picky-eater-family-meals/SKILL.md) | Household plan for family meals with a picky eater: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Postpartum Recovery at Home](home-family-deep/home-life-postpartum-recovery-home/SKILL.md) | Household plan for postpartum recovery at home: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Potty Training Without Battles](home-family-deep/home-life-potty-training-readiness/SKILL.md) | Household plan for potty training without battles: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Household Power Cut Plan](home-family-deep/home-life-power-cut-household/SKILL.md) | Household plan for household power cut plan: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Pregnancy Household Adjustments](home-family-deep/home-life-pregnancy-household-adjustments/SKILL.md) | Household plan for pregnancy household adjustments: agree roles, prepare the kit, run a one-week trial, and re |
+| [Pregnancy Household Adjustments](home-family-deep/home-life-pregnancy-household-adjustments/SKILL.md) | Household plan for pregnancy household adjustments: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Ramadan Household Rhythm](home-family-deep/home-life-ramadan-household-rhythm/SKILL.md) | Household plan for ramadan household rhythm: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Reluctant Reader at Home](home-family-deep/home-life-reading-reluctance/SKILL.md) | Household plan for reluctant reader at home: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Recovery at Home After Surgery](home-family-deep/home-life-recovery-after-surgery-home/SKILL.md) | Household plan for recovery at home after surgery: agree roles, prepare the kit, run a one-week trial, and rev |
-| [Separating While Sharing a Home](home-family-deep/home-life-relationship-separation-home/SKILL.md) | Household plan for separating while sharing a home: agree roles, prepare the kit, run a one-week trial, and re |
-| [Renting: Getting Repairs Done](home-family-deep/home-life-renting-home-repairs/SKILL.md) | Household plan for renting: getting repairs done: agree roles, prepare the kit, run a one-week trial, and revi |
+| [Recovery at Home After Surgery](home-family-deep/home-life-recovery-after-surgery-home/SKILL.md) | Household plan for recovery at home after surgery: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Separating While Sharing a Home](home-family-deep/home-life-relationship-separation-home/SKILL.md) | Household plan for separating while sharing a home: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Renting: Getting Repairs Done](home-family-deep/home-life-renting-home-repairs/SKILL.md) | Household plan for renting: getting repairs done: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Retirement Household Reset](home-family-deep/home-life-retirement-household-reset/SKILL.md) | Household plan for retirement household reset: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Roof Leak Triage](home-family-deep/home-life-roof-leak-triage/SKILL.md) | Household plan for roof leak triage: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Responding to School Bullying](home-family-deep/home-life-school-bullying-response/SKILL.md) | Household plan for responding to school bullying: agree roles, prepare the kit, run a one-week trial, and revi |
+| [Responding to School Bullying](home-family-deep/home-life-school-bullying-response/SKILL.md) | Household plan for responding to school bullying: agree roles, prepare the kit, run a one-week trial, and review. |
 | [School Holidays Structure](home-family-deep/home-life-school-holidays-structure/SKILL.md) | Household plan for school holidays structure: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Screen Time for School-Age Children](home-family-deep/home-life-screen-time-school-age/SKILL.md) | Household plan for screen time for school-age children: agree roles, prepare the kit, run a one-week trial, an |
+| [Screen Time for School-Age Children](home-family-deep/home-life-screen-time-school-age/SKILL.md) | Household plan for screen time for school-age children: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Separated Parents Handover](home-family-deep/home-life-separated-parents-handover/SKILL.md) | Household plan for separated parents handover: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Shared Driveway and Parking](home-family-deep/home-life-shared-driveway-etiquette/SKILL.md) | Household plan for shared driveway and parking: agree roles, prepare the kit, run a one-week trial, and review |
+| [Shared Driveway and Parking](home-family-deep/home-life-shared-driveway-etiquette/SKILL.md) | Household plan for shared driveway and parking: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Shift Worker Sleep at Home](home-family-deep/home-life-shift-worker-sleep-home/SKILL.md) | Household plan for shift worker sleep at home: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Sharing Parent Care Among Siblings](home-family-deep/home-life-sibling-care-sharing/SKILL.md) | Household plan for sharing parent care among siblings: agree roles, prepare the kit, run a one-week trial, and |
+| [Sharing Parent Care Among Siblings](home-family-deep/home-life-sibling-care-sharing/SKILL.md) | Household plan for sharing parent care among siblings: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Sibling Fighting Fairly](home-family-deep/home-life-sibling-fighting-fair/SKILL.md) | Household plan for sibling fighting fairly: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Single-Parent Evenings](home-family-deep/home-life-single-parent-evenings/SKILL.md) | Household plan for single-parent evenings: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Sleepovers and Safety Checks](home-family-deep/home-life-sleepovers-safety/SKILL.md) | Household plan for sleepovers and safety checks: agree roles, prepare the kit, run a one-week trial, and revie |
+| [Sleepovers and Safety Checks](home-family-deep/home-life-sleepovers-safety/SKILL.md) | Household plan for sleepovers and safety checks: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Slow Cooker Weekday System](home-family-deep/home-life-slow-cooker-weekday/SKILL.md) | Household plan for slow cooker weekday system: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Snoring and Partner Sleep](home-family-deep/home-life-snoring-partner-sleep/SKILL.md) | Household plan for snoring and partner sleep: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Starting School, First Term](home-family-deep/home-life-starting-school-first-term/SKILL.md) | Household plan for starting school, first term: agree roles, prepare the kit, run a one-week trial, and review |
-| [Stepfamily Holiday Logistics](home-family-deep/home-life-stepfamily-holidays/SKILL.md) | Household plan for stepfamily holiday logistics: agree roles, prepare the kit, run a one-week trial, and revie |
-| [Stomach Bug Household Containment](home-family-deep/home-life-stomach-bug-household/SKILL.md) | Household plan for stomach bug household containment: agree roles, prepare the kit, run a one-week trial, and  |
-| [Street Party Household Role](home-family-deep/home-life-street-party-household/SKILL.md) | Household plan for street party household role: agree roles, prepare the kit, run a one-week trial, and review |
+| [Starting School, First Term](home-family-deep/home-life-starting-school-first-term/SKILL.md) | Household plan for starting school, first term: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Stepfamily Holiday Logistics](home-family-deep/home-life-stepfamily-holidays/SKILL.md) | Household plan for stepfamily holiday logistics: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Stomach Bug Household Containment](home-family-deep/home-life-stomach-bug-household/SKILL.md) | Household plan for stomach bug household containment: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Street Party Household Role](home-family-deep/home-life-street-party-household/SKILL.md) | Household plan for street party household role: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Heatwave at Home](home-family-deep/home-life-summer-heatwave-home/SKILL.md) | Household plan for heatwave at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Family Sun Safety](home-family-deep/home-life-sun-safety-family/SKILL.md) | Household plan for family sun safety: agree roles, prepare the kit, run a one-week trial, and review. |
-| [IVF and Fertility Treatment at Home](home-family-deep/home-life-surrogacy-ivf-household/SKILL.md) | Household plan for ivf and fertility treatment at home: agree roles, prepare the kit, run a one-week trial, an |
-| [Household Tax Return Organisation](home-family-deep/home-life-tax-return-household/SKILL.md) | Household plan for household tax return organisation: agree roles, prepare the kit, run a one-week trial, and  |
+| [IVF and Fertility Treatment at Home](home-family-deep/home-life-surrogacy-ivf-household/SKILL.md) | Household plan for ivf and fertility treatment at home: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Household Tax Return Organisation](home-family-deep/home-life-tax-return-household/SKILL.md) | Household plan for household tax return organisation: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Teen Bedroom Privacy](home-family-deep/home-life-teen-bedroom-privacy/SKILL.md) | Household plan for teen bedroom privacy: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Teen Body Image and Social Media](home-family-deep/home-life-teen-body-image/SKILL.md) | Household plan for teen body image and social media: agree roles, prepare the kit, run a one-week trial, and r |
+| [Teen Body Image and Social Media](home-family-deep/home-life-teen-body-image/SKILL.md) | Household plan for teen body image and social media: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Teen Curfew Negotiation](home-family-deep/home-life-teen-curfew-negotiation/SKILL.md) | Household plan for teen curfew negotiation: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Teen Learning to Drive](home-family-deep/home-life-teen-driving-lessons/SKILL.md) | Household plan for teen learning to drive: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Teen Exam Stress at Home](home-family-deep/home-life-teen-exam-stress/SKILL.md) | Household plan for teen exam stress at home: agree roles, prepare the kit, run a one-week trial, and review. |
@@ -1857,17 +1857,17 @@
 | [Toddler Tantrums in Public](home-family-deep/home-life-toddler-tantrums-public/SKILL.md) | Household plan for toddler tantrums in public: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Toy Rotation System](home-family-deep/home-life-toy-rotation-system/SKILL.md) | Household plan for toy rotation system: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Daily Logistics With Twins](home-family-deep/home-life-twins-daily-logistics/SKILL.md) | Household plan for daily logistics with twins: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Utility Bill Shock Response](home-family-deep/home-life-utility-bill-shock/SKILL.md) | Household plan for utility bill shock response: agree roles, prepare the kit, run a one-week trial, and review |
-| [Family Shift to Vegetarian Meals](home-family-deep/home-life-vegetarian-family-transition/SKILL.md) | Household plan for family shift to vegetarian meals: agree roles, prepare the kit, run a one-week trial, and r |
-| [Vision Loss and Home Safety](home-family-deep/home-life-vision-loss-home-safety/SKILL.md) | Household plan for vision loss and home safety: agree roles, prepare the kit, run a one-week trial, and review |
+| [Utility Bill Shock Response](home-family-deep/home-life-utility-bill-shock/SKILL.md) | Household plan for utility bill shock response: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Family Shift to Vegetarian Meals](home-family-deep/home-life-vegetarian-family-transition/SKILL.md) | Household plan for family shift to vegetarian meals: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Vision Loss and Home Safety](home-family-deep/home-life-vision-loss-home-safety/SKILL.md) | Household plan for vision loss and home safety: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Wardrobe Season Swap](home-family-deep/home-life-wardrobe-season-swap/SKILL.md) | Household plan for wardrobe season swap: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Wasp Nest Near the Home](home-family-deep/home-life-wasp-nest-home/SKILL.md) | Household plan for wasp nest near the home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Weaning and First Foods](home-family-deep/home-life-weaning-first-foods/SKILL.md) | Household plan for weaning and first foods: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Wheelchair Access at Home](home-family-deep/home-life-wheelchair-home-access/SKILL.md) | Household plan for wheelchair access at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Widowed Parent Finances](home-family-deep/home-life-widowed-parent-finances/SKILL.md) | Household plan for widowed parent finances: agree roles, prepare the kit, run a one-week trial, and review. |
-| [Will and Guardianship Basics](home-family-deep/home-life-will-and-guardianship/SKILL.md) | Household plan for will and guardianship basics: agree roles, prepare the kit, run a one-week trial, and revie |
-| [Winter Illnesses With Children](home-family-deep/home-life-winter-illness-children/SKILL.md) | Household plan for winter illnesses with children: agree roles, prepare the kit, run a one-week trial, and rev |
-| [Winter Storm Preparation at Home](home-family-deep/home-life-winter-storm-preparation/SKILL.md) | Household plan for winter storm preparation at home: agree roles, prepare the kit, run a one-week trial, and r |
+| [Will and Guardianship Basics](home-family-deep/home-life-will-and-guardianship/SKILL.md) | Household plan for will and guardianship basics: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Winter Illnesses With Children](home-family-deep/home-life-winter-illness-children/SKILL.md) | Household plan for winter illnesses with children: agree roles, prepare the kit, run a one-week trial, and review. |
+| [Winter Storm Preparation at Home](home-family-deep/home-life-winter-storm-preparation/SKILL.md) | Household plan for winter storm preparation at home: agree roles, prepare the kit, run a one-week trial, and review. |
 | [Adult Child Returning Home](home-family-deep/home-life-young-adult-returning-home/SKILL.md) | Household plan for adult child returning home: agree roles, prepare the kit, run a one-week trial, and review. |
 
 ## humanities (100)
@@ -2184,218 +2184,218 @@
 
 | Item | Description |
 |---|---|
-| [Knowledge Organization](knowledge-organization/SKILL.md) | Organize notes, files, and shared knowledge so one live copy of each thing exists and can be found fast. Use f |
+| [Knowledge Organization](knowledge-organization/SKILL.md) | Organize notes, files, and shared knowledge so one live copy of each thing exists and can be found fast. Use for workspaces, team knowledge bases, and file cleanups. |
 
 ## languages-frameworks (200)
 
 | Item | Description |
 |---|---|
-| [Actix Web Rust Framework](languages-frameworks/actix-web-rust-framework/SKILL.md) | Use when: building a service with Actix Web Rust Framework, using extractors, middleware, actors, and applicat |
-| [Ada SPARK High-Integrity Software](languages-frameworks/ada-spark-high-integrity-software/SKILL.md) | Use when: analysis or development with Ada SPARK High-Integrity Software, covering contracts, Ravenscar profil |
-| [A-Frame WebXR Scene Development](languages-frameworks/aframe-webxr-scene-development/SKILL.md) | Use when: building with A-Frame WebXR Scene Development, using entities, components, primitives, and VR contro |
-| [Akka Actors Scala](languages-frameworks/akka-actors-scala/SKILL.md) | Use when: building a service with Akka Actors Scala, using typed actors, supervision, cluster sharding, and pe |
-| [Alembic Database Migrations](languages-frameworks/alembic-database-migrations/SKILL.md) | Use when: a Python task using Alembic Database Migrations, covering revision scripts, autogenerate, and branch |
-| [AnalogJS Angular Meta-Framework](languages-frameworks/analogjs-angular-meta-framework/SKILL.md) | Use when: building an application with AnalogJS Angular Meta-Framework, using file routing, server routes, and |
-| [Android Material 3 Design Implementation](languages-frameworks/android-material3-design-implementation/SKILL.md) | Use when: building for mobile or desktop with Android Material 3 Design Implementation, covering dynamic color |
-| [Apache ECharts Visualization](languages-frameworks/apache-echarts-visualization/SKILL.md) | Use when: a front-end feature using Apache ECharts Visualization, covering option objects, series types, visua |
+| [Actix Web Rust Framework](languages-frameworks/actix-web-rust-framework/SKILL.md) | Use when: building a service with Actix Web Rust Framework, using extractors, middleware, actors, and application state. |
+| [Ada SPARK High-Integrity Software](languages-frameworks/ada-spark-high-integrity-software/SKILL.md) | Use when: analysis or development with Ada SPARK High-Integrity Software, covering contracts, Ravenscar profile, and proof tools. |
+| [A-Frame WebXR Scene Development](languages-frameworks/aframe-webxr-scene-development/SKILL.md) | Use when: building with A-Frame WebXR Scene Development, using entities, components, primitives, and VR controllers. |
+| [Akka Actors Scala](languages-frameworks/akka-actors-scala/SKILL.md) | Use when: building a service with Akka Actors Scala, using typed actors, supervision, cluster sharding, and persistence. |
+| [Alembic Database Migrations](languages-frameworks/alembic-database-migrations/SKILL.md) | Use when: a Python task using Alembic Database Migrations, covering revision scripts, autogenerate, and branch merging. |
+| [AnalogJS Angular Meta-Framework](languages-frameworks/analogjs-angular-meta-framework/SKILL.md) | Use when: building an application with AnalogJS Angular Meta-Framework, using file routing, server routes, and Vite integration. |
+| [Android Material 3 Design Implementation](languages-frameworks/android-material3-design-implementation/SKILL.md) | Use when: building for mobile or desktop with Android Material 3 Design Implementation, covering dynamic color, components, and adaptive layouts. |
+| [Apache ECharts Visualization](languages-frameworks/apache-echarts-visualization/SKILL.md) | Use when: a front-end feature using Apache ECharts Visualization, covering option objects, series types, visual maps, and toolbox. |
 | [Apache JMeter Load Testing](languages-frameworks/apache-jmeter-load-testing/SKILL.md) | Use when: testing with Apache JMeter Load Testing, using thread groups, samplers, assertions, and listeners. |
-| [Appium Mobile Automation Testing](languages-frameworks/appium-mobile-automation-testing/SKILL.md) | Use when: testing with Appium Mobile Automation Testing, using capabilities, drivers, locators, and device far |
-| [AppKit macOS Desktop Development](languages-frameworks/appkit-macos-desktop-development/SKILL.md) | Use when: building for mobile or desktop with AppKit macOS Desktop Development, covering windows, menus, toolb |
-| [AppleScript Mac Automation](languages-frameworks/applescript-mac-automation/SKILL.md) | Use when: writing or maintaining code in AppleScript Mac Automation, especially application dictionaries, tell |
+| [Appium Mobile Automation Testing](languages-frameworks/appium-mobile-automation-testing/SKILL.md) | Use when: testing with Appium Mobile Automation Testing, using capabilities, drivers, locators, and device farms. |
+| [AppKit macOS Desktop Development](languages-frameworks/appkit-macos-desktop-development/SKILL.md) | Use when: building for mobile or desktop with AppKit macOS Desktop Development, covering windows, menus, toolbars, and document architecture. |
+| [AppleScript Mac Automation](languages-frameworks/applescript-mac-automation/SKILL.md) | Use when: writing or maintaining code in AppleScript Mac Automation, especially application dictionaries, tell blocks, dialogs, and script bundles. |
 | [Artillery Load Testing](languages-frameworks/artillery-load-testing/SKILL.md) | Use when: testing with Artillery Load Testing, using scenarios, phases, and custom functions. |
 | [Ash Framework Elixir](languages-frameworks/ash-framework-elixir/SKILL.md) | Use when: building a service with Ash Framework Elixir, using resources, actions, policies, and data layers. |
-| [AutoHotkey Windows Automation](languages-frameworks/autohotkey-windows-automation/SKILL.md) | Use when: writing or maintaining code in AutoHotkey Windows Automation, especially hotkeys, hotstrings, GUI co |
-| [Awk Text Processing](languages-frameworks/awk-text-processing/SKILL.md) | Use when: writing or maintaining code in Awk Text Processing, especially pattern-action rules, field separator |
+| [AutoHotkey Windows Automation](languages-frameworks/autohotkey-windows-automation/SKILL.md) | Use when: writing or maintaining code in AutoHotkey Windows Automation, especially hotkeys, hotstrings, GUI controls, and window matching. |
+| [Awk Text Processing](languages-frameworks/awk-text-processing/SKILL.md) | Use when: writing or maintaining code in Awk Text Processing, especially pattern-action rules, field separators, associative arrays, and BEGIN/END blocks. |
 | [Babylon.js 3D Web Engine](languages-frameworks/babylonjs-3d-web-engine/SKILL.md) | Use when: a front-end feature using Babylon.js 3D Web Engine, covering meshes, physics, GUI, and inspector. |
-| [Bash Shell Scripting](languages-frameworks/bash-shell-scripting/SKILL.md) | Use when: writing or maintaining code in Bash Shell Scripting, especially parameter expansion, traps, arrays,  |
-| [BeautifulSoup HTML Parsing](languages-frameworks/beautifulsoup-html-parsing/SKILL.md) | Use when: a Python task using BeautifulSoup HTML Parsing, covering tree navigation, CSS selectors, and parser  |
+| [Bash Shell Scripting](languages-frameworks/bash-shell-scripting/SKILL.md) | Use when: writing or maintaining code in Bash Shell Scripting, especially parameter expansion, traps, arrays, and strict mode flags. |
+| [BeautifulSoup HTML Parsing](languages-frameworks/beautifulsoup-html-parsing/SKILL.md) | Use when: a Python task using BeautifulSoup HTML Parsing, covering tree navigation, CSS selectors, and parser choices. |
 | [Behave Python BDD Testing](languages-frameworks/behave-python-bdd-testing/SKILL.md) | Use when: testing with Behave Python BDD Testing, using feature files, step implementations, and fixtures. |
-| [BentoML Model Serving](languages-frameworks/bentoml-model-serving/SKILL.md) | Use when: a machine-learning task with BentoML Model Serving, involving services, runners, bentos, and deploym |
+| [BentoML Model Serving](languages-frameworks/bentoml-model-serving/SKILL.md) | Use when: a machine-learning task with BentoML Model Serving, involving services, runners, bentos, and deployment targets. |
 | [Bevy Rust Game Engine](languages-frameworks/bevy-rust-game-engine/SKILL.md) | Use when: building with Bevy Rust Game Engine, using ECS systems, plugins, assets, and schedules. |
-| [BlitzJS Next.js Full-Stack](languages-frameworks/blitzjs-nextjs-fullstack/SKILL.md) | Use when: building an application with BlitzJS Next.js Full-Stack, using queries, mutations, auth sessions, an |
-| [Bubble Tea Go Terminal UI](languages-frameworks/bubbletea-go-terminal-ui/SKILL.md) | Use when: building a service with Bubble Tea Go Terminal UI, using model-update-view, commands, and Lip Gloss  |
+| [BlitzJS Next.js Full-Stack](languages-frameworks/blitzjs-nextjs-fullstack/SKILL.md) | Use when: building an application with BlitzJS Next.js Full-Stack, using queries, mutations, auth sessions, and Prisma integration. |
+| [Bubble Tea Go Terminal UI](languages-frameworks/bubbletea-go-terminal-ui/SKILL.md) | Use when: building a service with Bubble Tea Go Terminal UI, using model-update-view, commands, and Lip Gloss styling. |
 | [Buffalo Go Web Framework](languages-frameworks/buffalo-go-web-framework/SKILL.md) | Use when: building a service with Buffalo Go Web Framework, using scaffolding, Pop ORM, and asset pipeline. |
-| [Cairo StarkNet Contract Development](languages-frameworks/cairo-starknet-contract-development/SKILL.md) | Use when: analysis or development with Cairo StarkNet Contract Development, covering contracts, storage variab |
-| [CakePHP Framework Development](languages-frameworks/cakephp-framework-development/SKILL.md) | Use when: building a service with CakePHP Framework Development, using conventions, ORM associations, bake sca |
-| [Capacitor Native Mobile Bridge](languages-frameworks/capacitor-native-mobile-bridge/SKILL.md) | Use when: a front-end feature using Capacitor Native Mobile Bridge, covering plugins, native projects, and liv |
-| [CatBoost Categorical Boosting Model](languages-frameworks/catboost-categorical-boosting-model/SKILL.md) | Use when: a machine-learning task with CatBoost Categorical Boosting Model, involving ordered boosting, catego |
+| [Cairo StarkNet Contract Development](languages-frameworks/cairo-starknet-contract-development/SKILL.md) | Use when: analysis or development with Cairo StarkNet Contract Development, covering contracts, storage variables, and Starkli deployment. |
+| [CakePHP Framework Development](languages-frameworks/cakephp-framework-development/SKILL.md) | Use when: building a service with CakePHP Framework Development, using conventions, ORM associations, bake scaffolding, and plugins. |
+| [Capacitor Native Mobile Bridge](languages-frameworks/capacitor-native-mobile-bridge/SKILL.md) | Use when: a front-end feature using Capacitor Native Mobile Bridge, covering plugins, native projects, and live updates. |
+| [CatBoost Categorical Boosting Model](languages-frameworks/catboost-categorical-boosting-model/SKILL.md) | Use when: a machine-learning task with CatBoost Categorical Boosting Model, involving ordered boosting, categorical encoding, and GPU training. |
 | [Catch2 C++ Testing](languages-frameworks/catch2-cpp-testing/SKILL.md) | Use when: testing with Catch2 C++ Testing, using sections, generators, matchers, and benchmarking. |
-| [CesiumJS 3D Globe Visualization](languages-frameworks/cesiumjs-3d-globe-visualization/SKILL.md) | Use when: a front-end feature using CesiumJS 3D Globe Visualization, covering terrain, entities, 3D tiles, and |
-| [Chakra UI Component Implementation](languages-frameworks/chakra-ui-component-implementation/SKILL.md) | Use when: a front-end feature using Chakra UI Component Implementation, covering style props, color mode, and  |
-| [Chart.js Chart Implementation](languages-frameworks/chartjs-chart-implementation/SKILL.md) | Use when: a front-end feature using Chart.js Chart Implementation, covering chart types, scales, plugins, and  |
-| [Click Python CLI Development](languages-frameworks/click-python-cli-development/SKILL.md) | Use when: a Python task using Click Python CLI Development, covering commands, options, groups, and testing ru |
-| [Clojure Ring Web Service](languages-frameworks/clojure-ring-web-service/SKILL.md) | Use when: writing or maintaining code in Clojure Ring Web Service, especially handlers, middleware, Reitit rou |
-| [Cobra Go CLI Framework](languages-frameworks/cobra-go-cli-framework/SKILL.md) | Use when: building a service with Cobra Go CLI Framework, using commands, flags, shell completion, and Viper c |
-| [Cocos Creator Game Development](languages-frameworks/cocos-creator-game-development/SKILL.md) | Use when: building with Cocos Creator Game Development, using scenes, prefabs, TypeScript components, and buil |
-| [CodeIgniter PHP Framework](languages-frameworks/codeigniter-php-framework/SKILL.md) | Use when: building a service with CodeIgniter PHP Framework, using controllers, models, filters, and spark CLI |
-| [Common Lisp Application Development](languages-frameworks/common-lisp-application-development/SKILL.md) | Use when: analysis or development with Common Lisp Application Development, covering CLOS, macros, ASDF system |
-| [Construct 3 Game Development](languages-frameworks/construct-3-game-development/SKILL.md) | Use when: building with Construct 3 Game Development, using event sheets, behaviors, layouts, and export optio |
-| [Cucumber BDD Specification Testing](languages-frameworks/cucumber-bdd-specification-testing/SKILL.md) | Use when: testing with Cucumber BDD Specification Testing, using Gherkin features, step definitions, and hooks |
-| [D Language Systems Programming](languages-frameworks/d-language-systems-programming/SKILL.md) | Use when: analysis or development with D Language Systems Programming, covering ranges, templates, memory safe |
-| [D3.js Data Visualization](languages-frameworks/d3js-data-visualization/SKILL.md) | Use when: a front-end feature using D3.js Data Visualization, covering selections, scales, axes, and transitio |
-| [Dagster Data Asset Pipelines](languages-frameworks/dagster-data-asset-pipelines/SKILL.md) | Use when: a Python task using Dagster Data Asset Pipelines, covering software-defined assets, partitions, and  |
-| [Dart Frog Backend Service](languages-frameworks/dart-frog-backend-service/SKILL.md) | Use when: building for mobile or desktop with Dart Frog Backend Service, covering file routing, middleware, an |
+| [CesiumJS 3D Globe Visualization](languages-frameworks/cesiumjs-3d-globe-visualization/SKILL.md) | Use when: a front-end feature using CesiumJS 3D Globe Visualization, covering terrain, entities, 3D tiles, and camera flights. |
+| [Chakra UI Component Implementation](languages-frameworks/chakra-ui-component-implementation/SKILL.md) | Use when: a front-end feature using Chakra UI Component Implementation, covering style props, color mode, and accessible components. |
+| [Chart.js Chart Implementation](languages-frameworks/chartjs-chart-implementation/SKILL.md) | Use when: a front-end feature using Chart.js Chart Implementation, covering chart types, scales, plugins, and responsive sizing. |
+| [Click Python CLI Development](languages-frameworks/click-python-cli-development/SKILL.md) | Use when: a Python task using Click Python CLI Development, covering commands, options, groups, and testing runner. |
+| [Clojure Ring Web Service](languages-frameworks/clojure-ring-web-service/SKILL.md) | Use when: writing or maintaining code in Clojure Ring Web Service, especially handlers, middleware, Reitit routing, and REPL-driven development. |
+| [Cobra Go CLI Framework](languages-frameworks/cobra-go-cli-framework/SKILL.md) | Use when: building a service with Cobra Go CLI Framework, using commands, flags, shell completion, and Viper config. |
+| [Cocos Creator Game Development](languages-frameworks/cocos-creator-game-development/SKILL.md) | Use when: building with Cocos Creator Game Development, using scenes, prefabs, TypeScript components, and build targets. |
+| [CodeIgniter PHP Framework](languages-frameworks/codeigniter-php-framework/SKILL.md) | Use when: building a service with CodeIgniter PHP Framework, using controllers, models, filters, and spark CLI. |
+| [Common Lisp Application Development](languages-frameworks/common-lisp-application-development/SKILL.md) | Use when: analysis or development with Common Lisp Application Development, covering CLOS, macros, ASDF systems, and REPL workflow. |
+| [Construct 3 Game Development](languages-frameworks/construct-3-game-development/SKILL.md) | Use when: building with Construct 3 Game Development, using event sheets, behaviors, layouts, and export options. |
+| [Cucumber BDD Specification Testing](languages-frameworks/cucumber-bdd-specification-testing/SKILL.md) | Use when: testing with Cucumber BDD Specification Testing, using Gherkin features, step definitions, and hooks. |
+| [D Language Systems Programming](languages-frameworks/d-language-systems-programming/SKILL.md) | Use when: analysis or development with D Language Systems Programming, covering ranges, templates, memory safety attributes, and dub packages. |
+| [D3.js Data Visualization](languages-frameworks/d3js-data-visualization/SKILL.md) | Use when: a front-end feature using D3.js Data Visualization, covering selections, scales, axes, and transitions. |
+| [Dagster Data Asset Pipelines](languages-frameworks/dagster-data-asset-pipelines/SKILL.md) | Use when: a Python task using Dagster Data Asset Pipelines, covering software-defined assets, partitions, and sensors. |
+| [Dart Frog Backend Service](languages-frameworks/dart-frog-backend-service/SKILL.md) | Use when: building for mobile or desktop with Dart Frog Backend Service, covering file routing, middleware, and hot reload server. |
 | [Dear ImGui Tool Interface](languages-frameworks/dear-imgui-tool-interface/SKILL.md) | Use when: building with Dear ImGui Tool Interface, using immediate widgets, docking, and backend integration. |
-| [Defold Game Engine Development](languages-frameworks/defold-game-engine-development/SKILL.md) | Use when: building with Defold Game Engine Development, using game objects, collections, Lua scripting, and at |
-| [Delphi Object Pascal Application](languages-frameworks/delphi-object-pascal-application/SKILL.md) | Use when: analysis or development with Delphi Object Pascal Application, covering VCL/FMX forms, components, a |
-| [Detox React Native E2E Testing](languages-frameworks/detox-react-native-e2e-testing/SKILL.md) | Use when: testing with Detox React Native E2E Testing, using gray-box synchronization, matchers, and device co |
+| [Defold Game Engine Development](languages-frameworks/defold-game-engine-development/SKILL.md) | Use when: building with Defold Game Engine Development, using game objects, collections, Lua scripting, and atlases. |
+| [Delphi Object Pascal Application](languages-frameworks/delphi-object-pascal-application/SKILL.md) | Use when: analysis or development with Delphi Object Pascal Application, covering VCL/FMX forms, components, and FireDAC data access. |
+| [Detox React Native E2E Testing](languages-frameworks/detox-react-native-e2e-testing/SKILL.md) | Use when: testing with Detox React Native E2E Testing, using gray-box synchronization, matchers, and device configs. |
 | [Diesel Rust ORM](languages-frameworks/diesel-rust-orm/SKILL.md) | Use when: building a service with Diesel Rust ORM, using schema DSL, query builder, and migration CLI. |
-| [Dioxus Rust Cross-Platform UI](languages-frameworks/dioxus-rust-cross-platform-ui/SKILL.md) | Use when: building a service with Dioxus Rust Cross-Platform UI, using RSX components, hooks, and desktop/web/ |
-| [DuckDB Analytical SQL Python](languages-frameworks/duckdb-analytical-sql-python/SKILL.md) | Use when: a Python task using DuckDB Analytical SQL Python, covering in-process OLAP, Parquet queries, and rel |
-| [Echo Go Web Framework](languages-frameworks/echo-go-web-framework/SKILL.md) | Use when: building a service with Echo Go Web Framework, using middleware, context binding, and HTTP/2 support |
+| [Dioxus Rust Cross-Platform UI](languages-frameworks/dioxus-rust-cross-platform-ui/SKILL.md) | Use when: building a service with Dioxus Rust Cross-Platform UI, using RSX components, hooks, and desktop/web/mobile renderers. |
+| [DuckDB Analytical SQL Python](languages-frameworks/duckdb-analytical-sql-python/SKILL.md) | Use when: a Python task using DuckDB Analytical SQL Python, covering in-process OLAP, Parquet queries, and relational API. |
+| [Echo Go Web Framework](languages-frameworks/echo-go-web-framework/SKILL.md) | Use when: building a service with Echo Go Web Framework, using middleware, context binding, and HTTP/2 support. |
 | [Ecto Elixir Data Layer](languages-frameworks/ecto-elixir-data-layer/SKILL.md) | Use when: building a service with Ecto Elixir Data Layer, using schemas, changesets, queries, and migrations. |
 | [egui Rust GUI](languages-frameworks/egui-rust-gui/SKILL.md) | Use when: building a service with egui Rust GUI, using immediate mode widgets, panels, and eframe integration. |
-| [Elm Frontend Architecture](languages-frameworks/elm-frontend-architecture/SKILL.md) | Use when: writing or maintaining code in Elm Frontend Architecture, especially model-update-view, commands, su |
-| [Erlang OTP Application Design](languages-frameworks/erlang-otp-application-design/SKILL.md) | Use when: writing or maintaining code in Erlang OTP Application Design, especially gen_server, supervisors, re |
-| [Espresso Android UI Testing](languages-frameworks/espresso-android-ui-testing/SKILL.md) | Use when: testing with Espresso Android UI Testing, using view matchers, actions, idling resources, and intent |
-| [Expo React Native Development](languages-frameworks/expo-react-native-development/SKILL.md) | Use when: a front-end feature using Expo React Native Development, covering managed workflow, EAS build, and c |
-| [Fastify Node API Framework](languages-frameworks/fastify-node-api-framework/SKILL.md) | Use when: building an application with Fastify Node API Framework, using schema validation, plugins, hooks, an |
-| [FeathersJS Realtime API](languages-frameworks/feathersjs-realtime-api/SKILL.md) | Use when: building an application with FeathersJS Realtime API, using services, hooks, channels, and database  |
-| [Fiber Go Web Framework](languages-frameworks/fiber-go-web-framework/SKILL.md) | Use when: building a service with Fiber Go Web Framework, using Express-like routing, middleware, and fasthttp |
-| [Fish Shell Scripting](languages-frameworks/fish-shell-scripting/SKILL.md) | Use when: writing or maintaining code in Fish Shell Scripting, especially functions, abbreviations, universal  |
-| [Flutter Animation Design Implementation](languages-frameworks/flutter-animation-design-implementation/SKILL.md) | Use when: building for mobile or desktop with Flutter Animation Design Implementation, covering implicit anima |
-| [F# Functional Programming](languages-frameworks/fsharp-functional-programming/SKILL.md) | Use when: writing or maintaining code in F# Functional Programming, especially discriminated unions, computati |
-| [Fyne Go Desktop GUI](languages-frameworks/fyne-go-desktop-gui/SKILL.md) | Use when: building a service with Fyne Go Desktop GUI, using widgets, data binding, themes, and cross-platform |
+| [Elm Frontend Architecture](languages-frameworks/elm-frontend-architecture/SKILL.md) | Use when: writing or maintaining code in Elm Frontend Architecture, especially model-update-view, commands, subscriptions, and ports. |
+| [Erlang OTP Application Design](languages-frameworks/erlang-otp-application-design/SKILL.md) | Use when: writing or maintaining code in Erlang OTP Application Design, especially gen_server, supervisors, release handling, and distribution. |
+| [Espresso Android UI Testing](languages-frameworks/espresso-android-ui-testing/SKILL.md) | Use when: testing with Espresso Android UI Testing, using view matchers, actions, idling resources, and intents. |
+| [Expo React Native Development](languages-frameworks/expo-react-native-development/SKILL.md) | Use when: a front-end feature using Expo React Native Development, covering managed workflow, EAS build, and config plugins. |
+| [Fastify Node API Framework](languages-frameworks/fastify-node-api-framework/SKILL.md) | Use when: building an application with Fastify Node API Framework, using schema validation, plugins, hooks, and serialization. |
+| [FeathersJS Realtime API](languages-frameworks/feathersjs-realtime-api/SKILL.md) | Use when: building an application with FeathersJS Realtime API, using services, hooks, channels, and database adapters. |
+| [Fiber Go Web Framework](languages-frameworks/fiber-go-web-framework/SKILL.md) | Use when: building a service with Fiber Go Web Framework, using Express-like routing, middleware, and fasthttp performance. |
+| [Fish Shell Scripting](languages-frameworks/fish-shell-scripting/SKILL.md) | Use when: writing or maintaining code in Fish Shell Scripting, especially functions, abbreviations, universal variables, and event handlers. |
+| [Flutter Animation Design Implementation](languages-frameworks/flutter-animation-design-implementation/SKILL.md) | Use when: building for mobile or desktop with Flutter Animation Design Implementation, covering implicit animations, controllers, Hero transitions, and Rive integration. |
+| [F# Functional Programming](languages-frameworks/fsharp-functional-programming/SKILL.md) | Use when: writing or maintaining code in F# Functional Programming, especially discriminated unions, computation expressions, type providers, and pipelines. |
+| [Fyne Go Desktop GUI](languages-frameworks/fyne-go-desktop-gui/SKILL.md) | Use when: building a service with Fyne Go Desktop GUI, using widgets, data binding, themes, and cross-platform packaging. |
 | [GameMaker GML Development](languages-frameworks/gamemaker-gml-development/SKILL.md) | Use when: building with GameMaker GML Development, using objects, rooms, sprites, and GML scripting. |
 | [Gatling Load Testing Simulation](languages-frameworks/gatling-load-testing-simulation/SKILL.md) | Use when: testing with Gatling Load Testing Simulation, using scenarios, feeders, checks, and reports. |
-| [Gin Go Web Framework](languages-frameworks/gin-go-web-framework/SKILL.md) | Use when: building a service with Gin Go Web Framework, using routing groups, middleware, binding, and renderi |
-| [Giraffe F# Web Framework](languages-frameworks/giraffe-fsharp-web-framework/SKILL.md) | Use when: building a service with Giraffe F# Web Framework, using HttpHandler composition, routing, and view e |
-| [Gleam Type-Safe Erlang VM Development](languages-frameworks/gleam-type-safe-erlang-vm/SKILL.md) | Use when: writing or maintaining code in Gleam Type-Safe Erlang VM Development, especially custom types, patte |
+| [Gin Go Web Framework](languages-frameworks/gin-go-web-framework/SKILL.md) | Use when: building a service with Gin Go Web Framework, using routing groups, middleware, binding, and rendering. |
+| [Giraffe F# Web Framework](languages-frameworks/giraffe-fsharp-web-framework/SKILL.md) | Use when: building a service with Giraffe F# Web Framework, using HttpHandler composition, routing, and view engine. |
+| [Gleam Type-Safe Erlang VM Development](languages-frameworks/gleam-type-safe-erlang-vm/SKILL.md) | Use when: writing or maintaining code in Gleam Type-Safe Erlang VM Development, especially custom types, pattern matching, actors, and JavaScript target. |
 | [GoogleTest C++ Testing](languages-frameworks/googletest-cpp-testing/SKILL.md) | Use when: testing with GoogleTest C++ Testing, using fixtures, parameterized tests, and gMock matchers. |
-| [GraalVM Polyglot Runtime](languages-frameworks/graalvm-polyglot-runtime/SKILL.md) | Use when: building an application with GraalVM Polyglot Runtime, using native image, polyglot contexts, and Tr |
+| [GraalVM Polyglot Runtime](languages-frameworks/graalvm-polyglot-runtime/SKILL.md) | Use when: building an application with GraalVM Polyglot Runtime, using native image, polyglot contexts, and Truffle languages. |
 | [Gradio ML Demo Interface](languages-frameworks/gradio-ml-demo-interface/SKILL.md) | Use when: a Python task using Gradio ML Demo Interface, covering components, blocks layout, and model demos. |
-| [Grape Ruby API Framework](languages-frameworks/grape-ruby-api-framework/SKILL.md) | Use when: building a service with Grape Ruby API Framework, using endpoint DSL, entity presenters, and version |
-| [Groovy Scripting Automation](languages-frameworks/groovy-scripting-automation/SKILL.md) | Use when: analysis or development with Groovy Scripting Automation, covering closures, GString templates, and  |
+| [Grape Ruby API Framework](languages-frameworks/grape-ruby-api-framework/SKILL.md) | Use when: building a service with Grape Ruby API Framework, using endpoint DSL, entity presenters, and versioning. |
+| [Groovy Scripting Automation](languages-frameworks/groovy-scripting-automation/SKILL.md) | Use when: analysis or development with Groovy Scripting Automation, covering closures, GString templates, and Grape dependencies. |
 | [GTK4 Desktop Application](languages-frameworks/gtk4-desktop-application/SKILL.md) | Use when: building with GTK4 Desktop Application, using widgets, actions, CSS styling, and GResource bundles. |
-| [Hanami Ruby Framework](languages-frameworks/hanami-ruby-framework/SKILL.md) | Use when: building a service with Hanami Ruby Framework, using slices, actions, repositories, and dry-rb integ |
-| [Hapi Node API Framework](languages-frameworks/hapi-node-api-framework/SKILL.md) | Use when: building an application with Hapi Node API Framework, using route config, plugins, auth schemes, and |
-| [Hono Edge API Framework](languages-frameworks/hono-edge-api-framework/SKILL.md) | Use when: building an application with Hono Edge API Framework, using middleware, RPC client, validators, and  |
-| [http4k Kotlin HTTP Toolkit](languages-frameworks/http4k-kotlin-http-toolkit/SKILL.md) | Use when: building a service with http4k Kotlin HTTP Toolkit, using handlers as functions, filters, lenses, an |
-| [Hugging Face Transformers Fine-Tuning](languages-frameworks/huggingface-transformers-finetuning/SKILL.md) | Use when: a machine-learning task with Hugging Face Transformers Fine-Tuning, involving Trainer API, tokenizer |
+| [Hanami Ruby Framework](languages-frameworks/hanami-ruby-framework/SKILL.md) | Use when: building a service with Hanami Ruby Framework, using slices, actions, repositories, and dry-rb integration. |
+| [Hapi Node API Framework](languages-frameworks/hapi-node-api-framework/SKILL.md) | Use when: building an application with Hapi Node API Framework, using route config, plugins, auth schemes, and validation. |
+| [Hono Edge API Framework](languages-frameworks/hono-edge-api-framework/SKILL.md) | Use when: building an application with Hono Edge API Framework, using middleware, RPC client, validators, and multi-runtime adapters. |
+| [http4k Kotlin HTTP Toolkit](languages-frameworks/http4k-kotlin-http-toolkit/SKILL.md) | Use when: building a service with http4k Kotlin HTTP Toolkit, using handlers as functions, filters, lenses, and testability. |
+| [Hugging Face Transformers Fine-Tuning](languages-frameworks/huggingface-transformers-finetuning/SKILL.md) | Use when: a machine-learning task with Hugging Face Transformers Fine-Tuning, involving Trainer API, tokenizers, datasets, and model hub publishing. |
 | [Iced Rust GUI](languages-frameworks/iced-rust-gui/SKILL.md) | Use when: building a service with Iced Rust GUI, using Elm-style architecture, widgets, and subscriptions. |
 | [Ink Narrative Scripting](languages-frameworks/ink-narrative-scripting/SKILL.md) | Use when: building with Ink Narrative Scripting, using knots, stitches, choices, and runtime integration. |
-| [Ionic Hybrid Mobile App](languages-frameworks/ionic-hybrid-mobile-app/SKILL.md) | Use when: a front-end feature using Ionic Hybrid Mobile App, covering components, routing, Capacitor plugins,  |
-| [JAX Functional ML Computation](languages-frameworks/jax-functional-ml-computation/SKILL.md) | Use when: a machine-learning task with JAX Functional ML Computation, involving jit compilation, grad transfor |
+| [Ionic Hybrid Mobile App](languages-frameworks/ionic-hybrid-mobile-app/SKILL.md) | Use when: a front-end feature using Ionic Hybrid Mobile App, covering components, routing, Capacitor plugins, and theming. |
+| [JAX Functional ML Computation](languages-frameworks/jax-functional-ml-computation/SKILL.md) | Use when: a machine-learning task with JAX Functional ML Computation, involving jit compilation, grad transforms, vmap, and Flax modules. |
 | [Jest JavaScript Unit Testing](languages-frameworks/jest-javascript-unit-testing/SKILL.md) | Use when: testing with Jest JavaScript Unit Testing, using matchers, mocks, snapshots, and fake timers. |
-| [Jotai Atomic State Management](languages-frameworks/jotai-atomic-state-management/SKILL.md) | Use when: a front-end feature using Jotai Atomic State Management, covering atoms, derived atoms, and async at |
-| [jq JSON Processing](languages-frameworks/jq-json-processing/SKILL.md) | Use when: writing or maintaining code in jq JSON Processing, especially filters, path expressions, raw output, |
-| [Keras Deep Learning Model](languages-frameworks/keras-deep-learning-model/SKILL.md) | Use when: a machine-learning task with Keras Deep Learning Model, involving Sequential and Functional APIs, ca |
-| [Kivy Cross-Platform App](languages-frameworks/kivy-cross-platform-app/SKILL.md) | Use when: a Python task using Kivy Cross-Platform App, covering KV language, widgets, touch input, and Buildoz |
-| [Koa Node Middleware API](languages-frameworks/koa-node-middleware-api/SKILL.md) | Use when: building an application with Koa Node Middleware API, using context object, middleware composition,  |
-| [Ktor Kotlin Server Framework](languages-frameworks/ktor-kotlin-server-framework/SKILL.md) | Use when: building a service with Ktor Kotlin Server Framework, using plugins, routing DSL, content negotiatio |
-| [LangChain LLM Application Development](languages-frameworks/langchain-llm-application-development/SKILL.md) | Use when: a machine-learning task with LangChain LLM Application Development, involving chains, agents, retrie |
-| [Leaflet Interactive Maps](languages-frameworks/leaflet-interactive-maps/SKILL.md) | Use when: a front-end feature using Leaflet Interactive Maps, covering tile layers, markers, popups, and GeoJS |
+| [Jotai Atomic State Management](languages-frameworks/jotai-atomic-state-management/SKILL.md) | Use when: a front-end feature using Jotai Atomic State Management, covering atoms, derived atoms, and async atoms. |
+| [jq JSON Processing](languages-frameworks/jq-json-processing/SKILL.md) | Use when: writing or maintaining code in jq JSON Processing, especially filters, path expressions, raw output, and streaming mode. |
+| [Keras Deep Learning Model](languages-frameworks/keras-deep-learning-model/SKILL.md) | Use when: a machine-learning task with Keras Deep Learning Model, involving Sequential and Functional APIs, callbacks, and custom layers. |
+| [Kivy Cross-Platform App](languages-frameworks/kivy-cross-platform-app/SKILL.md) | Use when: a Python task using Kivy Cross-Platform App, covering KV language, widgets, touch input, and Buildozer packaging. |
+| [Koa Node Middleware API](languages-frameworks/koa-node-middleware-api/SKILL.md) | Use when: building an application with Koa Node Middleware API, using context object, middleware composition, and error handling. |
+| [Ktor Kotlin Server Framework](languages-frameworks/ktor-kotlin-server-framework/SKILL.md) | Use when: building a service with Ktor Kotlin Server Framework, using plugins, routing DSL, content negotiation, and test host. |
+| [LangChain LLM Application Development](languages-frameworks/langchain-llm-application-development/SKILL.md) | Use when: a machine-learning task with LangChain LLM Application Development, involving chains, agents, retrievers, and LCEL composition. |
+| [Leaflet Interactive Maps](languages-frameworks/leaflet-interactive-maps/SKILL.md) | Use when: a front-end feature using Leaflet Interactive Maps, covering tile layers, markers, popups, and GeoJSON layers. |
 | [Leptos Rust Web Framework](languages-frameworks/leptos-rust-web-framework/SKILL.md) | Use when: building a service with Leptos Rust Web Framework, using signals, server functions, and hydration. |
-| [LightGBM Gradient Boosting Model](languages-frameworks/lightgbm-gradient-boosting-model/SKILL.md) | Use when: a machine-learning task with LightGBM Gradient Boosting Model, involving leaf-wise growth, categoric |
-| [LlamaIndex RAG Application Development](languages-frameworks/llamaindex-rag-application-development/SKILL.md) | Use when: a machine-learning task with LlamaIndex RAG Application Development, involving indexes, query engine |
+| [LightGBM Gradient Boosting Model](languages-frameworks/lightgbm-gradient-boosting-model/SKILL.md) | Use when: a machine-learning task with LightGBM Gradient Boosting Model, involving leaf-wise growth, categorical features, and dataset API. |
+| [LlamaIndex RAG Application Development](languages-frameworks/llamaindex-rag-application-development/SKILL.md) | Use when: a machine-learning task with LlamaIndex RAG Application Development, involving indexes, query engines, node parsers, and evaluation. |
 | [Locust Python Load Testing](languages-frameworks/locust-python-load-testing/SKILL.md) | Use when: testing with Locust Python Load Testing, using user classes, tasks, and distributed workers. |
 | [LOVE2D Lua Game Development](languages-frameworks/love2d-lua-game-development/SKILL.md) | Use when: building with LOVE2D Lua Game Development, using callbacks, physics, shaders, and .love packaging. |
-| [Macroquad Rust Game Development](languages-frameworks/macroquad-rust-game-development/SKILL.md) | Use when: building with Macroquad Rust Game Development, using immediate drawing, input, audio, and WASM build |
+| [Macroquad Rust Game Development](languages-frameworks/macroquad-rust-game-development/SKILL.md) | Use when: building with Macroquad Rust Game Development, using immediate drawing, input, audio, and WASM builds. |
 | [Maestro Mobile UI Testing](languages-frameworks/maestro-mobile-ui-testing/SKILL.md) | Use when: testing with Maestro Mobile UI Testing, using YAML flows, selectors, and cloud runs. |
-| [Mantine React Components](languages-frameworks/mantine-react-components/SKILL.md) | Use when: a front-end feature using Mantine React Components, covering hooks, form handling, and theme customi |
-| [MapLibre GL Web Maps](languages-frameworks/maplibre-gl-web-maps/SKILL.md) | Use when: a front-end feature using MapLibre GL Web Maps, covering vector tiles, style spec, layers, and contr |
-| [Material UI Component Implementation](languages-frameworks/material-ui-component-implementation/SKILL.md) | Use when: a front-end feature using Material UI Component Implementation, covering theme provider, sx prop, an |
-| [MATLAB Engineering Scripting](languages-frameworks/matlab-engineering-scripting/SKILL.md) | Use when: analysis or development with MATLAB Engineering Scripting, covering matrices, Live Scripts, toolboxe |
-| [Matplotlib Publication Plots](languages-frameworks/matplotlib-publication-plots/SKILL.md) | Use when: a Python task using Matplotlib Publication Plots, covering figures, axes, style sheets, and export f |
-| [Matter.js Physics Engine](languages-frameworks/matterjs-physics-engine/SKILL.md) | Use when: a front-end feature using Matter.js Physics Engine, covering bodies, constraints, composites, and re |
-| [Meteor Full-Stack JavaScript App](languages-frameworks/meteor-fullstack-javascript-app/SKILL.md) | Use when: building an application with Meteor Full-Stack JavaScript App, using publications, methods, reactivi |
-| [MLflow Experiment Tracking](languages-frameworks/mlflow-experiment-tracking/SKILL.md) | Use when: a machine-learning task with MLflow Experiment Tracking, involving runs, parameters, model registry, |
-| [MobX Reactive State Management](languages-frameworks/mobx-reactive-state-management/SKILL.md) | Use when: a front-end feature using MobX Reactive State Management, covering observables, actions, reactions,  |
+| [Mantine React Components](languages-frameworks/mantine-react-components/SKILL.md) | Use when: a front-end feature using Mantine React Components, covering hooks, form handling, and theme customization. |
+| [MapLibre GL Web Maps](languages-frameworks/maplibre-gl-web-maps/SKILL.md) | Use when: a front-end feature using MapLibre GL Web Maps, covering vector tiles, style spec, layers, and controls. |
+| [Material UI Component Implementation](languages-frameworks/material-ui-component-implementation/SKILL.md) | Use when: a front-end feature using Material UI Component Implementation, covering theme provider, sx prop, and component slots. |
+| [MATLAB Engineering Scripting](languages-frameworks/matlab-engineering-scripting/SKILL.md) | Use when: analysis or development with MATLAB Engineering Scripting, covering matrices, Live Scripts, toolboxes, and Simulink models. |
+| [Matplotlib Publication Plots](languages-frameworks/matplotlib-publication-plots/SKILL.md) | Use when: a Python task using Matplotlib Publication Plots, covering figures, axes, style sheets, and export formats. |
+| [Matter.js Physics Engine](languages-frameworks/matterjs-physics-engine/SKILL.md) | Use when: a front-end feature using Matter.js Physics Engine, covering bodies, constraints, composites, and renderer. |
+| [Meteor Full-Stack JavaScript App](languages-frameworks/meteor-fullstack-javascript-app/SKILL.md) | Use when: building an application with Meteor Full-Stack JavaScript App, using publications, methods, reactivity, and packages. |
+| [MLflow Experiment Tracking](languages-frameworks/mlflow-experiment-tracking/SKILL.md) | Use when: a machine-learning task with MLflow Experiment Tracking, involving runs, parameters, model registry, and serving flavors. |
+| [MobX Reactive State Management](languages-frameworks/mobx-reactive-state-management/SKILL.md) | Use when: a front-end feature using MobX Reactive State Management, covering observables, actions, reactions, and computed values. |
 | [Mocha Chai JavaScript Testing](languages-frameworks/mocha-chai-javascript-testing/SKILL.md) | Use when: testing with Mocha Chai JavaScript Testing, using describe blocks, assertions, hooks, and reporters. |
-| [NativeScript Mobile Development](languages-frameworks/nativescript-mobile-development/SKILL.md) | Use when: building for mobile or desktop with NativeScript Mobile Development, covering native APIs, Angular/V |
-| [NumPy Array Computation](languages-frameworks/numpy-array-computation/SKILL.md) | Use when: a Python task using NumPy Array Computation, covering ndarrays, broadcasting, vectorization, and lin |
-| [Nushell Structured Shell](languages-frameworks/nushell-structured-shell/SKILL.md) | Use when: writing or maintaining code in Nushell Structured Shell, especially structured pipelines, tables, cu |
-| [OCaml Dune Project Development](languages-frameworks/ocaml-dune-project-development/SKILL.md) | Use when: writing or maintaining code in OCaml Dune Project Development, especially modules, functors, dune st |
-| [Ollama Local LLM Integration](languages-frameworks/ollama-local-llm-integration/SKILL.md) | Use when: a machine-learning task with Ollama Local LLM Integration, involving local models, Modelfiles, embed |
-| [ONNX Model Export Deployment](languages-frameworks/onnx-model-export-deployment/SKILL.md) | Use when: a machine-learning task with ONNX Model Export Deployment, involving graph export, runtime providers |
-| [OpenAI Whisper Speech Transcription](languages-frameworks/openai-whisper-speech-transcription/SKILL.md) | Use when: a machine-learning task with OpenAI Whisper Speech Transcription, involving model sizes, language de |
-| [OpenCV Python Image Processing](languages-frameworks/opencv-python-image-processing/SKILL.md) | Use when: a Python task using OpenCV Python Image Processing, covering thresholding, contours, feature detecti |
-| [OpenLayers Web Mapping](languages-frameworks/openlayers-web-mapping/SKILL.md) | Use when: a front-end feature using OpenLayers Web Mapping, covering projections, vector sources, interactions |
-| [Pandas Data Cleaning Workflow](languages-frameworks/pandas-data-cleaning-workflow/SKILL.md) | Use when: a Python task using Pandas Data Cleaning Workflow, covering DataFrames, missing values, dtypes, and  |
+| [NativeScript Mobile Development](languages-frameworks/nativescript-mobile-development/SKILL.md) | Use when: building for mobile or desktop with NativeScript Mobile Development, covering native APIs, Angular/Vue flavors, and plugins. |
+| [NumPy Array Computation](languages-frameworks/numpy-array-computation/SKILL.md) | Use when: a Python task using NumPy Array Computation, covering ndarrays, broadcasting, vectorization, and linear algebra. |
+| [Nushell Structured Shell](languages-frameworks/nushell-structured-shell/SKILL.md) | Use when: writing or maintaining code in Nushell Structured Shell, especially structured pipelines, tables, custom commands, and plugins. |
+| [OCaml Dune Project Development](languages-frameworks/ocaml-dune-project-development/SKILL.md) | Use when: writing or maintaining code in OCaml Dune Project Development, especially modules, functors, dune stanzas, and opam packages. |
+| [Ollama Local LLM Integration](languages-frameworks/ollama-local-llm-integration/SKILL.md) | Use when: a machine-learning task with Ollama Local LLM Integration, involving local models, Modelfiles, embeddings, and REST API. |
+| [ONNX Model Export Deployment](languages-frameworks/onnx-model-export-deployment/SKILL.md) | Use when: a machine-learning task with ONNX Model Export Deployment, involving graph export, runtime providers, quantization, and validation. |
+| [OpenAI Whisper Speech Transcription](languages-frameworks/openai-whisper-speech-transcription/SKILL.md) | Use when: a machine-learning task with OpenAI Whisper Speech Transcription, involving model sizes, language detection, timestamps, and subtitle output. |
+| [OpenCV Python Image Processing](languages-frameworks/opencv-python-image-processing/SKILL.md) | Use when: a Python task using OpenCV Python Image Processing, covering thresholding, contours, feature detection, and video capture. |
+| [OpenLayers Web Mapping](languages-frameworks/openlayers-web-mapping/SKILL.md) | Use when: a front-end feature using OpenLayers Web Mapping, covering projections, vector sources, interactions, and controls. |
+| [Pandas Data Cleaning Workflow](languages-frameworks/pandas-data-cleaning-workflow/SKILL.md) | Use when: a Python task using Pandas Data Cleaning Workflow, covering DataFrames, missing values, dtypes, and groupby aggregation. |
 | [Pest PHP Testing Framework](languages-frameworks/pest-php-testing-framework/SKILL.md) | Use when: testing with Pest PHP Testing Framework, using expectation API, datasets, and architecture tests. |
-| [Phaser HTML5 Game Development](languages-frameworks/phaser-html5-game-development/SKILL.md) | Use when: a front-end feature using Phaser HTML5 Game Development, covering scenes, arcade physics, tilemaps,  |
+| [Phaser HTML5 Game Development](languages-frameworks/phaser-html5-game-development/SKILL.md) | Use when: a front-end feature using Phaser HTML5 Game Development, covering scenes, arcade physics, tilemaps, and input. |
 | [PHPUnit PHP Testing](languages-frameworks/phpunit-php-testing/SKILL.md) | Use when: testing with PHPUnit PHP Testing, using test cases, data providers, mocks, and coverage. |
-| [Pillow Image Manipulation](languages-frameworks/pillow-image-manipulation/SKILL.md) | Use when: a Python task using Pillow Image Manipulation, covering resizing, filters, drawing, and format conve |
-| [PixiJS 2D Web Rendering](languages-frameworks/pixijs-2d-web-rendering/SKILL.md) | Use when: a front-end feature using PixiJS 2D Web Rendering, covering sprites, containers, filters, and ticker |
-| [Play Framework Scala Web](languages-frameworks/play-framework-scala-web/SKILL.md) | Use when: building a service with Play Framework Scala Web, using routes file, Twirl templates, actions, and e |
-| [PlayCanvas Web Game Development](languages-frameworks/playcanvas-web-game-development/SKILL.md) | Use when: building with PlayCanvas Web Game Development, using entities, scripts, materials, and publishing bu |
-| [Plotly Interactive Charts Python](languages-frameworks/plotly-interactive-charts-python/SKILL.md) | Use when: a Python task using Plotly Interactive Charts Python, covering graph objects, express API, and Dash  |
-| [Polars Fast DataFrames](languages-frameworks/polars-fast-dataframes/SKILL.md) | Use when: a Python task using Polars Fast DataFrames, covering lazy frames, expressions, and streaming executi |
-| [PowerShell Scripting Automation](languages-frameworks/powershell-scripting-automation/SKILL.md) | Use when: writing or maintaining code in PowerShell Scripting Automation, especially cmdlets, pipeline objects |
-| [Prefect Data Workflow Orchestration](languages-frameworks/prefect-data-workflow-orchestration/SKILL.md) | Use when: a Python task using Prefect Data Workflow Orchestration, covering flows, tasks, deployments, and wor |
-| [Puppeteer Browser Automation Testing](languages-frameworks/puppeteer-browser-automation-testing/SKILL.md) | Use when: testing with Puppeteer Browser Automation Testing, using page navigation, selectors, screenshots, an |
-| [PureScript Functional Frontend](languages-frameworks/purescript-functional-frontend/SKILL.md) | Use when: writing or maintaining code in PureScript Functional Frontend, especially type classes, Halogen comp |
-| [Pygame Game Development](languages-frameworks/pygame-game-development/SKILL.md) | Use when: a Python task using Pygame Game Development, covering surfaces, sprites, events, and game loop timin |
+| [Pillow Image Manipulation](languages-frameworks/pillow-image-manipulation/SKILL.md) | Use when: a Python task using Pillow Image Manipulation, covering resizing, filters, drawing, and format conversion. |
+| [PixiJS 2D Web Rendering](languages-frameworks/pixijs-2d-web-rendering/SKILL.md) | Use when: a front-end feature using PixiJS 2D Web Rendering, covering sprites, containers, filters, and ticker loop. |
+| [Play Framework Scala Web](languages-frameworks/play-framework-scala-web/SKILL.md) | Use when: building a service with Play Framework Scala Web, using routes file, Twirl templates, actions, and evolutions. |
+| [PlayCanvas Web Game Development](languages-frameworks/playcanvas-web-game-development/SKILL.md) | Use when: building with PlayCanvas Web Game Development, using entities, scripts, materials, and publishing builds. |
+| [Plotly Interactive Charts Python](languages-frameworks/plotly-interactive-charts-python/SKILL.md) | Use when: a Python task using Plotly Interactive Charts Python, covering graph objects, express API, and Dash integration. |
+| [Polars Fast DataFrames](languages-frameworks/polars-fast-dataframes/SKILL.md) | Use when: a Python task using Polars Fast DataFrames, covering lazy frames, expressions, and streaming execution. |
+| [PowerShell Scripting Automation](languages-frameworks/powershell-scripting-automation/SKILL.md) | Use when: writing or maintaining code in PowerShell Scripting Automation, especially cmdlets, pipeline objects, modules, and remoting sessions. |
+| [Prefect Data Workflow Orchestration](languages-frameworks/prefect-data-workflow-orchestration/SKILL.md) | Use when: a Python task using Prefect Data Workflow Orchestration, covering flows, tasks, deployments, and work pools. |
+| [Puppeteer Browser Automation Testing](languages-frameworks/puppeteer-browser-automation-testing/SKILL.md) | Use when: testing with Puppeteer Browser Automation Testing, using page navigation, selectors, screenshots, and PDF generation. |
+| [PureScript Functional Frontend](languages-frameworks/purescript-functional-frontend/SKILL.md) | Use when: writing or maintaining code in PureScript Functional Frontend, especially type classes, Halogen components, and foreign imports. |
+| [Pygame Game Development](languages-frameworks/pygame-game-development/SKILL.md) | Use when: a Python task using Pygame Game Development, covering surfaces, sprites, events, and game loop timing. |
 | [Qt QML Desktop Application](languages-frameworks/qt-qml-desktop-application/SKILL.md) | Use when: building with Qt QML Desktop Application, using QML components, signals, models, and deployment. |
-| [R ggplot2 Visualization](languages-frameworks/r-ggplot2-visualization/SKILL.md) | Use when: analysis or development with R ggplot2 Visualization, covering grammar of graphics, geoms, facets, a |
-| [R Shiny Web Application](languages-frameworks/r-shiny-web-application/SKILL.md) | Use when: analysis or development with R Shiny Web Application, covering reactive expressions, UI layouts, and |
-| [R Tidyverse Data Analysis](languages-frameworks/r-tidyverse-data-analysis/SKILL.md) | Use when: analysis or development with R Tidyverse Data Analysis, covering dplyr verbs, tidyr reshaping, and r |
-| [Racket Language Development](languages-frameworks/racket-language-development/SKILL.md) | Use when: analysis or development with Racket Language Development, covering macros, modules, contracts, and D |
-| [Radix UI Accessible Primitives](languages-frameworks/radix-ui-accessible-primitives/SKILL.md) | Use when: a front-end feature using Radix UI Accessible Primitives, covering unstyled primitives, focus manage |
+| [R ggplot2 Visualization](languages-frameworks/r-ggplot2-visualization/SKILL.md) | Use when: analysis or development with R ggplot2 Visualization, covering grammar of graphics, geoms, facets, and themes. |
+| [R Shiny Web Application](languages-frameworks/r-shiny-web-application/SKILL.md) | Use when: analysis or development with R Shiny Web Application, covering reactive expressions, UI layouts, and modules. |
+| [R Tidyverse Data Analysis](languages-frameworks/r-tidyverse-data-analysis/SKILL.md) | Use when: analysis or development with R Tidyverse Data Analysis, covering dplyr verbs, tidyr reshaping, and readr imports. |
+| [Racket Language Development](languages-frameworks/racket-language-development/SKILL.md) | Use when: analysis or development with Racket Language Development, covering macros, modules, contracts, and DrRacket tooling. |
+| [Radix UI Accessible Primitives](languages-frameworks/radix-ui-accessible-primitives/SKILL.md) | Use when: a front-end feature using Radix UI Accessible Primitives, covering unstyled primitives, focus management, and composition. |
 | [raylib Game Programming](languages-frameworks/raylib-game-programming/SKILL.md) | Use when: building with raylib Game Programming, using window loop, textures, models, and audio streams. |
-| [React Router Data Routing](languages-frameworks/react-router-data-routing/SKILL.md) | Use when: a front-end feature using React Router Data Routing, covering loaders, actions, nested routes, and f |
-| [RedwoodJS Full-Stack App](languages-frameworks/redwoodjs-fullstack-app/SKILL.md) | Use when: building an application with RedwoodJS Full-Stack App, using GraphQL API side, cells, routes, and Pr |
-| [ReScript React Development](languages-frameworks/rescript-react-development/SKILL.md) | Use when: writing or maintaining code in ReScript React Development, especially variants, JSX bindings, patter |
-| [Rich Python Terminal Interface](languages-frameworks/rich-python-terminal-interface/SKILL.md) | Use when: a Python task using Rich Python Terminal Interface, covering tables, progress bars, panels, and mark |
-| [Robot Framework Acceptance Testing](languages-frameworks/robot-framework-acceptance-testing/SKILL.md) | Use when: testing with Robot Framework Acceptance Testing, using keywords, libraries, variables, and test suit |
-| [Rocket Rust Web Framework](languages-frameworks/rocket-rust-web-framework/SKILL.md) | Use when: building a service with Rocket Rust Web Framework, using route attributes, guards, fairings, and typ |
+| [React Router Data Routing](languages-frameworks/react-router-data-routing/SKILL.md) | Use when: a front-end feature using React Router Data Routing, covering loaders, actions, nested routes, and fetchers. |
+| [RedwoodJS Full-Stack App](languages-frameworks/redwoodjs-fullstack-app/SKILL.md) | Use when: building an application with RedwoodJS Full-Stack App, using GraphQL API side, cells, routes, and Prisma schema. |
+| [ReScript React Development](languages-frameworks/rescript-react-development/SKILL.md) | Use when: writing or maintaining code in ReScript React Development, especially variants, JSX bindings, pattern matching, and interop. |
+| [Rich Python Terminal Interface](languages-frameworks/rich-python-terminal-interface/SKILL.md) | Use when: a Python task using Rich Python Terminal Interface, covering tables, progress bars, panels, and markup. |
+| [Robot Framework Acceptance Testing](languages-frameworks/robot-framework-acceptance-testing/SKILL.md) | Use when: testing with Robot Framework Acceptance Testing, using keywords, libraries, variables, and test suites. |
+| [Rocket Rust Web Framework](languages-frameworks/rocket-rust-web-framework/SKILL.md) | Use when: building a service with Rocket Rust Web Framework, using route attributes, guards, fairings, and typed forms. |
 | [RPG Maker Game Development](languages-frameworks/rpg-maker-game-development/SKILL.md) | Use when: building with RPG Maker Game Development, using maps, events, database, and plugin parameters. |
 | [RSpec Ruby Testing](languages-frameworks/rspec-ruby-testing/SKILL.md) | Use when: testing with RSpec Ruby Testing, using example groups, matchers, doubles, and shared examples. |
-| [SAS Statistical Programming](languages-frameworks/sas-statistical-programming/SKILL.md) | Use when: analysis or development with SAS Statistical Programming, covering DATA step, PROC procedures, and m |
-| [Sass SCSS Stylesheet Architecture](languages-frameworks/sass-scss-stylesheet-architecture/SKILL.md) | Use when: a front-end feature using Sass SCSS Stylesheet Architecture, covering mixins, functions, modules, an |
-| [Scrapy Web Crawling Project](languages-frameworks/scrapy-web-crawling-project/SKILL.md) | Use when: a Python task using Scrapy Web Crawling Project, covering spiders, item pipelines, middlewares, and  |
+| [SAS Statistical Programming](languages-frameworks/sas-statistical-programming/SKILL.md) | Use when: analysis or development with SAS Statistical Programming, covering DATA step, PROC procedures, and macro language. |
+| [Sass SCSS Stylesheet Architecture](languages-frameworks/sass-scss-stylesheet-architecture/SKILL.md) | Use when: a front-end feature using Sass SCSS Stylesheet Architecture, covering mixins, functions, modules, and partial organization. |
+| [Scrapy Web Crawling Project](languages-frameworks/scrapy-web-crawling-project/SKILL.md) | Use when: a Python task using Scrapy Web Crawling Project, covering spiders, item pipelines, middlewares, and settings. |
 | [SDL2 Game Development](languages-frameworks/sdl2-game-development/SKILL.md) | Use when: building with SDL2 Game Development, using renderers, surfaces, input, and audio callbacks. |
-| [Seaborn Statistical Visualization](languages-frameworks/seaborn-statistical-visualization/SKILL.md) | Use when: a Python task using Seaborn Statistical Visualization, covering relational plots, distributions, and |
+| [Seaborn Statistical Visualization](languages-frameworks/seaborn-statistical-visualization/SKILL.md) | Use when: a Python task using Seaborn Statistical Visualization, covering relational plots, distributions, and categorical plots. |
 | [SeaORM Rust ORM](languages-frameworks/seaorm-rust-orm/SKILL.md) | Use when: building a service with SeaORM Rust ORM, using entities, relations, ActiveModel, and sea-query. |
-| [Sed Stream Editing](languages-frameworks/sed-stream-editing/SKILL.md) | Use when: writing or maintaining code in Sed Stream Editing, especially address ranges, substitution flags, ho |
-| [Selenium Python Browser Automation](languages-frameworks/selenium-python-browser-automation/SKILL.md) | Use when: a Python task using Selenium Python Browser Automation, covering WebDriver waits, locators, and page |
-| [Servant Haskell Web API](languages-frameworks/servant-haskell-web-api/SKILL.md) | Use when: building a service with Servant Haskell Web API, using type-level APIs, handlers, clients, and docum |
+| [Sed Stream Editing](languages-frameworks/sed-stream-editing/SKILL.md) | Use when: writing or maintaining code in Sed Stream Editing, especially address ranges, substitution flags, hold space, and in-place edits. |
+| [Selenium Python Browser Automation](languages-frameworks/selenium-python-browser-automation/SKILL.md) | Use when: a Python task using Selenium Python Browser Automation, covering WebDriver waits, locators, and page objects. |
+| [Servant Haskell Web API](languages-frameworks/servant-haskell-web-api/SKILL.md) | Use when: building a service with Servant Haskell Web API, using type-level APIs, handlers, clients, and documentation generation. |
 | [SFML Multimedia Game Development](languages-frameworks/sfml-multimedia-game-development/SKILL.md) | Use when: building with SFML Multimedia Game Development, using windows, sprites, events, and networking. |
-| [Sinatra Ruby Web Service](languages-frameworks/sinatra-ruby-web-service/SKILL.md) | Use when: building a service with Sinatra Ruby Web Service, using route blocks, helpers, sessions, and Rack mi |
-| [Slim PHP Microframework](languages-frameworks/slim-php-microframework/SKILL.md) | Use when: building a service with Slim PHP Microframework, using PSR-7 middleware, routing, and dependency con |
-| [Socket.IO Realtime Communication](languages-frameworks/socketio-realtime-communication/SKILL.md) | Use when: a front-end feature using Socket.IO Realtime Communication, covering namespaces, rooms, acknowledgem |
-| [SolidStart SolidJS App](languages-frameworks/solidstart-solidjs-app/SKILL.md) | Use when: building an application with SolidStart SolidJS App, using file routes, server functions, and stream |
-| [spaCy NLP Pipeline](languages-frameworks/spacy-nlp-pipeline/SKILL.md) | Use when: a Python task using spaCy NLP Pipeline, covering tokenization, NER, text classification, and custom  |
-| [SQLx Rust Database](languages-frameworks/sqlx-rust-database/SKILL.md) | Use when: building a service with SQLx Rust Database, using compile-time checked queries, migrations, and conn |
-| [Stata Data Analysis Scripting](languages-frameworks/stata-data-analysis-scripting/SKILL.md) | Use when: analysis or development with Stata Data Analysis Scripting, covering do-files, regression commands,  |
-| [Statsmodels Statistical Modeling](languages-frameworks/statsmodels-statistical-modeling/SKILL.md) | Use when: a machine-learning task with Statsmodels Statistical Modeling, involving OLS regression, time series |
-| [Storybook Component Workshop](languages-frameworks/storybook-component-workshop/SKILL.md) | Use when: a front-end feature using Storybook Component Workshop, covering stories, args, addons, and interact |
-| [Streamlit Data App Development](languages-frameworks/streamlit-data-app-development/SKILL.md) | Use when: a Python task using Streamlit Data App Development, covering widgets, session state, caching, and mu |
-| [SvelteKit Full-Stack App](languages-frameworks/sveltekit-fullstack-app/SKILL.md) | Use when: building an application with SvelteKit Full-Stack App, using file routing, load functions, form acti |
-| [Symfony PHP Web Framework](languages-frameworks/symfony-php-web-framework/SKILL.md) | Use when: building a service with Symfony PHP Web Framework, using bundles, dependency injection, Doctrine, an |
-| [SymPy Symbolic Computation](languages-frameworks/sympy-symbolic-computation/SKILL.md) | Use when: a Python task using SymPy Symbolic Computation, covering symbols, equation solving, calculus, and co |
-| [Tamagui React Native UI](languages-frameworks/tamagui-react-native-ui/SKILL.md) | Use when: building for mobile or desktop with Tamagui React Native UI, covering styled components, themes, and |
-| [TanStack Start React Framework](languages-frameworks/tanstack-start-react-framework/SKILL.md) | Use when: building an application with TanStack Start React Framework, using server functions, router loaders, |
+| [Sinatra Ruby Web Service](languages-frameworks/sinatra-ruby-web-service/SKILL.md) | Use when: building a service with Sinatra Ruby Web Service, using route blocks, helpers, sessions, and Rack middleware. |
+| [Slim PHP Microframework](languages-frameworks/slim-php-microframework/SKILL.md) | Use when: building a service with Slim PHP Microframework, using PSR-7 middleware, routing, and dependency container. |
+| [Socket.IO Realtime Communication](languages-frameworks/socketio-realtime-communication/SKILL.md) | Use when: a front-end feature using Socket.IO Realtime Communication, covering namespaces, rooms, acknowledgements, and reconnection. |
+| [SolidStart SolidJS App](languages-frameworks/solidstart-solidjs-app/SKILL.md) | Use when: building an application with SolidStart SolidJS App, using file routes, server functions, and streaming rendering. |
+| [spaCy NLP Pipeline](languages-frameworks/spacy-nlp-pipeline/SKILL.md) | Use when: a Python task using spaCy NLP Pipeline, covering tokenization, NER, text classification, and custom components. |
+| [SQLx Rust Database](languages-frameworks/sqlx-rust-database/SKILL.md) | Use when: building a service with SQLx Rust Database, using compile-time checked queries, migrations, and connection pools. |
+| [Stata Data Analysis Scripting](languages-frameworks/stata-data-analysis-scripting/SKILL.md) | Use when: analysis or development with Stata Data Analysis Scripting, covering do-files, regression commands, and graph schemes. |
+| [Statsmodels Statistical Modeling](languages-frameworks/statsmodels-statistical-modeling/SKILL.md) | Use when: a machine-learning task with Statsmodels Statistical Modeling, involving OLS regression, time series ARIMA, and hypothesis tests. |
+| [Storybook Component Workshop](languages-frameworks/storybook-component-workshop/SKILL.md) | Use when: a front-end feature using Storybook Component Workshop, covering stories, args, addons, and interaction tests. |
+| [Streamlit Data App Development](languages-frameworks/streamlit-data-app-development/SKILL.md) | Use when: a Python task using Streamlit Data App Development, covering widgets, session state, caching, and multipage apps. |
+| [SvelteKit Full-Stack App](languages-frameworks/sveltekit-fullstack-app/SKILL.md) | Use when: building an application with SvelteKit Full-Stack App, using file routing, load functions, form actions, and adapters. |
+| [Symfony PHP Web Framework](languages-frameworks/symfony-php-web-framework/SKILL.md) | Use when: building a service with Symfony PHP Web Framework, using bundles, dependency injection, Doctrine, and Messenger. |
+| [SymPy Symbolic Computation](languages-frameworks/sympy-symbolic-computation/SKILL.md) | Use when: a Python task using SymPy Symbolic Computation, covering symbols, equation solving, calculus, and code generation. |
+| [Tamagui React Native UI](languages-frameworks/tamagui-react-native-ui/SKILL.md) | Use when: building for mobile or desktop with Tamagui React Native UI, covering styled components, themes, and compiler optimization. |
+| [TanStack Start React Framework](languages-frameworks/tanstack-start-react-framework/SKILL.md) | Use when: building an application with TanStack Start React Framework, using server functions, router loaders, and streaming SSR. |
 | [Testify Go Testing](languages-frameworks/testify-go-testing/SKILL.md) | Use when: testing with Testify Go Testing, using assertions, mocks, suites, and HTTP test helpers. |
-| [Textual Python Terminal App](languages-frameworks/textual-python-terminal-app/SKILL.md) | Use when: a Python task using Textual Python Terminal App, covering widgets, CSS styling, messages, and worker |
-| [Three.js 3D Web Scene](languages-frameworks/threejs-3d-web-scene/SKILL.md) | Use when: a front-end feature using Three.js 3D Web Scene, covering scene graph, cameras, materials, and WebGL |
-| [tvOS Media App Development](languages-frameworks/tvos-media-app-development/SKILL.md) | Use when: building for mobile or desktop with tvOS Media App Development, covering focus engine, top shelf, an |
-| [Twine Interactive Fiction Development](languages-frameworks/twine-interactive-fiction-development/SKILL.md) | Use when: building with Twine Interactive Fiction Development, using passages, story formats, variables, and l |
-| [UIKit iOS Interface Development](languages-frameworks/uikit-ios-interface-development/SKILL.md) | Use when: building for mobile or desktop with UIKit iOS Interface Development, covering view controllers, Auto |
-| [VBA Excel Macro Development](languages-frameworks/vba-excel-macro-development/SKILL.md) | Use when: writing or maintaining code in VBA Excel Macro Development, especially workbook events, ranges, user |
-| [visionOS Spatial App Development](languages-frameworks/visionos-spatial-app-development/SKILL.md) | Use when: building for mobile or desktop with visionOS Spatial App Development, covering windows, volumes, imm |
-| [Visual Basic .NET Maintenance](languages-frameworks/visual-basic-dotnet-maintenance/SKILL.md) | Use when: writing or maintaining code in Visual Basic .NET Maintenance, especially forms, late binding, My nam |
+| [Textual Python Terminal App](languages-frameworks/textual-python-terminal-app/SKILL.md) | Use when: a Python task using Textual Python Terminal App, covering widgets, CSS styling, messages, and workers. |
+| [Three.js 3D Web Scene](languages-frameworks/threejs-3d-web-scene/SKILL.md) | Use when: a front-end feature using Three.js 3D Web Scene, covering scene graph, cameras, materials, and WebGL renderer. |
+| [tvOS Media App Development](languages-frameworks/tvos-media-app-development/SKILL.md) | Use when: building for mobile or desktop with tvOS Media App Development, covering focus engine, top shelf, and media playback. |
+| [Twine Interactive Fiction Development](languages-frameworks/twine-interactive-fiction-development/SKILL.md) | Use when: building with Twine Interactive Fiction Development, using passages, story formats, variables, and links. |
+| [UIKit iOS Interface Development](languages-frameworks/uikit-ios-interface-development/SKILL.md) | Use when: building for mobile or desktop with UIKit iOS Interface Development, covering view controllers, Auto Layout, table views, and navigation. |
+| [VBA Excel Macro Development](languages-frameworks/vba-excel-macro-development/SKILL.md) | Use when: writing or maintaining code in VBA Excel Macro Development, especially workbook events, ranges, user forms, and error handling. |
+| [visionOS Spatial App Development](languages-frameworks/visionos-spatial-app-development/SKILL.md) | Use when: building for mobile or desktop with visionOS Spatial App Development, covering windows, volumes, immersive spaces, and RealityKit entities. |
+| [Visual Basic .NET Maintenance](languages-frameworks/visual-basic-dotnet-maintenance/SKILL.md) | Use when: writing or maintaining code in Visual Basic .NET Maintenance, especially forms, late binding, My namespace, and interop with C#. |
 | [Vitest Vite Unit Testing](languages-frameworks/vitest-vite-unit-testing/SKILL.md) | Use when: testing with Vitest Vite Unit Testing, using Vite config reuse, mocking, and browser mode. |
-| [Warp Rust Web Framework](languages-frameworks/warp-rust-web-framework/SKILL.md) | Use when: building a service with Warp Rust Web Framework, using filters, rejection handling, and composable r |
-| [watchOS Companion App Development](languages-frameworks/watchos-companion-app-development/SKILL.md) | Use when: building for mobile or desktop with watchOS Companion App Development, covering SwiftUI views, compl |
-| [WebAssembly Component Model Development](languages-frameworks/webassembly-component-model-development/SKILL.md) | Use when: building an application with WebAssembly Component Model Development, using WIT interfaces, componen |
-| [Wolfram Language Computation](languages-frameworks/wolfram-language-computation/SKILL.md) | Use when: analysis or development with Wolfram Language Computation, covering symbolic expressions, notebooks, |
+| [Warp Rust Web Framework](languages-frameworks/warp-rust-web-framework/SKILL.md) | Use when: building a service with Warp Rust Web Framework, using filters, rejection handling, and composable routes. |
+| [watchOS Companion App Development](languages-frameworks/watchos-companion-app-development/SKILL.md) | Use when: building for mobile or desktop with watchOS Companion App Development, covering SwiftUI views, complications, and WatchConnectivity. |
+| [WebAssembly Component Model Development](languages-frameworks/webassembly-component-model-development/SKILL.md) | Use when: building an application with WebAssembly Component Model Development, using WIT interfaces, components, and WASI preview 2. |
+| [Wolfram Language Computation](languages-frameworks/wolfram-language-computation/SKILL.md) | Use when: analysis or development with Wolfram Language Computation, covering symbolic expressions, notebooks, and curated data. |
 | [wxWidgets Cross-Platform Desktop](languages-frameworks/wxwidgets-cross-platform-desktop/SKILL.md) | Use when: building with wxWidgets Cross-Platform Desktop, using sizers, event tables, and native controls. |
-| [XCTest Swift Testing](languages-frameworks/xctest-swift-testing/SKILL.md) | Use when: testing with XCTest Swift Testing, using unit tests, UI tests, expectations, and performance metrics |
-| [XGBoost Gradient Boosting Model](languages-frameworks/xgboost-gradient-boosting-model/SKILL.md) | Use when: a machine-learning task with XGBoost Gradient Boosting Model, involving hist tree method, early stop |
-| [XState State Machine Modeling](languages-frameworks/xstate-state-machine-modeling/SKILL.md) | Use when: a front-end feature using XState State Machine Modeling, covering states, guards, actors, and visual |
+| [XCTest Swift Testing](languages-frameworks/xctest-swift-testing/SKILL.md) | Use when: testing with XCTest Swift Testing, using unit tests, UI tests, expectations, and performance metrics. |
+| [XGBoost Gradient Boosting Model](languages-frameworks/xgboost-gradient-boosting-model/SKILL.md) | Use when: a machine-learning task with XGBoost Gradient Boosting Model, involving hist tree method, early stopping, and feature importance. |
+| [XState State Machine Modeling](languages-frameworks/xstate-state-machine-modeling/SKILL.md) | Use when: a front-end feature using XState State Machine Modeling, covering states, guards, actors, and visualizer. |
 | [Yarn Spinner Dialogue System](languages-frameworks/yarn-spinner-dialogue-system/SKILL.md) | Use when: building with Yarn Spinner Dialogue System, using nodes, commands, variables, and Unity integration. |
-| [Yesod Haskell Web Framework](languages-frameworks/yesod-haskell-web-framework/SKILL.md) | Use when: building a service with Yesod Haskell Web Framework, using routes, widgets, Persistent models, and S |
+| [Yesod Haskell Web Framework](languages-frameworks/yesod-haskell-web-framework/SKILL.md) | Use when: building a service with Yesod Haskell Web Framework, using routes, widgets, Persistent models, and Shakespeare templates. |
 | [Yii PHP Framework](languages-frameworks/yii-php-framework/SKILL.md) | Use when: building a service with Yii PHP Framework, using ActiveRecord, widgets, Gii generators, and RBAC. |
 | [ZIO Scala Effect System](languages-frameworks/zio-scala-effect-system/SKILL.md) | Use when: building a service with ZIO Scala Effect System, using effects, layers, fibers, and error channels. |
-| [Zsh Shell Customization Scripting](languages-frameworks/zsh-shell-customization-scripting/SKILL.md) | Use when: writing or maintaining code in Zsh Shell Customization Scripting, especially completion system, glob |
-| [Zustand React State Management](languages-frameworks/zustand-react-state-management/SKILL.md) | Use when: a front-end feature using Zustand React State Management, covering stores, selectors, middleware, an |
+| [Zsh Shell Customization Scripting](languages-frameworks/zsh-shell-customization-scripting/SKILL.md) | Use when: writing or maintaining code in Zsh Shell Customization Scripting, especially completion system, glob qualifiers, prompt themes, and widgets. |
+| [Zustand React State Management](languages-frameworks/zustand-react-state-management/SKILL.md) | Use when: a front-end feature using Zustand React State Management, covering stores, selectors, middleware, and transient updates. |
 
 ## lecture-study (1)
 
 | Item | Description |
 |---|---|
-| [Lecture Study](lecture-study/SKILL.md) | Study from lecture files or recordings — summarize, extract methods, and generate exam-style practice with mar |
+| [Lecture Study](lecture-study/SKILL.md) | Study from lecture files or recordings — summarize, extract methods, and generate exam-style practice with marking. Use for coursework and exam preparation. |
 
 ## marketing (68)
 
@@ -2546,13 +2546,13 @@
 
 | Item | Description |
 |---|---|
-| [Meeting Prep and Follow-up](meeting-prep-followup/SKILL.md) | Prepare for a meeting and turn its notes or recording into decisions, owned action items, and a recap. Use bef |
+| [Meeting Prep and Follow-up](meeting-prep-followup/SKILL.md) | Prepare for a meeting and turn its notes or recording into decisions, owned action items, and a recap. Use before and after any consequential meeting. |
 
 ## parallel-lane-planning (1)
 
 | Item | Description |
 |---|---|
-| [Parallel Lane Planning](parallel-lane-planning/SKILL.md) | Split a large project into parallel implementation lanes with single owners, exclusive file paths, independent |
+| [Parallel Lane Planning](parallel-lane-planning/SKILL.md) | Split a large project into parallel implementation lanes with single owners, exclusive file paths, independent reviewers, and one integration gate. Use for multi-agent or multi-person builds. |
 
 ## personal (73)
 
@@ -2636,206 +2636,206 @@
 
 | Item | Description |
 |---|---|
-| [Ableton Live Music Production](platforms-tools/ableton-live-music-production/SKILL.md) | Use when: audio work in Ableton Live Music Production is needed, covering session view clips, warp markers, ra |
-| [Adminer Database Management](platforms-tools/adminer-database-management/SKILL.md) | Use when: database work through Adminer Database Management is needed, using single-file deployment, table alt |
-| [Adobe After Effects Motion Graphics](platforms-tools/adobe-after-effects-motion-graphics/SKILL.md) | Use when: video work in Adobe After Effects Motion Graphics is required, involving compositions, keyframes, sh |
-| [Adobe Audition Audio Cleanup](platforms-tools/adobe-audition-audio-cleanup/SKILL.md) | Use when: audio work in Adobe Audition Audio Cleanup is needed, covering spectral display, noise print, multit |
-| [Adobe Illustrator Vector Artwork](platforms-tools/adobe-illustrator-vector-artwork/SKILL.md) | Use when: design work in Adobe Illustrator Vector Artwork is needed, covering pen paths, appearance panel, sym |
-| [Adobe InDesign Publication Layout](platforms-tools/adobe-indesign-publication-layout/SKILL.md) | Use when: design work in Adobe InDesign Publication Layout is needed, covering master pages, paragraph styles, |
-| [Adobe Photoshop Photo Retouching](platforms-tools/adobe-photoshop-photo-retouching/SKILL.md) | Use when: design work in Adobe Photoshop Photo Retouching is needed, covering adjustment layers, masks, smart  |
-| [Adobe Premiere Pro Editing](platforms-tools/adobe-premiere-pro-editing/SKILL.md) | Use when: video work in Adobe Premiere Pro Editing is required, involving sequences, multicam clips, Lumetri s |
-| [Affinity Designer Vector Work](platforms-tools/affinity-designer-vector-work/SKILL.md) | Use when: design work in Affinity Designer Vector Work is needed, covering vector personas, symbols, constrain |
-| [Affinity Photo Editing](platforms-tools/affinity-photo-editing/SKILL.md) | Use when: design work in Affinity Photo Editing is needed, covering live filters, masks, personas, and non-des |
-| [Airtable Base Design](platforms-tools/airtable-base-design/SKILL.md) | Use when: a workbook or base in Airtable Base Design needs building, cleaning, or sharing, especially around l |
-| [Amazon Seller Central Operations](platforms-tools/amazon-seller-central-operations/SKILL.md) | Use when: store operations in Amazon Seller Central Operations are needed, covering listings, FBA shipments, a |
-| [Apache Superset Exploration](platforms-tools/apache-superset-exploration/SKILL.md) | Use when: a report or dashboard in Apache Superset Exploration is needed, built on SQL lab, charts, dashboards |
-| [Apple Notes Organization](platforms-tools/apple-notes-organization/SKILL.md) | Use when: a personal or team system in Apple Notes Organization needs setting up or cleaning, using folders, s |
-| [Apple Numbers Spreadsheet](platforms-tools/apple-numbers-spreadsheet/SKILL.md) | Use when: a workbook or base in Apple Numbers Spreadsheet needs building, cleaning, or sharing, especially aro |
-| [Apple Shortcuts Automation Design](platforms-tools/apple-shortcuts-automation-design/SKILL.md) | Use when: an automation in Apple Shortcuts Automation Design needs designing, covering actions, variables, per |
-| [ArcGIS Online Web Map Publishing](platforms-tools/arcgis-online-web-map-publishing/SKILL.md) | Use when: mapping work in ArcGIS Online Web Map Publishing is required, using hosted layers, web maps, dashboa |
-| [ArcGIS Pro Mapping Workflow](platforms-tools/arcgis-pro-mapping-workflow/SKILL.md) | Use when: mapping work in ArcGIS Pro Mapping Workflow is required, using geodatabases, symbology, layouts, and |
-| [Asana Project Operations](platforms-tools/asana-project-operations/SKILL.md) | Use when: project tracking in Asana Project Operations needs designing or operating, around tasks, custom fiel |
-| [Audacity Audio Editing](platforms-tools/audacity-audio-editing/SKILL.md) | Use when: audio work in Audacity Audio Editing is needed, covering labels, noise reduction, spectrogram view,  |
-| [AutoCAD Drafting Workflow](platforms-tools/autocad-drafting-workflow/SKILL.md) | Use when: 3D or drafting work in AutoCAD Drafting Workflow is needed, involving layers, blocks, dimensions, an |
-| [AWS Management Console Operations](platforms-tools/aws-management-console-operations/SKILL.md) | Use when: resources in AWS Management Console Operations need provisioning, review, or cleanup, covering IAM u |
-| [Azure Boards Work Tracking](platforms-tools/azure-boards-work-tracking/SKILL.md) | Use when: project tracking in Azure Boards Work Tracking needs designing or operating, around backlogs, sprint |
-| [Azure Portal Resource Management](platforms-tools/azure-portal-resource-management/SKILL.md) | Use when: resources in Azure Portal Resource Management need provisioning, review, or cleanup, covering resour |
-| [Basecamp Project Operations](platforms-tools/basecamp-project-operations/SKILL.md) | Use when: project tracking in Basecamp Project Operations needs designing or operating, around message boards, |
-| [Beehiiv Newsletter Operations](platforms-tools/beehiiv-newsletter-operations/SKILL.md) | Use when: operations in Beehiiv Newsletter Operations need setting up or improving, covering posts, referral p |
-| [Beekeeper Studio Database Workflow](platforms-tools/beekeeper-studio-database-workflow/SKILL.md) | Use when: database work through Beekeeper Studio Database Workflow is needed, using tabbed queries, table view |
-| [BigCommerce Store Operations](platforms-tools/bigcommerce-store-operations/SKILL.md) | Use when: store operations in BigCommerce Store Operations are needed, covering product options, channel manag |
-| [Bitwig Studio Sound Design](platforms-tools/bitwig-studio-sound-design/SKILL.md) | Use when: audio work in Bitwig Studio Sound Design is needed, covering modulators, grid devices, clips, and co |
-| [Blender 3D Modeling Scene](platforms-tools/blender-3d-modeling-scene/SKILL.md) | Use when: 3D or drafting work in Blender 3D Modeling Scene is needed, involving modifiers, geometry nodes, mat |
-| [Camtasia Screen Recording Tutorial](platforms-tools/camtasia-screen-recording-tutorial/SKILL.md) | Use when: video work in Camtasia Screen Recording Tutorial is required, involving cursor effects, callouts, qu |
-| [Canva Brand Design](platforms-tools/canva-brand-design/SKILL.md) | Use when: design work in Canva Brand Design is needed, covering brand kit, templates, magic resize, and conten |
-| [CapCut Short Video Editing](platforms-tools/capcut-short-video-editing/SKILL.md) | Use when: video work in CapCut Short Video Editing is required, involving auto captions, templates, keyframe a |
-| [ClickUp Workspace Operations](platforms-tools/clickup-workspace-operations/SKILL.md) | Use when: project tracking in ClickUp Workspace Operations needs designing or operating, around spaces, lists, |
-| [Cloudflare Dashboard Configuration](platforms-tools/cloudflare-dashboard-configuration/SKILL.md) | Use when: resources in Cloudflare Dashboard Configuration need provisioning, review, or cleanup, covering DNS  |
-| [Contentful Content Modeling](platforms-tools/contentful-content-modeling/SKILL.md) | Use when: a site in Contentful Content Modeling needs building or operating, including content types, referenc |
-| [CorelDRAW Vector Design](platforms-tools/coreldraw-vector-design/SKILL.md) | Use when: design work in CorelDRAW Vector Design is needed, covering PowerTRACE, object manager, print merge,  |
-| [Cubase Music Production](platforms-tools/cubase-music-production/SKILL.md) | Use when: audio work in Cubase Music Production is needed, covering arranger track, chord pads, variAudio, and |
-| [DataGrip Database IDE Workflow](platforms-tools/datagrip-database-ide-workflow/SKILL.md) | Use when: database work through DataGrip Database IDE Workflow is needed, using introspection, query consoles, |
-| [DaVinci Resolve Color Grading](platforms-tools/davinci-resolve-color-grading/SKILL.md) | Use when: video work in DaVinci Resolve Color Grading is required, involving node trees, qualifiers, power win |
-| [DB Browser for SQLite Workflow](platforms-tools/db-browser-for-sqlite-workflow/SKILL.md) | Use when: database work through DB Browser for SQLite Workflow is needed, using table browsing, pragma setting |
-| [DBeaver Database Client Workflow](platforms-tools/dbeaver-database-client-workflow/SKILL.md) | Use when: database work through DBeaver Database Client Workflow is needed, using ER diagrams, data transfer,  |
-| [Descript Video Transcript Editing](platforms-tools/descript-video-transcript-editing/SKILL.md) | Use when: video work in Descript Video Transcript Editing is required, involving transcript cuts, filler-word  |
-| [DigitalOcean Droplet Operations](platforms-tools/digitalocean-droplet-operations/SKILL.md) | Use when: resources in DigitalOcean Droplet Operations need provisioning, review, or cleanup, covering droplet |
-| [Directus Headless Content Operations](platforms-tools/directus-headless-content-operations/SKILL.md) | Use when: a site in Directus Headless Content Operations needs building or operating, including collections, f |
-| [Discord Role Permission Audit](platforms-tools/discord-role-permission-audit/SKILL.md) | Use when: operations in Discord Role Permission Audit need setting up or improving, covering roles, channel ov |
-| [Discourse Forum Administration](platforms-tools/discourse-forum-administration/SKILL.md) | Use when: operations in Discourse Forum Administration need setting up or improving, covering categories, trus |
-| [Docker Desktop Local Development](platforms-tools/docker-desktop-local-development/SKILL.md) | Use when: work in Docker Desktop Local Development is needed, using containers, images, volumes, and resource  |
-| [Domo Business Dashboard](platforms-tools/domo-business-dashboard/SKILL.md) | Use when: a report or dashboard in Domo Business Dashboard is needed, built on dataflows, cards, pages, and al |
-| [Drupal Site Building](platforms-tools/drupal-site-building/SKILL.md) | Use when: a site in Drupal Site Building needs building or operating, including content types, views, blocks,  |
-| [eBay Seller Listing Operations](platforms-tools/ebay-seller-listing-operations/SKILL.md) | Use when: store operations in eBay Seller Listing Operations are needed, covering listing formats, item specif |
-| [Etsy Seller Shop Operations](platforms-tools/etsy-seller-shop-operations/SKILL.md) | Use when: store operations in Etsy Seller Shop Operations are needed, covering listings, variations, shipping  |
-| [Evernote Note Organization](platforms-tools/evernote-note-organization/SKILL.md) | Use when: a personal or team system in Evernote Note Organization needs setting up or cleaning, using notebook |
-| [Excel Solver Scenario Model](platforms-tools/excel-solver-scenario-model/SKILL.md) | Use when: a workbook or base in Excel Solver Scenario Model needs building, cleaning, or sharing, especially a |
-| [FFmpeg Media Conversion Workflow](platforms-tools/ffmpeg-media-conversion-workflow/SKILL.md) | Use when: video work in FFmpeg Media Conversion Workflow is required, involving filter graphs, stream mapping, |
-| [FigJam Workshop Board](platforms-tools/figjam-workshop-board/SKILL.md) | Use when: design work in FigJam Workshop Board is needed, covering stickies, stamps, voting, timers, and facil |
-| [Figma Interface Design](platforms-tools/figma-interface-design/SKILL.md) | Use when: design work in Figma Interface Design is needed, covering frames, auto layout, components, variables |
-| [Filmora Video Editing](platforms-tools/filmora-video-editing/SKILL.md) | Use when: video work in Filmora Video Editing is required, involving effects library, audio ducking, split scr |
-| [Final Cut Pro Editing](platforms-tools/final-cut-pro-editing/SKILL.md) | Use when: video work in Final Cut Pro Editing is required, involving magnetic timeline, compound clips, roles, |
-| [Firebase Console Project Operations](platforms-tools/firebase-console-project-operations/SKILL.md) | Use when: resources in Firebase Console Project Operations need provisioning, review, or cleanup, covering aut |
-| [FL Studio Beat Production](platforms-tools/fl-studio-beat-production/SKILL.md) | Use when: audio work in FL Studio Beat Production is needed, covering channel rack, piano roll, mixer routing, |
-| [Framer Website Design](platforms-tools/framer-website-design/SKILL.md) | Use when: design work in Framer Website Design is needed, covering canvas breakpoints, CMS collections, intera |
-| [FreeCAD Parametric Modeling](platforms-tools/freecad-parametric-modeling/SKILL.md) | Use when: 3D or drafting work in FreeCAD Parametric Modeling is needed, involving PartDesign bodies, sketches, |
-| [Freshdesk Support Operations](platforms-tools/freshdesk-support-operations/SKILL.md) | Use when: operations in Freshdesk Support Operations need setting up or improving, covering ticket fields, aut |
-| [Fusion 360 Parametric Modeling](platforms-tools/fusion-360-parametric-modeling/SKILL.md) | Use when: 3D or drafting work in Fusion 360 Parametric Modeling is needed, involving sketches, timeline featur |
-| [GarageBand Song Production](platforms-tools/garageband-song-production/SKILL.md) | Use when: audio work in GarageBand Song Production is needed, covering loops, smart controls, automation, and  |
-| [Ghost Publishing Site](platforms-tools/ghost-publishing-site/SKILL.md) | Use when: a site in Ghost Publishing Site needs building or operating, including posts, tags, memberships, new |
-| [GIMP Image Editing](platforms-tools/gimp-image-editing/SKILL.md) | Use when: design work in GIMP Image Editing is needed, covering layer masks, GEGL filters, selection tools, an |
-| [GitHub Projects Planning Boards](platforms-tools/github-projects-planning-boards/SKILL.md) | Use when: project tracking in GitHub Projects Planning Boards needs designing or operating, around table views |
-| [GitLab Issue Board Planning](platforms-tools/gitlab-issue-board-planning/SKILL.md) | Use when: project tracking in GitLab Issue Board Planning needs designing or operating, around issue boards, l |
-| [Google Cloud Console Operations](platforms-tools/google-cloud-console-operations/SKILL.md) | Use when: resources in Google Cloud Console Operations need provisioning, review, or cleanup, covering project |
-| [Google Earth Pro Site Review](platforms-tools/google-earth-pro-site-review/SKILL.md) | Use when: mapping work in Google Earth Pro Site Review is required, using placemarks, historical imagery, elev |
-| [Google Keep Quick Capture](platforms-tools/google-keep-quick-capture/SKILL.md) | Use when: a personal or team system in Google Keep Quick Capture needs setting up or cleaning, using labels, r |
-| [Google Maps Platform Console Setup](platforms-tools/google-maps-platform-console-setup/SKILL.md) | Use when: mapping work in Google Maps Platform Console Setup is required, using API key restrictions, map IDs, |
-| [Google Meet Meeting Operations](platforms-tools/google-meet-meeting-operations/SKILL.md) | Use when: operations in Google Meet Meeting Operations need setting up or improving, covering meeting controls |
-| [Google Sheets Apps Script Automation](platforms-tools/google-sheets-apps-script-automation/SKILL.md) | Use when: a workbook or base in Google Sheets Apps Script Automation needs building, cleaning, or sharing, esp |
-| [Google Sheets Collaborative Model](platforms-tools/google-sheets-collaborative-model/SKILL.md) | Use when: a workbook or base in Google Sheets Collaborative Model needs building, cleaning, or sharing, especi |
-| [Google Sheets Connected BigQuery Report](platforms-tools/google-sheets-connected-bigquery-report/SKILL.md) | Use when: a workbook or base in Google Sheets Connected BigQuery Report needs building, cleaning, or sharing,  |
-| [Google Workspace Admin Console](platforms-tools/google-workspace-admin-console/SKILL.md) | Use when: administration in Google Workspace Admin Console is needed, covering users, organizational units, gr |
-| [Grafana Dashboard Observability](platforms-tools/grafana-dashboard-observability/SKILL.md) | Use when: a report or dashboard in Grafana Dashboard Observability is needed, built on panels, variables, aler |
-| [Gumroad Digital Product Operations](platforms-tools/gumroad-digital-product-operations/SKILL.md) | Use when: store operations in Gumroad Digital Product Operations are needed, covering product pages, variants, |
-| [HandBrake Video Transcoding](platforms-tools/handbrake-video-transcoding/SKILL.md) | Use when: video work in HandBrake Video Transcoding is required, involving presets, subtitle tracks, chapter m |
-| [Heroku App Operations](platforms-tools/heroku-app-operations/SKILL.md) | Use when: resources in Heroku App Operations need provisioning, review, or cleanup, covering dynos, add-ons, c |
-| [Hex Notebook Analytics](platforms-tools/hex-notebook-analytics/SKILL.md) | Use when: a report or dashboard in Hex Notebook Analytics is needed, built on SQL cells, Python cells, app vie |
-| [Houdini Procedural Effects Workflow](platforms-tools/houdini-procedural-effects-workflow/SKILL.md) | Use when: 3D or drafting work in Houdini Procedural Effects Workflow is needed, involving SOP networks, simula |
-| [HubSpot CRM Operations](platforms-tools/hubspot-crm-operations/SKILL.md) | Use when: operations in HubSpot CRM Operations need setting up or improving, covering pipelines, properties, w |
-| [IFTTT Applet Automation Design](platforms-tools/ifttt-applet-automation-design/SKILL.md) | Use when: an automation in IFTTT Applet Automation Design needs designing, covering triggers, queries, actions |
-| [InfluxDB UI Time Series Exploration](platforms-tools/influxdb-ui-time-series-exploration/SKILL.md) | Use when: database work through InfluxDB UI Time Series Exploration is needed, using data explorer, Flux queri |
-| [Inkscape SVG Illustration](platforms-tools/inkscape-svg-illustration/SKILL.md) | Use when: design work in Inkscape SVG Illustration is needed, covering path operations, clones, layers, and op |
-| [Instagram Professional Dashboard Analytics](platforms-tools/instagram-professional-dashboard-analytics/SKILL.md) | Use when: creator operations in Instagram Professional Dashboard Analytics need review or setup, covering insi |
-| [Intercom Customer Messaging Operations](platforms-tools/intercom-customer-messaging-operations/SKILL.md) | Use when: operations in Intercom Customer Messaging Operations need setting up or improving, covering inbox vi |
-| [iZotope RX Audio Repair](platforms-tools/izotope-rx-audio-repair/SKILL.md) | Use when: audio work in iZotope RX Audio Repair is needed, covering spectrogram selection, de-click, de-reverb |
-| [Jira Issue Workflow Administration](platforms-tools/jira-issue-workflow-administration/SKILL.md) | Use when: project tracking in Jira Issue Workflow Administration needs designing or operating, around issue ty |
-| [Joomla Site Administration](platforms-tools/joomla-site-administration/SKILL.md) | Use when: a site in Joomla Site Administration needs building or operating, including articles, menu items, mo |
-| [Joplin Notebook Organization](platforms-tools/joplin-notebook-organization/SKILL.md) | Use when: a personal or team system in Joplin Notebook Organization needs setting up or cleaning, using notebo |
-| [Kdenlive Video Editing](platforms-tools/kdenlive-video-editing/SKILL.md) | Use when: video work in Kdenlive Video Editing is required, involving timeline zones, effects stack, guides, a |
-| [kepler.gl Geospatial Visualization](platforms-tools/kepler-gl-geospatial-visualization/SKILL.md) | Use when: mapping work in kepler.gl Geospatial Visualization is required, using point layers, filters, time pl |
-| [Kibana Data Exploration](platforms-tools/kibana-data-exploration/SKILL.md) | Use when: a report or dashboard in Kibana Data Exploration is needed, built on discover queries, lens visualiz |
-| [Krita Digital Painting](platforms-tools/krita-digital-painting/SKILL.md) | Use when: design work in Krita Digital Painting is needed, covering brush engines, stabilizers, animation time |
-| [Lemon Squeezy Digital Store Operations](platforms-tools/lemonsqueezy-digital-store-operations/SKILL.md) | Use when: store operations in Lemon Squeezy Digital Store Operations are needed, covering products, license ke |
-| [LibreOffice Calc Workbook](platforms-tools/libreoffice-calc-workbook/SKILL.md) | Use when: a workbook or base in LibreOffice Calc Workbook needs building, cleaning, or sharing, especially aro |
-| [Linear Product Issue Tracking](platforms-tools/linear-product-issue-tracking/SKILL.md) | Use when: project tracking in Linear Product Issue Tracking needs designing or operating, around cycles, proje |
-| [Linode Cloud Manager Operations](platforms-tools/linode-cloud-manager-operations/SKILL.md) | Use when: resources in Linode Cloud Manager Operations need provisioning, review, or cleanup, covering instanc |
-| [Logic Pro Music Production](platforms-tools/logic-pro-music-production/SKILL.md) | Use when: audio work in Logic Pro Music Production is needed, covering tracks, drummer regions, flex time, and |
-| [Logseq Graph Notes](platforms-tools/logseq-graph-notes/SKILL.md) | Use when: a personal or team system in Logseq Graph Notes needs setting up or cleaning, using block references |
-| [Looker Studio Report Building](platforms-tools/looker-studio-report-building/SKILL.md) | Use when: a report or dashboard in Looker Studio Report Building is needed, built on data sources, blended dat |
-| [Magento Open Source Store Operations](platforms-tools/magento-open-source-store-operations/SKILL.md) | Use when: store operations in Magento Open Source Store Operations are needed, covering catalog rules, store v |
-| [Mailchimp Email Campaign Operations](platforms-tools/mailchimp-email-campaign-operations/SKILL.md) | Use when: operations in Mailchimp Email Campaign Operations need setting up or improving, covering audiences,  |
-| [Make Scenario Automation Design](platforms-tools/make-scenario-automation-design/SKILL.md) | Use when: an automation in Make Scenario Automation Design needs designing, covering modules, routers, aggrega |
-| [Mapbox Studio Map Styling](platforms-tools/mapbox-studio-map-styling/SKILL.md) | Use when: mapping work in Mapbox Studio Map Styling is required, using tilesets, style layers, fonts, and data |
-| [Maya 3D Animation Workflow](platforms-tools/maya-3d-animation-workflow/SKILL.md) | Use when: 3D or drafting work in Maya 3D Animation Workflow is needed, involving rigs, graph editor, deformers |
-| [Metabase Question Dashboard](platforms-tools/metabase-question-dashboard/SKILL.md) | Use when: a report or dashboard in Metabase Question Dashboard is needed, built on saved questions, dashboard  |
-| [Microsoft 365 Admin Center](platforms-tools/microsoft-365-admin-center/SKILL.md) | Use when: administration in Microsoft 365 Admin Center is needed, covering users, licenses, groups, and servic |
-| [Microsoft Excel Pivot Analysis](platforms-tools/microsoft-excel-pivot-analysis/SKILL.md) | Use when: a workbook or base in Microsoft Excel Pivot Analysis needs building, cleaning, or sharing, especiall |
-| [Microsoft Excel Power Query Cleanup](platforms-tools/microsoft-excel-power-query-cleanup/SKILL.md) | Use when: a workbook or base in Microsoft Excel Power Query Cleanup needs building, cleaning, or sharing, espe |
-| [Microsoft OneNote Notebook System](platforms-tools/microsoft-onenote-notebook-system/SKILL.md) | Use when: a personal or team system in Microsoft OneNote Notebook System needs setting up or cleaning, using s |
-| [Microsoft Power Automate Flow Design](platforms-tools/microsoft-power-automate-flow-design/SKILL.md) | Use when: an automation in Microsoft Power Automate Flow Design needs designing, covering cloud flows, connect |
-| [Microsoft Power BI Reporting](platforms-tools/microsoft-power-bi-reporting/SKILL.md) | Use when: a report or dashboard in Microsoft Power BI Reporting is needed, built on semantic models, DAX measu |
-| [Microsoft Project Scheduling](platforms-tools/microsoft-project-scheduling/SKILL.md) | Use when: project tracking in Microsoft Project Scheduling needs designing or operating, around task dependenc |
-| [Microsoft Teams Collaboration Administration](platforms-tools/microsoft-teams-collaboration-administration/SKILL.md) | Use when: operations in Microsoft Teams Collaboration Administration need setting up or improving, covering te |
-| [Miro Collaboration Board Facilitation](platforms-tools/miro-collaboration-board-facilitation/SKILL.md) | Use when: design work in Miro Collaboration Board Facilitation is needed, covering frames, voting, timer, and  |
-| [Mode Analytics Reporting](platforms-tools/mode-analytics-reporting/SKILL.md) | Use when: a report or dashboard in Mode Analytics Reporting is needed, built on SQL queries, Python notebooks, |
-| [Monday Work Management Boards](platforms-tools/monday-work-management-boards/SKILL.md) | Use when: project tracking in Monday Work Management Boards needs designing or operating, around boards, colum |
-| [MongoDB Compass Exploration](platforms-tools/mongodb-compass-exploration/SKILL.md) | Use when: database work through MongoDB Compass Exploration is needed, using aggregation pipelines, schema ana |
-| [MySQL Workbench Administration](platforms-tools/mysql-workbench-administration/SKILL.md) | Use when: database work through MySQL Workbench Administration is needed, using ER diagrams, server status, us |
-| [n8n Workflow Automation Design](platforms-tools/n8n-workflow-automation-design/SKILL.md) | Use when: an automation in n8n Workflow Automation Design needs designing, covering nodes, expressions, creden |
-| [Neo4j Browser Graph Exploration](platforms-tools/neo4j-browser-graph-exploration/SKILL.md) | Use when: database work through Neo4j Browser Graph Exploration is needed, using Cypher queries, graph visuali |
-| [Netlify Site Deployment Operations](platforms-tools/netlify-site-deployment-operations/SKILL.md) | Use when: resources in Netlify Site Deployment Operations need provisioning, review, or cleanup, covering depl |
-| [Notion Workspace Organization](platforms-tools/notion-workspace-organization/SKILL.md) | Use when: a personal or team system in Notion Workspace Organization needs setting up or cleaning, using datab |
-| [OBS Studio Streaming Setup](platforms-tools/obs-studio-streaming-setup/SKILL.md) | Use when: video work in OBS Studio Streaming Setup is required, involving scenes, sources, audio filters, and  |
-| [Obsidian Vault Knowledge System](platforms-tools/obsidian-vault-knowledge-system/SKILL.md) | Use when: a personal or team system in Obsidian Vault Knowledge System needs setting up or cleaning, using wik |
-| [OmniFocus Project Review System](platforms-tools/omnifocus-project-review-system/SKILL.md) | Use when: a personal or team system in OmniFocus Project Review System needs setting up or cleaning, using per |
-| [ONLYOFFICE Spreadsheet Collaboration](platforms-tools/onlyoffice-spreadsheet-collaboration/SKILL.md) | Use when: a workbook or base in ONLYOFFICE Spreadsheet Collaboration needs building, cleaning, or sharing, esp |
-| [Onshape Collaborative CAD](platforms-tools/onshape-collaborative-cad/SKILL.md) | Use when: 3D or drafting work in Onshape Collaborative CAD is needed, involving part studios, feature scripts, |
-| [OpenCart Store Operations](platforms-tools/opencart-store-operations/SKILL.md) | Use when: store operations in OpenCart Store Operations are needed, covering extensions, product options, orde |
-| [OpenStreetMap Contribution Workflow](platforms-tools/openstreetmap-contribution-workflow/SKILL.md) | Use when: mapping work in OpenStreetMap Contribution Workflow is required, using iD editor, changesets, tags,  |
-| [Patreon Creator Page Operations](platforms-tools/patreon-creator-page-operations/SKILL.md) | Use when: creator operations in Patreon Creator Page Operations need review or setup, covering tiers, posts, m |
-| [Payload CMS Content Operations](platforms-tools/payload-cms-content-operations/SKILL.md) | Use when: a site in Payload CMS Content Operations needs building or operating, including collections, globals |
-| [PayPal Business Account Operations](platforms-tools/paypal-business-account-operations/SKILL.md) | Use when: store operations in PayPal Business Account Operations are needed, covering invoices, payment links, |
-| [Penpot Open Design Collaboration](platforms-tools/penpot-open-design-collaboration/SKILL.md) | Use when: design work in Penpot Open Design Collaboration is needed, covering components, flex layout, inspect |
-| [pgAdmin PostgreSQL Administration](platforms-tools/pgadmin-postgresql-administration/SKILL.md) | Use when: database work through pgAdmin PostgreSQL Administration is needed, using server registration, query  |
-| [phpMyAdmin MySQL Administration](platforms-tools/phpmyadmin-mysql-administration/SKILL.md) | Use when: database work through phpMyAdmin MySQL Administration is needed, using table structure, privileges,  |
-| [Pipedrive Sales Pipeline Operations](platforms-tools/pipedrive-sales-pipeline-operations/SKILL.md) | Use when: operations in Pipedrive Sales Pipeline Operations need setting up or improving, covering deals, acti |
-| [Postman API Workspace Operations](platforms-tools/postman-api-workspace-operations/SKILL.md) | Use when: work in Postman API Workspace Operations is needed, using collections, environments, monitors, and m |
-| [PrestaShop Store Operations](platforms-tools/prestashop-store-operations/SKILL.md) | Use when: store operations in PrestaShop Store Operations are needed, covering catalog, carriers, modules, and |
-| [Pro Tools Audio Post Production](platforms-tools/pro-tools-audio-post-production/SKILL.md) | Use when: audio work in Pro Tools Audio Post Production is needed, covering edit groups, clip gain, surround p |
-| [Procreate iPad Illustration](platforms-tools/procreate-ipad-illustration/SKILL.md) | Use when: design work in Procreate iPad Illustration is needed, covering brush studio, layer masks, reference  |
-| [QGIS Map Production](platforms-tools/qgis-map-production/SKILL.md) | Use when: mapping work in QGIS Map Production is required, using layer styling, print layouts, processing tool |
-| [Qlik Sense Analytics App](platforms-tools/qlik-sense-analytics-app/SKILL.md) | Use when: a report or dashboard in Qlik Sense Analytics App is needed, built on associative selections, master |
-| [Railway Service Deployment](platforms-tools/railway-service-deployment/SKILL.md) | Use when: resources in Railway Service Deployment need provisioning, review, or cleanup, covering services, vo |
-| [REAPER Audio Production](platforms-tools/reaper-audio-production/SKILL.md) | Use when: audio work in REAPER Audio Production is needed, covering tracks, takes, routing matrix, and custom  |
-| [Reddit Subreddit Moderation Queue](platforms-tools/reddit-subreddit-moderation-queue/SKILL.md) | Use when: operations in Reddit Subreddit Moderation Queue need setting up or improving, covering mod queue, Au |
-| [Redis Insight Key Analysis](platforms-tools/redis-insight-key-analysis/SKILL.md) | Use when: database work through Redis Insight Key Analysis is needed, using key browser, memory analysis, slow |
-| [Render Service Deployment](platforms-tools/render-service-deployment/SKILL.md) | Use when: resources in Render Service Deployment need provisioning, review, or cleanup, covering web services, |
-| [Revit Building Information Modeling](platforms-tools/revit-building-information-modeling/SKILL.md) | Use when: 3D or drafting work in Revit Building Information Modeling is needed, involving families, schedules, |
-| [Rhino 3D Surface Modeling](platforms-tools/rhino-3d-surface-modeling/SKILL.md) | Use when: 3D or drafting work in Rhino 3D Surface Modeling is needed, involving NURBS curves, Grasshopper defi |
-| [Salesforce Administration Operations](platforms-tools/salesforce-administration-operations/SKILL.md) | Use when: operations in Salesforce Administration Operations need setting up or improving, covering objects, p |
-| [Sanity Studio Content Operations](platforms-tools/sanity-studio-content-operations/SKILL.md) | Use when: a site in Sanity Studio Content Operations needs building or operating, including document schemas,  |
-| [Shopify Store Operations](platforms-tools/shopify-store-operations/SKILL.md) | Use when: store operations in Shopify Store Operations are needed, covering products, collections, discounts,  |
-| [Shotcut Open Video Editing](platforms-tools/shotcut-open-video-editing/SKILL.md) | Use when: video work in Shotcut Open Video Editing is required, involving filters, keyframes, proxy editing, a |
-| [Sketch Mac Design](platforms-tools/sketch-mac-design/SKILL.md) | Use when: design work in Sketch Mac Design is needed, covering artboards, symbols, shared libraries, and proto |
-| [SketchUp Architectural Modeling](platforms-tools/sketchup-architectural-modeling/SKILL.md) | Use when: 3D or drafting work in SketchUp Architectural Modeling is needed, involving components, tags, scenes |
-| [Slack Workspace Administration](platforms-tools/slack-workspace-administration/SKILL.md) | Use when: operations in Slack Workspace Administration need setting up or improving, covering channels, user g |
-| [Smartsheet Grid Plan](platforms-tools/smartsheet-grid-plan/SKILL.md) | Use when: a workbook or base in Smartsheet Grid Plan needs building, cleaning, or sharing, especially around g |
-| [SolidWorks Part Assembly Modeling](platforms-tools/solidworks-part-assembly-modeling/SKILL.md) | Use when: 3D or drafting work in SolidWorks Part Assembly Modeling is needed, involving features, mates, confi |
-| [Square Point of Sale Operations](platforms-tools/square-point-of-sale-operations/SKILL.md) | Use when: store operations in Square Point of Sale Operations are needed, covering item library, modifiers, ta |
-| [Squarespace Website Builder](platforms-tools/squarespace-website-builder/SKILL.md) | Use when: a site in Squarespace Website Builder needs building or operating, including pages, sections, commer |
-| [Storyblok Visual CMS](platforms-tools/storyblok-visual-cms/SKILL.md) | Use when: a site in Storyblok Visual CMS needs building or operating, including bloks, visual editor, datasour |
-| [Streamlabs Live Production](platforms-tools/streamlabs-live-production/SKILL.md) | Use when: video work in Streamlabs Live Production is required, involving alert boxes, overlays, multistream d |
-| [Stripe Dashboard Payment Operations](platforms-tools/stripe-dashboard-payment-operations/SKILL.md) | Use when: store operations in Stripe Dashboard Payment Operations are needed, covering payments, subscriptions |
-| [Studio One Music Production](platforms-tools/studio-one-music-production/SKILL.md) | Use when: audio work in Studio One Music Production is needed, covering arranger sections, scratch pads, maste |
-| [Substack Publication Operations](platforms-tools/substack-publication-operations/SKILL.md) | Use when: creator operations in Substack Publication Operations need review or setup, covering posts, sections |
-| [Supabase Dashboard Operations](platforms-tools/supabase-dashboard-operations/SKILL.md) | Use when: resources in Supabase Dashboard Operations need provisioning, review, or cleanup, covering table edi |
-| [Tableau Dashboard Building](platforms-tools/tableau-dashboard-building/SKILL.md) | Use when: a report or dashboard in Tableau Dashboard Building is needed, built on calculated fields, dashboard |
-| [TablePlus Database Client Workflow](platforms-tools/tableplus-database-client-workflow/SKILL.md) | Use when: database work through TablePlus Database Client Workflow is needed, using table editing, safe mode,  |
-| [Telegram Channel Operations](platforms-tools/telegram-channel-operations/SKILL.md) | Use when: operations in Telegram Channel Operations need setting up or improving, covering channel posts, pinn |
-| [Things Task Management](platforms-tools/things-task-management/SKILL.md) | Use when: a personal or team system in Things Task Management needs setting up or cleaning, using areas, proje |
-| [ThoughtSpot Search Analytics](platforms-tools/thoughtspot-search-analytics/SKILL.md) | Use when: a report or dashboard in ThoughtSpot Search Analytics is needed, built on search tokens, liveboards, |
-| [TickTick Task Calendar System](platforms-tools/ticktick-task-calendar-system/SKILL.md) | Use when: a personal or team system in TickTick Task Calendar System needs setting up or cleaning, using lists |
-| [TikTok Creator Center Analytics](platforms-tools/tiktok-creator-center-analytics/SKILL.md) | Use when: creator operations in TikTok Creator Center Analytics need review or setup, covering video views, fo |
-| [Todoist Task System](platforms-tools/todoist-task-system/SKILL.md) | Use when: a personal or team system in Todoist Task System needs setting up or cleaning, using projects, label |
-| [Trello Board Workflow Design](platforms-tools/trello-board-workflow-design/SKILL.md) | Use when: project tracking in Trello Board Workflow Design needs designing or operating, around lists, cards,  |
-| [Twitch Creator Dashboard Operations](platforms-tools/twitch-creator-dashboard-operations/SKILL.md) | Use when: creator operations in Twitch Creator Dashboard Operations need review or setup, covering stream mana |
-| [Typeform Survey Design Operations](platforms-tools/typeform-survey-design-operations/SKILL.md) | Use when: operations in Typeform Survey Design Operations need setting up or improving, covering question type |
-| [Vercel Project Deployment Operations](platforms-tools/vercel-project-deployment-operations/SKILL.md) | Use when: resources in Vercel Project Deployment Operations need provisioning, review, or cleanup, covering pr |
-| [Vultr Cloud Console Operations](platforms-tools/vultr-cloud-console-operations/SKILL.md) | Use when: resources in Vultr Cloud Console Operations need provisioning, review, or cleanup, covering instance |
-| [Webflow CMS Website](platforms-tools/webflow-cms-website/SKILL.md) | Use when: a site in Webflow CMS Website needs building or operating, including CMS collections, designer class |
-| [WhatsApp Business Messaging Operations](platforms-tools/whatsapp-business-messaging-operations/SKILL.md) | Use when: operations in WhatsApp Business Messaging Operations need setting up or improving, covering catalog, |
-| [Wireshark Packet Capture Analysis](platforms-tools/wireshark-packet-capture-analysis/SKILL.md) | Use when: work in Wireshark Packet Capture Analysis is needed, using display filters, follow stream, protocol  |
-| [Wix Website Builder](platforms-tools/wix-website-builder/SKILL.md) | Use when: a site in Wix Website Builder needs building or operating, including editor sections, apps, bookings |
-| [WooCommerce Store Operations](platforms-tools/woocommerce-store-operations/SKILL.md) | Use when: store operations in WooCommerce Store Operations are needed, covering product types, payment gateway |
-| [WordPress Site Administration](platforms-tools/wordpress-site-administration/SKILL.md) | Use when: a site in WordPress Site Administration needs building or operating, including themes, plugins, user |
-| [Wrike Project Operations](platforms-tools/wrike-project-operations/SKILL.md) | Use when: project tracking in Wrike Project Operations needs designing or operating, around folders, request f |
-| [YouTube Studio Analytics Review](platforms-tools/youtube-studio-analytics-review/SKILL.md) | Use when: creator operations in YouTube Studio Analytics Review need review or setup, covering reach reports,  |
-| [Zapier Zap Automation Design](platforms-tools/zapier-zap-automation-design/SKILL.md) | Use when: an automation in Zapier Zap Automation Design needs designing, covering triggers, actions, filters,  |
-| [ZBrush Digital Sculpting](platforms-tools/zbrush-digital-sculpting/SKILL.md) | Use when: 3D or drafting work in ZBrush Digital Sculpting is needed, involving subtools, dynamesh, ZRemesher,  |
-| [Zendesk Support Operations](platforms-tools/zendesk-support-operations/SKILL.md) | Use when: operations in Zendesk Support Operations need setting up or improving, covering ticket triggers, mac |
-| [Zoho CRM Operations](platforms-tools/zoho-crm-operations/SKILL.md) | Use when: operations in Zoho CRM Operations need setting up or improving, covering modules, blueprints, workfl |
-| [Zoho Sheet Workbook](platforms-tools/zoho-sheet-workbook/SKILL.md) | Use when: a workbook or base in Zoho Sheet Workbook needs building, cleaning, or sharing, especially around pi |
-| [Zoom Meeting Webinar Operations](platforms-tools/zoom-meeting-webinar-operations/SKILL.md) | Use when: operations in Zoom Meeting Webinar Operations need setting up or improving, covering webinar registr |
+| [Ableton Live Music Production](platforms-tools/ableton-live-music-production/SKILL.md) | Use when: audio work in Ableton Live Music Production is needed, covering session view clips, warp markers, racks, and automation lanes. |
+| [Adminer Database Management](platforms-tools/adminer-database-management/SKILL.md) | Use when: database work through Adminer Database Management is needed, using single-file deployment, table alteration, and SQL command box. |
+| [Adobe After Effects Motion Graphics](platforms-tools/adobe-after-effects-motion-graphics/SKILL.md) | Use when: video work in Adobe After Effects Motion Graphics is required, involving compositions, keyframes, shape layers, and render queue. |
+| [Adobe Audition Audio Cleanup](platforms-tools/adobe-audition-audio-cleanup/SKILL.md) | Use when: audio work in Adobe Audition Audio Cleanup is needed, covering spectral display, noise print, multitrack mixer, and loudness matching. |
+| [Adobe Illustrator Vector Artwork](platforms-tools/adobe-illustrator-vector-artwork/SKILL.md) | Use when: design work in Adobe Illustrator Vector Artwork is needed, covering pen paths, appearance panel, symbols, and artboard exports. |
+| [Adobe InDesign Publication Layout](platforms-tools/adobe-indesign-publication-layout/SKILL.md) | Use when: design work in Adobe InDesign Publication Layout is needed, covering master pages, paragraph styles, tables, and preflight checks. |
+| [Adobe Photoshop Photo Retouching](platforms-tools/adobe-photoshop-photo-retouching/SKILL.md) | Use when: design work in Adobe Photoshop Photo Retouching is needed, covering adjustment layers, masks, smart objects, and frequency separation. |
+| [Adobe Premiere Pro Editing](platforms-tools/adobe-premiere-pro-editing/SKILL.md) | Use when: video work in Adobe Premiere Pro Editing is required, involving sequences, multicam clips, Lumetri scopes, and export presets. |
+| [Affinity Designer Vector Work](platforms-tools/affinity-designer-vector-work/SKILL.md) | Use when: design work in Affinity Designer Vector Work is needed, covering vector personas, symbols, constraints, and export slices. |
+| [Affinity Photo Editing](platforms-tools/affinity-photo-editing/SKILL.md) | Use when: design work in Affinity Photo Editing is needed, covering live filters, masks, personas, and non-destructive adjustments. |
+| [Airtable Base Design](platforms-tools/airtable-base-design/SKILL.md) | Use when: a workbook or base in Airtable Base Design needs building, cleaning, or sharing, especially around linked records, views, interfaces, and automations. |
+| [Amazon Seller Central Operations](platforms-tools/amazon-seller-central-operations/SKILL.md) | Use when: store operations in Amazon Seller Central Operations are needed, covering listings, FBA shipments, advertising campaigns, and account health. |
+| [Apache Superset Exploration](platforms-tools/apache-superset-exploration/SKILL.md) | Use when: a report or dashboard in Apache Superset Exploration is needed, built on SQL lab, charts, dashboards, and dataset metrics. |
+| [Apple Notes Organization](platforms-tools/apple-notes-organization/SKILL.md) | Use when: a personal or team system in Apple Notes Organization needs setting up or cleaning, using folders, smart folders, tags, and shared notes. |
+| [Apple Numbers Spreadsheet](platforms-tools/apple-numbers-spreadsheet/SKILL.md) | Use when: a workbook or base in Apple Numbers Spreadsheet needs building, cleaning, or sharing, especially around multiple tables per sheet, categories, charts, and iCloud collaboration. |
+| [Apple Shortcuts Automation Design](platforms-tools/apple-shortcuts-automation-design/SKILL.md) | Use when: an automation in Apple Shortcuts Automation Design needs designing, covering actions, variables, personal automations, and share sheet inputs. |
+| [ArcGIS Online Web Map Publishing](platforms-tools/arcgis-online-web-map-publishing/SKILL.md) | Use when: mapping work in ArcGIS Online Web Map Publishing is required, using hosted layers, web maps, dashboards, and sharing levels. |
+| [ArcGIS Pro Mapping Workflow](platforms-tools/arcgis-pro-mapping-workflow/SKILL.md) | Use when: mapping work in ArcGIS Pro Mapping Workflow is required, using geodatabases, symbology, layouts, and geoprocessing tools. |
+| [Asana Project Operations](platforms-tools/asana-project-operations/SKILL.md) | Use when: project tracking in Asana Project Operations needs designing or operating, around tasks, custom fields, portfolios, and rules. |
+| [Audacity Audio Editing](platforms-tools/audacity-audio-editing/SKILL.md) | Use when: audio work in Audacity Audio Editing is needed, covering labels, noise reduction, spectrogram view, and macro chains. |
+| [AutoCAD Drafting Workflow](platforms-tools/autocad-drafting-workflow/SKILL.md) | Use when: 3D or drafting work in AutoCAD Drafting Workflow is needed, involving layers, blocks, dimensions, and sheet sets. |
+| [AWS Management Console Operations](platforms-tools/aws-management-console-operations/SKILL.md) | Use when: resources in AWS Management Console Operations need provisioning, review, or cleanup, covering IAM users, billing alarms, resource groups, and service quotas. |
+| [Azure Boards Work Tracking](platforms-tools/azure-boards-work-tracking/SKILL.md) | Use when: project tracking in Azure Boards Work Tracking needs designing or operating, around backlogs, sprints, queries, and delivery plans. |
+| [Azure Portal Resource Management](platforms-tools/azure-portal-resource-management/SKILL.md) | Use when: resources in Azure Portal Resource Management need provisioning, review, or cleanup, covering resource groups, role assignments, cost analysis, and advisor recommendations. |
+| [Basecamp Project Operations](platforms-tools/basecamp-project-operations/SKILL.md) | Use when: project tracking in Basecamp Project Operations needs designing or operating, around message boards, to-do lists, schedules, and check-ins. |
+| [Beehiiv Newsletter Operations](platforms-tools/beehiiv-newsletter-operations/SKILL.md) | Use when: operations in Beehiiv Newsletter Operations need setting up or improving, covering posts, referral program, automations, and ad network settings. |
+| [Beekeeper Studio Database Workflow](platforms-tools/beekeeper-studio-database-workflow/SKILL.md) | Use when: database work through Beekeeper Studio Database Workflow is needed, using tabbed queries, table views, saved connections, and export formats. |
+| [BigCommerce Store Operations](platforms-tools/bigcommerce-store-operations/SKILL.md) | Use when: store operations in BigCommerce Store Operations are needed, covering product options, channel manager, promotions, and checkout settings. |
+| [Bitwig Studio Sound Design](platforms-tools/bitwig-studio-sound-design/SKILL.md) | Use when: audio work in Bitwig Studio Sound Design is needed, covering modulators, grid devices, clips, and controller scripts. |
+| [Blender 3D Modeling Scene](platforms-tools/blender-3d-modeling-scene/SKILL.md) | Use when: 3D or drafting work in Blender 3D Modeling Scene is needed, involving modifiers, geometry nodes, materials, and render settings. |
+| [Camtasia Screen Recording Tutorial](platforms-tools/camtasia-screen-recording-tutorial/SKILL.md) | Use when: video work in Camtasia Screen Recording Tutorial is required, involving cursor effects, callouts, quizzes, and smart player export. |
+| [Canva Brand Design](platforms-tools/canva-brand-design/SKILL.md) | Use when: design work in Canva Brand Design is needed, covering brand kit, templates, magic resize, and content planner. |
+| [CapCut Short Video Editing](platforms-tools/capcut-short-video-editing/SKILL.md) | Use when: video work in CapCut Short Video Editing is required, involving auto captions, templates, keyframe animation, and vertical exports. |
+| [ClickUp Workspace Operations](platforms-tools/clickup-workspace-operations/SKILL.md) | Use when: project tracking in ClickUp Workspace Operations needs designing or operating, around spaces, lists, custom statuses, and docs. |
+| [Cloudflare Dashboard Configuration](platforms-tools/cloudflare-dashboard-configuration/SKILL.md) | Use when: resources in Cloudflare Dashboard Configuration need provisioning, review, or cleanup, covering DNS records, page rules, cache settings, and firewall events. |
+| [Contentful Content Modeling](platforms-tools/contentful-content-modeling/SKILL.md) | Use when: a site in Contentful Content Modeling needs building or operating, including content types, references, environments, and preview API. |
+| [CorelDRAW Vector Design](platforms-tools/coreldraw-vector-design/SKILL.md) | Use when: design work in CorelDRAW Vector Design is needed, covering PowerTRACE, object manager, print merge, and color styles. |
+| [Cubase Music Production](platforms-tools/cubase-music-production/SKILL.md) | Use when: audio work in Cubase Music Production is needed, covering arranger track, chord pads, variAudio, and mix console. |
+| [DataGrip Database IDE Workflow](platforms-tools/datagrip-database-ide-workflow/SKILL.md) | Use when: database work through DataGrip Database IDE Workflow is needed, using introspection, query consoles, data extractors, and refactoring. |
+| [DaVinci Resolve Color Grading](platforms-tools/davinci-resolve-color-grading/SKILL.md) | Use when: video work in DaVinci Resolve Color Grading is required, involving node trees, qualifiers, power windows, and delivery renders. |
+| [DB Browser for SQLite Workflow](platforms-tools/db-browser-for-sqlite-workflow/SKILL.md) | Use when: database work through DB Browser for SQLite Workflow is needed, using table browsing, pragma settings, CSV import, and SQL execution. |
+| [DBeaver Database Client Workflow](platforms-tools/dbeaver-database-client-workflow/SKILL.md) | Use when: database work through DBeaver Database Client Workflow is needed, using ER diagrams, data transfer, SQL editor, and connection profiles. |
+| [Descript Video Transcript Editing](platforms-tools/descript-video-transcript-editing/SKILL.md) | Use when: video work in Descript Video Transcript Editing is required, involving transcript cuts, filler-word removal, scenes, and captions. |
+| [DigitalOcean Droplet Operations](platforms-tools/digitalocean-droplet-operations/SKILL.md) | Use when: resources in DigitalOcean Droplet Operations need provisioning, review, or cleanup, covering droplets, volumes, snapshots, and firewall rules. |
+| [Directus Headless Content Operations](platforms-tools/directus-headless-content-operations/SKILL.md) | Use when: a site in Directus Headless Content Operations needs building or operating, including collections, flows, roles, and file library. |
+| [Discord Role Permission Audit](platforms-tools/discord-role-permission-audit/SKILL.md) | Use when: operations in Discord Role Permission Audit need setting up or improving, covering roles, channel overrides, audit log, and AutoMod rules. |
+| [Discourse Forum Administration](platforms-tools/discourse-forum-administration/SKILL.md) | Use when: operations in Discourse Forum Administration need setting up or improving, covering categories, trust levels, moderation queue, and plugins. |
+| [Docker Desktop Local Development](platforms-tools/docker-desktop-local-development/SKILL.md) | Use when: work in Docker Desktop Local Development is needed, using containers, images, volumes, and resource settings. |
+| [Domo Business Dashboard](platforms-tools/domo-business-dashboard/SKILL.md) | Use when: a report or dashboard in Domo Business Dashboard is needed, built on dataflows, cards, pages, and alerts. |
+| [Drupal Site Building](platforms-tools/drupal-site-building/SKILL.md) | Use when: a site in Drupal Site Building needs building or operating, including content types, views, blocks, and configuration management. |
+| [eBay Seller Listing Operations](platforms-tools/ebay-seller-listing-operations/SKILL.md) | Use when: store operations in eBay Seller Listing Operations are needed, covering listing formats, item specifics, promoted listings, and seller hub. |
+| [Etsy Seller Shop Operations](platforms-tools/etsy-seller-shop-operations/SKILL.md) | Use when: store operations in Etsy Seller Shop Operations are needed, covering listings, variations, shipping profiles, and shop stats. |
+| [Evernote Note Organization](platforms-tools/evernote-note-organization/SKILL.md) | Use when: a personal or team system in Evernote Note Organization needs setting up or cleaning, using notebooks, tags, saved searches, and web clipper captures. |
+| [Excel Solver Scenario Model](platforms-tools/excel-solver-scenario-model/SKILL.md) | Use when: a workbook or base in Excel Solver Scenario Model needs building, cleaning, or sharing, especially around decision variables, constraints, scenarios, and sensitivity reports. |
+| [FFmpeg Media Conversion Workflow](platforms-tools/ffmpeg-media-conversion-workflow/SKILL.md) | Use when: video work in FFmpeg Media Conversion Workflow is required, involving filter graphs, stream mapping, loudness normalization, and batch scripts. |
+| [FigJam Workshop Board](platforms-tools/figjam-workshop-board/SKILL.md) | Use when: design work in FigJam Workshop Board is needed, covering stickies, stamps, voting, timers, and facilitated sections. |
+| [Figma Interface Design](platforms-tools/figma-interface-design/SKILL.md) | Use when: design work in Figma Interface Design is needed, covering frames, auto layout, components, variables, and prototypes. |
+| [Filmora Video Editing](platforms-tools/filmora-video-editing/SKILL.md) | Use when: video work in Filmora Video Editing is required, involving effects library, audio ducking, split screen, and export presets. |
+| [Final Cut Pro Editing](platforms-tools/final-cut-pro-editing/SKILL.md) | Use when: video work in Final Cut Pro Editing is required, involving magnetic timeline, compound clips, roles, and optimized media. |
+| [Firebase Console Project Operations](platforms-tools/firebase-console-project-operations/SKILL.md) | Use when: resources in Firebase Console Project Operations need provisioning, review, or cleanup, covering authentication providers, Firestore rules, hosting channels, and crashlytics. |
+| [FL Studio Beat Production](platforms-tools/fl-studio-beat-production/SKILL.md) | Use when: audio work in FL Studio Beat Production is needed, covering channel rack, piano roll, mixer routing, and playlist patterns. |
+| [Framer Website Design](platforms-tools/framer-website-design/SKILL.md) | Use when: design work in Framer Website Design is needed, covering canvas breakpoints, CMS collections, interactions, and publishing. |
+| [FreeCAD Parametric Modeling](platforms-tools/freecad-parametric-modeling/SKILL.md) | Use when: 3D or drafting work in FreeCAD Parametric Modeling is needed, involving PartDesign bodies, sketches, spreadsheets, and TechDraw pages. |
+| [Freshdesk Support Operations](platforms-tools/freshdesk-support-operations/SKILL.md) | Use when: operations in Freshdesk Support Operations need setting up or improving, covering ticket fields, automations, canned responses, and SLA policies. |
+| [Fusion 360 Parametric Modeling](platforms-tools/fusion-360-parametric-modeling/SKILL.md) | Use when: 3D or drafting work in Fusion 360 Parametric Modeling is needed, involving sketches, timeline features, joints, and CAM setups. |
+| [GarageBand Song Production](platforms-tools/garageband-song-production/SKILL.md) | Use when: audio work in GarageBand Song Production is needed, covering loops, smart controls, automation, and song sections. |
+| [Ghost Publishing Site](platforms-tools/ghost-publishing-site/SKILL.md) | Use when: a site in Ghost Publishing Site needs building or operating, including posts, tags, memberships, newsletters, and theme settings. |
+| [GIMP Image Editing](platforms-tools/gimp-image-editing/SKILL.md) | Use when: design work in GIMP Image Editing is needed, covering layer masks, GEGL filters, selection tools, and batch scripts. |
+| [GitHub Projects Planning Boards](platforms-tools/github-projects-planning-boards/SKILL.md) | Use when: project tracking in GitHub Projects Planning Boards needs designing or operating, around table views, custom fields, iterations, and built-in automations. |
+| [GitLab Issue Board Planning](platforms-tools/gitlab-issue-board-planning/SKILL.md) | Use when: project tracking in GitLab Issue Board Planning needs designing or operating, around issue boards, labels, milestones, and epics. |
+| [Google Cloud Console Operations](platforms-tools/google-cloud-console-operations/SKILL.md) | Use when: resources in Google Cloud Console Operations need provisioning, review, or cleanup, covering projects, IAM policies, billing budgets, and API enablement. |
+| [Google Earth Pro Site Review](platforms-tools/google-earth-pro-site-review/SKILL.md) | Use when: mapping work in Google Earth Pro Site Review is required, using placemarks, historical imagery, elevation profiles, and tours. |
+| [Google Keep Quick Capture](platforms-tools/google-keep-quick-capture/SKILL.md) | Use when: a personal or team system in Google Keep Quick Capture needs setting up or cleaning, using labels, reminders, pinned notes, and list checkboxes. |
+| [Google Maps Platform Console Setup](platforms-tools/google-maps-platform-console-setup/SKILL.md) | Use when: mapping work in Google Maps Platform Console Setup is required, using API key restrictions, map IDs, quotas, and billing alerts. |
+| [Google Meet Meeting Operations](platforms-tools/google-meet-meeting-operations/SKILL.md) | Use when: operations in Google Meet Meeting Operations need setting up or improving, covering meeting controls, recordings, attendance reports, and companion mode. |
+| [Google Sheets Apps Script Automation](platforms-tools/google-sheets-apps-script-automation/SKILL.md) | Use when: a workbook or base in Google Sheets Apps Script Automation needs building, cleaning, or sharing, especially around custom functions, triggers, menus, and bound scripts. |
+| [Google Sheets Collaborative Model](platforms-tools/google-sheets-collaborative-model/SKILL.md) | Use when: a workbook or base in Google Sheets Collaborative Model needs building, cleaning, or sharing, especially around shared ranges, named ranges, data validation, and version history. |
+| [Google Sheets Connected BigQuery Report](platforms-tools/google-sheets-connected-bigquery-report/SKILL.md) | Use when: a workbook or base in Google Sheets Connected BigQuery Report needs building, cleaning, or sharing, especially around connected sheets, extracts, pivot tables, and scheduled refresh. |
+| [Google Workspace Admin Console](platforms-tools/google-workspace-admin-console/SKILL.md) | Use when: administration in Google Workspace Admin Console is needed, covering users, organizational units, groups, and security settings. |
+| [Grafana Dashboard Observability](platforms-tools/grafana-dashboard-observability/SKILL.md) | Use when: a report or dashboard in Grafana Dashboard Observability is needed, built on panels, variables, alert rules, and data source provisioning. |
+| [Gumroad Digital Product Operations](platforms-tools/gumroad-digital-product-operations/SKILL.md) | Use when: store operations in Gumroad Digital Product Operations are needed, covering product pages, variants, workflows, and affiliates. |
+| [HandBrake Video Transcoding](platforms-tools/handbrake-video-transcoding/SKILL.md) | Use when: video work in HandBrake Video Transcoding is required, involving presets, subtitle tracks, chapter markers, and queue encoding. |
+| [Heroku App Operations](platforms-tools/heroku-app-operations/SKILL.md) | Use when: resources in Heroku App Operations need provisioning, review, or cleanup, covering dynos, add-ons, config vars, and release history. |
+| [Hex Notebook Analytics](platforms-tools/hex-notebook-analytics/SKILL.md) | Use when: a report or dashboard in Hex Notebook Analytics is needed, built on SQL cells, Python cells, app view, and scheduled runs. |
+| [Houdini Procedural Effects Workflow](platforms-tools/houdini-procedural-effects-workflow/SKILL.md) | Use when: 3D or drafting work in Houdini Procedural Effects Workflow is needed, involving SOP networks, simulations, PDG tasks, and Karma renders. |
+| [HubSpot CRM Operations](platforms-tools/hubspot-crm-operations/SKILL.md) | Use when: operations in HubSpot CRM Operations need setting up or improving, covering pipelines, properties, workflows, and reporting dashboards. |
+| [IFTTT Applet Automation Design](platforms-tools/ifttt-applet-automation-design/SKILL.md) | Use when: an automation in IFTTT Applet Automation Design needs designing, covering triggers, queries, actions, and activity logs. |
+| [InfluxDB UI Time Series Exploration](platforms-tools/influxdb-ui-time-series-exploration/SKILL.md) | Use when: database work through InfluxDB UI Time Series Exploration is needed, using data explorer, Flux queries, dashboards, and alert checks. |
+| [Inkscape SVG Illustration](platforms-tools/inkscape-svg-illustration/SKILL.md) | Use when: design work in Inkscape SVG Illustration is needed, covering path operations, clones, layers, and optimized SVG export. |
+| [Instagram Professional Dashboard Analytics](platforms-tools/instagram-professional-dashboard-analytics/SKILL.md) | Use when: creator operations in Instagram Professional Dashboard Analytics need review or setup, covering insights, branded content tools, saved replies, and account status. |
+| [Intercom Customer Messaging Operations](platforms-tools/intercom-customer-messaging-operations/SKILL.md) | Use when: operations in Intercom Customer Messaging Operations need setting up or improving, covering inbox views, workflows, product tours, and help center. |
+| [iZotope RX Audio Repair](platforms-tools/izotope-rx-audio-repair/SKILL.md) | Use when: audio work in iZotope RX Audio Repair is needed, covering spectrogram selection, de-click, de-reverb, and batch processing. |
+| [Jira Issue Workflow Administration](platforms-tools/jira-issue-workflow-administration/SKILL.md) | Use when: project tracking in Jira Issue Workflow Administration needs designing or operating, around issue types, workflows, boards, and automation rules. |
+| [Joomla Site Administration](platforms-tools/joomla-site-administration/SKILL.md) | Use when: a site in Joomla Site Administration needs building or operating, including articles, menu items, modules, and template overrides. |
+| [Joplin Notebook Organization](platforms-tools/joplin-notebook-organization/SKILL.md) | Use when: a personal or team system in Joplin Notebook Organization needs setting up or cleaning, using notebooks, tags, sync targets, and markdown attachments. |
+| [Kdenlive Video Editing](platforms-tools/kdenlive-video-editing/SKILL.md) | Use when: video work in Kdenlive Video Editing is required, involving timeline zones, effects stack, guides, and render profiles. |
+| [kepler.gl Geospatial Visualization](platforms-tools/kepler-gl-geospatial-visualization/SKILL.md) | Use when: mapping work in kepler.gl Geospatial Visualization is required, using point layers, filters, time playback, and map export. |
+| [Kibana Data Exploration](platforms-tools/kibana-data-exploration/SKILL.md) | Use when: a report or dashboard in Kibana Data Exploration is needed, built on discover queries, lens visualizations, dashboards, and index patterns. |
+| [Krita Digital Painting](platforms-tools/krita-digital-painting/SKILL.md) | Use when: design work in Krita Digital Painting is needed, covering brush engines, stabilizers, animation timeline, and color palettes. |
+| [Lemon Squeezy Digital Store Operations](platforms-tools/lemonsqueezy-digital-store-operations/SKILL.md) | Use when: store operations in Lemon Squeezy Digital Store Operations are needed, covering products, license keys, subscriptions, and checkout overlays. |
+| [LibreOffice Calc Workbook](platforms-tools/libreoffice-calc-workbook/SKILL.md) | Use when: a workbook or base in LibreOffice Calc Workbook needs building, cleaning, or sharing, especially around Calc formulas, conditional formatting, data pilot tables, and PDF export. |
+| [Linear Product Issue Tracking](platforms-tools/linear-product-issue-tracking/SKILL.md) | Use when: project tracking in Linear Product Issue Tracking needs designing or operating, around cycles, projects, triage inbox, and roadmap views. |
+| [Linode Cloud Manager Operations](platforms-tools/linode-cloud-manager-operations/SKILL.md) | Use when: resources in Linode Cloud Manager Operations need provisioning, review, or cleanup, covering instances, nodebalancers, object storage, and backups. |
+| [Logic Pro Music Production](platforms-tools/logic-pro-music-production/SKILL.md) | Use when: audio work in Logic Pro Music Production is needed, covering tracks, drummer regions, flex time, and mixer channel strips. |
+| [Logseq Graph Notes](platforms-tools/logseq-graph-notes/SKILL.md) | Use when: a personal or team system in Logseq Graph Notes needs setting up or cleaning, using block references, journals, queries, and whiteboards. |
+| [Looker Studio Report Building](platforms-tools/looker-studio-report-building/SKILL.md) | Use when: a report or dashboard in Looker Studio Report Building is needed, built on data sources, blended data, controls, and scheduled delivery. |
+| [Magento Open Source Store Operations](platforms-tools/magento-open-source-store-operations/SKILL.md) | Use when: store operations in Magento Open Source Store Operations are needed, covering catalog rules, store views, indexers, and cache management. |
+| [Mailchimp Email Campaign Operations](platforms-tools/mailchimp-email-campaign-operations/SKILL.md) | Use when: operations in Mailchimp Email Campaign Operations need setting up or improving, covering audiences, segments, customer journeys, and A/B tests. |
+| [Make Scenario Automation Design](platforms-tools/make-scenario-automation-design/SKILL.md) | Use when: an automation in Make Scenario Automation Design needs designing, covering modules, routers, aggregators, and error handlers. |
+| [Mapbox Studio Map Styling](platforms-tools/mapbox-studio-map-styling/SKILL.md) | Use when: mapping work in Mapbox Studio Map Styling is required, using tilesets, style layers, fonts, and dataset editing. |
+| [Maya 3D Animation Workflow](platforms-tools/maya-3d-animation-workflow/SKILL.md) | Use when: 3D or drafting work in Maya 3D Animation Workflow is needed, involving rigs, graph editor, deformers, and render layers. |
+| [Metabase Question Dashboard](platforms-tools/metabase-question-dashboard/SKILL.md) | Use when: a report or dashboard in Metabase Question Dashboard is needed, built on saved questions, dashboard filters, subscriptions, and collections. |
+| [Microsoft 365 Admin Center](platforms-tools/microsoft-365-admin-center/SKILL.md) | Use when: administration in Microsoft 365 Admin Center is needed, covering users, licenses, groups, and service health. |
+| [Microsoft Excel Pivot Analysis](platforms-tools/microsoft-excel-pivot-analysis/SKILL.md) | Use when: a workbook or base in Microsoft Excel Pivot Analysis needs building, cleaning, or sharing, especially around PivotTables, slicers, calculated fields, and pivot charts. |
+| [Microsoft Excel Power Query Cleanup](platforms-tools/microsoft-excel-power-query-cleanup/SKILL.md) | Use when: a workbook or base in Microsoft Excel Power Query Cleanup needs building, cleaning, or sharing, especially around query steps, column profiling, merges, and refreshable loads. |
+| [Microsoft OneNote Notebook System](platforms-tools/microsoft-onenote-notebook-system/SKILL.md) | Use when: a personal or team system in Microsoft OneNote Notebook System needs setting up or cleaning, using sections, pages, tags, and ink annotations. |
+| [Microsoft Power Automate Flow Design](platforms-tools/microsoft-power-automate-flow-design/SKILL.md) | Use when: an automation in Microsoft Power Automate Flow Design needs designing, covering cloud flows, connectors, approvals, and run history. |
+| [Microsoft Power BI Reporting](platforms-tools/microsoft-power-bi-reporting/SKILL.md) | Use when: a report or dashboard in Microsoft Power BI Reporting is needed, built on semantic models, DAX measures, row-level security, and workspaces. |
+| [Microsoft Project Scheduling](platforms-tools/microsoft-project-scheduling/SKILL.md) | Use when: project tracking in Microsoft Project Scheduling needs designing or operating, around task dependencies, baselines, resource leveling, and critical path. |
+| [Microsoft Teams Collaboration Administration](platforms-tools/microsoft-teams-collaboration-administration/SKILL.md) | Use when: operations in Microsoft Teams Collaboration Administration need setting up or improving, covering teams, channels, meeting policies, and app permissions. |
+| [Miro Collaboration Board Facilitation](platforms-tools/miro-collaboration-board-facilitation/SKILL.md) | Use when: design work in Miro Collaboration Board Facilitation is needed, covering frames, voting, timer, and presentation mode. |
+| [Mode Analytics Reporting](platforms-tools/mode-analytics-reporting/SKILL.md) | Use when: a report or dashboard in Mode Analytics Reporting is needed, built on SQL queries, Python notebooks, charts, and scheduled reports. |
+| [Monday Work Management Boards](platforms-tools/monday-work-management-boards/SKILL.md) | Use when: project tracking in Monday Work Management Boards needs designing or operating, around boards, columns, automations, and dashboards. |
+| [MongoDB Compass Exploration](platforms-tools/mongodb-compass-exploration/SKILL.md) | Use when: database work through MongoDB Compass Exploration is needed, using aggregation pipelines, schema analysis, indexes, and explain plans. |
+| [MySQL Workbench Administration](platforms-tools/mysql-workbench-administration/SKILL.md) | Use when: database work through MySQL Workbench Administration is needed, using ER diagrams, server status, user privileges, and data export. |
+| [n8n Workflow Automation Design](platforms-tools/n8n-workflow-automation-design/SKILL.md) | Use when: an automation in n8n Workflow Automation Design needs designing, covering nodes, expressions, credentials vault, and execution history. |
+| [Neo4j Browser Graph Exploration](platforms-tools/neo4j-browser-graph-exploration/SKILL.md) | Use when: database work through Neo4j Browser Graph Exploration is needed, using Cypher queries, graph visualization, and result frames. |
+| [Netlify Site Deployment Operations](platforms-tools/netlify-site-deployment-operations/SKILL.md) | Use when: resources in Netlify Site Deployment Operations need provisioning, review, or cleanup, covering deploy contexts, environment variables, redirects, and form handling. |
+| [Notion Workspace Organization](platforms-tools/notion-workspace-organization/SKILL.md) | Use when: a personal or team system in Notion Workspace Organization needs setting up or cleaning, using databases, relations, rollups, templates, and teamspaces. |
+| [OBS Studio Streaming Setup](platforms-tools/obs-studio-streaming-setup/SKILL.md) | Use when: video work in OBS Studio Streaming Setup is required, involving scenes, sources, audio filters, and stream output settings. |
+| [Obsidian Vault Knowledge System](platforms-tools/obsidian-vault-knowledge-system/SKILL.md) | Use when: a personal or team system in Obsidian Vault Knowledge System needs setting up or cleaning, using wikilinks, graph view, daily notes, and community plugins. |
+| [OmniFocus Project Review System](platforms-tools/omnifocus-project-review-system/SKILL.md) | Use when: a personal or team system in OmniFocus Project Review System needs setting up or cleaning, using perspectives, forecast view, review cycle, and defer dates. |
+| [ONLYOFFICE Spreadsheet Collaboration](platforms-tools/onlyoffice-spreadsheet-collaboration/SKILL.md) | Use when: a workbook or base in ONLYOFFICE Spreadsheet Collaboration needs building, cleaning, or sharing, especially around co-editing modes, comments, pivot tables, and form controls. |
+| [Onshape Collaborative CAD](platforms-tools/onshape-collaborative-cad/SKILL.md) | Use when: 3D or drafting work in Onshape Collaborative CAD is needed, involving part studios, feature scripts, versions, and branching. |
+| [OpenCart Store Operations](platforms-tools/opencart-store-operations/SKILL.md) | Use when: store operations in OpenCart Store Operations are needed, covering extensions, product options, order statuses, and marketing coupons. |
+| [OpenStreetMap Contribution Workflow](platforms-tools/openstreetmap-contribution-workflow/SKILL.md) | Use when: mapping work in OpenStreetMap Contribution Workflow is required, using iD editor, changesets, tags, and validation warnings. |
+| [Patreon Creator Page Operations](platforms-tools/patreon-creator-page-operations/SKILL.md) | Use when: creator operations in Patreon Creator Page Operations need review or setup, covering tiers, posts, member management, and payout settings. |
+| [Payload CMS Content Operations](platforms-tools/payload-cms-content-operations/SKILL.md) | Use when: a site in Payload CMS Content Operations needs building or operating, including collections, globals, access control, and admin panel. |
+| [PayPal Business Account Operations](platforms-tools/paypal-business-account-operations/SKILL.md) | Use when: store operations in PayPal Business Account Operations are needed, covering invoices, payment links, disputes, and activity reports. |
+| [Penpot Open Design Collaboration](platforms-tools/penpot-open-design-collaboration/SKILL.md) | Use when: design work in Penpot Open Design Collaboration is needed, covering components, flex layout, inspect mode, and shared libraries. |
+| [pgAdmin PostgreSQL Administration](platforms-tools/pgadmin-postgresql-administration/SKILL.md) | Use when: database work through pgAdmin PostgreSQL Administration is needed, using server registration, query tool, explain plans, and backup dialogs. |
+| [phpMyAdmin MySQL Administration](platforms-tools/phpmyadmin-mysql-administration/SKILL.md) | Use when: database work through phpMyAdmin MySQL Administration is needed, using table structure, privileges, import/export, and designer view. |
+| [Pipedrive Sales Pipeline Operations](platforms-tools/pipedrive-sales-pipeline-operations/SKILL.md) | Use when: operations in Pipedrive Sales Pipeline Operations need setting up or improving, covering deals, activities, automations, and forecast view. |
+| [Postman API Workspace Operations](platforms-tools/postman-api-workspace-operations/SKILL.md) | Use when: work in Postman API Workspace Operations is needed, using collections, environments, monitors, and mock servers. |
+| [PrestaShop Store Operations](platforms-tools/prestashop-store-operations/SKILL.md) | Use when: store operations in PrestaShop Store Operations are needed, covering catalog, carriers, modules, and order workflows. |
+| [Pro Tools Audio Post Production](platforms-tools/pro-tools-audio-post-production/SKILL.md) | Use when: audio work in Pro Tools Audio Post Production is needed, covering edit groups, clip gain, surround panning, and session interchange. |
+| [Procreate iPad Illustration](platforms-tools/procreate-ipad-illustration/SKILL.md) | Use when: design work in Procreate iPad Illustration is needed, covering brush studio, layer masks, reference companion, and time-lapse export. |
+| [QGIS Map Production](platforms-tools/qgis-map-production/SKILL.md) | Use when: mapping work in QGIS Map Production is required, using layer styling, print layouts, processing toolbox, and field calculator. |
+| [Qlik Sense Analytics App](platforms-tools/qlik-sense-analytics-app/SKILL.md) | Use when: a report or dashboard in Qlik Sense Analytics App is needed, built on associative selections, master items, sheets, and data load editor. |
+| [Railway Service Deployment](platforms-tools/railway-service-deployment/SKILL.md) | Use when: resources in Railway Service Deployment need provisioning, review, or cleanup, covering services, volumes, variables, and deployment logs. |
+| [REAPER Audio Production](platforms-tools/reaper-audio-production/SKILL.md) | Use when: audio work in REAPER Audio Production is needed, covering tracks, takes, routing matrix, and custom actions. |
+| [Reddit Subreddit Moderation Queue](platforms-tools/reddit-subreddit-moderation-queue/SKILL.md) | Use when: operations in Reddit Subreddit Moderation Queue need setting up or improving, covering mod queue, AutoModerator rules, flairs, and removal reasons. |
+| [Redis Insight Key Analysis](platforms-tools/redis-insight-key-analysis/SKILL.md) | Use when: database work through Redis Insight Key Analysis is needed, using key browser, memory analysis, slow log, and profiler. |
+| [Render Service Deployment](platforms-tools/render-service-deployment/SKILL.md) | Use when: resources in Render Service Deployment need provisioning, review, or cleanup, covering web services, background workers, cron jobs, and persistent disks. |
+| [Revit Building Information Modeling](platforms-tools/revit-building-information-modeling/SKILL.md) | Use when: 3D or drafting work in Revit Building Information Modeling is needed, involving families, schedules, worksets, and view templates. |
+| [Rhino 3D Surface Modeling](platforms-tools/rhino-3d-surface-modeling/SKILL.md) | Use when: 3D or drafting work in Rhino 3D Surface Modeling is needed, involving NURBS curves, Grasshopper definitions, and layer states. |
+| [Salesforce Administration Operations](platforms-tools/salesforce-administration-operations/SKILL.md) | Use when: operations in Salesforce Administration Operations need setting up or improving, covering objects, permission sets, flows, and reports. |
+| [Sanity Studio Content Operations](platforms-tools/sanity-studio-content-operations/SKILL.md) | Use when: a site in Sanity Studio Content Operations needs building or operating, including document schemas, desk structure, image pipeline, and datasets. |
+| [Shopify Store Operations](platforms-tools/shopify-store-operations/SKILL.md) | Use when: store operations in Shopify Store Operations are needed, covering products, collections, discounts, shipping zones, and analytics. |
+| [Shotcut Open Video Editing](platforms-tools/shotcut-open-video-editing/SKILL.md) | Use when: video work in Shotcut Open Video Editing is required, involving filters, keyframes, proxy editing, and export jobs. |
+| [Sketch Mac Design](platforms-tools/sketch-mac-design/SKILL.md) | Use when: design work in Sketch Mac Design is needed, covering artboards, symbols, shared libraries, and prototyping links. |
+| [SketchUp Architectural Modeling](platforms-tools/sketchup-architectural-modeling/SKILL.md) | Use when: 3D or drafting work in SketchUp Architectural Modeling is needed, involving components, tags, scenes, and LayOut sheets. |
+| [Slack Workspace Administration](platforms-tools/slack-workspace-administration/SKILL.md) | Use when: operations in Slack Workspace Administration need setting up or improving, covering channels, user groups, retention settings, and app approvals. |
+| [Smartsheet Grid Plan](platforms-tools/smartsheet-grid-plan/SKILL.md) | Use when: a workbook or base in Smartsheet Grid Plan needs building, cleaning, or sharing, especially around grid sheets, dependencies, Gantt view, and update requests. |
+| [SolidWorks Part Assembly Modeling](platforms-tools/solidworks-part-assembly-modeling/SKILL.md) | Use when: 3D or drafting work in SolidWorks Part Assembly Modeling is needed, involving features, mates, configurations, and drawing views. |
+| [Square Point of Sale Operations](platforms-tools/square-point-of-sale-operations/SKILL.md) | Use when: store operations in Square Point of Sale Operations are needed, covering item library, modifiers, taxes, and sales reports. |
+| [Squarespace Website Builder](platforms-tools/squarespace-website-builder/SKILL.md) | Use when: a site in Squarespace Website Builder needs building or operating, including pages, sections, commerce settings, and SEO panels. |
+| [Storyblok Visual CMS](platforms-tools/storyblok-visual-cms/SKILL.md) | Use when: a site in Storyblok Visual CMS needs building or operating, including bloks, visual editor, datasources, and release scheduling. |
+| [Streamlabs Live Production](platforms-tools/streamlabs-live-production/SKILL.md) | Use when: video work in Streamlabs Live Production is required, involving alert boxes, overlays, multistream destinations, and widgets. |
+| [Stripe Dashboard Payment Operations](platforms-tools/stripe-dashboard-payment-operations/SKILL.md) | Use when: store operations in Stripe Dashboard Payment Operations are needed, covering payments, subscriptions, disputes, and revenue reports. |
+| [Studio One Music Production](platforms-tools/studio-one-music-production/SKILL.md) | Use when: audio work in Studio One Music Production is needed, covering arranger sections, scratch pads, mastering page, and macros. |
+| [Substack Publication Operations](platforms-tools/substack-publication-operations/SKILL.md) | Use when: creator operations in Substack Publication Operations need review or setup, covering posts, sections, paid subscriptions, and recommendation network. |
+| [Supabase Dashboard Operations](platforms-tools/supabase-dashboard-operations/SKILL.md) | Use when: resources in Supabase Dashboard Operations need provisioning, review, or cleanup, covering table editor, row-level security, auth users, and storage buckets. |
+| [Tableau Dashboard Building](platforms-tools/tableau-dashboard-building/SKILL.md) | Use when: a report or dashboard in Tableau Dashboard Building is needed, built on calculated fields, dashboard actions, extracts, and story points. |
+| [TablePlus Database Client Workflow](platforms-tools/tableplus-database-client-workflow/SKILL.md) | Use when: database work through TablePlus Database Client Workflow is needed, using table editing, safe mode, query history, and import wizards. |
+| [Telegram Channel Operations](platforms-tools/telegram-channel-operations/SKILL.md) | Use when: operations in Telegram Channel Operations need setting up or improving, covering channel posts, pinned messages, admin rights, and discussion groups. |
+| [Things Task Management](platforms-tools/things-task-management/SKILL.md) | Use when: a personal or team system in Things Task Management needs setting up or cleaning, using areas, projects, headings, and today list triage. |
+| [ThoughtSpot Search Analytics](platforms-tools/thoughtspot-search-analytics/SKILL.md) | Use when: a report or dashboard in ThoughtSpot Search Analytics is needed, built on search tokens, liveboards, worksheets, and spotter questions. |
+| [TickTick Task Calendar System](platforms-tools/ticktick-task-calendar-system/SKILL.md) | Use when: a personal or team system in TickTick Task Calendar System needs setting up or cleaning, using lists, calendar view, pomodoro timer, and habit tracking. |
+| [TikTok Creator Center Analytics](platforms-tools/tiktok-creator-center-analytics/SKILL.md) | Use when: creator operations in TikTok Creator Center Analytics need review or setup, covering video views, follower activity, LIVE analytics, and rewards status. |
+| [Todoist Task System](platforms-tools/todoist-task-system/SKILL.md) | Use when: a personal or team system in Todoist Task System needs setting up or cleaning, using projects, labels, filters, and recurring due dates. |
+| [Trello Board Workflow Design](platforms-tools/trello-board-workflow-design/SKILL.md) | Use when: project tracking in Trello Board Workflow Design needs designing or operating, around lists, cards, Butler automation, and Power-Ups. |
+| [Twitch Creator Dashboard Operations](platforms-tools/twitch-creator-dashboard-operations/SKILL.md) | Use when: creator operations in Twitch Creator Dashboard Operations need review or setup, covering stream manager, channel points, extensions, and analytics. |
+| [Typeform Survey Design Operations](platforms-tools/typeform-survey-design-operations/SKILL.md) | Use when: operations in Typeform Survey Design Operations need setting up or improving, covering question types, logic jumps, integrations, and response analytics. |
+| [Vercel Project Deployment Operations](platforms-tools/vercel-project-deployment-operations/SKILL.md) | Use when: resources in Vercel Project Deployment Operations need provisioning, review, or cleanup, covering preview deployments, domains, environment variables, and analytics. |
+| [Vultr Cloud Console Operations](platforms-tools/vultr-cloud-console-operations/SKILL.md) | Use when: resources in Vultr Cloud Console Operations need provisioning, review, or cleanup, covering instances, block storage, load balancers, and snapshots. |
+| [Webflow CMS Website](platforms-tools/webflow-cms-website/SKILL.md) | Use when: a site in Webflow CMS Website needs building or operating, including CMS collections, designer classes, interactions, and staging publish. |
+| [WhatsApp Business Messaging Operations](platforms-tools/whatsapp-business-messaging-operations/SKILL.md) | Use when: operations in WhatsApp Business Messaging Operations need setting up or improving, covering catalog, quick replies, labels, and message templates. |
+| [Wireshark Packet Capture Analysis](platforms-tools/wireshark-packet-capture-analysis/SKILL.md) | Use when: work in Wireshark Packet Capture Analysis is needed, using display filters, follow stream, protocol hierarchy, and capture options. |
+| [Wix Website Builder](platforms-tools/wix-website-builder/SKILL.md) | Use when: a site in Wix Website Builder needs building or operating, including editor sections, apps, bookings, and site history. |
+| [WooCommerce Store Operations](platforms-tools/woocommerce-store-operations/SKILL.md) | Use when: store operations in WooCommerce Store Operations are needed, covering product types, payment gateways, shipping classes, and order statuses. |
+| [WordPress Site Administration](platforms-tools/wordpress-site-administration/SKILL.md) | Use when: a site in WordPress Site Administration needs building or operating, including themes, plugins, users, permalinks, and update staging. |
+| [Wrike Project Operations](platforms-tools/wrike-project-operations/SKILL.md) | Use when: project tracking in Wrike Project Operations needs designing or operating, around folders, request forms, Gantt charts, and proofing. |
+| [YouTube Studio Analytics Review](platforms-tools/youtube-studio-analytics-review/SKILL.md) | Use when: creator operations in YouTube Studio Analytics Review need review or setup, covering reach reports, retention graphs, revenue tabs, and copyright claims. |
+| [Zapier Zap Automation Design](platforms-tools/zapier-zap-automation-design/SKILL.md) | Use when: an automation in Zapier Zap Automation Design needs designing, covering triggers, actions, filters, paths, and task history. |
+| [ZBrush Digital Sculpting](platforms-tools/zbrush-digital-sculpting/SKILL.md) | Use when: 3D or drafting work in ZBrush Digital Sculpting is needed, involving subtools, dynamesh, ZRemesher, and polypaint. |
+| [Zendesk Support Operations](platforms-tools/zendesk-support-operations/SKILL.md) | Use when: operations in Zendesk Support Operations need setting up or improving, covering ticket triggers, macros, help center, and SLAs. |
+| [Zoho CRM Operations](platforms-tools/zoho-crm-operations/SKILL.md) | Use when: operations in Zoho CRM Operations need setting up or improving, covering modules, blueprints, workflows, and custom views. |
+| [Zoho Sheet Workbook](platforms-tools/zoho-sheet-workbook/SKILL.md) | Use when: a workbook or base in Zoho Sheet Workbook needs building, cleaning, or sharing, especially around pivot tables, data validation, macros, and sharing controls. |
+| [Zoom Meeting Webinar Operations](platforms-tools/zoom-meeting-webinar-operations/SKILL.md) | Use when: operations in Zoom Meeting Webinar Operations need setting up or improving, covering webinar registration, polls, breakout rooms, and recording settings. |
 
 ## pre-mortem (1)
 
@@ -2847,7 +2847,7 @@
 
 | Item | Description |
 |---|---|
-| [Product Comparison](product-comparison/SKILL.md) | Compare products or options by delivered total cost and fit for a stated use, with live-checked prices. Use be |
+| [Product Comparison](product-comparison/SKILL.md) | Compare products or options by delivered total cost and fit for a stated use, with live-checked prices. Use before any purchase decision. |
 
 ## productivity (78)
 
@@ -3280,13 +3280,13 @@
 
 | Item | Description |
 |---|---|
-| [Project Planning](project-planning/SKILL.md) | Turn a project idea into a scoped plan with lanes, milestones, risks, and open decisions. Use before building  |
+| [Project Planning](project-planning/SKILL.md) | Turn a project idea into a scoped plan with lanes, milestones, risks, and open decisions. Use before building anything larger than a day of work. |
 
 ## recurring-automation (1)
 
 | Item | Description |
 |---|---|
-| [Recurring Automation](recurring-automation/SKILL.md) | Design a scheduled check, reminder, or watch that reports only real change and never spams. Use for monitoring |
+| [Recurring Automation](recurring-automation/SKILL.md) | Design a scheduled check, reminder, or watch that reports only real change and never spams. Use for monitoring, reminders, and periodic reports. |
 
 ## regions-life (200)
 
@@ -3518,7 +3518,7 @@
 | [Conference Talk Builder](research/conference-talk-builder/SKILL.md) | Use when a research talk needs structure for specialists in limited time. |
 | [Data Journalism Researcher](research/data-journalism-researcher/SKILL.md) | Use when a story needs finding and verifying data that reveals something newsworthy. |
 | [Dataset Evaluator](research/dataset-evaluator/SKILL.md) | Use when a dataset needs fitness assessment before analysis. |
-| [Deep Research Analyst](research/deep-research-analyst/SKILL.md) | Use when: A question needs multi-source evidence: literature/market review, fact-check, comparison, or decisio |
+| [Deep Research Analyst](research/deep-research-analyst/SKILL.md) | Use when: A question needs multi-source evidence: literature/market review, fact-check, comparison, or decision memo. |
 | [Defense Prep Coach](research/defense-prep-coach/SKILL.md) | Use when a thesis defense or viva needs rehearsal of questions and answers. |
 | [Dissertation Chapter Planner](research/dissertation-chapter-planner/SKILL.md) | Use when one dissertation chapter needs detailed section planning. |
 | [Document Translator](research/document-translator/SKILL.md) | Use when a document needs accurate translation preserving meaning and format. |
@@ -3526,7 +3526,7 @@
 | [Evidence Table Builder](research/evidence-table-builder/SKILL.md) | Use when findings from many sources need one comparable table. |
 | [Executive Summarizer](research/executive-summarizer/SKILL.md) | Use when a long report needs a decision-ready summary for busy leaders. |
 | [Experiment Designer](research/experiment-designer/SKILL.md) | Use when an experiment needs controls, randomization, and valid measurement. |
-| [Exploration to Specification](research/exploration-to-spec/SKILL.md) | Use when: Turning an exploration conversation, architecture discussion, or codebase analysis into a structured |
+| [Exploration to Specification](research/exploration-to-spec/SKILL.md) | Use when: Turning an exploration conversation, architecture discussion, or codebase analysis into a structured technical specification. |
 | [Fact-Check Workflow](research/fact-check-workflow/SKILL.md) | Use when a publication needs a repeatable process for verifying content before release. |
 | [Focus Group Planner](research/focus-group-planner/SKILL.md) | Use when group discussion research needs recruitment, moderation, and analysis planning. |
 | [Genealogy Researcher](research/genealogy-researcher/SKILL.md) | Use when family history needs evidence-based tracing through records. |
@@ -3537,7 +3537,7 @@
 | [Hypothesis Builder](research/hypothesis-builder/SKILL.md) | Use when a study needs testable hypotheses derived from theory. |
 | [Image Analysis Research](research/image-analysis-research/SKILL.md) | Use when image collections need systematic visual analysis for research. |
 | [Informed Consent Drafter](research/informed-consent-drafter/SKILL.md) | Use when participants need clear consent documents in plain language. |
-| [Internet Scouts](research/internet-scouts/SKILL.md) | Use when: A plan or decision lacks current outside context on tools, versions, prices, models, or best practic |
+| [Internet Scouts](research/internet-scouts/SKILL.md) | Use when: A plan or decision lacks current outside context on tools, versions, prices, models, or best practices. |
 | [Interview Guide Builder](research/interview-guide-builder/SKILL.md) | Use when qualitative interviews need a guide that elicits depth consistently. |
 | [Journal Submission Researcher](research/journal-submission-researcher/SKILL.md) | Use when a manuscript needs the right journal, checked for legitimacy and fit. |
 | [Legal Research Preparation](research/legal-research-prep/SKILL.md) | Use when a legal question needs organized background before consulting a lawyer. |
@@ -3705,7 +3705,7 @@
 
 | Item | Description |
 |---|---|
-| [Sourced Research](sourced-research/SKILL.md) | Answer a factual question or research a topic from checked sources with dates and links, separating verified f |
+| [Sourced Research](sourced-research/SKILL.md) | Answer a factual question or research a topic from checked sources with dates and links, separating verified fact from claim. Use for any question whose answer can change or must be relied on. |
 
 ## specialties (328)
 
@@ -4503,4 +4503,4 @@
 
 | Item | Description |
 |---|---|
-| [UI Design with Screenshots](ui-design-screenshots/SKILL.md) | Design and review interfaces with real screenshots at device size, simple surface over deep features. Use for  |
+| [UI Design with Screenshots](ui-design-screenshots/SKILL.md) | Design and review interfaces with real screenshots at device size, simple surface over deep features. Use for any screen a user will see. |

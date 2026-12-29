@@ -18,3 +18,16 @@ Gated actions without approval: [none / list]
 
 ## Note
 Autonomy without review drifts.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | weekly review |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

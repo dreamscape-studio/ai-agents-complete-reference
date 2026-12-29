@@ -1,6 +1,6 @@
 ---
 name: doti-price-watch-texting
-description: Price Watch Texting with Doti, the texting AI assistant. Use when: You want a text when a price drops or stock returns.
+description: "Price Watch Texting with Doti, the texting AI assistant. Use when: You want a text when a price drops or stock returns."
 ---
 
 # Price Watch Texting (Doti)

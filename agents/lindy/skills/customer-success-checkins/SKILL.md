@@ -1,6 +1,6 @@
 ---
 name: lindy-customer-success-checkins
-description: Customer success check-ins with Lindy: preparing customer check-in briefs and follow-up drafts.
+description: "Customer success check-ins with Lindy: preparing customer check-in briefs and follow-up drafts."
 ---
 
 # Customer success check-ins — Lindy skill

@@ -1,6 +1,6 @@
 ---
 name: doti-bookings-purchases-optimisation-routine
-description: Bookings and Purchases: Optimisation Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Bookings and Purchases: Optimisation Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Bookings and Purchases: Optimisation Routine

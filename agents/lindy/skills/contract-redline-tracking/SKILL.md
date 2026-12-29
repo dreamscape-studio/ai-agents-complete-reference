@@ -1,6 +1,6 @@
 ---
 name: lindy-contract-redline-tracking
-description: Contract redline tracking with Lindy: tracking contract redlines, owners and deadlines.
+description: "Contract redline tracking with Lindy: tracking contract redlines, owners and deadlines."
 ---
 
 # Contract redline tracking — Lindy skill

@@ -1,6 +1,6 @@
 ---
 name: logistics-returns-processing-workflow
-description: Design returns processing: inspection grades, restock rules, and refund triggers.
+description: "Design returns processing: inspection grades, restock rules, and refund triggers."
 license: MIT
 ---
 

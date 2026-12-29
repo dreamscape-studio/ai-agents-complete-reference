@@ -1,6 +1,7 @@
 ---
 name: walking-routine-plan
 description: "Use when building a regular walking habit for general fitness and mood."
+license: MIT
 ---
 
 # Walking Routine Plan

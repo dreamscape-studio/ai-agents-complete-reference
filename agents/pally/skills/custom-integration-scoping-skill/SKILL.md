@@ -1,6 +1,6 @@
 ---
 name: custom-integration-scoping-skill
-description: Skill: custom integration scoping for Pally — defining a bespoke integration's data and actions. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: custom integration scoping for Pally — defining a bespoke integration's data and actions. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: custom integration scoping — Pally

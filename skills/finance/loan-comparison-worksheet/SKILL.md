@@ -1,6 +1,7 @@
 ---
 name: loan-comparison-worksheet
 description: "Use to compare loan offers by total cost, not just monthly payment."
+license: MIT
 ---
 
 # Loan Comparison Worksheet

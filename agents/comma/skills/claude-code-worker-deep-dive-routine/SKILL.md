@@ -1,6 +1,6 @@
 ---
 name: comma-claude-code-worker-deep-dive-routine
-description: Claude Code as Worker: Deep-dive Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Claude Code as Worker: Deep-dive Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Claude Code as Worker: Deep-dive Routine

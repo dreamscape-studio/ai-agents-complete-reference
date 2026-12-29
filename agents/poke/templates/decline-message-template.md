@@ -11,10 +11,10 @@ Decline Message Template
 Purpose: Decline an invite or request cleanly.
 Fields: Request, decision, alternative if any
 
-- Decision in first line: 
-- No invented excuses: 
-- Alternative only if real: 
-- Warm closing, short: 
+- Decision in first line:
+- No invented excuses:
+- Alternative only if real:
+- Warm closing, short:
 Guardrail: A clear no is kinder than a slow maybe.
 Result wanted: Clean declines
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | decline message template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

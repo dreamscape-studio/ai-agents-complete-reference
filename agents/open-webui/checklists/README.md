@@ -1,0 +1,32 @@
+# Open WebUI — checklists index
+
+[Open WebUI overview](../README.md) | [All agents](../../README.md)
+
+26 items, added in v18.0.0 (2026-12-29).
+
+- [Open WebUI — Docker self-hosting setup (checklist)](docker-self-hosting-setup.md)
+- [Open WebUI — pip install setup (checklist)](pip-install-setup.md)
+- [Open WebUI — connecting Ollama models (checklist)](connecting-ollama-models.md)
+- [Open WebUI — connecting OpenAI-compatible APIs (checklist)](connecting-openai-compatible-apis.md)
+- [Open WebUI — custom model personas (checklist)](custom-model-personas.md)
+- [Open WebUI — system prompt management (checklist)](system-prompt-management.md)
+- [Open WebUI — knowledge base creation (checklist)](knowledge-base-creation.md)
+- [Open WebUI — document upload and extraction (checklist)](document-upload-and-extraction.md)
+- [Open WebUI — hybrid search tuning (checklist)](hybrid-search-tuning.md)
+- [Open WebUI — vector database choice (checklist)](vector-database-choice.md)
+- [Open WebUI — reranking configuration (checklist)](reranking-configuration.md)
+- [Open WebUI — web search with citations (checklist)](web-search-with-citations.md)
+- [Open WebUI — built-in tools workflow (checklist)](built-in-tools-workflow.md)
+- [Open WebUI — MCP server connection (checklist)](mcp-server-connection.md)
+- [Open WebUI — OpenAPI tool servers (checklist)](openapi-tool-servers.md)
+- [Open WebUI — Python functions and filters (checklist)](python-functions-and-filters.md)
+- [Open WebUI — sub-agent delegation (checklist)](sub-agent-delegation.md)
+- [Open WebUI — timers and automations (checklist)](timers-and-automations.md)
+- [Open WebUI — notes and channels collaboration (checklist)](notes-and-channels-collaboration.md)
+- [Open WebUI — voice input and output (checklist)](voice-input-and-output.md)
+- [Open WebUI — voice and video calls (checklist)](voice-and-video-calls.md)
+- [Open WebUI — image generation setup (checklist)](image-generation-setup.md)
+- [Open WebUI — Open Terminal sandbox use (checklist)](open-terminal-sandbox-use.md)
+- [Open WebUI — coding agents in terminal (checklist)](coding-agents-in-terminal.md)
+- [Open WebUI — user roles and groups (checklist)](user-roles-and-groups.md)
+- [Open WebUI — RBAC permission design (checklist)](rbac-permission-design.md)

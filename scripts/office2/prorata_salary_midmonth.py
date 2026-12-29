@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     pay=a.monthly_salary*a.days_worked/a.days_in_month
-    return f"daily rate: {a.monthly_salary/a.days_in_month:.2f}\npro-rata pay: {pay:.2f}" 
+    return f"daily rate: {a.monthly_salary/a.days_in_month:.2f}\npro-rata pay: {pay:.2f}"
 
 
 def main():

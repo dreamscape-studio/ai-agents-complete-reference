@@ -1,6 +1,6 @@
 ---
 name: reverse-proxy-decision-skill
-description: Skill: reverse proxy and TLS decision for OpenClaw — publishing the dashboard through a proxy with TLS, or not at all. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: reverse proxy and TLS decision for OpenClaw — publishing the dashboard through a proxy with TLS, or not at all. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: reverse proxy and TLS decision — OpenClaw

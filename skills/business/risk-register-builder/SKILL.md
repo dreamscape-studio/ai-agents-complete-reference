@@ -1,6 +1,7 @@
 ---
 name: risk-register-builder
 description: "Use to create a risk register with owners, triggers, and mitigations."
+license: MIT
 ---
 
 # Risk Register Builder

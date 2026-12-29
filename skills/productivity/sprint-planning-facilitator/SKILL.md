@@ -1,6 +1,7 @@
 ---
 name: sprint-planning-facilitator
 description: "Use to plan a sprint with a goal, capacity, and committed scope."
+license: MIT
 ---
 
 # Sprint Planning Facilitator

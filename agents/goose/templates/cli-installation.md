@@ -40,3 +40,16 @@ For goose specifically: it can run real shell commands: wrong approvals can dama
 - No hosted service: installation, updates and provider keys are yours to manage
 - Vendor capability claims are documented claims, not independent tests;
   verify on low-stakes work first. NOT VERIFIED where marked.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | cli installation |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

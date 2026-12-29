@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     total=a.daily_rate*(a.full_days+2*a.partial_rate)
-    return f"travel days at {a.partial_rate:.0%}: 2\nfull days: {a.full_days}\ntotal per diem: {total:.2f}" 
+    return f"travel days at {a.partial_rate:.0%}: 2\nfull days: {a.full_days}\ntotal per diem: {total:.2f}"
 
 
 def main():

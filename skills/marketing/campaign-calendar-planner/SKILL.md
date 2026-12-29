@@ -1,6 +1,7 @@
 ---
 name: campaign-calendar-planner
 description: "Use to plan campaigns across a quarter without collisions or gaps."
+license: MIT
 ---
 
 # Campaign Calendar Planner

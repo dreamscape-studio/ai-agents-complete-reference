@@ -1,6 +1,6 @@
 ---
 name: coaching-climbing-session-plan
-description: Plan indoor climbing sessions: technique, strength, rope skills, safety checks.
+description: "Plan indoor climbing sessions: technique, strength, rope skills, safety checks."
 license: MIT
 ---
 

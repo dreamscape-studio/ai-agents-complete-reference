@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     used=sum(int(x) for x in a.stays.split(","))
-    return f"days used in {a.window}-day window: {used}\nremaining: {a.limit-used}\nwithin limit: {used<=a.limit}" 
+    return f"days used in {a.window}-day window: {used}\nremaining: {a.limit-used}\nwithin limit: {used<=a.limit}"
 
 
 def main():

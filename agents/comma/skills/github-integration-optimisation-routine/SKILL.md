@@ -1,6 +1,6 @@
 ---
 name: comma-github-integration-optimisation-routine
-description: GitHub Integration: Optimisation Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "GitHub Integration: Optimisation Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # GitHub Integration: Optimisation Routine

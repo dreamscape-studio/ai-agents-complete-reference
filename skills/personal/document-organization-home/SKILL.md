@@ -1,6 +1,7 @@
 ---
 name: document-organization-home
 description: "Use when organising household paperwork: identity, property, insurance, and warranties."
+license: MIT
 ---
 
 # Home Document Organization

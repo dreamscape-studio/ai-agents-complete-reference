@@ -1,6 +1,6 @@
 ---
 name: electrical-engineer-career-path
-description: "Plan entry and progression as a electrical engineer, covering the entry route, core tools, and power distribution and protection coordination."
+description: "Plan entry and progression as an electrical engineer, covering the entry route, core tools, and power distribution and protection coordination."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / engineering
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Electrical Engineer in engineering, especially around power distribution and protection coordination. Use it to turn the entry route (engineering degree and chartered route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Electrical Engineer in engineering, especially around power distribution and protection coordination. Use it to turn the entry route (engineering degree and chartered route) into dated milestones with supervised evidence.
 
 ## Inputs
 

@@ -1,6 +1,7 @@
 ---
 name: cron-job-audit
 description: "Use when auditing cron and scheduled jobs for orphans, failures, and security risks."
+license: MIT
 ---
 
 # Scheduled Job Audit

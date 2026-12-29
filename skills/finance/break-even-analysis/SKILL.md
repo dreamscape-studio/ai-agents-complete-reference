@@ -1,6 +1,7 @@
 ---
 name: break-even-analysis
 description: "Use to compute how many units or sales cover fixed and variable costs."
+license: MIT
 ---
 
 # Break Even Analysis

@@ -1,6 +1,6 @@
 ---
 name: realestate-property-inspection-checklist
-description: Inspect a property systematically: structure clues, services, damp, and safety items.
+description: "Inspect a property systematically: structure clues, services, damp, and safety items."
 license: MIT
 ---
 

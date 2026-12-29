@@ -1,6 +1,6 @@
 ---
 name: astronomy-astrophotography-session-plan
-description: Plan deep-sky or lunar imaging: tracking, exposure, calibration frames.
+description: "Plan deep-sky or lunar imaging: tracking, exposure, calibration frames."
 license: MIT
 ---
 

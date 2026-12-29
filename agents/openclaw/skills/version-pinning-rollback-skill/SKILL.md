@@ -1,6 +1,6 @@
 ---
 name: version-pinning-rollback-skill
-description: Skill: version pinning and rollback for OpenClaw — pinning a known-good version and proving rollback works. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: version pinning and rollback for OpenClaw — pinning a known-good version and proving rollback works. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: version pinning and rollback — OpenClaw

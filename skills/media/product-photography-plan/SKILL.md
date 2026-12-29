@@ -1,6 +1,7 @@
 ---
 name: product-photography-plan
 description: "Use when planning product photos for a store listing, catalogue, or launch."
+license: MIT
 ---
 
 # Product Photography Plan

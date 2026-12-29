@@ -1,6 +1,7 @@
 ---
 name: meeting-prep-followup
 description: Prepare for a meeting and turn its notes or recording into decisions, owned action items, and a recap. Use before and after any consequential meeting.
+license: MIT
 ---
 
 # Meeting Prep and Follow-up

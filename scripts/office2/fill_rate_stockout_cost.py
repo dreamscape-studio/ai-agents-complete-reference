@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     unfilled=a.ordered-a.filled
-    return f"fill rate: {a.filled/a.ordered*100:.2f}%\nunfilled: {unfilled}\nlost margin: {unfilled*a.margin_per_unit:.2f}" 
+    return f"fill rate: {a.filled/a.ordered*100:.2f}%\nunfilled: {unfilled}\nlost margin: {unfilled*a.margin_per_unit:.2f}"
 
 
 def main():

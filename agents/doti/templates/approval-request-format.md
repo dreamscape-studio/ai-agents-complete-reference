@@ -19,3 +19,16 @@ Reply with: approve [item] [total]
 
 ## Note
 Approve by naming item and total, not a bare yes.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | approval request format |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

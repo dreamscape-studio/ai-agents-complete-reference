@@ -1,6 +1,6 @@
 ---
 name: local-shoe-repair-service-admin
-description: Administer shoe and leather repairs: assessment, pricing, turnaround, care.
+description: "Administer shoe and leather repairs: assessment, pricing, turnaround, care."
 license: MIT
 ---
 

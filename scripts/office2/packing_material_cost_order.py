@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     per=a.box_cost+a.fill_cost+a.tape_m*a.tape_cost_per_m
-    return f"cost per order: {per:.4f}\ntotal for {a.orders} orders: {per*a.orders:.2f}" 
+    return f"cost per order: {per:.4f}\ntotal for {a.orders} orders: {per*a.orders:.2f}"
 
 
 def main():

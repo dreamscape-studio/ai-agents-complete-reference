@@ -26,5 +26,5 @@ described by the scripts, and 9:16 cuts, are not produced yet; see
 | 11 | [Contribute](mp4/11-contribute.mp4) | [script](scripts/11-contribute.md) | [srt](subtitles/11-contribute.en.srt) |
 | 12 | [Daily Expansion](mp4/12-daily-expansion.mp4) | [script](scripts/12-daily-expansion.md) | [srt](subtitles/12-daily-expansion.en.srt) |
 
-Rebuild everything with `python3 tools/build_videos.py` (ffmpeg, ffprobe,
+Rebuild everything with `python3 videos/tools/build_videos.py` (ffmpeg, ffprobe,
 Pillow). Unofficial reference; MIT licence; corrections welcome.

@@ -1,6 +1,6 @@
 ---
 name: doti-local-services-research
-description: Local Services Research with Doti, the texting AI assistant. Use when: You need a tradesperson, clinic, or service near you.
+description: "Local Services Research with Doti, the texting AI assistant. Use when: You need a tradesperson, clinic, or service near you."
 ---
 
 # Local Services Research (Doti)

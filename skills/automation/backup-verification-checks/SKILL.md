@@ -1,6 +1,7 @@
 ---
 name: backup-verification-checks
 description: "Use when automatically verifying backups completed, are intact, and can restore."
+license: MIT
 ---
 
 # Backup Verification Checks

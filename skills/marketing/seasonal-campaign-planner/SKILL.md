@@ -1,6 +1,7 @@
 ---
 name: seasonal-campaign-planner
 description: "Use to plan seasonal campaigns around demand peaks and cultural moments."
+license: MIT
 ---
 
 # Seasonal Campaign Planner

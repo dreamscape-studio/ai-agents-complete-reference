@@ -1,6 +1,6 @@
 ---
 name: parenting-reading-habit-building
-description: Build a reading habit: book access, choice, routine, and modelling.
+description: "Build a reading habit: book access, choice, routine, and modelling."
 license: MIT
 ---
 

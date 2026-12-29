@@ -1,6 +1,6 @@
 ---
 name: visual-art-textile-art-weaving-plan
-description: Plan weaving projects: warp, weft, pattern, loom setup, finishing.
+description: "Plan weaving projects: warp, weft, pattern, loom setup, finishing."
 license: MIT
 ---
 

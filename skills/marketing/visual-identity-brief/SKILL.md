@@ -1,6 +1,7 @@
 ---
 name: visual-identity-brief
 description: "Use to brief colours, typography, and imagery as one identity system."
+license: MIT
 ---
 
 # Visual Identity Brief

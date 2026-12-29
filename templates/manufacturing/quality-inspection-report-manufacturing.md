@@ -36,29 +36,10 @@ Inspect finished goods against specification and record pass or fail.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Dimension / attribute
-
-
-## Specification
-
-
-## Measured
-
-
-## Pass/Fail
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Dimension / attribute
@@ -74,10 +55,29 @@ Inspect finished goods against specification and record pass or fail.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Dimension / attribute
+
+
+## Specification
+
+
+## Measured
+
+
+## Pass/Fail
+
+- [
+
+##
+
+
+##
 
 
 ## ]

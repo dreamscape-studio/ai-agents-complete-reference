@@ -1,6 +1,6 @@
 ---
 name: hark-pro-small-business-admin-panel
-description: Build a Panel for a small business: orders, invoices due, stock warnings from connected sources.
+description: "Build a Panel for a small business: orders, invoices due, stock warnings from connected sources."
 ---
 
 # Small Business Admin Panel (Hark Pro skill)

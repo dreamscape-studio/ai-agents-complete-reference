@@ -1,6 +1,7 @@
 ---
 name: api-webhook-integration
 description: "Use when connecting systems so events in one trigger actions in another."
+license: MIT
 ---
 
 # API Webhook Integration

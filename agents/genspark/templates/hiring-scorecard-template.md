@@ -50,3 +50,16 @@ The workspace owner approves who receives the deliverable and whether they get a
 - GenTeam permission granularity per artefact is NOT VERIFIED here; test with a non-sensitive deliverable first.
 - Capability, pricing, and limit statements here reflect sources checked 2026-12-25; where this page and official or in-product sources conflict, the official source wins.
 - Anything about current plan gating, regional availability, or exact allowances that is not stated above should be treated as NOT VERIFIED until checked in-product.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | hiring scorecard template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

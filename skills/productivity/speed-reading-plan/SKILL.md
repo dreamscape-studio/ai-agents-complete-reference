@@ -1,6 +1,7 @@
 ---
 name: speed-reading-plan
 description: "Use to read faster without losing comprehension for a defined material type."
+license: MIT
 ---
 
 # Speed Reading Plan

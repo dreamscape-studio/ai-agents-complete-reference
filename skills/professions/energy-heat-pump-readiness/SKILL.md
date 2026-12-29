@@ -1,6 +1,6 @@
 ---
 name: energy-heat-pump-readiness
-description: Assess whether a home suits a heat pump: heat loss, emitters, and controls.
+description: "Assess whether a home suits a heat pump: heat loss, emitters, and controls."
 license: MIT
 ---
 

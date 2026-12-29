@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     R=8.314; vol=a.volume_l/1000; p=a.moles*R*a.temp_k/vol
-    return f"pressure Pa: {p:.2f}\npressure atm: {p/101325:.4f}\nmolar volume L/mol: {a.volume_l/a.moles:.4f}" 
+    return f"pressure Pa: {p:.2f}\npressure atm: {p/101325:.4f}\nmolar volume L/mol: {a.volume_l/a.moles:.4f}"
 
 
 def main():

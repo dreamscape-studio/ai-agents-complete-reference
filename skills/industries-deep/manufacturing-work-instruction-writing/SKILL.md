@@ -1,6 +1,6 @@
 ---
 name: manufacturing-work-instruction-writing
-description: Write work instructions operators can follow: photos, key points, and quality checks.
+description: "Write work instructions operators can follow: photos, key points, and quality checks."
 license: MIT
 ---
 

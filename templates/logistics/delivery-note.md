@@ -36,29 +36,10 @@ Document goods delivered, quantities, and receiver signature.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; SKU
-
-
-## Description
-
-
-## Qty ordered
-
-
-## Qty delivered
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; SKU
@@ -74,10 +55,29 @@ Document goods delivered, quantities, and receiver signature.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; SKU
+
+
+## Description
+
+
+## Qty ordered
+
+
+## Qty delivered
+
+- [
+
+##
+
+
+##
 
 
 ## ]

@@ -1,6 +1,6 @@
 ---
 name: fambot-library-books-archiving-routine
-description: Library Book Due Dates: Archiving Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Library Book Due Dates: Archiving Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Library Book Due Dates: Archiving Routine

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     q=a.conductivity*a.area*a.delta_t/a.thickness_m
-    return f"heat flow W: {q:.4f}\nheat flux W/m^2: {q/a.area:.4f}\ndaily energy kWh: {q*24/1000:.4f}" 
+    return f"heat flow W: {q:.4f}\nheat flux W/m^2: {q/a.area:.4f}\ndaily energy kWh: {q*24/1000:.4f}"
 
 
 def main():

@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: research-synthesis
-description: Many sources into a decision synthesis: sourced claims, visible conflicts, measured separated from opinion.
+description: "Many sources into a decision synthesis: sourced claims, visible conflicts, measured separated from opinion."
 ---
 
 # Research Synthesis

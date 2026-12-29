@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     r=a.planet_radius_km+a.altitude_km; v=math.sqrt(a.mu/r)
     period=2*math.pi*math.sqrt(r**3/a.mu)
-    return f"orbit radius km: {r:.2f}\nvelocity km/s: {v:.4f}\nperiod minutes: {period/60:.4f}\nescape velocity km/s: {v*math.sqrt(2):.4f}" 
+    return f"orbit radius km: {r:.2f}\nvelocity km/s: {v:.4f}\nperiod minutes: {period/60:.4f}\nescape velocity km/s: {v*math.sqrt(2):.4f}"
 
 
 def main():

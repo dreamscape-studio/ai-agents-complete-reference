@@ -33,3 +33,16 @@ Never auto-send; review drafts for tone, facts, and recipients.
 - Keep approvals explicit for anything that sends, books, buys, or shares.
 - Set quiet hours and a stop/pause rule for every proactive behaviour.
 - Review memory and connected-app permissions after the first week.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | inbox triage template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

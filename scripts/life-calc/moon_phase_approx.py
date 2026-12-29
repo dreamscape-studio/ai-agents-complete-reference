@@ -22,7 +22,7 @@ def run(a):
     age=(target-known).days%29.530588853; frac=age/29.530588853
     names=["New","Waxing crescent","First quarter","Waxing gibbous","Full","Waning gibbous","Last quarter","Waning crescent"]
     name=names[int(frac*8+0.5)%8]; illum=(1-math.cos(2*math.pi*frac))/2
-    return f"moon age days: {age:.2f}\nphase: {name}\nillumination approx: {illum*100:.1f}%" 
+    return f"moon age days: {age:.2f}\nphase: {name}\nillumination approx: {illum*100:.1f}%"
 
 
 def main():

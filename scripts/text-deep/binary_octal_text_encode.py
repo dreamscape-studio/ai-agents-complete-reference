@@ -20,7 +20,7 @@ def run(a):
     data=a.text.encode()
     bin_s=" ".join(f"{b:08b}" for b in data); oct_s=" ".join(f"{b:03o}" for b in data)
     back=bytes(int(x,2) for x in bin_s.split()).decode()
-    return f"binary: {bin_s}\noctal: {oct_s}\ndecoded: {back}" 
+    return f"binary: {bin_s}\noctal: {oct_s}\ndecoded: {back}"
 
 
 def main():

@@ -18,3 +18,16 @@ Review date: [ ]
 
 ## Note
 Terms describe individual consumers. Confirm before sharing an account.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | household shared rules |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

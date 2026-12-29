@@ -1,6 +1,7 @@
 ---
 name: chapter-markers-creation
 description: "Use when adding chapters to long videos or podcasts for navigation."
+license: MIT
 ---
 
 # Chapter Markers Creation

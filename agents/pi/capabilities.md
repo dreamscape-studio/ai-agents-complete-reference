@@ -16,15 +16,15 @@ or deadlines.
 
 | Capability (documented) | How to delegate it well |
 |---|---|
-| Voice conversation in the mobile apps; Speak Aloud voices on the web (exact web call features NOT VERIFIED) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Memory of lasting facts across chats, viewable, editable and deletable in Settings (reported from 2026) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Activities for journaling, language practice and drafting messages | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Reminders, to-do lists and shopping tools (announced in Inflection's July 2026 Pi update) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Pi Journeys experimental life-stage guidance from Inflection AI Labs (experimental; availability NOT VERIFIED) | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Talking through decisions, brainstorming, rehearsing conversations and practising languages | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Free use on web, iPhone and Android with no paid consumer tier | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| Empathetic, emotionally aware conversational style as the core design goal | State the goal, the deadline, the approval limit, and what evidence proves it is done |
-| 18+ only; sexually explicit content prohibited by its terms | State the goal, the deadline, the approval limit, and what evidence proves it is done |
+| Voice conversation in the mobile apps; Speak Aloud voices on the web (exact web call features NOT VERIFIED) | Verify with one low-stakes real task and compare against your own records |
+| Memory of lasting facts across chats, viewable, editable and deletable in Settings (reported from 2026) | Check the approval gate before anything sends, spends or deletes |
+| Activities for journaling, language practice and drafting messages | Test export and deletion before depending on this |
+| Reminders, to-do lists and shopping tools (announced in Inflection's July 2026 Pi update) | Confirm current limits on the official page; pricing and caps change quietly |
+| Pi Journeys experimental life-stage guidance from Inflection AI Labs (experimental; availability NOT VERIFIED) | Keep secrets and other people's private data out of the first test |
+| Talking through decisions, brainstorming, rehearsing conversations and practising languages | Measure time and corrections, not just whether it answered |
+| Free use on web, iPhone and Android with no paid consumer tier | Re-check after updates; documented behaviour can drift |
+| Empathetic, emotionally aware conversational style as the core design goal | Name the evidence that proves it worked before you start |
+| 18+ only; sexually explicit content prohibited by its terms | Try the failure case once: missing input, wrong name, tight deadline |
 
 ## Delegation pattern that works for Pi
 

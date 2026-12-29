@@ -1,6 +1,6 @@
 ---
 name: theatre-improvisation-troupe-training
-description: Train improv troupe skills: offers, listening, formats, show hosting.
+description: "Train improv troupe skills: offers, listening, formats, show hosting."
 license: MIT
 ---
 

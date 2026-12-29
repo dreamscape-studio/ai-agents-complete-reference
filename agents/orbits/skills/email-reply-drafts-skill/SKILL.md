@@ -1,6 +1,6 @@
 ---
 name: email-reply-drafts-skill
-description: Skill: email reply draft review for Orbits — household email drafts checked for names, dates, and commitments. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: email reply draft review for Orbits — household email drafts checked for names, dates, and commitments. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: email reply draft review — Orbits

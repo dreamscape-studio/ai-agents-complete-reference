@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     saving=a.annual_heating_cost*a.degrees_lower*a.percent_per_degree/100
-    return f"estimated yearly saving: {saving:.2f}\nnew annual cost: {a.annual_heating_cost-saving:.2f}" 
+    return f"estimated yearly saving: {saving:.2f}\nnew annual cost: {a.annual_heating_cost-saving:.2f}"
 
 
 def main():

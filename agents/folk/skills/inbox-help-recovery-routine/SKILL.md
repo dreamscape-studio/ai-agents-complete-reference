@@ -1,6 +1,6 @@
 ---
 name: folk-inbox-help-recovery-routine
-description: Inbox Help: Recovery Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Inbox Help: Recovery Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Inbox Help: Recovery Routine

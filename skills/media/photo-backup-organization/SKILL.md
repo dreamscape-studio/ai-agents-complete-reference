@@ -1,6 +1,7 @@
 ---
 name: photo-backup-organization
 description: "Use when organising a photo library with folders, naming, and redundant backups."
+license: MIT
 ---
 
 # Photo Backup and Organization

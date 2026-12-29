@@ -1,6 +1,7 @@
 ---
 name: data-sync-workflow
 description: "Use when synchronising data between two systems without duplicates or silent overwrites."
+license: MIT
 ---
 
 # Data Sync Workflow

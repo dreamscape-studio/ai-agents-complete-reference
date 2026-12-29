@@ -1,6 +1,6 @@
 ---
 name: lindy-training-session-admin
-description: Training session admin with Lindy: scheduling training with materials and attendance tracking.
+description: "Training session admin with Lindy: scheduling training with materials and attendance tracking."
 ---
 
 # Training session admin — Lindy skill

@@ -1,6 +1,7 @@
 ---
 name: timelapse-planning
 description: "Use when planning timelapse capture of construction, nature, weather, or crowds."
+license: MIT
 ---
 
 # Timelapse Planning

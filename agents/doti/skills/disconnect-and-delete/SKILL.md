@@ -1,6 +1,6 @@
 ---
 name: doti-disconnect-and-delete
-description: Disconnect and Delete with Doti, the texting AI assistant. Use when: You are leaving Doti or removing a sensitive connection.
+description: "Disconnect and Delete with Doti, the texting AI assistant. Use when: You are leaving Doti or removing a sensitive connection."
 ---
 
 # Disconnect and Delete (Doti)

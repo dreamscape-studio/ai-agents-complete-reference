@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     peak=a.staff*a.peak_attendance_percent/100
     desks=math.ceil(peak*(1+a.buffer_percent/100))
-    return f"peak people in office: {peak:.1f}\ndesks with buffer: {desks}\ndesk:staff ratio: 1:{a.staff/desks:.2f}" 
+    return f"peak people in office: {peak:.1f}\ndesks with buffer: {desks}\ndesk:staff ratio: 1:{a.staff/desks:.2f}"
 
 
 def main():

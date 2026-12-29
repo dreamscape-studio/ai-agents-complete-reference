@@ -4,9 +4,9 @@
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Ask Proxy or Peacock Parent, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Ask Proxy or Peacock Parent, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
-## Personal pricing (official site, checked 2026-12-25)
+## Personal pricing (official site, checked 2026-12-29)
 
 | Plan | Price | Notes |
 |---|---|---|
@@ -29,3 +29,12 @@ TechCrunch reported on 2026-11-21: from $15 per employee per month for large com
 - Gifting is reported by secondary coverage; gift terms and redemption are NOT VERIFIED.
 - No ads or paid placements is a vendor claim tied to the subscription model.
 - Reply time of about/under a minute is a vendor claim, not a measured guarantee.
+
+## Pricing snapshot (data file)
+
+Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm on the official pricing page before paying.
+
+- Personal: $29/month billed annually ($348/year), unlimited texting and proactive support (checked 2026-12-29)
+- Personal month-to-month: $39/month, cancel anytime
+- First 30 messages free; a trial allowance, not a free tier
+- Work pricing reported at $15/employee/month (large companies) and $23/employee/month (teams under 49) by TechCrunch, Nov 2026; NOT VERIFIED on an official page

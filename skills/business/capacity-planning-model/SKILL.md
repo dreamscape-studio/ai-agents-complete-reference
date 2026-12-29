@@ -1,6 +1,7 @@
 ---
 name: capacity-planning-model
 description: "Use to model capacity against demand scenarios."
+license: MIT
 ---
 
 # Capacity Planning Model

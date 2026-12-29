@@ -1,6 +1,7 @@
 ---
 name: birthday-party-planning
 description: "Use when planning a birthday party: guests, venue, food, and timeline."
+license: MIT
 ---
 
 # Birthday Party Planning

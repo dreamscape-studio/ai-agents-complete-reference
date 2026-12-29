@@ -1,6 +1,6 @@
 ---
 name: sports-pro-match-scouting-report
-description: Write opponent scouting reports coaches can act on: patterns, set pieces, and matchups.
+description: "Write opponent scouting reports coaches can act on: patterns, set pieces, and matchups."
 license: MIT
 ---
 

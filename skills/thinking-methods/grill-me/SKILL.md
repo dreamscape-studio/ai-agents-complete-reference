@@ -1,6 +1,7 @@
 ---
 name: grill-me
-description: Before building anything ambiguous, run a relentless interview: scope, edge cases, failure modes, and acceptance criteria, until no important question is left guessed.
+description: "Before building anything ambiguous, run a relentless interview: scope, edge cases, failure modes, and acceptance criteria, until no important question is left guessed."
+license: MIT
 ---
 
 # Grill Me

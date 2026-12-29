@@ -1,6 +1,6 @@
 ---
 name: comma-team-workspace-recovery-routine
-description: Team Workspace Pool: Recovery Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Team Workspace Pool: Recovery Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Team Workspace Pool: Recovery Routine

@@ -1,6 +1,6 @@
 ---
 name: doti-channel-choice
-description: Channel Choice with Doti, the texting AI assistant. Use when: Choosing between iMessage, RCS, LINE, and the app.
+description: "Channel Choice with Doti, the texting AI assistant. Use when: Choosing between iMessage, RCS, LINE, and the app."
 ---
 
 # Channel Choice (Doti)

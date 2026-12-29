@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     gb=a.bitrate_mbps*3600*a.hours/8/1000
-    return f"data used: {gb:.2f} GB\nper hour: {gb/a.hours:.3f} GB" 
+    return f"data used: {gb:.2f} GB\nper hour: {gb/a.hours:.3f} GB"
 
 
 def main():

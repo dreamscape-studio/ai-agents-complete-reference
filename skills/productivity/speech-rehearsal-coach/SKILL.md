@@ -1,6 +1,7 @@
 ---
 name: speech-rehearsal-coach
 description: "Use to rehearse a speech for timing, delivery, and recovery from slips."
+license: MIT
 ---
 
 # Speech Rehearsal Coach

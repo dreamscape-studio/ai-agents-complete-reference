@@ -1,6 +1,6 @@
 ---
 name: hark-pro-lost-booking-recovery
-description: Recover a booking you cannot find: search email, merchant accounts and confirmations systematically.
+description: "Recover a booking you cannot find: search email, merchant accounts and confirmations systematically."
 ---
 
 # Lost Booking Recovery (Hark Pro skill)

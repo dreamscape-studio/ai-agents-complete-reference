@@ -11,10 +11,10 @@ Digest Spec Sheet
 Purpose: Design a digest: sections, order, length, timing.
 Fields: Sections, max lines, delivery time, exclusions
 
-- Decisions first: 
-- Line cap per section: 
-- Exclusions listed: 
-- Drop candidates reviewed: 
+- Decisions first:
+- Line cap per section:
+- Exclusions listed:
+- Drop candidates reviewed:
 Guardrail: Digests without caps grow until ignored.
 Result wanted: Digests read fully
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | digest spec sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

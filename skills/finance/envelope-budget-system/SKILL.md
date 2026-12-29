@@ -1,6 +1,7 @@
 ---
 name: envelope-budget-system
 description: "Use to control variable spending with cash or digital envelopes."
+license: MIT
 ---
 
 # Envelope Budget System

@@ -1,6 +1,6 @@
 ---
 name: migration-foreign-credential-recognition-tracker
-description: Track foreign credential recognition: assessment body, documents, and equivalence outcome.
+description: "Track foreign credential recognition: assessment body, documents, and equivalence outcome."
 license: MIT
 ---
 

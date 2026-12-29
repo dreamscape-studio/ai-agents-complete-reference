@@ -11,10 +11,10 @@ Inbox Rules Sheet
 Purpose: Sender priorities, mutes, and alert rules.
 Fields: VIPs, mutes, alert senders, archive rules
 
-- VIPs capped at ten: 
-- Mutes by category: 
-- Archive rules reviewed before use: 
-- Monthly re-rank: 
+- VIPs capped at ten:
+- Mutes by category:
+- Archive rules reviewed before use:
+- Monthly re-rank:
 Guardrail: Stale rules hide new obligations.
 Result wanted: Inbox sorted by importance
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | inbox rules sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

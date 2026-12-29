@@ -1,6 +1,7 @@
 ---
 name: email-campaign-planner
 description: "Use to plan an email campaign sequence with segmentation and goals."
+license: MIT
 ---
 
 # Email Campaign Planner

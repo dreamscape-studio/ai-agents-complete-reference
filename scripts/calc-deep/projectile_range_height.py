@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     th=math.radians(a.angle_deg); vx=a.speed*math.cos(th); vy=a.speed*math.sin(th)
     t=2*vy/a.gravity
-    return f"flight time s: {t:.4f}\nrange m: {vx*t:.4f}\npeak height m: {vy*vy/(2*a.gravity):.4f}" 
+    return f"flight time s: {t:.4f}\nrange m: {vx*t:.4f}\npeak height m: {vy*vy/(2*a.gravity):.4f}"
 
 
 def main():

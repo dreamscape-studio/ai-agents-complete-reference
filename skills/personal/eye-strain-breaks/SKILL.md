@@ -1,6 +1,7 @@
 ---
 name: eye-strain-breaks
 description: "Use when reducing screen eye strain with breaks, distance, and lighting adjustments."
+license: MIT
 ---
 
 # Eye Strain Breaks

@@ -27,3 +27,16 @@ concise help requests. If the reply is a long generic list, text back asking for
 
 ## Watch out
 Advice is not execution: booking, buying, sending messages to other people and calendar write-access are NOT VERIFIED, so confirm completion yourself. Keep passwords, account numbers and identity documents out of SMS.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | support message template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

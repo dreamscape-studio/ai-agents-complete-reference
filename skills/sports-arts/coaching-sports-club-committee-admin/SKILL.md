@@ -1,6 +1,6 @@
 ---
 name: coaching-sports-club-committee-admin
-description: Administer sports club committees: meetings, finances, volunteers, compliance.
+description: "Administer sports club committees: meetings, finances, volunteers, compliance."
 license: MIT
 ---
 

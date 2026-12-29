@@ -1,6 +1,6 @@
 ---
 name: migration-family-reunification-document-pack
-description: Assemble a family-reunification document pack: relationship, income, and housing evidence.
+description: "Assemble a family-reunification document pack: relationship, income, and housing evidence."
 license: MIT
 ---
 

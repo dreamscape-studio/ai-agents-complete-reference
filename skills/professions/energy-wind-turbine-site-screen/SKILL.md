@@ -1,6 +1,6 @@
 ---
 name: energy-wind-turbine-site-screen
-description: Screen sites for small wind turbines: wind resource, planning, and neighbours.
+description: "Screen sites for small wind turbines: wind resource, planning, and neighbours."
 license: MIT
 ---
 

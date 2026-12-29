@@ -9,20 +9,20 @@ After something went wrong. Record answers with evidence, not impressions; Marti
 
 ## Questions
 1. What exactly was sent, moved or booked?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 2. Which instruction or rule allowed it?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 3. Was evidence checked before approval?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 4. Who was affected and how corrected?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 5. What rule change prevents recurrence?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 
 ## Scoring the session
 - Answers with dates, counts or artefacts outrank confident generalities.

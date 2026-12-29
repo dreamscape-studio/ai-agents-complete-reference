@@ -1,6 +1,6 @@
 ---
 name: tax-admin-record-keeping-system
-description: Build a tax record-keeping system: categories, retention, and retrieval by year.
+description: "Build a tax record-keeping system: categories, retention, and retrieval by year."
 license: MIT
 ---
 

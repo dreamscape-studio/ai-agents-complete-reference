@@ -1,6 +1,7 @@
 ---
 name: archive-old-files-policy
 description: "Use when defining rules to archive stale project files out of active storage."
+license: MIT
 ---
 
 # Archive Old Files Policy

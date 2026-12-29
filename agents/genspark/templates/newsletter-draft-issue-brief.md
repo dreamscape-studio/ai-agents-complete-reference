@@ -41,3 +41,16 @@ Known limits the receiver must be told:
 ## Template note
 
 Drafts are cheap, sends are reputation; keep the approval gate on the actual send. A filled template is also your audit trail when a deliverable is challenged weeks later.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | newsletter draft issue brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

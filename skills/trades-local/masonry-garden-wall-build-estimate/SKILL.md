@@ -1,6 +1,6 @@
 ---
 name: masonry-garden-wall-build-estimate
-description: Estimate garden walls: foundations, bricks or blocks, piers, coping.
+description: "Estimate garden walls: foundations, bricks or blocks, piers, coping."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: tutorial-video-structure
 description: "Use when structuring how-to videos so viewers succeed on their first attempt."
+license: MIT
 ---
 
 # Tutorial Video Structure

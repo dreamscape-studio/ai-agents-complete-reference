@@ -1,6 +1,7 @@
 ---
 name: referral-program-designer
 description: "Use to design a customer referral program with two-sided rewards."
+license: MIT
 ---
 
 # Referral Program Designer

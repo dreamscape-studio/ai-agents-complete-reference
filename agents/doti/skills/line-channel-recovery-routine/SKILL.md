@@ -1,6 +1,6 @@
 ---
 name: doti-line-channel-recovery-routine
-description: LINE Channel: Recovery Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "LINE Channel: Recovery Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # LINE Channel: Recovery Routine

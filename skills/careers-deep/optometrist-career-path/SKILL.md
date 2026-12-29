@@ -1,6 +1,6 @@
 ---
 name: optometrist-career-path
-description: "Plan entry and progression as a optometrist, covering the entry route, core tools, and refraction and ocular health screening."
+description: "Plan entry and progression as an optometrist, covering the entry route, core tools, and refraction and ocular health screening."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / healthcare
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Optometrist in healthcare, especially around refraction and ocular health screening. Use it to turn the entry route (optometry degree, pre-registration year, registration) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Optometrist in healthcare, especially around refraction and ocular health screening. Use it to turn the entry route (optometry degree, pre-registration year, registration) into dated milestones with supervised evidence.
 
 ## Inputs
 

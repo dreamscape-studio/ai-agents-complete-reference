@@ -1,6 +1,6 @@
 ---
 name: threat-model-gateway-skill
-description: Skill: threat model for your Gateway for OpenClaw — naming attackers, assets, and blast radius for your setup. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: threat model for your Gateway for OpenClaw — naming attackers, assets, and blast radius for your setup. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: threat model for your Gateway — OpenClaw

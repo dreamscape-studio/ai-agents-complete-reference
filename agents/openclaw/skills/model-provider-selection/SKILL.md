@@ -1,6 +1,6 @@
 ---
 name: openclaw-model-provider-selection
-description: Hosted account, API key, CLI-login reuse or local model: the documented options. Use when operating a self-hosted OpenClaw Gateway.
+description: "Hosted account, API key, CLI-login reuse or local model: the documented options. Use when operating a self-hosted OpenClaw Gateway."
 ---
 
 # Select a model provider deliberately

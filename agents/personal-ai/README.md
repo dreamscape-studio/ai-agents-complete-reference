@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Personal.ai-specific material: 713 files in total — 10 overview pages, 38 category indexes and 577 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Personal.ai-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -104,22 +104,18 @@ Original, Personal.ai-specific material: 713 files in total — 10 overview page
 | [quality-assurance](quality-assurance/README.md) | 10 |
 | [community](community/README.md) | 10 |
 | [lifecycle](lifecycle/README.md) | 10 |
-
 | [memory-design](memory-design/README.md) | 10 |
-
 | [voice-interaction](voice-interaction/README.md) | 10 |
-
 | [privacy-controls](privacy-controls/README.md) | 10 |
-
 | [decision-support](decision-support/README.md) | 10 |
-
 | [tool-use-design](tool-use-design/README.md) | 10 |
-
 | [human-handoff](human-handoff/README.md) | 10 |
-
 | [reliability-engineering](reliability-engineering/README.md) | 10 |
-
 | [knowledge-management](knowledge-management/README.md) | 10 |
+| [context-engineering](context-engineering/README.md) | 10 |
+| [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
+| [personalization-design](personalization-design/README.md) | 10 |
+| [notification-design](notification-design/README.md) | 10 |
 
 Measured counts: recount with `find agents/personal-ai -type f | wc -l` from the repository root.
 

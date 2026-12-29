@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     if math.gcd(a.value,a.modulus)!=1: return "no inverse (not coprime)"
     inv=pow(a.value,-1,a.modulus)
-    return f"inverse: {inv}\ncheck: {a.value}*{inv} mod {a.modulus} = {a.value*inv%a.modulus}" 
+    return f"inverse: {inv}\ncheck: {a.value}*{inv} mod {a.modulus} = {a.value*inv%a.modulus}"
 
 
 def main():

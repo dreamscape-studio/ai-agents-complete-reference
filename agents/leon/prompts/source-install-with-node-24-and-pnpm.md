@@ -36,3 +36,15 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - New 2.0 documentation is still being written; older guides mostly describe the previous version
 - The Windows installer is currently unsigned and may trigger warnings
 - Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with source install with node 24 and pnpm.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

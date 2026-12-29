@@ -1,6 +1,6 @@
 ---
 name: skill-update-review-skill
-description: Skill: skill update review before accepting for OpenClaw — diffing a skill update before it runs with old permissions. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: skill update review before accepting for OpenClaw — diffing a skill update before it runs with old permissions. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: skill update review before accepting — OpenClaw

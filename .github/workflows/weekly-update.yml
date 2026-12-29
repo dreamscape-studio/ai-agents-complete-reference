@@ -15,10 +15,14 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Open the weekly digest issue
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           week=$(date -u +%G-W%V)
+          existing=$(gh issue list --state open --search "Weekly update $week in:title" --json number --jq length)
+          if [ "$existing" != "0" ]; then echo "open issue already exists; skipping"; exit 0; fi
           gh issue create --title "Weekly update $week: verified changes" \
             --body "Write updates/$week.md: new agents, verified price/limit changes with dates and sources (NOT VERIFIED until confirmed on official sites), and the next huge deep release. Update site/updates.html, site/feed.xml and site/sitemap.xml lastmod, then close this issue."

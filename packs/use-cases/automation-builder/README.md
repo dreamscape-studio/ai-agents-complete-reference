@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-40 skills selected across agent references by documented skill names. Install with:
+63 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase automation-builder --target ./agent-skills
@@ -10,6 +10,10 @@ python3 tools/agentref.py install-usecase automation-builder --target ./agent-sk
 
 Skills:
 
+- [lint-after-edit-automation](../../../agents/aider/skills/lint-after-edit-automation/SKILL.md) (aider)
+- [lint-after-edit-automation-review](../../../agents/aider/skills/lint-after-edit-automation-review/SKILL.md) (aider)
+- [test-after-edit-automation](../../../agents/aider/skills/test-after-edit-automation/SKILL.md) (aider)
+- [test-after-edit-automation-review](../../../agents/aider/skills/test-after-edit-automation-review/SKILL.md) (aider)
 - [homework-routine-reset](../../../agents/ask-proxy/skills/homework-routine-reset/SKILL.md) (ask-proxy)
 - [pet-care-routine-coordination](../../../agents/caddy/skills/pet-care-routine-coordination/SKILL.md) (caddy)
 - [agpl-obligations-handoff-routine](../../../agents/comma/skills/agpl-obligations-handoff-routine/SKILL.md) (comma)
@@ -32,6 +36,9 @@ Skills:
 - [team-workspace-recovery-routine](../../../agents/comma/skills/team-workspace-recovery-routine/SKILL.md) (comma)
 - [watch-mobile-triage-routine](../../../agents/comma/skills/watch-mobile-triage-routine/SKILL.md) (comma)
 - [workspace-separation-continuity-routine](../../../agents/comma/skills/workspace-separation-continuity-routine/SKILL.md) (comma)
+- [alert-threshold-design](../../../agents/delphi/skills/alert-threshold-design/SKILL.md) (delphi)
+- [api-rate-budget-planner](../../../agents/delphi/skills/api-rate-budget-planner/SKILL.md) (delphi)
+- [creator-correction-workflow](../../../agents/delphi/skills/creator-correction-workflow/SKILL.md) (delphi)
 - [appointment-watch-review-routine](../../../agents/doti/skills/appointment-watch-review-routine/SKILL.md) (doti)
 - [bookings-purchases-optimisation-routine](../../../agents/doti/skills/bookings-purchases-optimisation-routine/SKILL.md) (doti)
 - [disconnect-delete-exit-routine](../../../agents/doti/skills/disconnect-delete-exit-routine/SKILL.md) (doti)
@@ -50,3 +57,19 @@ Skills:
 - [product-research-escalation-routine](../../../agents/doti/skills/product-research-escalation-routine/SKILL.md) (doti)
 - [routine-design](../../../agents/doti/skills/routine-design/SKILL.md) (doti)
 - [slack-catchup-deep-dive-routine](../../../agents/doti/skills/slack-catchup-deep-dive-routine/SKILL.md) (doti)
+- [automation-scripts](../../../agents/goose/skills/automation-scripts/SKILL.md) (goose)
+- [automation-scripts-review](../../../agents/goose/skills/automation-scripts-review/SKILL.md) (goose)
+- [browser-automation-safety](../../../agents/jan/skills/browser-automation-safety/SKILL.md) (jan)
+- [browser-automation-safety-review](../../../agents/jan/skills/browser-automation-safety-review/SKILL.md) (jan)
+- [scheduled-automations](../../../agents/khoj/skills/scheduled-automations/SKILL.md) (khoj)
+- [scheduled-automations-review](../../../agents/khoj/skills/scheduled-automations-review/SKILL.md) (khoj)
+- [agent-builder-basics](../../../agents/librechat/skills/agent-builder-basics/SKILL.md) (librechat)
+- [agent-builder-basics-review](../../../agents/librechat/skills/agent-builder-basics-review/SKILL.md) (librechat)
+- [daily-digest-automation-backend](../../../agents/ollama/skills/daily-digest-automation-backend/SKILL.md) (ollama)
+- [daily-digest-automation-backend-review](../../../agents/ollama/skills/daily-digest-automation-backend-review/SKILL.md) (ollama)
+- [lifecycle-hooks-automation](../../../agents/open-interpreter/skills/lifecycle-hooks-automation/SKILL.md) (open-interpreter)
+- [lifecycle-hooks-automation-review](../../../agents/open-interpreter/skills/lifecycle-hooks-automation-review/SKILL.md) (open-interpreter)
+- [timers-and-automations](../../../agents/open-webui/skills/timers-and-automations/SKILL.md) (open-webui)
+- [timers-and-automations-review](../../../agents/open-webui/skills/timers-and-automations-review/SKILL.md) (open-webui)
+- [zapier-memory-automation](../../../agents/personal-ai/skills/zapier-memory-automation/SKILL.md) (personal-ai)
+- [zapier-memory-automation-review](../../../agents/personal-ai/skills/zapier-memory-automation-review/SKILL.md) (personal-ai)

@@ -1,6 +1,7 @@
 ---
 name: road-trip-planning
 description: "Use when planning a road trip route, stops, fuel, and overnight stays."
+license: MIT
 ---
 
 # Road Trip Planning

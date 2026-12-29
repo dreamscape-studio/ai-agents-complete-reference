@@ -6,23 +6,23 @@
 
 20 safe, standard-library-only Python helpers for household logistics. They read arguments or stdin, write to stdout, and never touch the network, accounts or payments. Run any with `--help`.
 
-- `meal_plan_builder.py`
-- `chore_rota.py`
-- `school_deadline_sorter.py`
-- `grocery_dedupe.py`
-- `calendar_conflict_checker.py`
-- `bill_reminder_schedule.py`
-- `packing_list.py`
-- `lunchbox_rotation.py`
-- `pickup_roster.py`
-- `shared_expense_splitter.py`
-- `pantry_expiry.py`
-- `birthday_tracker.py`
-- `homework_timer_plan.py`
-- `carpool_matrix.py`
-- `permission_slip_tracker.py`
-- `subscription_audit.py`
-- `weekly_summary_builder.py`
-- `task_load_balancer.py`
-- `recipe_scaler.py`
-- `holiday_countdown.py`
+- [Meal plan builder](meal_plan_builder.py)
+- [Chore rota](chore_rota.py)
+- [School deadline sorter](school_deadline_sorter.py)
+- [Grocery dedupe](grocery_dedupe.py)
+- [Calendar conflict checker](calendar_conflict_checker.py)
+- [Bill reminder schedule](bill_reminder_schedule.py)
+- [Packing list](packing_list.py)
+- [Lunchbox rotation](lunchbox_rotation.py)
+- [Pickup roster](pickup_roster.py)
+- [Shared expense splitter](shared_expense_splitter.py)
+- [Pantry expiry](pantry_expiry.py)
+- [Birthday tracker](birthday_tracker.py)
+- [Homework timer plan](homework_timer_plan.py)
+- [Carpool matrix](carpool_matrix.py)
+- [Permission slip tracker](permission_slip_tracker.py)
+- [Subscription audit](subscription_audit.py)
+- [Weekly summary builder](weekly_summary_builder.py)
+- [Task load balancer](task_load_balancer.py)
+- [Recipe scaler](recipe_scaler.py)
+- [Holiday countdown](holiday_countdown.py)

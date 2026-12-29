@@ -20,3 +20,15 @@ Examples match your intent. If the reply lacks machine, scope, gate or evidence 
 
 ---
 Original writing for this reference under the repository MIT licence. Product names belong to their owners; no affiliation implied.
+
+## Copy-ready prompt
+
+```text
+Help me with quiet hours brief.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

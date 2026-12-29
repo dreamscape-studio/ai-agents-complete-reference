@@ -35,29 +35,10 @@ Index family photos by year, event, and people for easy finding.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Year
-
-
-## Event
-
-
-## People pictured
-
-
-## Folder / album
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Year
@@ -73,10 +54,29 @@ Index family photos by year, event, and people for easy finding.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Year
+
+
+## Event
+
+
+## People pictured
+
+
+## Folder / album
+
+- [
+
+##
+
+
+##
 
 
 ## ]

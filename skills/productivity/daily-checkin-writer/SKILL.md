@@ -1,6 +1,7 @@
 ---
 name: daily-checkin-writer
 description: "Use to write a concise daily check-in update for a team."
+license: MIT
 ---
 
 # Daily Checkin Writer

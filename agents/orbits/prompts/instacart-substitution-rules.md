@@ -29,3 +29,15 @@ Handoff review prompt. Replace bracketed parts with real names, dates and budget
 - Assistant: Bit, reached in the Orbits app, by direct text from a registered number, or in a family group chat.
 - Shared items live in Home; private items live in You. Confirm visibility before approving proposals.
 - Keep approval gates for spending, bookings, outward messages and other members' commitments. Scope beyond documented capabilities is NOT VERIFIED.
+
+## Copy-ready prompt
+
+```text
+Help me with instacart substitution rules.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

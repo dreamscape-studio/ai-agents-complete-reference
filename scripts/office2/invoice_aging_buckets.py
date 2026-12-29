@@ -23,7 +23,7 @@ def run(a):
         key="0-30" if days<=30 else ("31-60" if days<=60 else ("61-90" if days<=90 else "90+"))
         buckets[key]+=amt
     total=sum(buckets.values())
-    return "\n".join(f"{k} days: {v:.2f} ({v/total*100:.1f}%)" for k,v in buckets.items())+f"\ntotal open: {total:.2f}" 
+    return "\n".join(f"{k} days: {v:.2f} ({v/total*100:.1f}%)" for k,v in buckets.items())+f"\ntotal open: {total:.2f}"
 
 
 def main():

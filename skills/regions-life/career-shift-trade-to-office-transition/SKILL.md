@@ -1,6 +1,6 @@
 ---
 name: career-shift-trade-to-office-transition
-description: Move from trade to office roles: estimating, supervision, safety, and customer skills.
+description: "Move from trade to office roles: estimating, supervision, safety, and customer skills."
 license: MIT
 ---
 

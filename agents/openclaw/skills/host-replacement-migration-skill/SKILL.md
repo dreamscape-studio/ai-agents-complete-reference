@@ -1,6 +1,6 @@
 ---
 name: host-replacement-migration-skill
-description: Skill: host replacement migration for OpenClaw — moving the Gateway to new hardware without losing state. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: host replacement migration for OpenClaw — moving the Gateway to new hardware without losing state. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: host replacement migration — OpenClaw

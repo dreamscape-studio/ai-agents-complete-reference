@@ -15,17 +15,13 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://heydoti.co/> — channels (iMessage/RCS), background work, examples
   (research, plans, inbox, calendar, web watch, routines), integrations named
   (Gmail, Calendar, Drive, Slack), Vault/workspace claims, 7-day trial and
   plans starting at $200/month plus tax, support@heydoti.co.
-- <https://heydoti.co/privacy> — Wordbricks, Inc.; last updated 2026-09-30;
   LINE channel, connected-service data scope, memory, training opt-out,
   Google-data restrictions, Vault handling, Twilio/Stripe, deletion route.
-- <https://heydoti.co/terms> — last updated 2026-09-19; 18+, individual
   consumers, authorization model, confirmations, irreversible/duplicate actions,
   bookings/purchases/fax, subscription renewal disclosure promise.
-- <https://apps.apple.com/us/app/doti-personal-assistant/id6824260840> —
   optional iOS app, free, existing account required, iOS 18+, text/voice,
   version 1.0.56 (2 Dec), data linked to you (contact info, user content,
   identifiers), languages, "AI responses can be incorrect" warning.

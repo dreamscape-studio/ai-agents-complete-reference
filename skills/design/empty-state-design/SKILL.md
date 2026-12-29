@@ -1,6 +1,7 @@
 ---
 name: empty-state-design
 description: "Use when designing empty, zero-result, and first-use screens that guide the next action."
+license: MIT
 ---
 
 # Empty State Design

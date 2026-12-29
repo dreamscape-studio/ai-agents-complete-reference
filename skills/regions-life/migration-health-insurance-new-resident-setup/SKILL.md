@@ -1,6 +1,6 @@
 ---
 name: migration-health-insurance-new-resident-setup
-description: Set up health cover as a new resident: public registration, private gaps, and waiting periods.
+description: "Set up health cover as a new resident: public registration, private gaps, and waiting periods."
 license: MIT
 ---
 

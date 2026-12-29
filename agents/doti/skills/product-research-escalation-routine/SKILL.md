@@ -1,6 +1,6 @@
 ---
 name: doti-product-research-escalation-routine
-description: Product Comparison Research: Escalation Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Product Comparison Research: Escalation Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Product Comparison Research: Escalation Routine

@@ -1,6 +1,6 @@
 # Orca agent IDE (Stably AI) — ecosystem reference
 
-Checked 2026-12-26. Licence/source verification: GitHub API search and licence detection (MIT), 215,067 stars at check time.
+Checked 2026-12-29. Licence/source verification: GitHub API search and licence detection (MIT), 220,778 stars at check time.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

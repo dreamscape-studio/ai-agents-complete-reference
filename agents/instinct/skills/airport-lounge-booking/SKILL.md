@@ -1,6 +1,6 @@
 ---
 name: instinct-airport-lounge-booking
-description: Airport lounge booking with Instinct: booking lounge access with guest and timing rules.
+description: "Airport lounge booking with Instinct: booking lounge access with guest and timing rules."
 ---
 
 # Airport lounge booking — Instinct skill

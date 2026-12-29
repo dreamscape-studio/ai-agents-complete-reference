@@ -1,6 +1,6 @@
 ---
 name: instinct-dry-cleaning-errand
-description: Dry cleaning errand with Instinct: arranging dry cleaning pickup, care instructions and return.
+description: "Dry cleaning errand with Instinct: arranging dry cleaning pickup, care instructions and return."
 ---
 
 # Dry cleaning errand — Instinct skill

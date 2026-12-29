@@ -1,6 +1,6 @@
 ---
 name: migration-dual-citizenship-considerations-organizer
-description: Organize dual-citizenship considerations: both countries' rules, duties, and documents.
+description: "Organize dual-citizenship considerations: both countries' rules, duties, and documents."
 license: MIT
 ---
 

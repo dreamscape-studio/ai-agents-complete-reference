@@ -4,7 +4,7 @@
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Boardy or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Boardy or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
 
 ## What it is
@@ -19,7 +19,7 @@ Boardy is an AI networking assistant — it calls itself an AI superconnector �
 | Founder named on official site | Andrew D'Souza |
 | Vendor-reported scale | Homepage on 2026-12-25 showed 400,000+ people in its network, over 322,000 people spoken to, and a live counter around 449,813 introductions. These are vendor claims, not independently audited. |
 | GitHub repository | No official public product repository found as of 2026-12-25; no star count is claimed |
-| Checked | 2026-12-25 |
+| Checked | 2026-12-29 |
 
 ## The one rule that shapes everything here
 
@@ -64,7 +64,7 @@ Full list: [capabilities.md](capabilities.md).
 - [Templates](templates.md) — briefs, follow-ups, declines
 - [Checklists](checklists.md) — consent and etiquette checklists
 - [Safety and privacy](safety-and-privacy.md) — what is shared, when, and how to stop
-- [Sources](sources.md) — official links checked 2026-12-25
+- [Sources](sources.md) — official links checked 2026-12-29
 
 ## Library
 
@@ -96,7 +96,7 @@ Full list: [capabilities.md](capabilities.md).
 
 ## New reference categories (added 2026-12-25)
 
-This section now contains 625 files in total. The categories below were added in the 2026-12-25 expansion; each has its own index README with links and counts. Expanded existing categories now hold: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+After the 2026-12-25 expansion this section contained 625 files; it has since grown to 757 files (measured 2026-12-29). The categories below were added in that expansion; each has its own index README with links and counts. Expanded existing categories now hold: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
 
 - [workflows](workflows/README.md) - 15 items plus index
 - [integrations](integrations/README.md) - 12 items plus index
@@ -117,3 +117,5 @@ This section now contains 625 files in total. The categories below were added in
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Boardy's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

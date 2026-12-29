@@ -1,6 +1,7 @@
 ---
 name: survey-design-builder
 description: "Use to design a survey whose results can be trusted."
+license: MIT
 ---
 
 # Survey Design Builder

@@ -1,6 +1,6 @@
 ---
 name: doti-trip-planning-research
-description: Trip Planning Research with Doti, the texting AI assistant. Use when: You want an itinerary built from live web research.
+description: "Trip Planning Research with Doti, the texting AI assistant. Use when: You want an itinerary built from live web research."
 ---
 
 # Trip Planning Research (Doti)

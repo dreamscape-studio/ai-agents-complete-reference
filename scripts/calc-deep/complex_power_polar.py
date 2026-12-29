@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     r=math.hypot(a.real,a.imag); th=math.atan2(a.imag,a.real)
     rp=r**a.power; ang=a.power*th
-    return f"modulus: {r:.6f} argument deg: {math.degrees(th):.4f}\nresult: {rp*math.cos(ang):.6f} + {rp*math.sin(ang):.6f}i" 
+    return f"modulus: {r:.6f} argument deg: {math.degrees(th):.4f}\nresult: {rp*math.cos(ang):.6f} + {rp*math.sin(ang):.6f}i"
 
 
 def main():

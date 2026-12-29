@@ -1,6 +1,7 @@
 ---
 name: habit-tracking-automation
 description: "Use when automating habit check-ins, streaks, and gentle nudges."
+license: MIT
 ---
 
 # Habit Tracking Automation

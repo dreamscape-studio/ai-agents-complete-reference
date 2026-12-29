@@ -1,6 +1,7 @@
 ---
 name: resume-tailoring-helper
 description: "Use to tailor a resume to a specific job posting honestly."
+license: MIT
 ---
 
 # Resume Tailoring Helper

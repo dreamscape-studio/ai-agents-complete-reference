@@ -1,6 +1,7 @@
 ---
 name: visual-hierarchy-review
 description: "Use when a page or screen feels confusing and the reading order needs fixing."
+license: MIT
 ---
 
 # Visual Hierarchy Review

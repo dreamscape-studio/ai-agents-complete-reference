@@ -57,7 +57,7 @@ body:
     id: licence
     attributes:
       label: Source, author, and licence (collected skills only)
-      description: Required if collected. Only MIT, Apache-2.0, BSD, or CC0 material is accepted.
+      description: Required if collected. Only MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, CC0, or CC-BY-4.0 (with attribution) material is accepted.
   - type: checkboxes
     id: checks
     attributes:

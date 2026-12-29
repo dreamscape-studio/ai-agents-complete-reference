@@ -1,6 +1,6 @@
 ---
 name: ollie-context-import-skill
-description: Skill: Ollie context import review for Orbits — pasting prior context into a personal Bit chat and reviewing it. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Ollie context import review for Orbits — pasting prior context into a personal Bit chat and reviewing it. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Ollie context import review — Orbits

@@ -1,6 +1,7 @@
 ---
 name: infographic-brief-builder
 description: "Use to brief an infographic with one story and accurate data visualisation."
+license: MIT
 ---
 
 # Infographic Brief Builder

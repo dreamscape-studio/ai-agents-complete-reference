@@ -15,8 +15,11 @@ security concerns are therefore:
 Please do not post secrets or private data in a public issue. If you find a
 security problem:
 
-1. Open an issue titled "Security report" describing the file and the risk,
-   without including any secret values.
+1. Use GitHub Private Vulnerability Reporting for this repository
+   (Security tab, "Report a vulnerability") describing the file and the
+   risk, without including any secret values. If that is unavailable,
+   use the correction issue template with the title prefixed
+   "Security report:" and no secret values.
 2. If the problem involves exposed credentials, say so in the title so it is
    handled first, and rotate the exposed credential on your side immediately.
 

@@ -1,6 +1,6 @@
 ---
 name: transport-driver-hours-compliance-admin
-description: Administer driver-hours records: downloads, infringements, and corrective coaching logs.
+description: "Administer driver-hours records: downloads, infringements, and corrective coaching logs."
 license: MIT
 ---
 

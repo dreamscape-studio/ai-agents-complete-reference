@@ -1,6 +1,7 @@
 ---
 name: livestream-setup-plan
 description: "Use when planning a livestream: camera, audio, lighting, scenes, and backup plans."
+license: MIT
 ---
 
 # Livestream Setup Plan

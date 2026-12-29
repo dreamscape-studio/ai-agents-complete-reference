@@ -1,6 +1,6 @@
 ---
 name: lindy-community-moderation-drafts
-description: Community moderation drafts with Lindy: drafting community replies with moderation rules.
+description: "Community moderation drafts with Lindy: drafting community replies with moderation rules."
 ---
 
 # Community moderation drafts — Lindy skill

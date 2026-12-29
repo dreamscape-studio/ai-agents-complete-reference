@@ -1,6 +1,7 @@
 ---
 name: public-relations-pitch-builder
 description: "Use to pitch journalists a story with news value, not an advert."
+license: MIT
 ---
 
 # Public Relations Pitch Builder

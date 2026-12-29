@@ -1,6 +1,6 @@
 ---
 name: agriculture-organic-certification-file
-description: Maintain organic certification records: inputs, traceability, and audit evidence.
+description: "Maintain organic certification records: inputs, traceability, and audit evidence."
 license: MIT
 ---
 

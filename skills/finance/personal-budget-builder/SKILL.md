@@ -1,6 +1,7 @@
 ---
 name: personal-budget-builder
 description: "Use to build a monthly personal budget from income and actual spending."
+license: MIT
 ---
 
 # Personal Budget Builder

@@ -40,3 +40,15 @@ For goose specifically: it can run real shell commands: wrong approvals can dama
 - No hosted service: installation, updates and provider keys are yours to manage
 - Vendor capability claims are documented claims, not independent tests;
   verify on low-stakes work first. NOT VERIFIED where marked.
+
+## Copy-ready prompt
+
+```text
+Help me with headless runs.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

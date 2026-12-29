@@ -1,6 +1,6 @@
 ---
 name: painting-kitchen-cabinet-painting-service
-description: Quote hand-painted kitchen cabinets: preparation, coatings, hardware.
+description: "Quote hand-painted kitchen cabinets: preparation, coatings, hardware."
 license: MIT
 ---
 

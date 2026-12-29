@@ -1,6 +1,6 @@
 ---
 name: actuary-career-path
-description: "Plan entry and progression as a actuary, covering the entry route, core tools, and reserving, pricing models, and capital calculations."
+description: "Plan entry and progression as an actuary, covering the entry route, core tools, and reserving, pricing models, and capital calculations."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / finance
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Actuary in finance, especially around reserving, pricing models, and capital calculations. Use it to turn the entry route (actuarial examinations and professional membership) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Actuary in finance, especially around reserving, pricing models, and capital calculations. Use it to turn the entry route (actuarial examinations and professional membership) into dated milestones with supervised evidence.
 
 ## Inputs
 

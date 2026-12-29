@@ -38,13 +38,13 @@ List shots per scene with framing, movement, and storyboard references.
 
 - [
 
-## 
+##
 
 
 ## static
 
 
-## 
+##
 
 
 ## ]; Shot no.
@@ -63,13 +63,13 @@ List shots per scene with framing, movement, and storyboard references.
 
 - [
 
-## 
+##
 
 
 ## pan
 
 
-## 
+##
 
 
 ## ]; Shot no.
@@ -88,13 +88,13 @@ List shots per scene with framing, movement, and storyboard references.
 
 - [
 
-## 
+##
 
 
 ## tracking
 
 
-## 
+##
 
 
 ## ]

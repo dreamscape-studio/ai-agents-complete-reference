@@ -1,6 +1,7 @@
 ---
 name: landing-page-audit
 description: "Use to audit a landing page for message match, friction, and trust."
+license: MIT
 ---
 
 # Landing Page Audit

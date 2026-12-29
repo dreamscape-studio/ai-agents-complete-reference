@@ -1,6 +1,7 @@
 ---
 name: media-archive-organization
 description: "Use when archiving finished media projects so they can be reopened years later."
+license: MIT
 ---
 
 # Media Archive Organization

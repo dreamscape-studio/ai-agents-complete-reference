@@ -1,6 +1,7 @@
 ---
 name: moving-house-checklist
 description: "Use when planning a house move: packing, utilities, address changes, and moving day."
+license: MIT
 ---
 
 # Moving House Checklist

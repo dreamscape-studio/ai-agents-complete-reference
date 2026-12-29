@@ -1,6 +1,6 @@
 ---
 name: media-newsletter-growth-experiment
-description: Run newsletter growth experiments: lead magnets, referral, and churn control.
+description: "Run newsletter growth experiments: lead magnets, referral, and churn control."
 license: MIT
 ---
 

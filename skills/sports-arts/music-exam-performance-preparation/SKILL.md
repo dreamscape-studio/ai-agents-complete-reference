@@ -1,6 +1,6 @@
 ---
 name: music-exam-performance-preparation
-description: Prepare graded music exams: pieces, scales, sight-reading, aural tests.
+description: "Prepare graded music exams: pieces, scales, sight-reading, aural tests."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: local-beauty-salon-treatment-admin
-description: Administer salon treatments: consultations, patch tests, records, rebooking.
+description: "Administer salon treatments: consultations, patch tests, records, rebooking."
 license: MIT
 ---
 

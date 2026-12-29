@@ -1,6 +1,7 @@
 ---
 name: video-script-shortform
 description: "Use when scripting videos under ninety seconds that hook fast and land one point."
+license: MIT
 ---
 
 # Short-Form Video Script

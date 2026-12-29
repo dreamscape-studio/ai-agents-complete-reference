@@ -1,6 +1,7 @@
 ---
 name: thank-you-note-writing
 description: "Use when writing thank-you notes that feel specific and sincere."
+license: MIT
 ---
 
 # Thank-You Note Writing

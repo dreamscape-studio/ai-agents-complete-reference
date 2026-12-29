@@ -1,6 +1,6 @@
 ---
 name: parenting-grandparent-boundaries-plan
-description: Agree grandparent boundaries kindly: visits, rules, gifts, and childcare expectations.
+description: "Agree grandparent boundaries kindly: visits, rules, gifts, and childcare expectations."
 license: MIT
 ---
 

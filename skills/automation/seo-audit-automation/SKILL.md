@@ -1,6 +1,7 @@
 ---
 name: seo-audit-automation
 description: "Use when running scheduled technical SEO checks: titles, meta, speed, and indexation."
+license: MIT
 ---
 
 # SEO Audit Automation

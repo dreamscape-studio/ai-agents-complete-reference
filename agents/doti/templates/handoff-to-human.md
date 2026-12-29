@@ -16,3 +16,16 @@ Do not: [retry payments, guess answers, contact people]
 
 ## Note
 A clean stop beats a creative workaround.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | handoff to human |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

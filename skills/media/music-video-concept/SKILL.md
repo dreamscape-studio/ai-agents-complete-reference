@@ -1,6 +1,7 @@
 ---
 name: music-video-concept
 description: "Use when developing a music video concept matched to song, budget, and locations."
+license: MIT
 ---
 
 # Music Video Concept

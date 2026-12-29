@@ -1,6 +1,6 @@
 ---
 name: urban-planner-career-path
-description: "Plan entry and progression as a urban planner, covering the entry route, core tools, and development management and local plan policy."
+description: "Plan entry and progression as an urban planner, covering the entry route, core tools, and development management and local plan policy."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / planning
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Urban Planner in planning, especially around development management and local plan policy. Use it to turn the entry route (planning degree and chartered route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Urban Planner in planning, especially around development management and local plan policy. Use it to turn the entry route (planning degree and chartered route) into dated milestones with supervised evidence.
 
 ## Inputs
 

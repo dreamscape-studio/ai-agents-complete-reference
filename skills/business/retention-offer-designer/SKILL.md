@@ -1,6 +1,7 @@
 ---
 name: retention-offer-designer
 description: "Use to design save offers that retain without training customers to threaten cancellation."
+license: MIT
 ---
 
 # Retention Offer Designer

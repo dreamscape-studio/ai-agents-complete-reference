@@ -1,6 +1,6 @@
 ---
 name: energy-solar-panel-feasibility
-description: Assess rooftop solar feasibility: roof, shading, consumption, and export rules.
+description: "Assess rooftop solar feasibility: roof, shading, consumption, and export rules."
 license: MIT
 ---
 

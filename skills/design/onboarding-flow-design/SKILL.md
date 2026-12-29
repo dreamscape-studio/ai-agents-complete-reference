@@ -1,6 +1,7 @@
 ---
 name: onboarding-flow-design
 description: "Use when designing first-run onboarding that gets users to first value fast."
+license: MIT
 ---
 
 # Onboarding Flow Design

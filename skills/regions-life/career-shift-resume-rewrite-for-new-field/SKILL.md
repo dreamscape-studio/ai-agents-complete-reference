@@ -1,6 +1,6 @@
 ---
 name: career-shift-resume-rewrite-for-new-field
-description: Rewrite a resume for a new field: translation of experience, keywords, and proof.
+description: "Rewrite a resume for a new field: translation of experience, keywords, and proof."
 license: MIT
 ---
 

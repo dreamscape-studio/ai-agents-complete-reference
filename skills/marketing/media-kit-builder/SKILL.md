@@ -1,6 +1,7 @@
 ---
 name: media-kit-builder
 description: "Use to assemble a media kit for press, partners, and advertisers."
+license: MIT
 ---
 
 # Media Kit Builder

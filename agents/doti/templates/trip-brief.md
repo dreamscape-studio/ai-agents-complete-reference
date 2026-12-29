@@ -19,3 +19,16 @@ Gate: plan only, book nothing
 
 ## Note
 Approve the plan before any booking step.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | trip brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

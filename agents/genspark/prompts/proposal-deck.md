@@ -36,3 +36,15 @@ Revise only these points: [numbered fixes]. Keep everything else unchanged, re-c
 ## Watch out
 
 Commercial use rights on Plus/Pro were stated through a benefit period; confirm current terms.
+
+## Copy-ready prompt
+
+```text
+Help me with proposal deck.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

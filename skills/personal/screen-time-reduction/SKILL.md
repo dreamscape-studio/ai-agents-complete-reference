@@ -1,6 +1,7 @@
 ---
 name: screen-time-reduction
 description: "Use when cutting recreational screen time gradually with friction and alternatives."
+license: MIT
 ---
 
 # Screen Time Reduction

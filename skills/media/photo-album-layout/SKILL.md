@@ -1,6 +1,7 @@
 ---
 name: photo-album-layout
 description: "Use when laying out a printed photo album that tells the story in order."
+license: MIT
 ---
 
 # Photo Album Layout

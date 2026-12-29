@@ -1,6 +1,6 @@
 ---
 name: fambot-parent-teacher-reporting-routine
-description: Parent-Teacher Meeting Prep: Reporting Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Parent-Teacher Meeting Prep: Reporting Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Parent-Teacher Meeting Prep: Reporting Routine

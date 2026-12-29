@@ -1,6 +1,6 @@
 ---
 name: trades-carpentry-measure-quote
-description: Measure, specify, and quote carpentry: kitchens, wardrobes, doors, and decking.
+description: "Measure, specify, and quote carpentry: kitchens, wardrobes, doors, and decking."
 license: MIT
 ---
 

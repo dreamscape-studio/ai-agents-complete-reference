@@ -1,6 +1,6 @@
 ---
 name: doti-tasks-list-hygiene
-description: Tasks List Hygiene with Doti, the texting AI assistant. Use when: Google Tasks has become a graveyard of stale items.
+description: "Tasks List Hygiene with Doti, the texting AI assistant. Use when: Google Tasks has become a graveyard of stale items."
 ---
 
 # Tasks List Hygiene (Doti)

@@ -1,6 +1,6 @@
 ---
 name: energy-solar-ppa-contract-review-admin
-description: Organize a solar power-purchase agreement review: price, term, escalators, exit, and roof duties.
+description: "Organize a solar power-purchase agreement review: price, term, escalators, exit, and roof duties."
 license: MIT
 ---
 

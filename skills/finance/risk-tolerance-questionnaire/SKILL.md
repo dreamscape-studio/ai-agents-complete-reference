@@ -1,6 +1,7 @@
 ---
 name: risk-tolerance-questionnaire
 description: "Use to reflect on risk tolerance and capacity before investing decisions."
+license: MIT
 ---
 
 # Risk Tolerance Questionnaire

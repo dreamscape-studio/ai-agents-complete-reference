@@ -1,6 +1,7 @@
 ---
 name: audiobook-production-plan
 description: "Use when planning audiobook recording, editing, and delivery to retailer specs."
+license: MIT
 ---
 
 # Audiobook Production Plan

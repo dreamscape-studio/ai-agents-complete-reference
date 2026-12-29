@@ -38,38 +38,13 @@ Assign the day farm jobs with fields, machines, and safety notes.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Task
-
-
-## Field / location
-
-
-## Worker
-
-
-## Machine
-
-
-## Done time
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Task
@@ -88,13 +63,38 @@ Assign the day farm jobs with fields, machines, and safety notes.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Task
+
+
+## Field / location
+
+
+## Worker
+
+
+## Machine
+
+
+## Done time
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

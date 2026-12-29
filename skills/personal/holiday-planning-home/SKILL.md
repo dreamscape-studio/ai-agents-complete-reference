@@ -1,6 +1,7 @@
 ---
 name: holiday-planning-home
 description: "Use when planning festive seasons: gifts, food, travel, and budget without overload."
+license: MIT
 ---
 
 # Holiday Season Planning

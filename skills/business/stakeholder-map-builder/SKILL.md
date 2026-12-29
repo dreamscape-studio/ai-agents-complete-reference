@@ -1,6 +1,7 @@
 ---
 name: stakeholder-map-builder
 description: "Use to map stakeholders by influence and interest and plan engagement."
+license: MIT
 ---
 
 # Stakeholder Map Builder

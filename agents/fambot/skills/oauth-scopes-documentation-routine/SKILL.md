@@ -1,6 +1,6 @@
 ---
 name: fambot-oauth-scopes-documentation-routine
-description: OAuth Scope Review: Documentation Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "OAuth Scope Review: Documentation Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # OAuth Scope Review: Documentation Routine

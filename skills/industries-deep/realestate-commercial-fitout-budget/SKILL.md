@@ -1,6 +1,6 @@
 ---
 name: realestate-commercial-fitout-budget
-description: Budget a commercial fit-out: works, fees, landlord contributions, and contingency.
+description: "Budget a commercial fit-out: works, fees, landlord contributions, and contingency."
 license: MIT
 ---
 

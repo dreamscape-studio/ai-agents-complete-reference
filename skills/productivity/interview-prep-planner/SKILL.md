@@ -1,6 +1,7 @@
 ---
 name: interview-prep-planner
 description: "Use to prepare for interviews with stories, research, and questions."
+license: MIT
 ---
 
 # Interview Prep Planner

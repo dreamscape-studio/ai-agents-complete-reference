@@ -1,6 +1,7 @@
 ---
 name: invoice-follow-up-system
 description: "Use to chase unpaid invoices politely and persistently."
+license: MIT
 ---
 
 # Invoice Follow Up System

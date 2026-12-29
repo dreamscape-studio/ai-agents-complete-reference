@@ -1,6 +1,6 @@
 ---
 name: hark-pro-school-trip-admin
-description: School trip admin with Hark Pro: handling school trip forms, payments and kit lists.
+description: "School trip admin with Hark Pro: handling school trip forms, payments and kit lists."
 ---
 
 # School trip admin — Hark Pro skill

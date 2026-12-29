@@ -1,6 +1,7 @@
 ---
 name: journaling-prompt-set
 description: "Use to build journaling prompts matched to a purpose like clarity or gratitude."
+license: MIT
 ---
 
 # Journaling Prompt Set

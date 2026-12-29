@@ -1,6 +1,6 @@
 ---
 name: comma-calendar-integration-documentation-routine
-description: Calendar Integration: Documentation Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Calendar Integration: Documentation Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Calendar Integration: Documentation Routine

@@ -1,6 +1,6 @@
 ---
 name: literature-science-fiction-themes
-description: Analyse science fiction ideas: extrapolation, alienness, technology, and society.
+description: "Analyse science fiction ideas: extrapolation, alienness, technology, and society."
 license: MIT
 ---
 

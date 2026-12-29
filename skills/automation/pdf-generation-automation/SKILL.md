@@ -1,6 +1,7 @@
 ---
 name: pdf-generation-automation
 description: "Use when generating PDFs from templates and data: certificates, reports, letters."
+license: MIT
 ---
 
 # PDF Generation Automation

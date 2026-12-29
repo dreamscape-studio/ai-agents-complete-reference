@@ -1,6 +1,7 @@
 ---
 name: campaign-brief-builder
 description: "Use to brief a marketing campaign with objective, audience, and measurement."
+license: MIT
 ---
 
 # Campaign Brief Builder

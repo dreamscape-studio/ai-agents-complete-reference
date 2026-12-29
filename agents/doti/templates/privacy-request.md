@@ -18,3 +18,16 @@ Date sent: [ ]
 
 ## Note
 Keep the confirmation; it is your exit evidence.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | privacy request |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

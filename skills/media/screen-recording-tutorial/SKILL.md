@@ -1,6 +1,7 @@
 ---
 name: screen-recording-tutorial
 description: "Use when recording software tutorials that viewers can follow without rewinding."
+license: MIT
 ---
 
 # Screen Recording Tutorial

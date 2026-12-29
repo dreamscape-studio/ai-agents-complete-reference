@@ -1,6 +1,7 @@
 ---
 name: reels-hooks-planning
 description: "Use when planning opening hooks for short videos that stop the scroll honestly."
+license: MIT
 ---
 
 # Short Video Hooks Planning

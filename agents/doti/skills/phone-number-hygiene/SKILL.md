@@ -1,6 +1,6 @@
 ---
 name: doti-phone-number-hygiene
-description: Phone Number Hygiene with Doti, the texting AI assistant. Use when: Your number is your Doti identity and verification channel.
+description: "Phone Number Hygiene with Doti, the texting AI assistant. Use when: Your number is your Doti identity and verification channel."
 ---
 
 # Phone Number Hygiene (Doti)

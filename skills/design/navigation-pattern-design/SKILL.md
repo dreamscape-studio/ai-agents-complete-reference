@@ -1,6 +1,7 @@
 ---
 name: navigation-pattern-design
 description: "Use when choosing and designing primary navigation for a site or app."
+license: MIT
 ---
 
 # Navigation Pattern Design

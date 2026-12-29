@@ -1,6 +1,6 @@
 ---
 name: physics-acoustics-room-treatment
-description: Assess room acoustics: reverberation, modes, and absorption placement.
+description: "Assess room acoustics: reverberation, modes, and absorption placement."
 license: MIT
 ---
 

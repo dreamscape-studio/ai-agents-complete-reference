@@ -1,6 +1,7 @@
 ---
 name: product-requirements-brief
 description: "Use to write a product brief engineers and designers can build from."
+license: MIT
 ---
 
 # Product Requirements Brief

@@ -14,3 +14,16 @@ System | Last serviced | Provider | Next due | Notes
 
 ## Note
 Log same-day; history cannot be reconstructed reliably.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | home maintenance log |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

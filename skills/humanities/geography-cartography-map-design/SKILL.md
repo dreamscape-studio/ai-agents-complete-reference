@@ -1,6 +1,6 @@
 ---
 name: geography-cartography-map-design
-description: Design clear thematic maps: projection, symbols, classification, legend.
+description: "Design clear thematic maps: projection, symbols, classification, legend."
 license: MIT
 ---
 

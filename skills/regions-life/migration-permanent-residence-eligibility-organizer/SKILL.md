@@ -1,6 +1,6 @@
 ---
 name: migration-permanent-residence-eligibility-organizer
-description: Organize permanent-residence eligibility evidence: residence days, absences, and tests.
+description: "Organize permanent-residence eligibility evidence: residence days, absences, and tests."
 license: MIT
 ---
 

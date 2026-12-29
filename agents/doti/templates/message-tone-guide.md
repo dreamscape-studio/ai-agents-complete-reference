@@ -18,3 +18,16 @@ Example of right: [paste]
 
 ## Note
 One good example teaches more than ten adjectives.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | message tone guide |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

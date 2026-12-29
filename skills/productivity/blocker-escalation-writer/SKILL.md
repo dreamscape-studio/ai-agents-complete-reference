@@ -1,6 +1,7 @@
 ---
 name: blocker-escalation-writer
 description: "Use to escalate a blocker with impact, options, and a clear ask."
+license: MIT
 ---
 
 # Blocker Escalation Writer

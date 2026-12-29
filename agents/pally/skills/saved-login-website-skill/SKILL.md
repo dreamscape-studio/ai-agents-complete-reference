@@ -1,6 +1,6 @@
 ---
 name: saved-login-website-skill
-description: Skill: saved-login website tasks for Pally — website tasks using saved logins behind approval gates. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: saved-login website tasks for Pally — website tasks using saved logins behind approval gates. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: saved-login website tasks — Pally

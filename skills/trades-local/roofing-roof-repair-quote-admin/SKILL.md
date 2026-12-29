@@ -1,6 +1,6 @@
 ---
 name: roofing-roof-repair-quote-admin
-description: Administer roof repair quotes: inspection evidence, options, guarantees.
+description: "Administer roof repair quotes: inspection evidence, options, guarantees."
 license: MIT
 ---
 

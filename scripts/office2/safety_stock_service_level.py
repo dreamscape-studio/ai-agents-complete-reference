@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     ss=a.z*a.daily_sd*math.sqrt(a.lead_days)
-    return f"safety stock: {ss:.2f} units\nlead-time demand sd: {a.daily_sd*math.sqrt(a.lead_days):.2f}" 
+    return f"safety stock: {ss:.2f} units\nlead-time demand sd: {a.daily_sd*math.sqrt(a.lead_days):.2f}"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: comma-workspace-separation-continuity-routine
-description: Workspace Separation: Continuity Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Workspace Separation: Continuity Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Workspace Separation: Continuity Routine

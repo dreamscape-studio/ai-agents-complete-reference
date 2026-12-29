@@ -1,6 +1,7 @@
 ---
 name: stress-management-techniques
 description: "Use when building everyday stress management habits: breathing, movement, and workload review."
+license: MIT
 ---
 
 # Stress Management Techniques

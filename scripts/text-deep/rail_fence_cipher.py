@@ -24,7 +24,7 @@ def run(a):
         elif r==a.rails-1: step=-1
         r+=step
     enc="".join("".join(row) for row in rails)
-    return f"rails: {[''.join(row) for row in rails]}\nciphertext: {enc}" 
+    return f"rails: {[''.join(row) for row in rails]}\nciphertext: {enc}"
 
 
 def main():

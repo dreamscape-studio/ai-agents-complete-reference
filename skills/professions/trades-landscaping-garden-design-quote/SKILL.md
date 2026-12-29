@@ -1,6 +1,6 @@
 ---
 name: trades-landscaping-garden-design-quote
-description: Design and quote gardens: levels, drainage, planting, and hard landscaping.
+description: "Design and quote gardens: levels, drainage, planting, and hard landscaping."
 license: MIT
 ---
 

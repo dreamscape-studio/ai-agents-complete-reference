@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     weekly=a.hours_per_day*7; waking=(24-a.sleep_hours)*7
-    return f"weekly screen hours: {weekly:.1f}\nshare of waking time: {weekly/waking*100:.1f}%\nyearly days equivalent: {weekly*52/24:.1f}" 
+    return f"weekly screen hours: {weekly:.1f}\nshare of waking time: {weekly/waking*100:.1f}%\nyearly days equivalent: {weekly*52/24:.1f}"
 
 
 def main():

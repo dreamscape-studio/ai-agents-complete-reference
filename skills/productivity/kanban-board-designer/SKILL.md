@@ -1,6 +1,7 @@
 ---
 name: kanban-board-designer
 description: "Use to design a kanban board with workflow states and WIP limits."
+license: MIT
 ---
 
 # Kanban Board Designer

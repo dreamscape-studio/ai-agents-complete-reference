@@ -21,7 +21,7 @@ def run(a):
     base=datetime.strptime(a.time,"%H:%M")
     shift=timedelta(hours=a.to_offset-a.from_offset); converted=base+shift
     day="same day" if converted.date()==base.date() else ("next day" if converted>base else "previous day")
-    return f"{a.time} at UTC{a.from_offset:+g} = {converted.strftime('%H:%M')} at UTC{a.to_offset:+g} ({day})" 
+    return f"{a.time} at UTC{a.from_offset:+g} = {converted.strftime('%H:%M')} at UTC{a.to_offset:+g} ({day})"
 
 
 def main():

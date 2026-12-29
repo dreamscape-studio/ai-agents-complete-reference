@@ -13,7 +13,7 @@ AnythingLLM organizes private AI work into workspaces, each with its own documen
 | Official name | AnythingLLM |
 | Maker | Mintplex Labs |
 | Type | A local-first, open-source AI workspace for document chat, retrieval-augmented generation, and agents across desktop, self-hosted, and managed-cloud deployments |
-| GitHub repository | Mintplex-Labs/anything-llm measured on 2026-12-28: 69,704 stars, 7,951 forks, MIT License |
+| GitHub repository | Mintplex-Labs/anything-llm measured on 2026-12-29: 69,748 stars, 7,957 forks, MIT License |
 | Checked | 2026-12-28 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, AnythingLLM-specific material: 713 files in total — 10 overview pages, 42 category indexes and 617 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, AnythingLLM-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -108,14 +108,14 @@ Original, AnythingLLM-specific material: 713 files in total — 10 overview page
 | [voice-interaction](voice-interaction/README.md) | 10 |
 | [privacy-controls](privacy-controls/README.md) | 10 |
 | [decision-support](decision-support/README.md) | 10 |
-
 | [tool-use-design](tool-use-design/README.md) | 10 |
-
 | [human-handoff](human-handoff/README.md) | 10 |
-
 | [reliability-engineering](reliability-engineering/README.md) | 10 |
-
 | [knowledge-management](knowledge-management/README.md) | 10 |
+| [context-engineering](context-engineering/README.md) | 10 |
+| [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
+| [personalization-design](personalization-design/README.md) | 10 |
+| [notification-design](notification-design/README.md) | 10 |
 
 Measured counts: recount with `find agents/anythingllm -type f | wc -l` from the repository root.
 

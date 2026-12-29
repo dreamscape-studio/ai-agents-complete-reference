@@ -1,6 +1,6 @@
 ---
 name: genspark-data-chart-story
-description: Use Genspark to produce a chart story: three charts, each with a takeaway title and a source note, with credit budgeting and source checking built in.
+description: "Use Genspark to produce a chart story: three charts, each with a takeaway title and a source note, with credit budgeting and source checking built in."
 ---
 
 # Data Chart Story with Genspark

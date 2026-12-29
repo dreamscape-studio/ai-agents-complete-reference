@@ -1,6 +1,6 @@
 ---
 name: lindy-webinar-followup
-description: Webinar follow-up with Lindy: following up webinar attendees with approved sequences.
+description: "Webinar follow-up with Lindy: following up webinar attendees with approved sequences."
 ---
 
 # Webinar follow-up — Lindy skill

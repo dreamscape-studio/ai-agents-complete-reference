@@ -35,29 +35,10 @@ Log archive clips used with source, licence, and timecodes.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Clip description
-
-
-## Source archive
-
-
-## Source ID
-
-
-## Duration used
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Clip description
@@ -73,10 +54,29 @@ Log archive clips used with source, licence, and timecodes.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Clip description
+
+
+## Source archive
+
+
+## Source ID
+
+
+## Duration used
+
+- [
+
+##
+
+
+##
 
 
 ## ]

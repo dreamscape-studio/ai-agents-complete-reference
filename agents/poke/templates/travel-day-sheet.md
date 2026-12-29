@@ -11,10 +11,10 @@ Travel Day Sheet
 Purpose: Travel day timeline and documents.
 Fields: Departure, leave-home, documents, confirmations
 
-- Work backwards from departure: 
-- Timezones explicit: 
-- Documents checklist: 
-- Digest silence noted: 
+- Work backwards from departure:
+- Timezones explicit:
+- Documents checklist:
+- Digest silence noted:
 Guardrail: Verify confirmation timezones yourself.
 Result wanted: Calm travel days
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | travel day sheet |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

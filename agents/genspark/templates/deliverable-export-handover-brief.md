@@ -41,3 +41,16 @@ Known limits the receiver must be told:
 ## Template note
 
 Exports are your exit insurance; keep copies outside Genspark and AI Drive. A filled template is also your audit trail when a deliverable is challenged weeks later.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | deliverable export handover brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

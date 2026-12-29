@@ -1,6 +1,6 @@
 ---
 name: eldercare-hospital-discharge-planning-support
-description: Support hospital discharge: medicines, follow-ups, equipment, and first-week help.
+description: "Support hospital discharge: medicines, follow-ups, equipment, and first-week help."
 license: MIT
 ---
 

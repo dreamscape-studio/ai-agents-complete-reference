@@ -25,3 +25,16 @@ Removing access when someone leaves:
 
 ## Keep it current
 Review this sheet when the school term, work pattern or household membership changes, and delete the old version so nobody follows stale instructions.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | circle rules card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

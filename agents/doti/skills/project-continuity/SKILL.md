@@ -1,6 +1,6 @@
 ---
 name: doti-project-continuity
-description: Project Continuity with Doti, the texting AI assistant. Use when: A project spans weeks and you want Doti to hold the thread.
+description: "Project Continuity with Doti, the texting AI assistant. Use when: A project spans weeks and you want Doti to hold the thread."
 ---
 
 # Project Continuity (Doti)

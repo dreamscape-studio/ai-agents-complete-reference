@@ -1,6 +1,6 @@
 ---
 name: manus-app-store-listing-draft
-description: App store listing draft with Manus: drafting app store listings from build features and screenshots.
+description: "App store listing draft with Manus: drafting app store listings from build features and screenshots."
 ---
 
 # App store listing draft — Manus skill

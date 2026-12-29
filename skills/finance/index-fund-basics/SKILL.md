@@ -1,6 +1,7 @@
 ---
 name: index-fund-basics
 description: "Use to explain what index funds are and how costs and tracking work."
+license: MIT
 ---
 
 # Index Fund Basics

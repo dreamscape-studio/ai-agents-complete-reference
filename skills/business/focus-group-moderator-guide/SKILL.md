@@ -1,6 +1,7 @@
 ---
 name: focus-group-moderator-guide
 description: "Use to moderate a focus group without groupthink taking over."
+license: MIT
 ---
 
 # Focus Group Moderator Guide

@@ -27,7 +27,7 @@ def run(a):
     codes={ch:code for ch,code in sorted(heap[0][1:],key=lambda p:(len(p[1]),p[0]))}
     avg=sum(freq[ch]*len(code) for ch,code in codes.items())/len(a.text)
     rows=[f"{ch!r}: freq={freq[ch]} code={code}" for ch,code in codes.items()]
-    return "\n".join(rows)+f"\naverage bits/symbol: {avg:.4f} (fixed 8-bit baseline)" 
+    return "\n".join(rows)+f"\naverage bits/symbol: {avg:.4f} (fixed 8-bit baseline)"
 
 
 def main():

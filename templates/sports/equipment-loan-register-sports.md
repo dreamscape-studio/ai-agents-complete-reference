@@ -38,38 +38,13 @@ Track kit and equipment loaned to players and returned.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Item
-
-
-## Size / number
-
-
-## Player
-
-
-## Date out
-
-
-## Date due
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Item
@@ -88,13 +63,38 @@ Track kit and equipment loaned to players and returned.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Item
+
+
+## Size / number
+
+
+## Player
+
+
+## Date out
+
+
+## Date due
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

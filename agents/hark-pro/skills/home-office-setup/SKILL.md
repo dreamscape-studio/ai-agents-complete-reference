@@ -1,6 +1,6 @@
 ---
 name: hark-pro-home-office-setup
-description: Home office setup with Hark Pro: researching and ordering a home office setup within an ergonomic brief.
+description: "Home office setup with Hark Pro: researching and ordering a home office setup within an ergonomic brief."
 ---
 
 # Home office setup — Hark Pro skill

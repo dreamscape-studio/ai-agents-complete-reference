@@ -1,6 +1,7 @@
 ---
 name: spending-audit
 description: "Use to audit three months of spending and find leaks worth fixing."
+license: MIT
 ---
 
 # Spending Audit

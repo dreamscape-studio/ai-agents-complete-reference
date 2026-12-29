@@ -20,7 +20,7 @@ def run(a):
     n=a.start; seq=[n]
     while n!=1 and len(seq)<10000:
         n=n//2 if n%2==0 else 3*n+1; seq.append(n)
-    return f"steps to 1: {len(seq)-1}\npeak: {max(seq)}\nfirst 20: {seq[:20]}" 
+    return f"steps to 1: {len(seq)-1}\npeak: {max(seq)}\nfirst 20: {seq[:20]}"
 
 
 def main():

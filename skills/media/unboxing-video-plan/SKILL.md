@@ -1,6 +1,7 @@
 ---
 name: unboxing-video-plan
 description: "Use when planning unboxing or first-impressions videos with clear structure."
+license: MIT
 ---
 
 # Unboxing Video Plan

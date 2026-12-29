@@ -74,7 +74,7 @@
 
 | Item | Description |
 |---|---|
-| [Archive Donation Intake Form Template](arts-culture/archive-donation-intake-form.md) | [Donation description] |
+| [Archive Donation Intake Form Template](arts-culture/archive-donation-intake-form.md) | Record donated documents or objects, donor wishes, and initial condition for an archive. |
 | [Art Class Materials List Template](arts-culture/art-class-materials-list.md) | List materials per student and shared supplies for an art class within budget. |
 | [Artist Statement Worksheet Template](arts-culture/artist-statement-worksheet.md) | Draft a clear artist statement covering themes, process, influences, and current work. |
 | [Artwork Condition Report Template](arts-culture/artwork-condition-report.md) | Record the condition of an artwork before and after loan, sale, or transport, with photos. |
@@ -171,19 +171,19 @@
 
 | Item | Description |
 |---|---|
-| [Backlog](collected/agent-backlog-hub.md) | Prioritized single-topic work items waiting to become a plan or a quick fix. |
-| [Bugs](collected/agent-bug-hub.md) | Open bug tickets, one per reported problem. |
-| [Learnings](collected/agent-learnings-hub.md) | Durable memory of pitfalls, standing rules, and mistaken beliefs put right, one fact per document. |
-| [{{title}}](collected/book-note.md) | <!-- |
-| [Cookie Notice — [CompanyName]](collected/cookie-notice.md) | <!-- |
-| [Issue template — troubleshooting checklist first](collected/issue-template-checklist.md) | <!-- |
-| [Issue template — conversational](collected/issue-template-conversational.md) | <!-- |
-| [Issue template — who / what / when / where / how](collected/issue-template-who-what-when.md) | <!-- |
-| [Job application — [Role] at [Company]](collected/job-application-tracker.md) | <!-- |
-| [Kanban board — [project]](collected/kanban-board.md) | <!-- |
-| [Milestone chart — [project]](collected/milestone-chart.md) | <!-- |
-| [Mutual NDA — preparation checklist](collected/mutual-nda-checklist.md) | <!-- |
-| [{{title}} — retrospective](collected/project-retrospective.md) | <!-- |
+| [Backlog](collected/agent-backlog-hub.md) | Hub page template for an agent team's backlog: queued tasks, owners and next actions. |
+| [Bugs](collected/agent-bug-hub.md) | Hub page template for tracking agent bugs: reports, severity, status and fixes. |
+| [Learnings](collected/agent-learnings-hub.md) | Hub page template for agent learnings: lessons, evidence and rules adopted from them. |
+| [Book note](collected/book-note.md) | Book note template: summary, key ideas, quotes and who should read it. |
+| [Cookie notice](collected/cookie-notice.md) | Condensed skeleton of the CC0 source template; not legal advice. Have qualified counsel review before use; the source repository holds the full attorney-drafted text. |
+| [Issue template checklist](collected/issue-template-checklist.md) | GitHub issue template with a troubleshooting checklist to complete before filing. |
+| [Issue template conversational](collected/issue-template-conversational.md) | Conversational GitHub issue template that guides reporters through a friendly report. |
+| [Issue template who what when](collected/issue-template-who-what-when.md) | GitHub issue template structured as who, what and when for clear bug reports. |
+| [Job application tracker](collected/job-application-tracker.md) | Track job applications: company, role, stage, deadlines and follow-ups in one table. |
+| [Kanban board](collected/kanban-board.md) | Kanban board template: move cards right as work progresses and keep work-in-progress small. |
+| [Milestone chart](collected/milestone-chart.md) | Milestone chart template: scheduled vs actual completion, evidence links and variance notes. |
+| [Mutual nda checklist](collected/mutual-nda-checklist.md) | Preparation checklist distilled from the CC0 source agreement; not legal advice and not a substitute for the full text or counsel. |
+| [Project retrospective](collected/project-retrospective.md) | Project retrospective template: intended vs actual result, evidence and lessons learned. |
 
 ## community-faith-neutral (30)
 
@@ -228,7 +228,7 @@
 | [Concrete Pour Record](construction/concrete-pour-record.md) | Record a concrete pour: mix, volumes, tests, and curing. |
 | [Contractor Payment Application](construction/contractor-payment-application.md) | Apply for interim payment with work valued, materials, and retention. |
 | [Material Delivery Acceptance](construction/material-delivery-acceptance.md) | Accept or reject a site delivery against order, quantity, and condition. |
-| [Permit to Work Form](construction/permit-to-work-form.md) | [ ] |
+| [Permit to Work Form](construction/permit-to-work-form.md) | Authorise high-risk work with isolations, controls, and hand-back. |
 | [Scaffolding Inspection Log](construction/scaffolding-inspection-log.md) | Inspect scaffold structure, ties, boards, and access at required intervals. |
 | [Site Cleanup Checklist](construction/site-cleanup-checklist.md) | Clear a site or work area for handover, inspection, or next trade. |
 | [Construction Site Daily Diary](construction/site-daily-diary.md) | Record labour, plant, weather, work done, and delays each site day. |
@@ -517,7 +517,7 @@
 | [Election Polling Station Checklist](government/election-polling-station-checklist.md) | Set up and run a polling station: ballot, booths, access, and count handover. |
 | [Freedom of Information Request Outline](government/freedom-of-information-request-outline.md) | Outline a request for recorded information from a public authority. |
 | [Government Grant Acquittal Report](government/grant-acquittal-report.md) | Acquit grant funds: spend against budget, outputs, and unspent balance. |
-| [Infrastructure Maintenance Request](government/infrastructure-maintenance-request.md) | [ ] |
+| [Infrastructure Maintenance Request](government/infrastructure-maintenance-request.md) | Request repair of public infrastructure with location and hazard detail. |
 | [Permit Application Cover Letter](government/permit-application-cover-letter.md) | Cover a permit application listing enclosures, fees, and contact. |
 | [Government Policy Briefing Note](government/policy-briefing-note-gov.md) | Brief a decision maker: issue, options, recommendation, and risks. |
 | [Public Consultation Response](government/public-consultation-response.md) | Respond to a government consultation question by question with evidence. |
@@ -530,7 +530,7 @@
 | Item | Description |
 |---|---|
 | [Air Conditioning Service Log Template](home-services/home-air-conditioning-service-log.md) | Log air conditioning servicing, filter changes, and faults for home systems. |
-| [Appliance Repair Request Template](home-services/home-appliance-repair-request.md) | [Fault description] |
+| [Appliance Repair Request Template](home-services/home-appliance-repair-request.md) | Request an appliance repair with model, fault symptoms, and warranty status. |
 | [Boiler Service Record (Admin) Template](home-services/home-boiler-service-record-admin.md) | Keep the administrative record of annual boiler servicing and safety checks. |
 | [Carpet Cleaning Booking Form Template](home-services/home-carpet-cleaning-booking-form.md) | Book carpet and upholstery cleaning with rooms, stains, and drying time planned. |
 | [Home Cleaning Service Booking Checklist Template](home-services/home-cleaning-service-checklist-booking.md) | Book a regular home clean with rooms, priorities, products, and access agreed. |
@@ -552,7 +552,7 @@
 | [Painter and Decorator Quote Brief Template](home-services/home-painter-decorator-quote-brief.md) | Brief a decorator for an accurate quote: rooms, surfaces, colours, and preparation. |
 | [Pest Control Visit Record Template](home-services/home-pest-control-visit-record.md) | Record pest control visits, areas treated, products used, and safety advice given. |
 | [Pet Sitting Instructions (Home Visit) Template](home-services/home-pet-sitting-instructions-home.md) | Leave a pet sitter feeding, walking, medication, and vet details for home visits. |
-| [Plumber Job Sheet Template](home-services/home-plumber-job-sheet.md) | [Job description] |
+| [Plumber Job Sheet Template](home-services/home-plumber-job-sheet.md) | Record a plumbing job: fault, parts used, tests done, and guarantee given. |
 | [Home Removal Quote Brief Template](home-services/home-removal-moving-quote-brief.md) | Brief a removal company accurately: property size, access, packing, and dates. |
 | [Roof Inspection Request Template](home-services/home-roof-inspection-request.md) | Request a roof inspection with known leaks, age, access, and photo report wanted. |
 | [Home Security Alarm Service Log Template](home-services/home-security-alarm-service-log.md) | Log alarm servicing, battery changes, codes changed, and false alarm causes. |
@@ -570,7 +570,7 @@
 | [Guest Feedback Response](hospitality/guest-feedback-response.md) | Reply to a guest review or survey with thanks, specifics, and action taken. |
 | [Hotel Check-In Welcome Card](hospitality/hotel-checkin-welcome-card.md) | Give arriving guests the essentials: wifi, breakfast, checkout, and help contacts. |
 | [Housekeeping Room Inspection](hospitality/housekeeping-room-inspection.md) | Inspect a cleaned room against standard before releasing it for sale. |
-| [Hotel Lost and Found Log](hospitality/lost-and-found-log-hotel.md) | [colour, brand, distinguishing marks] |
+| [Hotel Lost and Found Log](hospitality/lost-and-found-log-hotel.md) | Log found items, storage, guest contact, and disposal dates. |
 | [Menu Costing Sheet](hospitality/menu-costing-sheet.md) | Cost a dish ingredient by ingredient to set a profitable menu price. |
 | [Minibar Restock Sheet](hospitality/minibar-restock-sheet.md) | Record minibar consumption and restocking by room for billing accuracy. |
 | [Restaurant Reservation Book Entry](hospitality/restaurant-reservation-book-entry.md) | Record a table booking with occasion, allergies, and confirmation status. |
@@ -859,8 +859,8 @@
 |---|---|
 | [Archive Footage Log](media-production/archive-footage-log.md) | Log archive clips used with source, licence, and timecodes. |
 | [Broadcast Delivery Spec Sheet](media-production/broadcast-delivery-spec-sheet.md) | Check a programme file against broadcaster technical delivery requirements. |
-| [Casting Brief](media-production/casting-brief.md) | [ ] |
-| [Colour Grade Brief](media-production/colour-grade-brief.md) | [ ] |
+| [Casting Brief](media-production/casting-brief.md) | Brief casting for a role: character, look, skills, dates, and fee. |
+| [Colour Grade Brief](media-production/colour-grade-brief.md) | Brief a colourist on look, references, and technical deliverables. |
 | [Editing Decision List](media-production/editing-decision-list.md) | Record edit decisions, selects, and versions through post-production. |
 | [Interview Release Form Outline](media-production/interview-release-form-outline.md) | Outline consent for recording and using an interview contribution. |
 | [Location Release Log](media-production/location-release-log.md) | Track location permissions, fees, and restrictions for filming. |
@@ -896,7 +896,7 @@
 | [Nonprofit Annual Report Outline](nonprofit/annual-report-outline-nonprofit.md) | Outline an annual report: impact, finances, governance, and thanks. |
 | [Beneficiary Intake Form](nonprofit/beneficiary-intake-form.md) | Register a beneficiary needs, eligibility, and consent to support. |
 | [Nonprofit Board Meeting Agenda](nonprofit/board-meeting-agenda-nonprofit.md) | Set a board agenda with papers, decisions needed, and timings. |
-| [Charity Auction Lot Sheet](nonprofit/charity-auction-lot-sheet.md) | [ ] |
+| [Charity Auction Lot Sheet](nonprofit/charity-auction-lot-sheet.md) | Describe an auction lot with donor, reserve, and winning bid record. |
 | [Community Needs Assessment](nonprofit/community-needs-assessment.md) | Assess community needs with evidence before designing a service. |
 | [Donation Acknowledgement Letter](nonprofit/donation-acknowledgement-letter.md) | Thank a donor and confirm amount, date, and tax receipt details. |
 | [Donor Stewardship Plan](nonprofit/donor-stewardship-plan.md) | Plan thanking, updating, and involving donors across the year. |
@@ -956,7 +956,7 @@
 | [Pet Feeding Schedule Chart Template](pets-animals/pet-feeding-schedule-chart.md) | Chart daily feeding amounts and times so every household member feeds consistently. |
 | [Fish Tank Water Test Log Template](pets-animals/pet-fish-tank-water-test-log.md) | Record aquarium water test results and actions taken to keep fish healthy. |
 | [Pet Foster Care Agreement (Admin) Template](pets-animals/pet-foster-care-agreement-admin.md) | Record foster care responsibilities, costs, vet access, and return arrangements. |
-| [Found Animal Report Form Template](pets-animals/pet-found-animal-report-form.md) | [Species and description] |
+| [Found Animal Report Form Template](pets-animals/pet-found-animal-report-form.md) | Record a found animal safely and route it to a vet, shelter, or owner via microchip. |
 | [Pet Grooming Appointment Record Template](pets-animals/pet-grooming-appointment-record.md) | Record grooming appointments, coat condition, style, and behaviour notes. |
 | [Horse Stable Daily Check Template](pets-animals/pet-horse-stable-daily-check.md) | Record daily stable checks: feed, water, turnout, rugs, and health observations. |
 | [Pet Insurance Claim Admin Summary Template](pets-animals/pet-insurance-claim-admin-summary.md) | Prepare a pet insurance claim with vet invoices, dates, and policy details. |
@@ -1040,7 +1040,7 @@
 | [Customs Import Document Checklist](professions-deep/customs-import-document-checklist.md) | Check import documents, origin, licences, valuation before entry. |
 | [Customs Traveller Goods Assessment Sheet](professions-deep/customs-traveller-goods-assessment-sheet.md) | Record allowance calculation, valuation, and appeal information given. |
 | [Dairy Milking Routine Audit Sheet](professions-deep/dairy-milking-routine-audit-sheet.md) | Audit milking routine steps for mastitis prevention. |
-| [Data Breach Triage Record](professions-deep/data-breach-triage-record.md) | [ ] |
+| [Data Breach Triage Record](professions-deep/data-breach-triage-record.md) | Record breach containment, evidence, risk, notification deadlines to verify. |
 | [Debt Counsellor Budget Review Sheet](professions-deep/debt-counsellor-budget-review-sheet.md) | Record household budget, priority debts, options discussed, client choices. |
 | [Detective Witness Interview Plan Sheet](professions-deep/detective-witness-interview-plan-sheet.md) | Plan and record a non-leading witness interview. |
 | [Dietitian Meal Framework Worksheet](professions-deep/dietitian-meal-framework-worksheet.md) | Build a culturally adapted meal framework with clinician questions. |
@@ -1063,7 +1063,7 @@
 | [Harbour Mooring Allocation Record](professions-deep/harbour-mooring-allocation-record.md) | Record mooring vacancies, criteria, offers, and appeals. |
 | [HVAC Refrigerant Leak Search Record](professions-deep/hvac-refrigerant-leak-search-record.md) | Record systematic leak search sections, methods, and repairs. |
 | [Immigration Document Checklist Letter Sheet](professions-deep/immigration-document-checklist-letter-sheet.md) | Track documents requested, received, and format requirements. |
-| [Jeweller Ring Resize Consent Form](professions-deep/jeweller-ring-resize-consent-form.md) | [ ] |
+| [Jeweller Ring Resize Consent Form](professions-deep/jeweller-ring-resize-consent-form.md) | Record resize risks explained and customer consent before work. |
 | [Laboratory Sample Rejection Notice](professions-deep/laboratory-sample-rejection-notice.md) | Notify ward of rejected samples, criteria, and recollection steps. |
 | [Landscaper Garden Build Programme](professions-deep/landscaper-garden-build-programme.md) | Programme garden build trades in dependency order. |
 | [Lifeguard Pool Rotation And Check Sheet](professions-deep/lifeguard-pool-rotation-and-check-sheet.md) | Plan lifeguard zones, rotations, equipment checks, and incidents. |
@@ -1111,7 +1111,7 @@
 | [Sonographer Appointment Preparation Sheet](professions-deep/sonographer-appointment-preparation-sheet.md) | Prepare patients for scan type with fasting, clothing, and chaperone notes. |
 | [Speech Therapy Home Practice Sheet](professions-deep/speech-therapy-home-practice-sheet.md) | Give families short daily practice with exact prompts and success signs. |
 | [Stage Manager Cue Sheet](professions-deep/stage-manager-cue-sheet.md) | Call show cues with standbys, cue lights, and show-stop wording. |
-| [Stunt Risk Assessment Sheet](professions-deep/stunt-risk-assessment-sheet.md) | [ ] |
+| [Stunt Risk Assessment Sheet](professions-deep/stunt-risk-assessment-sheet.md) | Assess stunt rehearsal progression, protection, medical cover, stop authority. |
 | [Subtitler Quality Review Sheet](professions-deep/subtitler-quality-review-sheet.md) | Review subtitles for reading speed, line breaks, speaker ID, captions. |
 | [Surveyor Boundary Evidence Summary Sheet](professions-deep/surveyor-boundary-evidence-summary-sheet.md) | Summarise deed, physical, and measured boundary evidence. |
 | [Tailor Fitting Record Card](professions-deep/tailor-fitting-record-card.md) | Record suit fitting observations and alterations stage by stage. |
@@ -1122,7 +1122,7 @@
 | [Tour Guide Site Stop Script Sheet](professions-deep/tour-guide-site-stop-script-sheet.md) | Prepare accurate, respectful script for a difficult history stop. |
 | [Trademark Clearance Summary Sheet](professions-deep/trademark-clearance-summary-sheet.md) | Summarise search results, similarity risks, filing options by jurisdiction. |
 | [Train Possession Working Notice](professions-deep/train-possession-working-notice.md) | Notify staff of single-line working during engineering possession. |
-| [Underwriter Risk Information Request](professions-deep/underwriter-risk-information-request.md) | [ ] |
+| [Underwriter Risk Information Request](professions-deep/underwriter-risk-information-request.md) | Request missing risk information with reasons before quoting. |
 | [Voice Actor Audition Submission Checklist](professions-deep/voice-actor-audition-submission-checklist.md) | Check home studio audition recording, slate, takes, file naming. |
 | [Warehouse Slotting Review Sheet](professions-deep/warehouse-slotting-review-sheet.md) | Review product slotting by velocity, weight, pick path, replenishment. |
 | [Watchmaker Service Report Card](professions-deep/watchmaker-service-report-card.md) | Report watch service findings, parts, and timing results. |
@@ -1206,11 +1206,11 @@
 | [Lab Equipment Calibration Record Template](science-lab/lab-equipment-calibration-record.md) | Show when an instrument was calibrated, against what standard, and whether it passed. |
 | [Lab Experiment Protocol Template](science-lab/lab-experiment-protocol.md) | Plan a repeatable experiment with variables, controls, steps, and success criteria before any work begins. |
 | [Field Sampling Plan Template](science-lab/lab-field-sampling-plan.md) | Plan where, when, and how field samples will be collected, labelled, and transported. |
-| [Fossil Find Record Form Template](science-lab/lab-fossil-find-record-form.md) | [Location description] |
+| [Fossil Find Record Form Template](science-lab/lab-fossil-find-record-form.md) | Record where a fossil was found, its condition, and who was notified, before moving it. |
 | [Lab Freezer Temperature Monitoring Log Template](science-lab/lab-freezer-temperature-monitoring-log.md) | Record daily freezer temperatures and actions taken when readings are out of range. |
 | [Greenhouse Experiment Record Template](science-lab/lab-greenhouse-experiment-record.md) | Track a plant growth experiment with treatments, watering, and measured outcomes. |
 | [Lab Incident and Near-Miss Report Template](science-lab/lab-incident-near-miss-report.md) | Record what happened, immediate actions, and lessons so the same event is less likely to recur. |
-| [Insect Survey Record Sheet Template](science-lab/lab-insect-survey-record-sheet.md) | [Habitat description] |
+| [Insect Survey Record Sheet Template](science-lab/lab-insect-survey-record-sheet.md) | Record insects observed on a transect or trap check without harming protected species. |
 | [Lab Instrument Booking Schedule Template](science-lab/lab-instrument-booking-schedule.md) | Coordinate shared instrument bookings fairly with setup, run, and clean-up time. |
 | [Microscope Maintenance Log Template](science-lab/lab-microscope-maintenance-log.md) | Track cleaning, faults, lamp or bulb changes, and service visits for each microscope. |
 | [Peer Review of Experiment Notes Template](science-lab/lab-peer-review-of-experiment-notes.md) | Review another researcher notes for clarity, repeatability, and missing controls. |
@@ -1286,18 +1286,18 @@
 
 | Item | Description |
 |---|---|
-| [Task <ID> — <title>](agent-task-template.md) |  |
-| [Comparison — <decision>](comparison-table-template.md) | Winner and the deciding reason. Who should pick the runner-up instead. |
-| [Connector: <service name>](connector-template.md) | What this connector lets the agent do, in one paragraph. |
-| [Content Brief — <piece / series>](content-brief-template.md) |  |
-| [Decision Log](decision-log-template.md) | One row per decision. When a decision changes, add a new row and mark the old one superseded — never silently  |
-| [Delivery Report — <task ID / title>](delivery-report-template.md) | What this delivery does, in testable sentences. |
-| [Meeting — <title> — <date>](meeting-template.md) | Questions not settled, and what evidence or person settles each. |
-| [Project Plan — <name>](project-plan-template.md) | One sentence: what exists when this is done, and how "done" is measured. |
-| [Release Checklist — <product> <version>](release-checklist-template.md) | How to revert if the release breaks, and who can trigger it. |
-| [Research Report — <question>](research-report-template.md) | The decisive answer in two or three sentences, or the exact gap that prevents one. |
-| [Risk Register — <project>](risk-register-template.md) |  |
-| [Skill Name](skill-template.md) | One sentence — what it does and when to use it. The description decides when the skill is picked, so name the  |
+| [Task <ID> — <title>](agent-task-template.md) | Agent task template: one named owner, scope, evidence required and done criteria. |
+| [Comparison — <decision>](comparison-table-template.md) | Comparison table template for a decision: use case, budget, checked date and options side by side. |
+| [Connector: <service name>](connector-template.md) | Connector guide template: what connecting a service enables, setup, approval and limits. |
+| [Content Brief — <piece / series>](content-brief-template.md) | Content brief template: audience, goal, key points, format and approval before publishing. |
+| [Decision Log](decision-log-template.md) | One row per decision. When a decision changes, add a new row and mark the old one superseded — never silently edit history, and correct every document that states the old decision. |
+| [Delivery Report — <task ID / title>](delivery-report-template.md) | Delivery report template: what shipped, measured evidence, what is NOT TESTED and next steps. |
+| [Meeting — <title> — <date>](meeting-template.md) | Meeting notes template: agenda, decisions, owners and follow-up actions with dates. |
+| [Project Plan — <name>](project-plan-template.md) | Project plan template: goal, scope, milestones, owners, risks and evidence of done. |
+| [Release Checklist — <product> <version>](release-checklist-template.md) | Release checklist template: version, counts, gates, publish steps and post-release verification. |
+| [Research Report — <question>](research-report-template.md) | Research report template: question, sources, findings, uncertainty and recommendation. |
+| [Risk Register — <project>](risk-register-template.md) | Risk register template: risk, likelihood, impact, mitigation, owner and status per row. |
+| [Skill Name](skill-template.md) | SKILL.md template: frontmatter, when to use, steps, limits and verification for a new skill. |
 
 ## trades (13)
 

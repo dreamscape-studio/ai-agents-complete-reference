@@ -1,6 +1,7 @@
 ---
 name: content-writing
 description: Write publishable content (posts, scripts, articles, captions) in a defined voice with required disclosures. Use for any text meant for an audience.
+license: MIT
 ---
 
 # Content Writing

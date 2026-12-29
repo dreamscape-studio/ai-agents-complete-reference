@@ -1,6 +1,7 @@
 ---
 name: inventory-valuation-basics
 description: "Use to explain FIFO, LIFO where permitted, and weighted average valuation."
+license: MIT
 ---
 
 # Inventory Valuation Basics

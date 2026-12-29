@@ -1,6 +1,7 @@
 ---
 name: business-continuity-plan
 description: "Use to plan how essential operations continue during disruption."
+license: MIT
 ---
 
 # Business Continuity Plan

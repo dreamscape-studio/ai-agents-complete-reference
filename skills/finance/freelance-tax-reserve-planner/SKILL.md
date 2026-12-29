@@ -1,6 +1,7 @@
 ---
 name: freelance-tax-reserve-planner
 description: "Use to reserve a percentage of freelance income for tax and avoid surprises."
+license: MIT
 ---
 
 # Freelance Tax Reserve Planner

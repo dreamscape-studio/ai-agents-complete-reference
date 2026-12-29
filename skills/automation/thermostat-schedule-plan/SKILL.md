@@ -1,6 +1,7 @@
 ---
 name: thermostat-schedule-plan
 description: "Use when planning heating and cooling schedules for comfort and efficiency."
+license: MIT
 ---
 
 # Thermostat Schedule Plan

@@ -1,6 +1,7 @@
 ---
 name: vlog-planning
 description: "Use when planning vlogs with a story arc instead of random clips."
+license: MIT
 ---
 
 # Vlog Planning

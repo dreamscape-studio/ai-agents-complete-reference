@@ -1,6 +1,7 @@
 ---
 name: mood-board-creation
 description: "Use when assembling a mood board to align on visual direction before design starts."
+license: MIT
 ---
 
 # Mood Board Creation

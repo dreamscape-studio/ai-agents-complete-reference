@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     util=a.booked_hours/a.available_hours*100
-    return f"utilisation: {util:.1f}%\nidle hours: {a.available_hours-a.booked_hours:.1f}\nbooked per room: {a.booked_hours/a.rooms:.1f} h" 
+    return f"utilisation: {util:.1f}%\nidle hours: {a.available_hours-a.booked_hours:.1f}\nbooked per room: {a.booked_hours/a.rooms:.1f} h"
 
 
 def main():

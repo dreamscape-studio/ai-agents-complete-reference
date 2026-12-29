@@ -1,6 +1,6 @@
 ---
 name: doti-support-escalation-continuity-routine
-description: Support Escalation: Continuity Routine for Doti, grounded in documented capabilities checked 2026-12-25.
+description: "Support Escalation: Continuity Routine for Doti, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Support Escalation: Continuity Routine

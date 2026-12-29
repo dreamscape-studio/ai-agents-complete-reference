@@ -2,7 +2,7 @@
 
 [All packs](../README.md) | [Repository home](../../README.md)
 
-80 original MIT skills for Open Interpreter, checked 2026-12-28. Install with:
+80 original MIT skills for Open Interpreter, checked 2026-12-29. Install with:
 
 `python3 tools/agentref.py install open-interpreter --target ./agent-skills`
 

@@ -1,6 +1,7 @@
 ---
 name: board-meeting-pack-builder
 description: "Use to assemble a board pack that enables decisions, not just reporting."
+license: MIT
 ---
 
 # Board Meeting Pack Builder

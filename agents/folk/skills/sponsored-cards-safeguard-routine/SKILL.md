@@ -1,6 +1,6 @@
 ---
 name: folk-sponsored-cards-safeguard-routine
-description: Sponsored Cards on Free Accounts: Safeguard Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Sponsored Cards on Free Accounts: Safeguard Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Sponsored Cards on Free Accounts: Safeguard Routine

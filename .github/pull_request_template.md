@@ -5,6 +5,10 @@
 - [ ] New skill / script / template / bundle
 - [ ] Documentation fix or expansion
 - [ ] Correction of a wrong or outdated claim
+- [ ] New agent reference
+- [ ] Data / pricing update
+- [ ] Site / graphics
+- [ ] UI translation
 
 ## Checklist
 

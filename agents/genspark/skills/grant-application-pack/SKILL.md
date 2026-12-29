@@ -1,6 +1,6 @@
 ---
 name: genspark-grant-application-pack
-description: Use Genspark to produce a grant application pack: narrative draft, budget sheet and eligibility checklist, with credit budgeting and source checking built in.
+description: "Use Genspark to produce a grant application pack: narrative draft, budget sheet and eligibility checklist, with credit budgeting and source checking built in."
 ---
 
 # Grant Application Pack with Genspark

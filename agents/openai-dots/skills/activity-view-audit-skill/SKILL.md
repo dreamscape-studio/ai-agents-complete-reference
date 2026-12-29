@@ -1,6 +1,6 @@
 ---
 name: activity-view-audit-skill
-description: Skill: Activity View audit for OpenAI dots — reviewing what a dot actually did between conversations. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: Activity View audit for OpenAI dots — reviewing what a dot actually did between conversations. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: Activity View audit — OpenAI dots

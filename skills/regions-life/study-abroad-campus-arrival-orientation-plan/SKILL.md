@@ -1,6 +1,6 @@
 ---
 name: study-abroad-campus-arrival-orientation-plan
-description: Plan campus arrival: registration, orientation, housing check-in, and essentials shopping.
+description: "Plan campus arrival: registration, orientation, housing check-in, and essentials shopping."
 license: MIT
 ---
 

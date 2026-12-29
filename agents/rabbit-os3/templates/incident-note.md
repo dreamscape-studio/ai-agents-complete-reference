@@ -27,3 +27,16 @@ Fill every field before delegating; an empty approval-gate, revocation or eviden
 
 ---
 Original writing for this reference under the repository MIT licence. Product names belong to their owners; no affiliation implied.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | incident note |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

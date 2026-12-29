@@ -1,6 +1,7 @@
 ---
 name: offboarding-checklist-automation
 description: "Use when revoking access and recovering assets when people leave."
+license: MIT
 ---
 
 # Employee Offboarding Checklist Automation

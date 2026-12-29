@@ -1,6 +1,7 @@
 ---
 name: daily-priority-planner
 description: "Use to pick the day's top priorities from a longer task list."
+license: MIT
 ---
 
 # Daily Priority Planner

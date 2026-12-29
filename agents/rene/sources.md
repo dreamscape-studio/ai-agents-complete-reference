@@ -16,10 +16,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://rene.co/>
-- <https://rene.co/faq>
-- <https://rene.co/terms>
-- <https://rene.co/privacy>
 
 ## Method and honesty notes
 

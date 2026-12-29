@@ -1,6 +1,6 @@
 ---
 name: animator-career-path
-description: "Plan entry and progression as a animator, covering the entry route, core tools, and character animation and motion design."
+description: "Plan entry and progression as an animator, covering the entry route, core tools, and character animation and motion design."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / creative media
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Animator in creative media, especially around character animation and motion design. Use it to turn the entry route (animation degree or showreel route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Animator in creative media, especially around character animation and motion design. Use it to turn the entry route (animation degree or showreel route) into dated milestones with supervised evidence.
 
 ## Inputs
 

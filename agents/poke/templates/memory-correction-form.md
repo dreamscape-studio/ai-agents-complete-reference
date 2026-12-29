@@ -11,10 +11,10 @@ Memory Correction Form
 Purpose: Structured corrections to Poke's memory.
 Fields: Wrong fact, correct fact, deletions, additions
 
-- Quote the wrong version: 
-- State replacement plainly: 
-- List deletions separately: 
-- Request confirmation: 
+- Quote the wrong version:
+- State replacement plainly:
+- List deletions separately:
+- Request confirmation:
 Guardrail: Vague corrections create duplicate memories.
 Result wanted: Clean memory
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | memory correction form |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

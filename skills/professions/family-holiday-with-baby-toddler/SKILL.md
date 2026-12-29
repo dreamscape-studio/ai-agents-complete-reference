@@ -1,6 +1,6 @@
 ---
 name: family-holiday-with-baby-toddler
-description: Plan travel with a baby or toddler: sleep, feeding, kit, and realistic days.
+description: "Plan travel with a baby or toddler: sleep, feeding, kit, and realistic days."
 license: MIT
 ---
 

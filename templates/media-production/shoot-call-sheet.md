@@ -40,13 +40,13 @@ Call cast and crew with times, location, schedule, and contacts for a shoot day.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Name
@@ -65,13 +65,13 @@ Call cast and crew with times, location, schedule, and contacts for a shoot day.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

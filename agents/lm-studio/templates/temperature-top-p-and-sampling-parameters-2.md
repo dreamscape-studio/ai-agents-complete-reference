@@ -1,24 +1,23 @@
-# LM Studio — Temperature top-p and sampling parameters (template)
+# LM Studio — Temperature top-p and sampling parameters (advanced variant) (template)
 
 [LM Studio overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
 ## Why this matters for LM Studio
 
-LM Studio is free proprietary desktop app for macOS, Windows and Linux to download, chat with and serve open-weight LLMs locally, plus headless daemon, CLI and SDKs. This template guide is written for that shape and ties directly to your temperature top-p and sampling parameters work: use the documented surface, not a demo. Checked 2026-12-27; unconfirmed product claims are marked NOT VERIFIED.
+LM Studio is free proprietary desktop app for macOS, Windows and Linux to download, chat with and serve open-weight LLMs locally, plus headless daemon, CLI and SDKs. This template guide is written for that shape and ties directly to your temperature top-p and sampling parameters — advanced variant work: use the documented surface, not a demo. Checked 2026-12-29; unconfirmed product claims are marked NOT VERIFIED.
 
 ## Inputs
 
-- Your current temperature top-p and sampling parameters setup and one recent real example
+- Your current temperature top-p and sampling parameters — advanced variant setup and one recent real example
 - The outcome you want, with a date and a cost or time ceiling
 - What must never happen without your explicit approval
 
 ## Steps
 
-1. State the goal for temperature top-p and sampling parameters in one sentence, with constraints and a deadline.
-2. Prepare the inputs only you know; remove secrets and other people's private data.
-3. Run a small first pass with LM Studio and read the result critically.
-4. Correct course explicitly: name what to keep and what to change.
-5. Save the useful output where you will actually find it again.
+1. Revisit temperature top-p and sampling parameters after the basic pass works: name what still fails or costs too much.
+2. Add the hard cases: missing inputs, conflicting sources, tight deadlines.
+3. Tighten the approval gate for the advanced variant and log every override.
+4. Compare against the basic version on the same real example and keep the better one.
 
 ## Approval gate
 
@@ -36,3 +35,23 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Hardware-bound quality and speed: small local models are far weaker than frontier cloud models at tool calling and long-context reasoning
 - macOS requires Apple Silicon; Windows needs AVX2 with 16GB+ RAM recommended; Linux ships as AppImage
 - Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Temperature top-p and sampling parameters |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |
+
+## Hard cases for this variant
+
+- **Missing input:** the key fact for temperature top-p and sampling parameters is absent — ask once, name exactly what is missing, do not guess it.
+- **Conflicting sources:** two sources disagree — show both, rank by source priority, escalate the tie.
+- **Tight deadline:** state what can be done safely in the time left and what must wait.
+- **Approval pressure:** a committing step is requested without a clear yes — stop at the gate and log the override request.

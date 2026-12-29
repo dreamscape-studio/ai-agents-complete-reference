@@ -1,6 +1,7 @@
 ---
 name: street-photography-walk
 description: "Use when planning a street photography session with themes, routes, and etiquette."
+license: MIT
 ---
 
 # Street Photography Walk

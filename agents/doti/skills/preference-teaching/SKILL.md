@@ -1,6 +1,6 @@
 ---
 name: doti-preference-teaching
-description: Preference Teaching with Doti, the texting AI assistant. Use when: Doti keeps choosing defaults you do not like.
+description: "Preference Teaching with Doti, the texting AI assistant. Use when: Doti keeps choosing defaults you do not like."
 ---
 
 # Preference Teaching (Doti)

@@ -1,6 +1,7 @@
 ---
 name: org-chart-designer
 description: "Use to design reporting lines and spans of control for a team or company."
+license: MIT
 ---
 
 # Org Chart Designer

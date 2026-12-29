@@ -1,6 +1,7 @@
 ---
 name: quarterly-okrs-planner
 description: "Use to set quarterly objectives and key results that are measurable."
+license: MIT
 ---
 
 # Quarterly OKRs Planner

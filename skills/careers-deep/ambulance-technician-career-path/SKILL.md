@@ -1,6 +1,6 @@
 ---
 name: ambulance-technician-career-path
-description: "Plan entry and progression as a ambulance technician, covering the entry route, core tools, and patient assessment support and safe transport."
+description: "Plan entry and progression as an ambulance technician, covering the entry route, core tools, and patient assessment support and safe transport."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / emergency care
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Ambulance Technician in emergency care, especially around patient assessment support and safe transport. Use it to turn the entry route (ambulance apprenticeship route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Ambulance Technician in emergency care, especially around patient assessment support and safe transport. Use it to turn the entry route (ambulance apprenticeship route) into dated milestones with supervised evidence.
 
 ## Inputs
 

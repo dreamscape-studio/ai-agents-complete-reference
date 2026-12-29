@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     week=int(a.dot_code[:2]); year=2000+int(a.dot_code[2:])
-    return f"manufactured: week {week} of {year}\nage years approx: {a.current_year-year}\nreplace guidance (6+ years): {a.current_year-year>=6}" 
+    return f"manufactured: week {week} of {year}\nage years approx: {a.current_year-year}\nreplace guidance (6+ years): {a.current_year-year>=6}"
 
 
 def main():

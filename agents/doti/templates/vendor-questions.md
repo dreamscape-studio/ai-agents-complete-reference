@@ -19,3 +19,16 @@ API or MCP access?
 
 ## Note
 Until answered, these remain NOT VERIFIED.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | vendor questions |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

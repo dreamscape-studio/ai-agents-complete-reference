@@ -40,3 +40,15 @@ For Khoj specifically: maintenance mode: only bug fixes and targeted high-value 
 - AGPL-3.0 copyleft: network-facing modified deployments must offer source; unsuitable for closed embedding without advice
 - Vendor capability claims are documented claims, not independent tests;
   verify on low-stakes work first. NOT VERIFIED where marked.
+
+## Copy-ready prompt
+
+```text
+Help me with data export.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

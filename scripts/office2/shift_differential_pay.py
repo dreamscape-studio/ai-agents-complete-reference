@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     extra=a.hourly_rate*a.premium_percent/100*a.night_hours
-    return f"premium per hour: {a.hourly_rate*a.premium_percent/100:.2f}\nextra pay: {extra:.2f}\nnight hours total: {a.hourly_rate*a.night_hours+extra:.2f}" 
+    return f"premium per hour: {a.hourly_rate*a.premium_percent/100:.2f}\nextra pay: {extra:.2f}\nnight hours total: {a.hourly_rate*a.night_hours+extra:.2f}"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: coaching-basketball-practice-plan
-description: Plan basketball practices: skills, decision-making, defence, and scrimmage.
+description: "Plan basketball practices: skills, decision-making, defence, and scrimmage."
 license: MIT
 ---
 

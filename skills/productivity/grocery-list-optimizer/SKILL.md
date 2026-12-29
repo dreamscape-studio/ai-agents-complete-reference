@@ -1,6 +1,7 @@
 ---
 name: grocery-list-optimizer
 description: "Use to build a grocery list that cuts cost and forgotten items."
+license: MIT
 ---
 
 # Grocery List Optimizer

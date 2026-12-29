@@ -1,6 +1,6 @@
 ---
 name: music-live-sound-engineering-basics
-description: Run live sound: gain structure, monitors, feedback control, mixing.
+description: "Run live sound: gain structure, monitors, feedback control, mixing."
 license: MIT
 ---
 

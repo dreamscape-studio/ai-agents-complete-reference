@@ -1,6 +1,7 @@
 ---
 name: tiktok-content-plan
 description: "Use to plan short-form video content with hooks, series, and posting rhythm."
+license: MIT
 ---
 
 # Tiktok Content Plan

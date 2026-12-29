@@ -1,6 +1,7 @@
 ---
 name: podcast-recording-setup
 description: "Use when setting up podcast recording for clean, consistent voice audio."
+license: MIT
 ---
 
 # Podcast Recording Setup

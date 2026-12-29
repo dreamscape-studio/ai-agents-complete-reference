@@ -1,6 +1,6 @@
 ---
 name: insurance-subrogation-file-organization
-description: Organize a subrogation file: liability evidence, recovery prospects, and cost log.
+description: "Organize a subrogation file: liability evidence, recovery prospects, and cost log."
 license: MIT
 ---
 

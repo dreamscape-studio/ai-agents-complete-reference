@@ -1,6 +1,6 @@
 ---
 name: doti-meal-week-planning
-description: Meal Week Planning with Doti, the texting AI assistant. Use when: Dinners need a plan that respects budget and preferences.
+description: "Meal Week Planning with Doti, the texting AI assistant. Use when: Dinners need a plan that respects budget and preferences."
 ---
 
 # Meal Week Planning (Doti)

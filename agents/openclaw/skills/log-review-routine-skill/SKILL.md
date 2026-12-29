@@ -1,6 +1,6 @@
 ---
 name: log-review-routine-skill
-description: Skill: log review routine for OpenClaw — reading Gateway logs for anomalies on a schedule. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: log review routine for OpenClaw — reading Gateway logs for anomalies on a schedule. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: log review routine — OpenClaw

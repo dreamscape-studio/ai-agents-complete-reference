@@ -51,7 +51,7 @@ and Issues are enabled for the repository.
    in `site/i18n.js`, which are translations of interface labels; the
    reference content itself stays English.
 6. Original work, or collected material under a clear permissive licence
-   (MIT, Apache-2.0, BSD, CC0) with source, author, and licence recorded.
+   (MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, CC0, or CC-BY-4.0 with attribution) with source, author, and licence recorded.
    Unclear licence means it does not go in.
 
 ## In this folder

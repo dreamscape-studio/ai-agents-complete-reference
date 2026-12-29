@@ -1,6 +1,7 @@
 ---
 name: term-sheet-glossary
 description: "Use to explain common term sheet clauses in plain language."
+license: MIT
 ---
 
 # Term Sheet Glossary

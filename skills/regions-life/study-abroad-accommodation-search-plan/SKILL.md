@@ -1,6 +1,6 @@
 ---
 name: study-abroad-accommodation-search-plan
-description: Search student accommodation safely: verification, contract terms, and scam checks.
+description: "Search student accommodation safely: verification, contract terms, and scam checks."
 license: MIT
 ---
 

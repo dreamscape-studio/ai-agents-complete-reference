@@ -1,6 +1,6 @@
 ---
 name: coaching-gymnastics-class-plan
-description: Plan gymnastics classes: apparatus rotation, progressions, conditioning.
+description: "Plan gymnastics classes: apparatus rotation, progressions, conditioning."
 license: MIT
 ---
 

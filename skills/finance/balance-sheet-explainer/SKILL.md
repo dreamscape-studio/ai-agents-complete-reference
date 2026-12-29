@@ -1,6 +1,7 @@
 ---
 name: balance-sheet-explainer
 description: "Use to explain assets, liabilities, and equity with a worked example."
+license: MIT
 ---
 
 # Balance Sheet Explainer

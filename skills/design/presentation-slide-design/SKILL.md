@@ -1,6 +1,7 @@
 ---
 name: presentation-slide-design
 description: "Use when designing a slide deck template and key slides for a talk or pitch."
+license: MIT
 ---
 
 # Presentation Slide Design

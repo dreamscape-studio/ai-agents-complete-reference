@@ -22,7 +22,7 @@ def run(a):
     if d>0: r=[(-a.b-math.sqrt(d))/(2*a.a),(-a.b+math.sqrt(d))/(2*a.a)]; kind="two real roots"
     elif d==0: r=[-a.b/(2*a.a)]; kind="one repeated root"
     else: r=[]; kind="complex roots"
-    return f"discriminant: {d:.6g}\nkind: {kind}\nroots: {r}" 
+    return f"discriminant: {d:.6g}\nkind: {kind}\nroots: {r}"
 
 
 def main():

@@ -1,6 +1,7 @@
 ---
 name: calendar-reminder-automation
 description: "Use when building reminder flows so events, deadlines, and preparations are never missed."
+license: MIT
 ---
 
 # Calendar Reminder Automation

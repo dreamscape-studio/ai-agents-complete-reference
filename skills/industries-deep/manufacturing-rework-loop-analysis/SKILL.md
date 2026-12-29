@@ -1,6 +1,6 @@
 ---
 name: manufacturing-rework-loop-analysis
-description: Analyse rework loops: where units cycle, what it costs, and how to break the loop.
+description: "Analyse rework loops: where units cycle, what it costs, and how to break the loop."
 license: MIT
 ---
 

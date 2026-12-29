@@ -1,6 +1,6 @@
 ---
 name: doti-fax-and-document-sending
-description: Fax and Document Sending with Doti, the texting AI assistant. Use when: Terms describe transmitting documents by fax at your direction.
+description: "Fax and Document Sending with Doti, the texting AI assistant. Use when: Terms describe transmitting documents by fax at your direction."
 ---
 
 # Fax and Document Sending (Doti)

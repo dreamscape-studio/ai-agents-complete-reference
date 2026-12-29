@@ -1,6 +1,6 @@
 ---
 name: painting-wallpapering-service-estimate
-description: Estimate wallpapering: rolls, pattern repeats, preparation, hanging.
+description: "Estimate wallpapering: rolls, pattern repeats, preparation, hanging."
 license: MIT
 ---
 

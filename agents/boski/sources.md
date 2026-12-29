@@ -17,9 +17,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://www.boski.com/llms-full.txt>
-- <https://www.boski.com/use-cases>
-- <https://www.boski.com/protection>
 
 ## Method and honesty notes
 

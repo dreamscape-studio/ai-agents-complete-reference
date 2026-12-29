@@ -20,7 +20,7 @@ def run(a):
     wn=math.sqrt(a.stiffness/a.mass); zeta=a.damping/(2*math.sqrt(a.stiffness*a.mass))
     wd=wn*math.sqrt(max(0,1-zeta*zeta))
     regime="underdamped" if zeta<1 else "critically/overdamped"
-    return f"natural freq rad/s: {wn:.6f} ({wn/(2*math.pi):.4f} Hz)\ndamping ratio: {zeta:.6f} ({regime})\ndamped freq rad/s: {wd:.6f}" 
+    return f"natural freq rad/s: {wn:.6f} ({wn/(2*math.pi):.4f} Hz)\ndamping ratio: {zeta:.6f} ({regime})\ndamped freq rad/s: {wd:.6f}"
 
 
 def main():

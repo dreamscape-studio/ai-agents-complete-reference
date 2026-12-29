@@ -1,6 +1,7 @@
 ---
 name: gift-selection-guide
 description: "Use when choosing gifts matched to the person, occasion, and budget."
+license: MIT
 ---
 
 # Gift Selection Guide

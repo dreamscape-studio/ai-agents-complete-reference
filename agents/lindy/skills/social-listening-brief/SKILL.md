@@ -1,6 +1,6 @@
 ---
 name: lindy-social-listening-brief
-description: Social listening brief with Lindy: summarising brand mentions with escalation rules.
+description: "Social listening brief with Lindy: summarising brand mentions with escalation rules."
 ---
 
 # Social listening brief — Lindy skill

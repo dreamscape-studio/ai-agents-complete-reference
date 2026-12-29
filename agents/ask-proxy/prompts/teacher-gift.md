@@ -33,3 +33,15 @@ Advice is not execution: booking, buying, sending messages to other people and c
 > Teacher appreciation is in two weeks. One thoughtful gift under $25 that is not another mug.
 
 Replace names, dates and budgets with yours. Add the lead time you want for any proactive follow-up.
+
+## Copy-ready prompt
+
+```text
+Help me with teacher gift.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

@@ -1,6 +1,7 @@
 ---
 name: travel-safety-prep
 description: "Use when preparing for safe travel: documents, money, health, and awareness."
+license: MIT
 ---
 
 # Travel Safety Preparation

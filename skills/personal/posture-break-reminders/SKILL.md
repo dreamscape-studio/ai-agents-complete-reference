@@ -1,6 +1,7 @@
 ---
 name: posture-break-reminders
 description: "Use when scheduling movement breaks during desk work to reduce stiffness."
+license: MIT
 ---
 
 # Posture Break Reminders

@@ -1,6 +1,6 @@
 ---
 name: theatre-standup-comedy-writing
-description: Write and test stand-up material: premises, punchlines, set structure.
+description: "Write and test stand-up material: premises, punchlines, set structure."
 license: MIT
 ---
 

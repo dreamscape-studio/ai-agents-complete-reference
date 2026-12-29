@@ -1,6 +1,6 @@
 ---
 name: doti-home-maintenance-planning
-description: Home Maintenance Planning with Doti, the texting AI assistant. Use when: Recurring home tasks need scheduling and service research.
+description: "Home Maintenance Planning with Doti, the texting AI assistant. Use when: Recurring home tasks need scheduling and service research."
 ---
 
 # Home Maintenance Planning (Doti)

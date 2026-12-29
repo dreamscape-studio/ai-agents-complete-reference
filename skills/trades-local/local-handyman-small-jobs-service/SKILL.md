@@ -1,6 +1,6 @@
 ---
 name: local-handyman-small-jobs-service
-description: Organise small home jobs: lists, hourly pricing, materials, and limits.
+description: "Organise small home jobs: lists, hourly pricing, materials, and limits."
 license: MIT
 ---
 

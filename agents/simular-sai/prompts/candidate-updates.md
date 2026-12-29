@@ -20,3 +20,15 @@ Propose candidate stage moves with evidence. Work on [machine name]. Steps: inbo
 
 ## Reviewing the result
 Every changed record appears in a change list (before, after, source) attached to the task. Refine in the task Chat, then consider Set as recurring only after a correct watched run.
+
+## Copy-ready prompt
+
+```text
+Help me with candidate updates.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

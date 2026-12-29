@@ -37,29 +37,10 @@ Index signed consent forms so the current version for each patient is findable.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Form title
-
-
-## Version
-
-
-## Signed date
-
-
-## Signed by
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Form title
@@ -75,10 +56,29 @@ Index signed consent forms so the current version for each patient is findable.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Form title
+
+
+## Version
+
+
+## Signed date
+
+
+## Signed by
+
+- [
+
+##
+
+
+##
 
 
 ## ]

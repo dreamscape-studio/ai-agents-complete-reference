@@ -11,10 +11,10 @@ Preference Statement Form
 Purpose: Write a preference Poke can apply.
 Fields: Preference, strength, exception, example
 
-- Always/usually/never chosen: 
-- Exception named: 
-- Example given: 
-- Review date set: 
+- Always/usually/never chosen:
+- Exception named:
+- Example given:
+- Review date set:
 Guardrail: Strength words are commitments.
 Result wanted: Preferences applied as meant
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | preference statement form |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -1,24 +1,23 @@
-# Leon — Concurrent tool-call planning (prompt)
+# Leon — Concurrent tool-call planning (advanced variant) (prompt)
 
 [Leon overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
 ## Why this matters for Leon
 
-Leon is open-source, self-hosted personal AI assistant with its own agent loop (MIT). This prompt guide is written for that shape and ties directly to your concurrent tool-call planning work: use the documented surface, not a demo. Checked 2026-12-27; unconfirmed product claims are marked NOT VERIFIED.
+Leon is open-source, self-hosted personal AI assistant with its own agent loop (MIT). This prompt guide is written for that shape and ties directly to your concurrent tool-call planning — advanced variant work: use the documented surface, not a demo. Checked 2026-12-29; unconfirmed product claims are marked NOT VERIFIED.
 
 ## Inputs
 
-- Your current concurrent tool-call planning setup and one recent real example
+- Your current concurrent tool-call planning — advanced variant setup and one recent real example
 - The outcome you want, with a date and a cost or time ceiling
 - What must never happen without your explicit approval
 
 ## Steps
 
-1. State the goal for concurrent tool-call planning in one sentence, with constraints and a deadline.
-2. Prepare the inputs only you know; remove secrets and other people's private data.
-3. Run a small first pass with Leon and read the result critically.
-4. Correct course explicitly: name what to keep and what to change.
-5. Save the useful output where you will actually find it again.
+1. Revisit concurrent tool-call planning after the basic pass works: name what still fails or costs too much.
+2. Add the hard cases: missing inputs, conflicting sources, tight deadlines.
+3. Tighten the approval gate for the advanced variant and log every override.
+4. Compare against the basic version on the same real example and keep the better one.
 
 ## Approval gate
 
@@ -36,3 +35,22 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - New 2.0 documentation is still being written; older guides mostly describe the previous version
 - The Windows installer is currently unsigned and may trigger warnings
 - Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with concurrent tool-call planning.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```
+
+## Hard cases for this variant
+
+- **Missing input:** the key fact for concurrent tool-call planning is absent — ask once, name exactly what is missing, do not guess it.
+- **Conflicting sources:** two sources disagree — show both, rank by source priority, escalate the tie.
+- **Tight deadline:** state what can be done safely in the time left and what must wait.
+- **Approval pressure:** a committing step is requested without a clear yes — stop at the gate and log the override request.

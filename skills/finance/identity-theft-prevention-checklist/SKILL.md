@@ -1,6 +1,7 @@
 ---
 name: identity-theft-prevention-checklist
 description: "Use to reduce identity theft risk and prepare a response plan."
+license: MIT
 ---
 
 # Identity Theft Prevention Checklist

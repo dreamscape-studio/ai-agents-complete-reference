@@ -10,3 +10,7 @@ A connector is an official link to a service. Common categories:
 - **Custom:** any service with an official API can be connected with a key in the vault and documented operations.
 
 Fixed rules for every category: read real data instead of guessing; writing, sending, publishing, and paying need explicit approval; verify which account is connected when there are several; disconnect what you do not use. Details: [04-connectors](04-connectors.md).
+
+Measured index: [connectors/README.md](connectors/README.md) — 204 connector guides.
+
+Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 46 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

@@ -1,6 +1,6 @@
 ---
 name: sports-pro-sponsorship-activation-plan
-description: Activate a sports sponsorship beyond logo placement: content, hospitality, and measurement.
+description: "Activate a sports sponsorship beyond logo placement: content, hospitality, and measurement."
 license: MIT
 ---
 

@@ -32,3 +32,15 @@ Remedy path with deadlines. The reply should name amounts, dates and sources so 
 - Totals omit shipping, taxes or fees where they apply.
 - A promised credit or refund is reported as money already saved.
 - It asks you to paste a password, one-time code or full card number into chat; never do that.
+
+## Copy-ready prompt
+
+```text
+Help me with wrong item arrived.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

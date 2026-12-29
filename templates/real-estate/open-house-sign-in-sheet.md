@@ -35,29 +35,10 @@ Collect visitor details and interest level at an open house.
 
 - [
 
-## 
+##
 
 
-## 
-
-
-## ]; Name
-
-
-## Phone / email
-
-
-## Agent?
-
-
-## Interest 1-5
-
-- [
-
-## 
-
-
-## 
+##
 
 
 ## ]; Name
@@ -73,10 +54,29 @@ Collect visitor details and interest level at an open house.
 
 - [
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Name
+
+
+## Phone / email
+
+
+## Agent?
+
+
+## Interest 1-5
+
+- [
+
+##
+
+
+##
 
 
 ## ]

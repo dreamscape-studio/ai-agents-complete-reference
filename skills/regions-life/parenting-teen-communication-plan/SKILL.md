@@ -1,6 +1,6 @@
 ---
 name: parenting-teen-communication-plan
-description: Build teen communication: listening habits, privacy respect, and hard-topic openings.
+description: "Build teen communication: listening habits, privacy respect, and hard-topic openings."
 license: MIT
 ---
 

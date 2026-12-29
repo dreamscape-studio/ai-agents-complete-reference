@@ -1,6 +1,7 @@
 ---
 name: evening-wind-down-routine
 description: "Use when designing an evening routine that eases the transition to sleep."
+license: MIT
 ---
 
 # Evening Wind-Down Routine

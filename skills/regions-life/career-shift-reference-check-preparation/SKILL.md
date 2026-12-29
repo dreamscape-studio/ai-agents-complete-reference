@@ -1,6 +1,6 @@
 ---
 name: career-shift-reference-check-preparation
-description: Prepare references: selection, briefing, consent, and timing with offers.
+description: "Prepare references: selection, briefing, consent, and timing with offers."
 license: MIT
 ---
 

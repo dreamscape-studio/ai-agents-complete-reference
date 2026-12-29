@@ -1,6 +1,6 @@
 ---
 name: genspark-deliverable-export-handover
-description: Use Genspark to produce an export handover pack: final files, editable sources, credits spent and open risks, with credit budgeting and source checking built in.
+description: "Use Genspark to produce an export handover pack: final files, editable sources, credits spent and open risks, with credit budgeting and source checking built in."
 ---
 
 # Deliverable Export Handover with Genspark

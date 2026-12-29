@@ -1,6 +1,7 @@
 ---
 name: account-plan-builder
 description: "Use to plan growth and defence of a key customer account."
+license: MIT
 ---
 
 # Account Plan Builder

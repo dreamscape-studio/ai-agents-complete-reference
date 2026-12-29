@@ -1,6 +1,7 @@
 ---
 name: morning-routine-design
 description: "Use when designing a realistic morning routine that fits wake time, family, and commute."
+license: MIT
 ---
 
 # Morning Routine Design

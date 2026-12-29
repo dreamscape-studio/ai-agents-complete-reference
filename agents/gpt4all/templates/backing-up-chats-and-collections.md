@@ -36,3 +36,16 @@ Spending, sending in your name, deleting data or changing accounts waits for you
 - Newer GGUF architectures released after its bundled backend may fail to load, and the curated model catalog can lag current releases
 - Quality and speed are bounded by local hardware; larger models need substantial RAM or VRAM and CPU-only generation can be slow
 - Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Backing Up Chats And Collections |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

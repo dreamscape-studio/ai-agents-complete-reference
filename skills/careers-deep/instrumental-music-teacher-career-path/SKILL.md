@@ -1,6 +1,6 @@
 ---
 name: instrumental-music-teacher-career-path
-description: "Plan entry and progression as a instrumental music teacher, covering the entry route, core tools, and one-to-one lessons and graded exam preparation."
+description: "Plan entry and progression as an instrumental music teacher, covering the entry route, core tools, and one-to-one lessons and graded exam preparation."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / education
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Instrumental Music Teacher in education, especially around one-to-one lessons and graded exam preparation. Use it to turn the entry route (music degree or diploma plus teaching experience) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Instrumental Music Teacher in education, especially around one-to-one lessons and graded exam preparation. Use it to turn the entry route (music degree or diploma plus teaching experience) into dated milestones with supervised evidence.
 
 ## Inputs
 

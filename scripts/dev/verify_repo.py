@@ -17,6 +17,7 @@ Usage: python3 scripts/dev/verify_repo.py [repo-root]
 Exit code 0 = all checks passed (warnings may still be printed),
 1 = at least one failure.
 """
+import json
 import os
 import pathlib
 import re
@@ -238,6 +239,36 @@ def check_release_completeness(root, version=None):
     return failures, warnings
 
 
+def check_descriptions(root):
+    """Catalog/index descriptions must not be backlinks, slugs, or raw truncations."""
+    failures = []
+    catalog = root / "catalog.json"
+    if catalog.exists():
+        try:
+            items = json.loads(catalog.read_text()).get("items", [])
+        except Exception:
+            items = []
+        for it in items:
+            desc = it.get("description", "")
+            if desc.startswith("[\u2190"):
+                failures.append(f"catalog description is a backlink: {it.get('path')}")
+            if not desc.strip() or desc.strip() in ("<!--", "[ ]", "[]"):
+                failures.append(f"catalog description empty/placeholder: {it.get('path')}")
+            if desc.lstrip().startswith(('\"\"\"', "<!--", "import ", "set -")):
+                failures.append(f"catalog description is code/comment: {it.get('path')}")
+            if "____" in desc:
+                failures.append(f"catalog description is a form line: {it.get('path')}")
+            if len(desc) == 110 and desc[-1] not in ".!?\u2026":
+                failures.append(f"catalog description truncated at 110 chars: {it.get('path')}")
+    cap = root / "docs/capabilities/README.md"
+    if cap.exists():
+        for line in cap.read_text(errors="ignore").splitlines():
+            m = re.match(r"\| \[[^\]]+\]\(([a-z0-9-]+)\.md\) \| ([^|]+) \|", line)
+            if m and m.group(2).strip() == m.group(1):
+                failures.append(f"capabilities index description is a slug: {m.group(1)}")
+    return failures
+
+
 def main():
     root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
     files = list(iter_files(root))
@@ -248,6 +279,7 @@ def main():
         "README counts": check_badges(root),
         "indexes": check_indexes(root),
         "no stale counts": check_no_stale_counts(root),
+        "descriptions": check_descriptions(root),
     }
     release_failures, release_warnings = check_release_completeness(
         root, version=os.environ.get("VERIFY_RELEASE_VERSION") or None)

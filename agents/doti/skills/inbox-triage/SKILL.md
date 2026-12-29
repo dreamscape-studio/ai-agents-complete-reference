@@ -1,6 +1,6 @@
 ---
 name: doti-inbox-triage
-description: Inbox Triage with Doti, the texting AI assistant. Use when: Gmail is connected and you want urgent mail surfaced by text.
+description: "Inbox Triage with Doti, the texting AI assistant. Use when: Gmail is connected and you want urgent mail surfaced by text."
 ---
 
 # Inbox Triage (Doti)

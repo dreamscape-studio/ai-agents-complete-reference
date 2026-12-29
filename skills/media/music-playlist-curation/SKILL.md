@@ -1,6 +1,7 @@
 ---
 name: music-playlist-curation
 description: "Use when building playlists for events, focus, workouts, or businesses."
+license: MIT
 ---
 
 # Music Playlist Curation

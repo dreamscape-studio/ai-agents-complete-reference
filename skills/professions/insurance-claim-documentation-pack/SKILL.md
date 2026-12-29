@@ -1,6 +1,6 @@
 ---
 name: insurance-claim-documentation-pack
-description: Assemble claim evidence: incident details, photos, receipts, and valuations.
+description: "Assemble claim evidence: incident details, photos, receipts, and valuations."
 license: MIT
 ---
 

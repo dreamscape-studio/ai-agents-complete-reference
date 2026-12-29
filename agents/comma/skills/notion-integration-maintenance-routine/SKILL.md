@@ -1,6 +1,6 @@
 ---
 name: comma-notion-integration-maintenance-routine
-description: Notion Integration: Maintenance Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "Notion Integration: Maintenance Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Notion Integration: Maintenance Routine

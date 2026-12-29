@@ -1,6 +1,6 @@
 ---
 name: sports-pro-academy-talent-pathway-review
-description: Review an academy pathway: age-group progression, education, and release support.
+description: "Review an academy pathway: age-group progression, education, and release support."
 license: MIT
 ---
 

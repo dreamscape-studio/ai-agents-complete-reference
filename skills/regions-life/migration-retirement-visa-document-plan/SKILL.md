@@ -1,6 +1,6 @@
 ---
 name: migration-retirement-visa-document-plan
-description: Plan retirement-visa documents: pension income, health cover, and renewal evidence.
+description: "Plan retirement-visa documents: pension income, health cover, and renewal evidence."
 license: MIT
 ---
 

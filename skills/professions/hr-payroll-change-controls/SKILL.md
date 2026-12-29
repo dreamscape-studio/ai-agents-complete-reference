@@ -1,6 +1,6 @@
 ---
 name: hr-payroll-change-controls
-description: Control HR-to-payroll changes: starters, leavers, salary, and bank details.
+description: "Control HR-to-payroll changes: starters, leavers, salary, and bank details."
 license: MIT
 ---
 

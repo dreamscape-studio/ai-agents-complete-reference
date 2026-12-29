@@ -1,6 +1,6 @@
 ---
 name: doti-calendar-conflict-audit
-description: Calendar Conflict Audit with Doti, the texting AI assistant. Use when: Your week feels impossible and you want the collisions named.
+description: "Calendar Conflict Audit with Doti, the texting AI assistant. Use when: Your week feels impossible and you want the collisions named."
 ---
 
 # Calendar Conflict Audit (Doti)

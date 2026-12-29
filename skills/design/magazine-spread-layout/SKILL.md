@@ -1,6 +1,7 @@
 ---
 name: magazine-spread-layout
 description: "Use when laying out a two-page magazine or report spread with a clear entry point."
+license: MIT
 ---
 
 # Magazine Spread Layout

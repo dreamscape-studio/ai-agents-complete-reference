@@ -1,6 +1,6 @@
 ---
 name: astronomy-meteor-shower-observing
-description: Plan meteor shower watching: radiant, peak times, and counting method.
+description: "Plan meteor shower watching: radiant, peak times, and counting method."
 license: MIT
 ---
 

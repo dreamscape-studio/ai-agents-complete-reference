@@ -1,6 +1,6 @@
 ---
 name: career-shift-age-diverse-job-search-plan
-description: Job-search as an experienced worker: modern formats, energy signals, and bias counters.
+description: "Job-search as an experienced worker: modern formats, energy signals, and bias counters."
 license: MIT
 ---
 

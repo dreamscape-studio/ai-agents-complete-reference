@@ -1,6 +1,7 @@
 ---
 name: home-safety-checklist
 description: "Use when checking a home for fire, electrical, water, and trip hazards."
+license: MIT
 ---
 
 # Home Safety Checklist

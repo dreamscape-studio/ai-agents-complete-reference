@@ -1,6 +1,7 @@
 ---
 name: partnership-proposal-builder
 description: "Use to draft a partnership proposal with mutual value and clear terms."
+license: MIT
 ---
 
 # Partnership Proposal Builder

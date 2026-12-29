@@ -1,6 +1,6 @@
 ---
 name: health-appointment-prep-skill
-description: Skill: health appointment list preparation for Orbits — questions, medication list, and records to bring. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: health appointment list preparation for Orbits — questions, medication list, and records to bring. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: health appointment list preparation — Orbits

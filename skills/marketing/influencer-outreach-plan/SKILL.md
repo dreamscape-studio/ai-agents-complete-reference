@@ -1,6 +1,7 @@
 ---
 name: influencer-outreach-plan
 description: "Use to plan influencer partnerships with fit, terms, and disclosure."
+license: MIT
 ---
 
 # Influencer Outreach Plan

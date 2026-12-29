@@ -1,6 +1,6 @@
 ---
 name: baby-supplies-list-skill
-description: Skill: baby supplies list and restock rhythm for Orbits — consumables tracked before they run out. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: baby supplies list and restock rhythm for Orbits — consumables tracked before they run out. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: baby supplies list and restock rhythm — Orbits

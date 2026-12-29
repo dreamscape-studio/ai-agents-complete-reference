@@ -1,6 +1,7 @@
 ---
 name: document-approval-workflow
 description: "Use when routing documents for review and approval with audit trails."
+license: MIT
 ---
 
 # Document Approval Workflow

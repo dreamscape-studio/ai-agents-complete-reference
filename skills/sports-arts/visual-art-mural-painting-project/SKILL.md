@@ -1,6 +1,6 @@
 ---
 name: visual-art-mural-painting-project
-description: Plan murals: wall preparation, design transfer, scaffolding, community input.
+description: "Plan murals: wall preparation, design transfer, scaffolding, community input."
 license: MIT
 ---
 

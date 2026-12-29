@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     first=min(a.usage_m3,a.first_block_m3); rest=max(0,a.usage_m3-a.first_block_m3)
     total=first*a.rate1+rest*a.rate2+a.fixed_fee
-    return f"first block: {first:.1f} m3 = {first*a.rate1:.2f}\nabove block: {rest:.1f} m3 = {rest*a.rate2:.2f}\nfixed: {a.fixed_fee:.2f}\ntotal: {total:.2f}" 
+    return f"first block: {first:.1f} m3 = {first*a.rate1:.2f}\nabove block: {rest:.1f} m3 = {rest*a.rate2:.2f}\nfixed: {a.fixed_fee:.2f}\ntotal: {total:.2f}"
 
 
 def main():

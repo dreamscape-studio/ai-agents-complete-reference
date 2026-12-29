@@ -1,6 +1,7 @@
 ---
 name: email-management
 description: Triage, summarize, draft, and send email from the right mailbox with exact recipients and approval. Use for inbox work of any size.
+license: MIT
 ---
 
 # Email Management

@@ -21,7 +21,7 @@ def run(a):
     shared_each=a.shared/len(people); factor=1+a.tax_tip_percent/100
     rows=[f"{name}: {(amt+shared_each)*factor:.2f}" for name,amt in people]
     total=sum((amt+shared_each)*factor for _,amt in people)
-    return "\n".join(rows)+f"\ngrand total: {total:.2f}" 
+    return "\n".join(rows)+f"\ngrand total: {total:.2f}"
 
 
 def main():

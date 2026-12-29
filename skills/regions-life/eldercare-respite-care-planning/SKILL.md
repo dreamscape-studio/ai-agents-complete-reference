@@ -1,6 +1,6 @@
 ---
 name: eldercare-respite-care-planning
-description: Plan respite care so caregivers rest before crisis: options, funding, and trial stays.
+description: "Plan respite care so caregivers rest before crisis: options, funding, and trial stays."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: spreadsheet-report-automation
 description: "Use when generating recurring reports from spreadsheet data without manual copying."
+license: MIT
 ---
 
 # Spreadsheet Report Automation

@@ -1,6 +1,7 @@
 ---
 name: camping-trip-planning
 description: "Use when planning a camping trip: site, gear, food, and weather readiness."
+license: MIT
 ---
 
 # Camping Trip Planning

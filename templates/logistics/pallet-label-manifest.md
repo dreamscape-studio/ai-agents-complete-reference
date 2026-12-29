@@ -35,10 +35,10 @@ List every pallet in a shipment with contents and label numbers.
 
 - [1
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Pallet no.
@@ -54,10 +54,10 @@ List every pallet in a shipment with contents and label numbers.
 
 - [2
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Pallet no.
@@ -73,10 +73,10 @@ List every pallet in a shipment with contents and label numbers.
 
 - [3
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

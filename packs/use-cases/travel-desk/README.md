@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-40 skills selected across agent references by documented skill names. Install with:
+56 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase travel-desk --target ./agent-skills
@@ -10,6 +10,8 @@ python3 tools/agentref.py install-usecase travel-desk --target ./agent-skills
 
 Skills:
 
+- [desktop-assistant](../../../agents/anythingllm/skills/desktop-assistant/SKILL.md) (anythingllm)
+- [desktop-assistant-review](../../../agents/anythingllm/skills/desktop-assistant-review/SKILL.md) (anythingllm)
 - [travel-logistics-family](../../../agents/ask-proxy/skills/travel-logistics-family/SKILL.md) (ask-proxy)
 - [trip-packing-two-days-out](../../../agents/ask-proxy/skills/trip-packing-two-days-out/SKILL.md) (ask-proxy)
 - [check-in-and-travel-day-nudges](../../../agents/caddy/skills/check-in-and-travel-day-nudges/SKILL.md) (caddy)
@@ -27,6 +29,8 @@ Skills:
 - [travel-document-checklist](../../../agents/gemini-spark/skills/travel-document-checklist/SKILL.md) (gemini-spark)
 - [trip-inbox-master-plan](../../../agents/gemini-spark/skills/trip-inbox-master-plan/SKILL.md) (gemini-spark)
 - [travel-itinerary-document](../../../agents/genspark/skills/travel-itinerary-document/SKILL.md) (genspark)
+- [desktop-app-setup](../../../agents/goose/skills/desktop-app-setup/SKILL.md) (goose)
+- [desktop-app-setup-review](../../../agents/goose/skills/desktop-app-setup-review/SKILL.md) (goose)
 - [travel-research-bot](../../../agents/grok-bot/skills/travel-research-bot/SKILL.md) (grok-bot)
 - [flight-booking-evidence-pack](../../../agents/hark-pro/skills/flight-booking-evidence-pack/SKILL.md) (hark-pro)
 - [project-brief-for-travel](../../../agents/hark-pro/skills/project-brief-for-travel/SKILL.md) (hark-pro)
@@ -39,14 +43,26 @@ Skills:
 - [travel-disruption-communications](../../../agents/instinct/skills/travel-disruption-communications/SKILL.md) (instinct)
 - [travel-document-readiness](../../../agents/instinct/skills/travel-document-readiness/SKILL.md) (instinct)
 - [trip-planning-brief](../../../agents/instinct/skills/trip-planning-brief/SKILL.md) (instinct)
+- [desktop-client](../../../agents/khoj/skills/desktop-client/SKILL.md) (khoj)
+- [desktop-client-review](../../../agents/khoj/skills/desktop-client-review/SKILL.md) (khoj)
+- [leon-desktop-pre-alpha-install](../../../agents/leon/skills/leon-desktop-pre-alpha-install/SKILL.md) (leon)
+- [leon-desktop-pre-alpha-install-review](../../../agents/leon/skills/leon-desktop-pre-alpha-install-review/SKILL.md) (leon)
+- [travel-planning-memory](../../../agents/leon/skills/travel-planning-memory/SKILL.md) (leon)
+- [travel-planning-memory-review](../../../agents/leon/skills/travel-planning-memory-review/SKILL.md) (leon)
 - [travel-booking-team](../../../agents/lindy/skills/travel-booking-team/SKILL.md) (lindy)
 - [stripe-payment-checks](../../../agents/maverick/skills/stripe-payment-checks/SKILL.md) (maverick)
 - [packing-list-trip-skill](../../../agents/ohai/skills/packing-list-trip-skill/SKILL.md) (ohai)
 - [travel-day-family-timeline](../../../agents/ohai/skills/travel-day-family-timeline/SKILL.md) (ohai)
 - [trip-checklist-build-skill](../../../agents/ohai/skills/trip-checklist-build-skill/SKILL.md) (ohai)
+- [desktop-browser-form-filling](../../../agents/open-interpreter/skills/desktop-browser-form-filling/SKILL.md) (open-interpreter)
+- [desktop-browser-form-filling-review](../../../agents/open-interpreter/skills/desktop-browser-form-filling-review/SKILL.md) (open-interpreter)
+- [desktop-office-document-work](../../../agents/open-interpreter/skills/desktop-office-document-work/SKILL.md) (open-interpreter)
+- [desktop-office-document-work-review](../../../agents/open-interpreter/skills/desktop-office-document-work-review/SKILL.md) (open-interpreter)
 - [travel-mode-operator-skill](../../../agents/openclaw/skills/travel-mode-operator-skill/SKILL.md) (openclaw)
 - [travel-packing-list](../../../agents/orbits/skills/travel-packing-list/SKILL.md) (orbits)
 - [travel-packing-list-skill](../../../agents/orbits/skills/travel-packing-list-skill/SKILL.md) (orbits)
 - [travel-booking-research](../../../agents/pally/skills/travel-booking-research/SKILL.md) (pally)
+- [travel-talk](../../../agents/pi/skills/travel-talk/SKILL.md) (pi)
+- [travel-talk-review](../../../agents/pi/skills/travel-talk-review/SKILL.md) (pi)
 - [travel-day-reminders](../../../agents/poke/skills/travel-day-reminders/SKILL.md) (poke)
 - [travel-document-readiness](../../../agents/poke/skills/travel-document-readiness/SKILL.md) (poke)

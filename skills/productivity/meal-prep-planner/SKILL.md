@@ -1,6 +1,7 @@
 ---
 name: meal-prep-planner
 description: "Use to plan weekly meals and prep sessions that reduce daily cooking."
+license: MIT
 ---
 
 # Meal Prep Planner

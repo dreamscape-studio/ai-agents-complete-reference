@@ -1,6 +1,6 @@
 ---
 name: manus-training-material-production
-description: Training material production with Manus: producing training materials from expert notes.
+description: "Training material production with Manus: producing training materials from expert notes."
 ---
 
 # Training material production — Manus skill

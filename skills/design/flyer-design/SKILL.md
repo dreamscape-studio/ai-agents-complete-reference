@@ -1,6 +1,7 @@
 ---
 name: flyer-design
 description: "Use when designing a handout flyer that explains an offer and prompts one action."
+license: MIT
 ---
 
 # Flyer Design

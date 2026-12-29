@@ -1,6 +1,6 @@
 ---
 name: remote-tz-travel-for-remote-team-meetup
-description: Plan a remote-team meetup: location fairness, visas, budget, and agenda value.
+description: "Plan a remote-team meetup: location fairness, visas, budget, and agenda value."
 license: MIT
 ---
 

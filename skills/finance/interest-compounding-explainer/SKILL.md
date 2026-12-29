@@ -1,6 +1,7 @@
 ---
 name: interest-compounding-explainer
 description: "Use to explain and calculate compound interest growth over time."
+license: MIT
 ---
 
 # Interest Compounding Explainer

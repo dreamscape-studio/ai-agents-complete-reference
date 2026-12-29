@@ -1,6 +1,7 @@
 ---
 name: folder-organization-automation
 description: "Use when rules automatically file downloads and documents into the right folders."
+license: MIT
 ---
 
 # Folder Organization Automation

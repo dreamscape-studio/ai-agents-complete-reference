@@ -1,6 +1,6 @@
 ---
 name: migration-border-crossing-document-readiness
-description: Prepare border-crossing documents: validity, supporting evidence, and contingency copies.
+description: "Prepare border-crossing documents: validity, supporting evidence, and contingency copies."
 license: MIT
 ---
 

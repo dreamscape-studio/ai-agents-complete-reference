@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     pmf=math.exp(-a.rate)*a.rate**a.k/math.factorial(a.k)
     cum=sum(math.exp(-a.rate)*a.rate**j/math.factorial(j) for j in range(a.k+1))
-    return f"P(X={a.k}): {pmf:.6f}\nP(X<={a.k}): {cum:.6f}" 
+    return f"P(X={a.k}): {pmf:.6f}\nP(X<={a.k}): {cum:.6f}"
 
 
 def main():

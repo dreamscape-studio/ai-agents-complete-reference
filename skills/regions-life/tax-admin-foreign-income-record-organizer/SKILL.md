@@ -1,6 +1,6 @@
 ---
 name: tax-admin-foreign-income-record-organizer
-description: Organize foreign-income records: source country, currency, and tax paid abroad.
+description: "Organize foreign-income records: source country, currency, and tax paid abroad."
 license: MIT
 ---
 

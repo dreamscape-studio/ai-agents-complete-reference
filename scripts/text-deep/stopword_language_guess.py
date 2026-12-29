@@ -24,7 +24,7 @@ def run(a):
     w=re.findall(r"[a-zà-ÿ]+",a.text.lower())
     scores={k:sum(x in v for x in w) for k,v in langs.items()}
     best=max(scores,key=scores.get)
-    return f"scores: {scores}\nbest guess: {best}" 
+    return f"scores: {scores}\nbest guess: {best}"
 
 
 def main():

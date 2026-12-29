@@ -1,6 +1,6 @@
 ---
 name: fambot-disconnect-delete-optimisation-routine
-description: Disconnect and Delete Drill: Optimisation Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Disconnect and Delete Drill: Optimisation Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Disconnect and Delete Drill: Optimisation Routine

@@ -1,6 +1,6 @@
 ---
 name: travel-packing-list-skill
-description: Skill: travel packing list per person for Orbits — packing lists split by person and bag. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: travel packing list per person for Orbits — packing lists split by person and bag. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: travel packing list per person — Orbits

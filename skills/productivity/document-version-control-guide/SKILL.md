@@ -1,6 +1,7 @@
 ---
 name: document-version-control-guide
 description: "Use to stop version chaos in shared documents."
+license: MIT
 ---
 
 # Document Version Control Guide

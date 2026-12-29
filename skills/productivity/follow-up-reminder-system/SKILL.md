@@ -1,6 +1,7 @@
 ---
 name: follow-up-reminder-system
 description: "Use to build a system so promised follow-ups happen on time."
+license: MIT
 ---
 
 # Follow Up Reminder System

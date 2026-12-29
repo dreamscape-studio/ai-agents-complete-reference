@@ -1,6 +1,7 @@
 ---
 name: customer-segmentation-builder
 description: "Use to segment customers by needs, behaviour, or value for targeted marketing."
+license: MIT
 ---
 
 # Customer Segmentation Builder

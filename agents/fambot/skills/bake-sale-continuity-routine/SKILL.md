@@ -1,6 +1,6 @@
 ---
 name: fambot-bake-sale-continuity-routine
-description: Bake Sale and Contributions: Continuity Routine for Fambot, grounded in documented capabilities checked 2026-12-25.
+description: "Bake Sale and Contributions: Continuity Routine for Fambot, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Bake Sale and Contributions: Continuity Routine

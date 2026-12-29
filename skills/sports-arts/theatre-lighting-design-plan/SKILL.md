@@ -1,6 +1,6 @@
 ---
 name: theatre-lighting-design-plan
-description: Design stage lighting: rig plan, cues, colour, focus, operation.
+description: "Design stage lighting: rig plan, cues, colour, focus, operation."
 license: MIT
 ---
 

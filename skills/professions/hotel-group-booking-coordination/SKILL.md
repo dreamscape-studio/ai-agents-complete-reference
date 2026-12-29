@@ -1,6 +1,6 @@
 ---
 name: hotel-group-booking-coordination
-description: Coordinate group blocks: rooming lists, billing splits, and event space.
+description: "Coordinate group blocks: rooming lists, billing splits, and event space."
 license: MIT
 ---
 

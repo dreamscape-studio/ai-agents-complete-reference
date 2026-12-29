@@ -1,6 +1,6 @@
 ---
 name: office-manager-career-path
-description: "Plan entry and progression as a office manager, covering the entry route, core tools, and facilities, suppliers, and workplace operations."
+description: "Plan entry and progression as an office manager, covering the entry route, core tools, and facilities, suppliers, and workplace operations."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / administration
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Office Manager in administration, especially around facilities, suppliers, and workplace operations. Use it to turn the entry route (administration experience route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Office Manager in administration, especially around facilities, suppliers, and workplace operations. Use it to turn the entry route (administration experience route) into dated milestones with supervised evidence.
 
 ## Inputs
 

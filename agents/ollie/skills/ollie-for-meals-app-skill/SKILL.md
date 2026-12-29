@@ -1,6 +1,6 @@
 ---
 name: ollie-ollie-for-meals-app-skill
-description: Ollie for Meals app discipline with Ollie. Use when the deliverable is whatever the separate meals app held: plans, lists, preferences and the approval gate must stay human.
+description: "Ollie for Meals app discipline with Ollie. Use when the deliverable is whatever the separate meals app held: plans, lists, preferences and the approval gate must stay human."
 ---
 
 # Ollie for Meals app discipline (Ollie)

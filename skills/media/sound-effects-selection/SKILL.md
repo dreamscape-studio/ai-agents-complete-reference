@@ -1,6 +1,7 @@
 ---
 name: sound-effects-selection
 description: "Use when choosing and placing sound effects that support, not overwhelm, a production."
+license: MIT
 ---
 
 # Sound Effects Selection

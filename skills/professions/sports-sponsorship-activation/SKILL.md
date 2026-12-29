@@ -1,6 +1,6 @@
 ---
 name: sports-sponsorship-activation
-description: Deliver sponsor rights: signage, kit, hospitality, and content obligations.
+description: "Deliver sponsor rights: signage, kit, hospitality, and content obligations."
 license: MIT
 ---
 

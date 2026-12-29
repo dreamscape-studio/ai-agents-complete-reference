@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     enc=a.domain.encode("idna").decode(); dec=enc.encode().decode("idna")
-    return f"unicode: {a.domain}\npunycode: {enc}\ndecoded: {dec}" 
+    return f"unicode: {a.domain}\npunycode: {enc}\ndecoded: {dec}"
 
 
 def main():

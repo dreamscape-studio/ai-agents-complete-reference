@@ -9,3 +9,23 @@ A ready-made set of skills, templates and scripts from this repository for garde
 
 ## Contents
 16 files. Full list in [MANIFEST.md](MANIFEST.md). Licences: see ../../ATTRIBUTION.md.
+
+## Starter prompts
+
+- "Using the skills in this bundle, plan my week as a landscaper gardener: list the
+  recurring tasks, the files from MANIFEST.md each one uses, and what needs
+  my approval before anything is sent, published or paid."
+- "Review the templates in this bundle and tell me which three to fill in
+  first for a landscaper gardener, and what information each one needs from me."
+- "Draft a checklist for a typical landscaper gardener day from the bundle contents,
+  separating what an agent can draft from what I must decide myself."
+
+## Limits
+
+- This bundle is a starting set, not professional advice for the landscaper gardener
+  role; regulated, legal, tax, medical or safety decisions stay with a
+  qualified human.
+- Verify prices, dates and rules against primary sources before acting;
+  anything unconfirmed in the linked files is marked NOT VERIFIED.
+- Scripts run locally after you read their header; templates are copied
+  before filling so the originals stay clean.

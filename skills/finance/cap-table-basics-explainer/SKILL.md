@@ -1,6 +1,7 @@
 ---
 name: cap-table-basics-explainer
 description: "Use to explain a capitalisation table and dilution with an example."
+license: MIT
 ---
 
 # Cap Table Basics Explainer

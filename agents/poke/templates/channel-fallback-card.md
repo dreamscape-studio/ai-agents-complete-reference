@@ -11,10 +11,10 @@ Channel Fallback Card
 Purpose: Primary and backup channel plan.
 Fields: Primary, backup, test date, settings access route
 
-- Test backup quarterly: 
-- Note country/platform limits: 
-- Settings access separate from chat: 
-- Open watches migration noted: 
+- Test backup quarterly:
+- Note country/platform limits:
+- Settings access separate from chat:
+- Open watches migration noted:
 Guardrail: Availability by country NOT VERIFIED.
 Result wanted: Proven fallback
 ```
@@ -27,3 +27,16 @@ Fill it in your own notes first, then paste the completed version to Poke in one
 
 ---
 Original writing for AI Agents - Complete - Reference, MIT licence. Product names belong to their owners.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | channel fallback card |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

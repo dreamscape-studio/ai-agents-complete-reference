@@ -1,5 +1,10 @@
 # Attribution
 
+> Historical staging sections below are dated snapshots of collection rounds;
+> the collected items they describe are merged in this repository under
+> `skills/collected/`, `templates/collected/` and `scripts/collected/`.
+> No AGPL-licensed material is included; AGPL entries are reference-only.
+
 Collected items keep their original licences. Original items in this repo are MIT (see LICENSE) unless their header says otherwise.
 
 

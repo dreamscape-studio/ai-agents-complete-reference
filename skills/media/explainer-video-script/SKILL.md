@@ -1,6 +1,7 @@
 ---
 name: explainer-video-script
 description: "Use when scripting explainer videos that make a product or idea clear in two minutes."
+license: MIT
 ---
 
 # Explainer Video Script

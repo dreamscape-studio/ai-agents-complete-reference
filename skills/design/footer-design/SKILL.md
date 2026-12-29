@@ -1,6 +1,7 @@
 ---
 name: footer-design
 description: "Use when designing a site footer with navigation, legal links, and contact routes."
+license: MIT
 ---
 
 # Footer Design

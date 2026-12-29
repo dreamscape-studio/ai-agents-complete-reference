@@ -1,6 +1,6 @@
 ---
 name: hark-pro-council-tax-band-check
-description: Council tax band check with Hark Pro: checking a council tax band and preparing a challenge via Handoff research.
+description: "Council tax band check with Hark Pro: checking a council tax band and preparing a challenge via Handoff research."
 ---
 
 # Council tax band check — Hark Pro skill

@@ -1,42 +1,57 @@
-# goose — Documentation writing template (2)
+# goose — Documentation writing template (advanced variant) (template)
 
 [goose overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-## When to use this
+## Why this matters for goose
 
-Use this when you want to draft docs from the actual code with goose. It is written for
-goose's actual shape — open-source local general-purpose ai agent with desktop app, cli and api, mcp-native and model-agnostic — not as a generic chatbot
-exercise. Checked 2026-12-26; unconfirmed product claims are marked NOT VERIFIED.
+goose is open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic. This template guide is written for that shape and ties directly to your documentation writing template — advanced variant work: use the documented surface, not a demo. Checked 2026-12-29; unconfirmed product claims are marked NOT VERIFIED.
 
-## Inputs to prepare
+## Inputs
 
-- The goal in one sentence, plus what "done" looks like
-- The facts only you know: dates, names, constraints, budget or time limit
-- Any source material the answer must stay faithful to
+- Your current documentation writing template — advanced variant setup and one recent real example
+- The outcome you want, with a date and a cost or time ceiling
 - What must never happen without your explicit approval
 
 ## Steps
 
-1. Copy the template and fill every bracket.
-2. Delete sections that do not apply rather than leaving them empty.
-3. Review the filled draft as if someone else wrote it.
-4. Store the final version with a date in the filename.
+1. Revisit documentation writing template after the basic pass works: name what still fails or costs too much.
+2. Add the hard cases: missing inputs, conflicting sources, tight deadlines.
+3. Tighten the approval gate for the advanced variant and log every override.
+4. Compare against the basic version on the same real example and keep the better one.
 
 ## Approval gate
 
-Anything that spends money, sends a message in your name, changes an
-account or booking, or shares private data waits for your explicit yes.
-For goose specifically: it can run real shell commands: wrong approvals can damage files or leak data; review before allowing.
+Spending, sending in your name, deleting data or changing accounts waits for your explicit yes. Specific caution: it can run real shell commands: wrong approvals can damage files or leak data; review before allowing.
 
 ## Evidence of done
 
-- The output itself, saved or linked, not a promise that it exists
-- Names, dates and numbers checked against your own records
-- Open questions listed instead of silently guessed
+- The output itself, saved or linked, dated, with numbers you measured
+- Open questions listed instead of guessed
+- A named owner for the next review date
 
 ## Limits
 
+- It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
 - Quality and cost depend entirely on the model you connect; local models may be weaker
 - No hosted service: installation, updates and provider keys are yours to manage
-- Vendor capability claims are documented claims, not independent tests;
-  verify on low-stakes work first. NOT VERIFIED where marked.
+- Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Documentation writing template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |
+
+## Hard cases for this variant
+
+- **Missing input:** the key fact for documentation writing template is absent — ask once, name exactly what is missing, do not guess it.
+- **Conflicting sources:** two sources disagree — show both, rank by source priority, escalate the tie.
+- **Tight deadline:** state what can be done safely in the time left and what must wait.
+- **Approval pressure:** a committing step is requested without a clear yes — stop at the gate and log the override request.

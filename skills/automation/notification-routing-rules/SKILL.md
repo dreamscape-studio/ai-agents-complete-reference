@@ -1,6 +1,7 @@
 ---
 name: notification-routing-rules
 description: "Use when routing alerts and messages to the right people by type, severity, and time."
+license: MIT
 ---
 
 # Notification Routing Rules

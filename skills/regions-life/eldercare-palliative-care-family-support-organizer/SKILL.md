@@ -1,6 +1,6 @@
 ---
 name: eldercare-palliative-care-family-support-organizer
-description: Organize family support around palliative care: contacts, wishes, visits, and paperwork.
+description: "Organize family support around palliative care: contacts, wishes, visits, and paperwork."
 license: MIT
 ---
 

@@ -18,3 +18,16 @@ Summary format: one line per item
 
 ## Note
 Undefined urgent means everything or nothing.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | inbox rules |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

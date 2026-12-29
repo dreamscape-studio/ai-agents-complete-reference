@@ -1,6 +1,7 @@
 ---
 name: pestle-scan-builder
 description: "Use to scan political, economic, social, technological, legal, and environmental factors affecting a plan."
+license: MIT
 ---
 
 # PESTLE Scan Builder

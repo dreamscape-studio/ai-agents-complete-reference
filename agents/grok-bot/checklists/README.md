@@ -27,13 +27,13 @@ Content items in this category: 26 (this index is not counted).
 
 ## Added 2026-12-25
 
-- [Before allow-always checklist](before-allow-always-checklist.md) — Checks before granting allow-always: scope, reversibility, audience, review date.
-- [Before external send checklist](before-external-send-checklist.md) — Checks before external sends: recipient, content, attachments, approval record.
-- [Before first Bot checklist](before-first-bot-checklist.md) — Checks before creating the first Bot: tier, scope, files, approvals, routine.
-- [Before spending checklist](before-spending-checklist.md) — Checks before spending: budget, merchant, total, pool impact, receipt home.
-- [Before terminal task checklist](before-terminal-task-checklist.md) — Checks before terminal tasks: command scope, paths, approvals, backup, and rollback.
-- [Before merging Bot code checklist](before-merging-bot-code-checklist.md) — Checks before merging Bot-written code: tests, review findings closed, scope, and rollback.
-- [Connecting account checklist](connecting-account-checklist.md) — Checks before connecting an account: scope, shared sign-in impact, revocation.
-- [Exit cancellation checklist](exit-cancellation-checklist.md) — Checks for exit: exports, revocations, tier cancellation, deletion verification.
-- [Incident first hour checklist](incident-first-hour-checklist.md) — First-hour incident checks: contain, assess blast radius, notify, log.
-- [Monthly access audit checklist](monthly-access-audit-checklist.md) — Monthly audit of logins, grants, connectors, membership, and files.
+- [Before allow-always checklist — Grok Bot](before-allow-always-checklist.md) — Checks before granting allow-always: scope, reversibility, audience, review date.
+- [Before external send checklist — Grok Bot](before-external-send-checklist.md) — Checks before external sends: recipient, content, attachments, approval record.
+- [Before first Bot checklist — Grok Bot](before-first-bot-checklist.md) — Checks before creating the first Bot: tier, scope, files, approvals, routine.
+- [Before spending checklist — Grok Bot](before-spending-checklist.md) — Checks before spending: budget, merchant, total, pool impact, receipt home.
+- [Before terminal task checklist — Grok Bot](before-terminal-task-checklist.md) — Checks before terminal tasks: command scope, paths, approvals, backup, and rollback.
+- [Before merging Bot code checklist — Grok Bot](before-merging-bot-code-checklist.md) — Checks before merging Bot-written code: tests, review findings closed, scope, and rollback.
+- [Connecting account checklist — Grok Bot](connecting-account-checklist.md) — Checks before connecting an account: scope, shared sign-in impact, revocation.
+- [Exit cancellation checklist — Grok Bot](exit-cancellation-checklist.md) — Checks for exit: exports, revocations, tier cancellation, deletion verification.
+- [Incident first hour checklist — Grok Bot](incident-first-hour-checklist.md) — First-hour incident checks: contain, assess blast radius, notify, log.
+- [Monthly access audit checklist — Grok Bot](monthly-access-audit-checklist.md) — Monthly audit of logins, grants, connectors, membership, and files.

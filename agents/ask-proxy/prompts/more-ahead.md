@@ -33,3 +33,15 @@ Advice is not execution: booking, buying, sending messages to other people and c
 > Think further ahead for me: flag birthdays a month out and travel prep a week out, not at the last minute.
 
 Replace names, dates and budgets with yours. Add the lead time you want for any proactive follow-up.
+
+## Copy-ready prompt
+
+```text
+Help me with more ahead.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

@@ -1,6 +1,6 @@
 ---
 name: tailoring-uniform-supply-contract
-description: Administer staff uniform supply: sizing, branding, replacements, laundry.
+description: "Administer staff uniform supply: sizing, branding, replacements, laundry."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: feedback-conversation-script
 description: "Use to script a difficult feedback conversation that is clear and fair."
+license: MIT
 ---
 
 # Feedback Conversation Script

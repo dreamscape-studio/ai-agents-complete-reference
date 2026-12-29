@@ -1,6 +1,7 @@
 ---
 name: exam-countdown-planner
 description: "Use to plan the final weeks before an exam without panic cramming."
+license: MIT
 ---
 
 # Exam Countdown Planner

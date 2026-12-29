@@ -1,6 +1,6 @@
 ---
 name: feedback-to-pull-request-skill
-description: Skill: feedback into scoped, tested pull requests for OpenAI dots — turning customer feedback into scoped fixes with videos. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: feedback into scoped, tested pull requests for OpenAI dots — turning customer feedback into scoped fixes with videos. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: feedback into scoped, tested pull requests — OpenAI dots

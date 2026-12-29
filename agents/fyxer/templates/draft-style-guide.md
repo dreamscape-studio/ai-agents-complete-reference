@@ -21,3 +21,16 @@ House rules Fyxer drafts must follow: greetings, sign-offs, banned phrases, numb
 
 ## Done when
 The output is reviewed by a named human, owners and dates are explicit, and anything shared is visible only to the right people.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | draft style guide |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

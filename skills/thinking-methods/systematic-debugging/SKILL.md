@@ -1,6 +1,7 @@
 ---
 name: systematic-debugging
-description: No random edits: reproduce the failure, shrink it to the smallest case, form one hypothesis at a time, fix the root cause, and prove it with a test.
+description: "No random edits: reproduce the failure, shrink it to the smallest case, form one hypothesis at a time, fix the root cause, and prove it with a test."
+license: MIT
 ---
 
 # Systematic Debugging

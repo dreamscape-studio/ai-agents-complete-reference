@@ -1,6 +1,6 @@
 ---
 name: logistics-import-customs-document-pack
-description: Assemble an import customs document pack for broker review: invoice, packing, origin.
+description: "Assemble an import customs document pack for broker review: invoice, packing, origin."
 license: MIT
 ---
 

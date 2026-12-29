@@ -36,10 +36,10 @@ Log returned goods, condition grading, and refund or restock decision.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; SKU
@@ -55,10 +55,10 @@ Log returned goods, condition grading, and refund or restock decision.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

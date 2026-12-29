@@ -1,6 +1,6 @@
 ---
 name: admissions-officer-career-path
-description: "Plan entry and progression as a admissions officer, covering the entry route, core tools, and application processing and offer decisions."
+description: "Plan entry and progression as an admissions officer, covering the entry route, core tools, and application processing and offer decisions."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / education administration
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Admissions Officer in education administration, especially around application processing and offer decisions. Use it to turn the entry route (higher education administration experience) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Admissions Officer in education administration, especially around application processing and offer decisions. Use it to turn the entry route (higher education administration experience) into dated milestones with supervised evidence.
 
 ## Inputs
 

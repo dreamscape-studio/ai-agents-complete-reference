@@ -1,6 +1,7 @@
 ---
 name: recurring-report-delivery
 description: "Use when delivering scheduled reports to stakeholders with consistent format and timing."
+license: MIT
 ---
 
 # Recurring Report Delivery

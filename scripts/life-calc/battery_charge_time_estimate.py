@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     needed=a.capacity_wh*(1-a.charge_percent/100)
     hours=needed/(a.charger_w*a.efficiency_percent/100)
-    return f"energy to add: {needed:.1f} Wh\ncharge time hours: {hours:.2f} ({hours*60:.0f} min)" 
+    return f"energy to add: {needed:.1f} Wh\ncharge time hours: {hours:.2f} ({hours*60:.0f} min)"
 
 
 def main():

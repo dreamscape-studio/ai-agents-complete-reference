@@ -1,6 +1,6 @@
 ---
 name: gemini-spark-kids-pickup-conflict-guard
-description: Guard kids' schedules: school, clubs, pickups, and conflict alerts for parents. Use with Gemini Spark via a Gemini Task thread.
+description: "Guard kids' schedules: school, clubs, pickups, and conflict alerts for parents. Use with Gemini Spark via a Gemini Task thread."
 ---
 
 # Kids pickup conflict guard — Gemini Spark

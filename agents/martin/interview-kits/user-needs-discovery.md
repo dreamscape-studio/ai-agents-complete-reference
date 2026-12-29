@@ -9,20 +9,20 @@ Interviewing yourself or a team member before setup. Record answers with evidenc
 
 ## Questions
 1. Which inbox and calendar pain costs most weekly?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 2. What may an assistant never do in your name?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 3. Which senders are sensitive?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 4. What does a good morning brief contain?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 5. How will success be measured in a month?
-   - Answer: 
-   - Evidence: 
+   - Answer:
+   - Evidence:
 
 ## Scoring the session
 - Answers with dates, counts or artefacts outrank confident generalities.

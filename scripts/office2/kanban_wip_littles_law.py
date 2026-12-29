@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     lead=a.wip/a.throughput_per_day
-    return f"average lead time days: {lead:.2f}\nWIP for a 4-day lead time: {4*a.throughput_per_day:.1f} items" 
+    return f"average lead time days: {lead:.2f}\nWIP for a 4-day lead time: {4*a.throughput_per_day:.1f} items"
 
 
 def main():

@@ -1,6 +1,6 @@
 ---
 name: sports-race-event-operations
-description: Plan a running, cycling, or triathlon event: course, marshals, timing, and safety.
+description: "Plan a running, cycling, or triathlon event: course, marshals, timing, and safety."
 license: MIT
 ---
 

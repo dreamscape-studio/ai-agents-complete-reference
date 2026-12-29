@@ -1,6 +1,7 @@
 ---
 name: appliance-care-schedule
 description: "Use when scheduling cleaning and care for appliances to extend their life."
+license: MIT
 ---
 
 # Appliance Care Schedule

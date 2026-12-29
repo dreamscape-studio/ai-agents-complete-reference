@@ -1,6 +1,6 @@
 ---
 name: folk-not-therapist-triage-routine
-description: Wellbeing Boundaries: Triage Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Wellbeing Boundaries: Triage Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Wellbeing Boundaries: Triage Routine

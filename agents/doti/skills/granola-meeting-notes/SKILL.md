@@ -1,6 +1,6 @@
 ---
 name: doti-granola-meeting-notes
-description: Granola Meeting Notes with Doti, the texting AI assistant. Use when: Privacy policy names Granola among possible connected services.
+description: "Granola Meeting Notes with Doti, the texting AI assistant. Use when: Privacy policy names Granola among possible connected services."
 ---
 
 # Granola Meeting Notes (Doti)

@@ -1,6 +1,6 @@
 ---
 name: notes-linking-records-skill
-description: Skill: notes linked to household records for Orbits — notes attached to the appliance, pet, or provider they explain. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: notes linked to household records for Orbits — notes attached to the appliance, pet, or provider they explain. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: notes linked to household records — Orbits

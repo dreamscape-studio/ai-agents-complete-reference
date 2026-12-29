@@ -1,6 +1,6 @@
 ---
 name: baking-market-stall-food-business
-description: Run a food market stall: permits, display, pricing, and cashless payments.
+description: "Run a food market stall: permits, display, pricing, and cashless payments."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: update-window-planning-skill
-description: Skill: update window planning for OpenClaw — updating in a present window with rollback ready. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: update window planning for OpenClaw — updating in a present window with rollback ready. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: update window planning — OpenClaw

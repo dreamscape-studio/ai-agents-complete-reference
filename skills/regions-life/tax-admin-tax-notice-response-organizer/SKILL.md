@@ -1,6 +1,6 @@
 ---
 name: tax-admin-tax-notice-response-organizer
-description: Organize a response to a tax notice: deadlines, requested items, and correspondence log.
+description: "Organize a response to a tax notice: deadlines, requested items, and correspondence log."
 license: MIT
 ---
 

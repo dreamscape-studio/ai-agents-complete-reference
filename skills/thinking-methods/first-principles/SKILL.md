@@ -1,6 +1,7 @@
 ---
 name: first-principles
 description: Strip a problem of analogy and inherited convention, reduce it to facts that cannot be argued with, then rebuild the solution from those facts alone.
+license: MIT
 ---
 
 # First Principles

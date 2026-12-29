@@ -1,6 +1,6 @@
 ---
 name: career-shift-industry-switch-research
-description: Research an industry switch: growth, entry routes, pay bands, and culture signals.
+description: "Research an industry switch: growth, entry routes, pay bands, and culture signals."
 license: MIT
 ---
 

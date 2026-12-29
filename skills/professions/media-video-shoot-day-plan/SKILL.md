@@ -1,6 +1,6 @@
 ---
 name: media-video-shoot-day-plan
-description: Plan a video shoot day: call sheet, locations, kit, and contingencies.
+description: "Plan a video shoot day: call sheet, locations, kit, and contingencies."
 license: MIT
 ---
 

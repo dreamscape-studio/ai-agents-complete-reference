@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: code-review-protocol
-description: Review with discipline: clear scope, numbered evidence-based findings, reasoned accept or rebuttal each.
+description: "Review with discipline: clear scope, numbered evidence-based findings, reasoned accept or rebuttal each."
 ---
 
 # Code Review Protocol

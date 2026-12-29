@@ -41,3 +41,16 @@ Known limits the receiver must be told:
 ## Template note
 
 Genspark Code output still needs your own test run; a confident README is not evidence. A filled template is also your audit trail when a deliverable is challenged weeks later.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | code prototype build brief |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

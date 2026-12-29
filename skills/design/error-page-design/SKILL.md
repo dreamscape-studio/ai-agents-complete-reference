@@ -1,6 +1,7 @@
 ---
 name: error-page-design
 description: "Use when designing 404, 500, and maintenance pages that help users recover."
+license: MIT
 ---
 
 # Error Page Design

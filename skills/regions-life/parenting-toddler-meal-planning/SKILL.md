@@ -1,6 +1,6 @@
 ---
 name: parenting-toddler-meal-planning
-description: Plan toddler meals: variety, texture progression, allergies, and family-food adaptation.
+description: "Plan toddler meals: variety, texture progression, allergies, and family-food adaptation."
 license: MIT
 ---
 

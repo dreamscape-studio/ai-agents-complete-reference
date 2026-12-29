@@ -1,6 +1,6 @@
 ---
 name: instinct-removal-quote-errands
-description: Removal quote errands with Instinct: gathering removal quotes with inventory and insurance terms.
+description: "Removal quote errands with Instinct: gathering removal quotes with inventory and insurance terms."
 ---
 
 # Removal quote errands — Instinct skill

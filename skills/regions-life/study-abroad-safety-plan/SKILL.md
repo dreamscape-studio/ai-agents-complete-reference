@@ -1,6 +1,6 @@
 ---
 name: study-abroad-safety-plan
-description: Build a personal safety plan for a new city: routes, contacts, documents, and emergencies.
+description: "Build a personal safety plan for a new city: routes, contacts, documents, and emergencies."
 license: MIT
 ---
 

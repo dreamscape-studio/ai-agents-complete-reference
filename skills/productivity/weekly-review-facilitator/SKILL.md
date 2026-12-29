@@ -1,6 +1,7 @@
 ---
 name: weekly-review-facilitator
 description: "Use to review the past week and set up the next one."
+license: MIT
 ---
 
 # Weekly Review Facilitator

@@ -1,6 +1,7 @@
 ---
 name: press-photo-selection
 description: "Use when selecting and preparing photos for press releases and media use."
+license: MIT
 ---
 
 # Press Photo Selection

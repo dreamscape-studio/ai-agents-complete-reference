@@ -1,6 +1,6 @@
 ---
 name: schedule-overlap-audit-skill
-description: Skill: schedule overlap and quiet-hours audit for OpenClaw — finding colliding jobs and night-time noise. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: schedule overlap and quiet-hours audit for OpenClaw — finding colliding jobs and night-time noise. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: schedule overlap and quiet-hours audit — OpenClaw

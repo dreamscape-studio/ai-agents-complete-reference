@@ -1,6 +1,6 @@
 ---
 name: commitment-tracker-skill
-description: Skill: commitment tracker from mail and notes for OpenAI dots — tracking promises you made and drafting follow-ups before deadlines. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: commitment tracker from mail and notes for OpenAI dots — tracking promises you made and drafting follow-ups before deadlines. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: commitment tracker from mail and notes — OpenAI dots

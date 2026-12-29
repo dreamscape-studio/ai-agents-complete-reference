@@ -1,6 +1,7 @@
 ---
 name: appointment-booking-automation
 description: "Use when offering online booking with availability, reminders, and rescheduling."
+license: MIT
 ---
 
 # Appointment Booking Automation

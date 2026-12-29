@@ -1,6 +1,6 @@
 ---
 name: folk-pricing-history-audit-routine
-description: Conflicting Pricing Reports: Audit Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "Conflicting Pricing Reports: Audit Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # Conflicting Pricing Reports: Audit Routine

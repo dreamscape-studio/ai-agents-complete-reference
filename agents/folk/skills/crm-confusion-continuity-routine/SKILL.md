@@ -1,6 +1,6 @@
 ---
 name: folk-crm-confusion-continuity-routine
-description: folk CRM Confusion: Continuity Routine for Folk, grounded in documented capabilities checked 2026-12-25.
+description: "folk CRM Confusion: Continuity Routine for Folk, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # folk CRM Confusion: Continuity Routine

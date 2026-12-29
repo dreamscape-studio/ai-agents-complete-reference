@@ -39,13 +39,13 @@ Roster shop staff by shift with breaks and cover for absence.
 
 - [Mon
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Day
@@ -64,13 +64,13 @@ Roster shop staff by shift with breaks and cover for absence.
 
 - [Tue
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Day
@@ -89,13 +89,13 @@ Roster shop staff by shift with breaks and cover for absence.
 
 - [Wed
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

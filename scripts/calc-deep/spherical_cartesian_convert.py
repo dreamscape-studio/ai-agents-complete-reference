@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     th=math.radians(a.theta_deg); ph=math.radians(a.phi_deg)
     x=a.radius*math.sin(th)*math.cos(ph); y=a.radius*math.sin(th)*math.sin(ph); z=a.radius*math.cos(th)
-    return f"x: {x:.6f}\ny: {y:.6f}\nz: {z:.6f}\ncheck radius: {math.sqrt(x*x+y*y+z*z):.6f}" 
+    return f"x: {x:.6f}\ny: {y:.6f}\nz: {z:.6f}\ncheck radius: {math.sqrt(x*x+y*y+z*z):.6f}"
 
 
 def main():

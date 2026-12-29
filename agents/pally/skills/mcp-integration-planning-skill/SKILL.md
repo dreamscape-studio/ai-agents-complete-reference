@@ -1,6 +1,6 @@
 ---
 name: mcp-integration-planning-skill
-description: Skill: MCP integration planning for Pally — scoping an MCP connection before granting it. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: MCP integration planning for Pally — scoping an MCP connection before granting it. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: MCP integration planning — Pally

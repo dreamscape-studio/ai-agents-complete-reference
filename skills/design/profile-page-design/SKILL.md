@@ -1,6 +1,7 @@
 ---
 name: profile-page-design
 description: "Use when designing user profile pages that balance identity, content, and privacy."
+license: MIT
 ---
 
 # Profile Page Design

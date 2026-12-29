@@ -1,6 +1,6 @@
 ---
 name: coaching-equestrian-riding-lesson-plan
-description: Plan riding lessons: flatwork, jumping progression, horse welfare checks.
+description: "Plan riding lessons: flatwork, jumping progression, horse welfare checks."
 license: MIT
 ---
 

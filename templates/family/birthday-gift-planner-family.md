@@ -38,38 +38,13 @@ Plan gifts for family birthdays across the year within budget.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Person
-
-
-## Date
-
-
-## Age turning
-
-
-## Gift idea
-
-
-## Budget
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Person
@@ -88,13 +63,38 @@ Plan gifts for family birthdays across the year within budget.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Person
+
+
+## Date
+
+
+## Age turning
+
+
+## Gift idea
+
+
+## Budget
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

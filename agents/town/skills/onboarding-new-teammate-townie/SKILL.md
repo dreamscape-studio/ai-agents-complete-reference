@@ -1,6 +1,6 @@
 ---
 name: town-onboarding-new-teammate-townie
-description: Onboard a teammate's own Townie: connections, standing rules and a harmless first week. Use with Town, the work-focused assistant (one Townie per user).
+description: "Onboard a teammate's own Townie: connections, standing rules and a harmless first week. Use with Town, the work-focused assistant (one Townie per user)."
 ---
 
 # Town skill: Onboarding New Teammate Townie

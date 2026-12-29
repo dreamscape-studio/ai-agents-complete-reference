@@ -1,6 +1,6 @@
 ---
 name: sports-pro-transfer-window-shortlist-admin
-description: Administer a transfer shortlist: scouting grades, contract status, and decision log.
+description: "Administer a transfer shortlist: scouting grades, contract status, and decision log."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: comma-imessage-channel-archiving-routine
-description: iMessage Channel Operations: Archiving Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "iMessage Channel Operations: Archiving Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # iMessage Channel Operations: Archiving Routine

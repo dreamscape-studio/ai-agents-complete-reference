@@ -1,6 +1,6 @@
 ---
 name: comma-agpl-obligations-handoff-routine
-description: AGPL-3.0 Obligations: Handoff Routine for Comma, grounded in documented capabilities checked 2026-12-25.
+description: "AGPL-3.0 Obligations: Handoff Routine for Comma, grounded in documented capabilities checked 2026-12-25."
 ---
 
 # AGPL-3.0 Obligations: Handoff Routine

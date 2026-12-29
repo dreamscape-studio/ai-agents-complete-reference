@@ -20,7 +20,7 @@ def run(a):
     items=[(k,int(v)) for k,v in (x.split(":") for x in a.items.split(","))]
     total=sum(v for _,v in items); buffer=a.meeting_minutes-total
     rows=[f"{k}: {v} min" for k,v in items]
-    return "\n".join(rows)+f"\nplanned: {total} min\nbuffer: {buffer} min\nfits: {buffer>=0}" 
+    return "\n".join(rows)+f"\nplanned: {total} min\nbuffer: {buffer} min\nfits: {buffer>=0}"
 
 
 def main():

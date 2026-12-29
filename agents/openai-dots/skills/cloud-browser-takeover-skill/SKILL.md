@@ -1,6 +1,6 @@
 ---
 name: cloud-browser-takeover-skill
-description: Skill: cloud browser takeover and hand-back for OpenAI dots — inspecting or rescuing work on the dot's own cloud computer. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: cloud browser takeover and hand-back for OpenAI dots — inspecting or rescuing work on the dot's own cloud computer. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: cloud browser takeover and hand-back — OpenAI dots

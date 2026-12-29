@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     months=a.cash/a.monthly_burn
-    return f"runway months: {months:.2f}\nrunway weeks: {months*4.345:.1f}\ncash after 6 months: {a.cash-6*a.monthly_burn:.2f}" 
+    return f"runway months: {months:.2f}\nrunway weeks: {months*4.345:.1f}\ncash after 6 months: {a.cash-6*a.monthly_burn:.2f}"
 
 
 def main():

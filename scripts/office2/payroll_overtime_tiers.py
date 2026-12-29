@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     regular=min(a.hours,40); half=min(max(a.hours-40,0),8); double=max(a.hours-48,0)
     pay=a.hourly_rate*(regular+1.5*half+2*double)
-    return f"regular h: {regular} at 1.5x: {half} at 2x: {double}\ngross pay: {pay:.2f}" 
+    return f"regular h: {regular} at 1.5x: {half} at 2x: {double}\ngross pay: {pay:.2f}"
 
 
 def main():

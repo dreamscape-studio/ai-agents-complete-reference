@@ -1,6 +1,6 @@
 ---
 name: manus-figma-to-code-review
-description: Review Figma-to-code output with Manus - comparing a generated implementation against the design frame by frame: spacing, states, breakpoints and missing interactions.
+description: "Review Figma-to-code output with Manus - comparing a generated implementation against the design frame by frame: spacing, states, breakpoints and missing interactions."
 ---
 
 # Review Figma-to-code output (Manus)

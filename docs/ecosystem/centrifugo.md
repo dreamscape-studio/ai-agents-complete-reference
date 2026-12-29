@@ -1,6 +1,6 @@
 # Centrifugo real-time messaging server — ecosystem reference
 
-Checked 2026-12-26. Licence/source verification: GitHub API licence detection (Apache-2.0), 11,148 stars at check time.
+Checked 2026-12-29. Licence/source verification: GitHub API licence detection (Apache-2.0), 11,154 stars at check time.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

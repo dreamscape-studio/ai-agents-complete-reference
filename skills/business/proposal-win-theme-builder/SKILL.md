@@ -1,6 +1,7 @@
 ---
 name: proposal-win-theme-builder
 description: "Use to craft win themes that differentiate a proposal from competitors."
+license: MIT
 ---
 
 # Proposal Win Theme Builder

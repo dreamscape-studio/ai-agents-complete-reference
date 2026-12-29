@@ -1,6 +1,7 @@
 ---
 name: email-template-design
 description: "Use when designing HTML email templates that render across mail clients."
+license: MIT
 ---
 
 # Email Template Design

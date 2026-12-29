@@ -1,6 +1,7 @@
 ---
 name: brand-name-brainstormer
 description: "Use to generate and screen brand name candidates systematically."
+license: MIT
 ---
 
 # Brand Name Brainstormer

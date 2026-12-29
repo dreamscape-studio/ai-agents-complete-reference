@@ -1,6 +1,7 @@
 ---
 name: morning-routine-designer
 description: "Use to design a morning routine that fits real wake times and obligations."
+license: MIT
 ---
 
 # Morning Routine Designer

@@ -1,6 +1,7 @@
 ---
 name: card-component-design
 description: "Use when designing content cards for lists, grids, and dashboards."
+license: MIT
 ---
 
 # Card Component Design

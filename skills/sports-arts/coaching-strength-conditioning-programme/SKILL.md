@@ -1,6 +1,6 @@
 ---
 name: coaching-strength-conditioning-programme
-description: Programme gym training for athletes: lifts, plyometrics, monitoring.
+description: "Programme gym training for athletes: lifts, plyometrics, monitoring."
 license: MIT
 ---
 

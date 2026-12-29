@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     r=[float(x) for x in a.resistors.split(",")]
     series=sum(r); parallel=1/sum(1/x for x in r)
-    return f"series ohms: {series:.4f} current A: {a.voltage/series:.4f} power W: {a.voltage**2/series:.4f}\nparallel ohms: {parallel:.4f} current A: {a.voltage/parallel:.4f} power W: {a.voltage**2/parallel:.4f}" 
+    return f"series ohms: {series:.4f} current A: {a.voltage/series:.4f} power W: {a.voltage**2/series:.4f}\nparallel ohms: {parallel:.4f} current A: {a.voltage/parallel:.4f} power W: {a.voltage**2/parallel:.4f}"
 
 
 def main():

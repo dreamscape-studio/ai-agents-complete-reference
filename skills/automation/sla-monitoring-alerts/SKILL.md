@@ -1,6 +1,7 @@
 ---
 name: sla-monitoring-alerts
 description: "Use when tracking service level targets and alerting before breaches."
+license: MIT
 ---
 
 # SLA Monitoring Alerts

@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     seconds=a.file_gb*8000/(a.speed_mbps*a.efficiency_percent/100)
-    return f"seconds: {seconds:.1f}\nminutes: {seconds/60:.2f}" 
+    return f"seconds: {seconds:.1f}\nminutes: {seconds/60:.2f}"
 
 
 def main():

@@ -21,3 +21,15 @@ Set quiet hours [times, timezone]: no proactive calls, texts or digests then, ex
 - Evidence matches the request: named account, dates with timezone, recipients and totals where relevant.
 - Anything Martin could not verify is marked NOT VERIFIED rather than smoothed over.
 - Nothing was sent, spent or moved beyond the approval in the prompt.
+
+## Copy-ready prompt
+
+```text
+Help me with quiet hours set.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```

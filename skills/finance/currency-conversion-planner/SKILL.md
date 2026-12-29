@@ -1,6 +1,7 @@
 ---
 name: currency-conversion-planner
 description: "Use to plan currency conversion costs for travel or payments."
+license: MIT
 ---
 
 # Currency Conversion Planner

@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [18.0.0] - 2026-12-29
+
+- Three new complete personal-agent references: Ollama (MIT local-first model runtime and assistant backend, 191,772 GitHub stars), Open WebUI (self-hosted assistant platform, 162,387 stars, Open WebUI License: BSD-3 plus branding clause, source-available not OSI open source) and LibreChat (MIT self-hosted assistant platform, 48,713 stars), each with the full category set, checked 2026-12-29 with NOT VERIFIED marked.
+- Equal expansion of every one of the 46 references: four new categories (context-engineering, multi-agent-coordination, personalization-design, notification-design), 10 items each plus indexes, 44 new files per agent tied to its documented shape and skills. Every agent now has 757-758 files; 34,824 agent files in total.
+- Pairwise comparisons grow to 1035 pages (every pair of 46 agents); installable packs to 46 (3,681 skills); site agent pages, pricing page, sitemap, data API and catalog regenerated.
+- Review fixes: 480 byte-duplicate "-2" prompt/template files across 12 agents rewritten as distinct advanced variants (counts preserved, duplicate content removed); new agents generate distinct advanced variants from the start; pricing page stylesheet path corrected; choose-agent guides regenerated over all 46 references; skill-quality gate re-run (7,897 checked, 0 failed); stale counts swept across README, site, data API, banner and charts; pricing researched and recorded for 11 agents with empty snapshots (Ask Proxy, Boardy, Caddy, Doti, Folk, Fyxer, Gemini Spark, Maverick, OpenAI dots, Simular Sai, Tomo) and clarifications for 6 more; GitHub stars re-measured for 17 agent repos and 11 ecosystem repos; hundreds of truncated, duplicate or filler catalog/index descriptions regenerated (skills, scripts, templates, connectors, checklists, rubrics, decision-trees, glossaries, bundles, 1,035 pair comparisons) with new verify gates against truncation, form lines and code-as-description; connector guides gained provenance footers and a described index; partnerships counts, use-case pack manifests and choose-agent guides (shut-down Ollie excluded from ranking) resynced; cheapest_agents example fixed to filter on documented $0 price with content-asserting tests; agent README file-count claims and checked dates, site agent pricing lists, video script status and CI hardening (concurrency, persist-credentials off, weekly dedupe, pinned Python) corrected.
+- Catalog grows to 44,731 items; 45,221 files.
+
 ## [17.0.5] - 2026-12-28
 
 - Graphics gate patch published immediately: tools/generate_graphics.py and tools/design_gate.py derive the current major from VERSION instead of a hardcoded release name, the design gate fails on any missing or stale graphic, and the banner carries the current version and measured file count. Graphics regenerate from measured counts with every release. No catalog content changes; 43 agents, catalog 40,432 items, 40,914 files.
@@ -201,4 +209,3 @@
 - 4 templates: skill, connector, agent task, delivery report.
 - Two worked examples: animating a 3D mesh with code, running an agent team in lanes with review.
 - Full privacy check before publishing: no private data, secrets, or invite links.
-

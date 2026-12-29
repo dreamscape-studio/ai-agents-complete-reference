@@ -39,3 +39,16 @@ paying or changing anything shared.
 
 ---
 Unofficial community reference, checked 2026-12-25. Not affiliated with Maverick or its maker. Original writing under the repository MIT licence.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | app disconnect log |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

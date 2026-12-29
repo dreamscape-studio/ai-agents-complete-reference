@@ -1,6 +1,7 @@
 ---
 name: retirement-savings-estimator
 description: "Use to estimate retirement savings needs and monthly contribution in educational terms."
+license: MIT
 ---
 
 # Retirement Savings Estimator

@@ -1,6 +1,6 @@
 ---
 name: parenting-college-application-family-support
-description: Support college applications as a family: deadlines, finances, and student ownership.
+description: "Support college applications as a family: deadlines, finances, and student ownership."
 license: MIT
 ---
 

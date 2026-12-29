@@ -1,7 +1,1 @@
-{
- "checked": "2026-12-27",
- "skills_checked": 7417,
- "passed": 7417,
- "failed": 0,
- "failures": {}
-}
+{"schema": "ai-agents-complete-reference/skill-quality@1", "checked": "2026-12-29", "skills_checked": 7897, "passed": 7897, "failed": 0, "failures": {}}

@@ -1,6 +1,7 @@
 ---
 name: video-aspect-ratio-adaptation
 description: "Use when reframing videos for vertical, square, and horizontal placements."
+license: MIT
 ---
 
 # Video Aspect Ratio Adaptation

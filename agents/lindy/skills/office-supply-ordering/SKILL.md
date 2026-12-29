@@ -1,6 +1,6 @@
 ---
 name: lindy-office-supply-ordering
-description: Office supply ordering with Lindy: ordering office supplies within budget and vendor rules.
+description: "Office supply ordering with Lindy: ordering office supplies within budget and vendor rules."
 ---
 
 # Office supply ordering — Lindy skill

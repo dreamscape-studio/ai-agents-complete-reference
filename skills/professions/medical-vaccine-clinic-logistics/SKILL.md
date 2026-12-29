@@ -1,6 +1,6 @@
 ---
 name: medical-vaccine-clinic-logistics
-description: Run vaccination clinic logistics: stock, cold chain, booking flow, and observation area.
+description: "Run vaccination clinic logistics: stock, cold chain, booking flow, and observation area."
 license: MIT
 ---
 

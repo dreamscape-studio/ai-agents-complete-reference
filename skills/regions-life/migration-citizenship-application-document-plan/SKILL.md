@@ -1,6 +1,6 @@
 ---
 name: migration-citizenship-application-document-plan
-description: Plan citizenship application documents: residence, language, referees, and ceremonies.
+description: "Plan citizenship application documents: residence, language, referees, and ceremonies."
 license: MIT
 ---
 

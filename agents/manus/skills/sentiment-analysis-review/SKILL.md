@@ -1,6 +1,6 @@
 ---
 name: manus-sentiment-analysis-review
-description: Sentiment analysis review with Manus: reviewing sentiment analysis for bias and sample issues.
+description: "Sentiment analysis review with Manus: reviewing sentiment analysis for bias and sample issues."
 ---
 
 # Sentiment analysis review — Manus skill

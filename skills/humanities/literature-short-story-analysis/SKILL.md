@@ -1,6 +1,6 @@
 ---
 name: literature-short-story-analysis
-description: Analyse short fiction: compression, epiphany, ending, and point of view.
+description: "Analyse short fiction: compression, epiphany, ending, and point of view."
 license: MIT
 ---
 

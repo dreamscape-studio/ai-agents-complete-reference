@@ -1,6 +1,6 @@
 ---
 name: ask-proxy-everyday-decision-sounding-board
-description: Everyday decision sounding board with Ask Proxy, the SMS personal agent that anticipates needs. Use for quick judgement calls: buy, wait, delegate or skip.
+description: "Everyday decision sounding board with Ask Proxy, the SMS personal agent that anticipates needs. Use for quick judgement calls: buy, wait, delegate or skip."
 ---
 
 # Ask Proxy — Everyday decision sounding board

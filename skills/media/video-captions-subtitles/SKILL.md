@@ -1,6 +1,7 @@
 ---
 name: video-captions-subtitles
 description: "Use when adding accurate captions for accessibility and silent viewing."
+license: MIT
 ---
 
 # Video Captions and Subtitles

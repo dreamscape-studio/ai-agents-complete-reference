@@ -1,6 +1,6 @@
 ---
 name: dedicated-user-account-skill
-description: Skill: dedicated user account for the Gateway for OpenClaw — running the service as its own OS user with narrow file access. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: dedicated user account for the Gateway for OpenClaw — running the service as its own OS user with narrow file access. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: dedicated user account for the Gateway — OpenClaw

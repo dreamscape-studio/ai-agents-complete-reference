@@ -35,10 +35,10 @@ Log temperature, humidity, venting, and irrigation in a greenhouse.
 
 - [08:00
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Time
@@ -54,10 +54,10 @@ Log temperature, humidity, venting, and irrigation in a greenhouse.
 
 - [13:00
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Time
@@ -73,10 +73,10 @@ Log temperature, humidity, venting, and irrigation in a greenhouse.
 
 - [18:00
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

@@ -1,6 +1,6 @@
 ---
 name: biology-microbiology-culture-safety-admin
-description: Administer safe microbiology teaching labs: media, incubation, disposal records.
+description: "Administer safe microbiology teaching labs: media, incubation, disposal records."
 license: MIT
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: certificate-design
 description: "Use when designing award or completion certificates with space for names and signatures."
+license: MIT
 ---
 
 # Certificate Design

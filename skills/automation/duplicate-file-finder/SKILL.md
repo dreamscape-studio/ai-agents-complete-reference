@@ -1,6 +1,7 @@
 ---
 name: duplicate-file-finder
 description: "Use when finding and resolving duplicate files by content hash, not name."
+license: MIT
 ---
 
 # Duplicate File Finder

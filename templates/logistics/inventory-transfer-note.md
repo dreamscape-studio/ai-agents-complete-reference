@@ -36,10 +36,10 @@ Move stock between locations with quantities and both-side confirmation.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; SKU
@@ -55,10 +55,10 @@ Move stock between locations with quantities and both-side confirmation.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

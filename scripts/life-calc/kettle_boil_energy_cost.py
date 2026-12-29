@@ -19,7 +19,7 @@ from datetime import date, timedelta
 def run(a):
     def kwh(litres): return litres*4.186*80/3600
     full,need=kwh(a.water_litres),kwh(a.needed_litres)
-    return f"boiling {a.water_litres} L: {full:.4f} kWh cost {full*a.tariff:.4f}\nneeded only: {need:.4f} kWh\nwaste per boil: {(full-need)*a.tariff:.4f}" 
+    return f"boiling {a.water_litres} L: {full:.4f} kWh cost {full*a.tariff:.4f}\nneeded only: {need:.4f} kWh\nwaste per boil: {(full-need)*a.tariff:.4f}"
 
 
 def main():

@@ -1,6 +1,7 @@
 ---
 name: personal-retrospective
 description: "Use to run a personal retrospective on a month or quarter."
+license: MIT
 ---
 
 # Personal Retrospective

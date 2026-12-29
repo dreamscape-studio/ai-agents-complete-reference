@@ -1,42 +1,56 @@
-# Khoj — Obsidian client prompt (2)
+# Khoj — Obsidian client prompt (advanced variant) (prompt)
 
 [Khoj overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
 
-## When to use this
+## Why this matters for Khoj
 
-Use this when you want to chat with your vault inside Obsidian with Khoj. It is written for
-Khoj's actual shape — self-hosted open-source personal ai second brain over your documents and the web, with custom agents and scheduled automations — not as a generic chatbot
-exercise. Checked 2026-12-26; unconfirmed product claims are marked NOT VERIFIED.
+Khoj is self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations. This prompt guide is written for that shape and ties directly to your obsidian client prompt — advanced variant work: use the documented surface, not a demo. Checked 2026-12-29; unconfirmed product claims are marked NOT VERIFIED.
 
-## Inputs to prepare
+## Inputs
 
-- The goal in one sentence, plus what "done" looks like
-- The facts only you know: dates, names, constraints, budget or time limit
-- Any source material the answer must stay faithful to
+- Your current obsidian client prompt — advanced variant setup and one recent real example
+- The outcome you want, with a date and a cost or time ceiling
 - What must never happen without your explicit approval
 
 ## Steps
 
-1. Copy the prompt and fill every bracket.
-2. Send it; if the answer is vague, ask for the missing specifics by name.
-3. Check names, dates and numbers against your own records.
-4. Ask for a shorter final version once the content is right.
+1. Revisit obsidian client prompt after the basic pass works: name what still fails or costs too much.
+2. Add the hard cases: missing inputs, conflicting sources, tight deadlines.
+3. Tighten the approval gate for the advanced variant and log every override.
+4. Compare against the basic version on the same real example and keep the better one.
 
 ## Approval gate
 
-Anything that spends money, sends a message in your name, changes an
-account or booking, or shares private data waits for your explicit yes.
-For Khoj specifically: maintenance mode: only bug fixes and targeted high-value features; successor project is pipali.
+Spending, sending in your name, deleting data or changing accounts waits for your explicit yes. Specific caution: maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali.
 
 ## Evidence of done
 
-- The output itself, saved or linked, not a promise that it exists
-- Names, dates and numbers checked against your own records
-- Open questions listed instead of silently guessed
+- The output itself, saved or linked, dated, with numbers you measured
+- Open questions listed instead of guessed
+- A named owner for the next review date
 
 ## Limits
 
+- Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
 - Khoj Cloud is shut down; self-hosting means you run, secure, back up and upgrade the server
 - AGPL-3.0 copyleft: network-facing modified deployments must offer source; unsuitable for closed embedding without advice
-- Vendor capability claims are documented claims, not independent tests;
-  verify on low-stakes work first. NOT VERIFIED where marked.
+- Vendor claims are documented claims, not independent tests.
+
+## Copy-ready prompt
+
+```text
+Help me with obsidian client prompt.
+Goal: [one sentence]
+Facts only I know: [dates, names, constraints, budget or time limit]
+Source material to stay faithful to: [paste or link]
+Must wait for my explicit approval: spending, sending, deleting, sharing.
+Return: the output itself, open questions named instead of guessed,
+and the evidence that proves it is done.
+```
+
+## Hard cases for this variant
+
+- **Missing input:** the key fact for obsidian client prompt is absent — ask once, name exactly what is missing, do not guess it.
+- **Conflicting sources:** two sources disagree — show both, rank by source priority, escalate the tie.
+- **Tight deadline:** state what can be done safely in the time left and what must wait.
+- **Approval pressure:** a committing step is requested without a clear yes — stop at the gate and log the override request.

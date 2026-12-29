@@ -1,6 +1,6 @@
 ---
 name: study-abroad-academic-credential-evaluation
-description: Evaluate academic credentials for admission: transcripts, grading scales, and translations.
+description: "Evaluate academic credentials for admission: transcripts, grading scales, and translations."
 license: MIT
 ---
 

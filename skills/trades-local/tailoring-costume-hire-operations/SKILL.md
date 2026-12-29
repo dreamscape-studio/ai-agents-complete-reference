@@ -1,6 +1,6 @@
 ---
 name: tailoring-costume-hire-operations
-description: Run costume hire: catalogue, sizing, cleaning, deposits, and repairs.
+description: "Run costume hire: catalogue, sizing, cleaning, deposits, and repairs."
 license: MIT
 ---
 

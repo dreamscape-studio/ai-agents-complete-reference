@@ -1,6 +1,6 @@
 ---
 name: claims-handler-career-path
-description: "Plan entry and progression as a insurance claims handler, covering the entry route, core tools, and first notification, reserving, and settlement negotiation."
+description: "Plan entry and progression as an insurance claims handler, covering the entry route, core tools, and first notification, reserving, and settlement negotiation."
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Category: careers-deep / insurance
 
 ## When to use
 
-You are entering, retraining into, or progressing as a Insurance Claims Handler in insurance, especially around first notification, reserving, and settlement negotiation. Use it to turn the entry route (insurance qualification route) into dated milestones with supervised evidence.
+You are entering, retraining into, or progressing as an Insurance Claims Handler in insurance, especially around first notification, reserving, and settlement negotiation. Use it to turn the entry route (insurance qualification route) into dated milestones with supervised evidence.
 
 ## Inputs
 

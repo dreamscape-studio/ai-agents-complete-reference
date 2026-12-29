@@ -38,38 +38,13 @@ Track tools loaned between tradespeople or from a shared store.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
-
-
-## ]; Tool
-
-
-## Asset no.
-
-
-## Borrowed by
-
-
-## Date out
-
-
-## Due back
-
-- [
-
-## 
-
-
-## 
-
-
-## 
+##
 
 
 ## ]; Tool
@@ -88,13 +63,38 @@ Track tools loaned between tradespeople or from a shared store.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
-## 
+##
+
+
+## ]; Tool
+
+
+## Asset no.
+
+
+## Borrowed by
+
+
+## Date out
+
+
+## Due back
+
+- [
+
+##
+
+
+##
+
+
+##
 
 
 ## ]

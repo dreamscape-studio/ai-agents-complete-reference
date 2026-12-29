@@ -1,6 +1,6 @@
 ---
 name: roommate-boundaries-skill
-description: Skill: roommate Home boundaries for Orbits — shared chores and supplies without shared private life. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence.
+description: "Skill: roommate Home boundaries for Orbits — shared chores and supplies without shared private life. Use when you need to perform repeatably as a named skill this work with an explicit approval gate and evidence."
 ---
 
 # Skill: roommate Home boundaries — Orbits

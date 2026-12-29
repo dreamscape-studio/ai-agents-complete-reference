@@ -1,6 +1,6 @@
 ---
 name: instinct-storage-unit-booking
-description: Storage unit booking with Instinct: booking storage with size, access hours and insurance checked.
+description: "Storage unit booking with Instinct: booking storage with size, access hours and insurance checked."
 ---
 
 # Storage unit booking — Instinct skill

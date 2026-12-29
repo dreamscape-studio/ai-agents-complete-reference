@@ -1,6 +1,7 @@
 ---
 name: the-jury
 description: For a claim or decision that needs a verdict, get several independent blind opinions first, then deliberate only on the disagreements, and deliver a reasoned verdict.
+license: MIT
 ---
 
 # The Jury

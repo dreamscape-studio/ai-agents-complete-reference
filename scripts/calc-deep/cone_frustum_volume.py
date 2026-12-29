@@ -20,7 +20,7 @@ def run(a):
     R,r,h=a.radius_big,a.radius_small,a.height
     vol=math.pi*h*(R*R+R*r+r*r)/3; slant=math.hypot(h,R-r)
     lat=math.pi*(R+r)*slant
-    return f"volume: {vol:.6f}\nslant height: {slant:.6f}\nlateral area: {lat:.6f}" 
+    return f"volume: {vol:.6f}\nslant height: {slant:.6f}\nlateral area: {lat:.6f}"
 
 
 def main():

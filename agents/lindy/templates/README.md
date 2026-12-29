@@ -53,25 +53,25 @@ Unofficial community reference, checked against the Lindy pages in this section 
 
 ## Expansion additions (2026-12-25) — 20 new items
 
-- [Proposal shell template](proposal-shell.md) — Structuring proposals with pricing and terms.
-- [Reference log template](reference-log.md) — Tracking reference checks and consent.
-- [Webinar follow-up plan](webinar-followup-plan.md) — Planning attendee follow-up sequences.
-- [Grant report shell](grant-report-shell.md) — Structuring grant reports with evidence.
-- [Board pack index](board-pack-index.md) — Indexing board materials and decisions.
-- [Churn brief sheet](churn-brief-sheet.md) — Recording churn signals and actions.
-- [Scorecard summary sheet](scorecard-summary-sheet.md) — Summarising interview scorecards.
-- [Vendor comparison sheet](vendor-comparison-sheet.md) — Comparing vendor total cost and terms.
-- [Team travel sheet](team-travel-sheet.md) — Recording team travel within policy.
-- [Mention log template](mention-log.md) — Logging brand mentions and escalation.
-- [Partner update shell](partner-update-shell.md) — Structuring partner updates.
-- [Survey summary sheet](survey-summary-sheet.md) — Reporting survey results with bases.
-- [Redline log template](redline-log.md) — Tracking contract redlines.
-- [Press enquiry log](press-log.md) — Logging press enquiries and responses.
-- [Investor update shell](investor-update-shell.md) — Structuring investor updates.
-- [Moderation queue sheet](moderation-queue-sheet.md) — Tracking moderation drafts and approvals.
-- [Credit forecast sheet](credit-forecast-sheet.md) — Forecasting pool burn.
-- [Seat roster sheet](seat-roster-sheet.md) — Tracking active seats and cost.
-- [Routine health sheet](routine-health-sheet.md) — Tracking routine success and failures.
-- [Approval triage sheet](approval-triage-sheet.md) — Triaging approvals by risk.
+- [Lindy template](proposal-shell.md)
+- [Lindy template](reference-log.md)
+- [Lindy template](webinar-followup-plan.md)
+- [Lindy template](grant-report-shell.md)
+- [Lindy template](board-pack-index.md)
+- [Lindy template](churn-brief-sheet.md)
+- [Lindy template](scorecard-summary-sheet.md)
+- [Lindy template](vendor-comparison-sheet.md)
+- [Lindy template](team-travel-sheet.md)
+- [Lindy template](mention-log.md)
+- [Lindy template](partner-update-shell.md)
+- [Lindy template](survey-summary-sheet.md)
+- [Lindy template](redline-log.md)
+- [Lindy template](press-log.md)
+- [Lindy template](investor-update-shell.md)
+- [Lindy template](moderation-queue-sheet.md)
+- [Lindy template](credit-forecast-sheet.md)
+- [Lindy template](seat-roster-sheet.md)
+- [Lindy template](routine-health-sheet.md)
+- [Lindy template](approval-triage-sheet.md)
 
 [Back to Lindy overview](../README.md)

@@ -1,6 +1,7 @@
 ---
 name: retargeting-campaign-planner
 description: "Use to plan retargeting that reminds without stalking."
+license: MIT
 ---
 
 # Retargeting Campaign Planner

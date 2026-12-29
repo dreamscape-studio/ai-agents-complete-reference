@@ -1,6 +1,7 @@
 ---
 name: small-space-storage
 description: "Use when creating storage in small homes without cluttering living space."
+license: MIT
 ---
 
 # Small Space Storage

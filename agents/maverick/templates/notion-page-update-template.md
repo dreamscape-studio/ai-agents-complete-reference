@@ -65,3 +65,16 @@ Stop and get an explicit human yes at Maverick's approval prompt, before anythin
 - [Pricing and limits](../pricing-and-limits.md)
 - [Safety and privacy](../safety-and-privacy.md)
 - [Sources](../sources.md)
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | notion page update template |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

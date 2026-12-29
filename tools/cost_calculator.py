@@ -16,9 +16,14 @@ def main():
     ap.add_argument("--seats", type=int, default=1)
     ap.add_argument("--budget", type=float, help="monthly budget per seat in USD")
     args = ap.parse_args()
-    data = json.load(open(ROOT / "data/api/pricing.json"))["agents"]
+    if not 1 <= args.months <= 120 or not 1 <= args.seats <= 1000 or (args.budget is not None and args.budget < 0):
+        ap.error("--months must be 1..120, --seats 1..1000, --budget >= 0")
+    doc = json.load(open(ROOT / "data/api/pricing.json"))
+    data = doc["agents"]
     rows = []
     for a in data:
+        if a["slug"] == "ollie":  # shut down 2026-11-06, not a live option
+            continue
         monthly = a["lowest_documented_monthly_usd"]
         if monthly is None:
             rows.append((float("inf"), a["name"], "NOT VERIFIED — no documented monthly price"))
@@ -30,7 +35,7 @@ def main():
             rows.append((total, a["name"], f"${monthly:.2f}/month/seat -> ${total:.2f} for {args.months} months x {args.seats} seat(s){flag}"))
     for _, name, line in sorted(rows):
         print(f"{name}: {line}")
-    print("\nSnapshot checked 2026-12-25. Lowest documented figure only; plans differ. Confirm before paying.")
+    print(f"\nSnapshot checked {doc.get('checked', 'NOT VERIFIED')}. Lowest documented figure only; plans differ. Confirm before paying.")
 
 if __name__ == "__main__":
     main()

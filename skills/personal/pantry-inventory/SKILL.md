@@ -1,6 +1,7 @@
 ---
 name: pantry-inventory
 description: "Use when cataloguing pantry stock to plan meals and stop duplicate buying."
+license: MIT
 ---
 
 # Pantry Inventory

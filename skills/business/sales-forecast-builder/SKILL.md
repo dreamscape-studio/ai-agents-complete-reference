@@ -1,6 +1,7 @@
 ---
 name: sales-forecast-builder
 description: "Use to build a sales forecast from pipeline stages and historical conversion."
+license: MIT
 ---
 
 # Sales Forecast Builder

@@ -11,5 +11,5 @@ Checked 2026-12-27. Official sources win over this reference.
 - [Free for work announcement](https://lmstudio.ai/blog/free-for-work)
 - [LM Studio on GitHub](https://github.com/lmstudio-ai)
 
-- GitHub: Desktop app is proprietary; official org lmstudio-ai open-source components measured 2026-12-27: lms CLI ~5.5k stars, lmstudio-js ~1.8k, mlx-engine ~1.2k, lmstudio-python ~900
+- GitHub: Desktop app is proprietary; official org lmstudio-ai open-source components measured 2026-12-29: lms CLI 5,530 stars, lmstudio-js 1,832, mlx-engine 1,218, lmstudio-python 899, all MIT
 - Pricing and capability claims in this reference are dated snapshots from official/public sources; anything unconfirmed is marked NOT VERIFIED.

@@ -40,3 +40,16 @@ For Pi specifically: no documented connectors to email, calendar, files or offic
 - Usage caps and cooldowns for heavy use, with no paid tier to raise them; exact cap NOT VERIFIED
 - Vendor capability claims are documented claims, not independent tests;
   verify on low-stakes work first. NOT VERIFIED where marked.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | daily check in |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

@@ -15,10 +15,6 @@
 
 ## Sources checked on 2026-12-25
 
-- <https://www.trymartin.com/pricing>
-- <https://docs.trymartin.com/integrations/calendar>
-- <https://docs.trymartin.com/integrations/inbox>
-- <https://docs.trymartin.com/integrations/contacts>
 
 ## Method and honesty notes
 

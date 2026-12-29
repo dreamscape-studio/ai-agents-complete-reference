@@ -1,6 +1,6 @@
 ---
 name: hvac-underfloor-heating-quote-admin
-description: Quote underfloor heating: design, floor build-up, controls, and commissioning.
+description: "Quote underfloor heating: design, floor build-up, controls, and commissioning."
 license: MIT
 ---
 

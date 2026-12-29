@@ -1,6 +1,7 @@
 ---
 name: google-business-profile-optimizer
 description: "Use to optimise a Google Business Profile for calls, directions, and visits."
+license: MIT
 ---
 
 # Google Business Profile Optimizer

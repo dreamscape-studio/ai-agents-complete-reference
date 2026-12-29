@@ -1,6 +1,6 @@
 ---
 name: energy-geothermal-heating-assessment
-description: Assess ground-source heating: ground conditions, loop space, and heat-pump pairing.
+description: "Assess ground-source heating: ground conditions, loop space, and heat-pump pairing."
 license: MIT
 ---
 

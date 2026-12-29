@@ -1,6 +1,7 @@
 ---
 name: color-contrast-check
 description: "Use when verifying that text and interface colours meet contrast requirements."
+license: MIT
 ---
 
 # Color Contrast Check

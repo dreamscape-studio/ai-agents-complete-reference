@@ -1,6 +1,7 @@
 ---
 name: data-validation-pipeline
 description: "Use when validating incoming data against rules before it reaches production systems."
+license: MIT
 ---
 
 # Data Validation Pipeline

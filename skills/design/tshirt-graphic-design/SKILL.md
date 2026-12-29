@@ -1,6 +1,7 @@
 ---
 name: tshirt-graphic-design
 description: "Use when designing artwork for screen printing or print-on-demand apparel."
+license: MIT
 ---
 
 # T-Shirt Graphic Design

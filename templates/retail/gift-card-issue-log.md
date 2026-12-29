@@ -35,10 +35,10 @@ Log gift cards sold, activated, and redeemed for reconciliation.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Card number (last 4)
@@ -54,10 +54,10 @@ Log gift cards sold, activated, and redeemed for reconciliation.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]
@@ -77,10 +77,10 @@ Log gift cards sold, activated, and redeemed for reconciliation.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]; Card number (last 4)
@@ -96,10 +96,10 @@ Log gift cards sold, activated, and redeemed for reconciliation.
 
 - [
 
-## 
+##
 
 
-## 
+##
 
 
 ## ]

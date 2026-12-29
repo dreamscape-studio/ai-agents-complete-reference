@@ -1,6 +1,6 @@
 ---
 name: doti-github-issue-summary
-description: GitHub Issue Summary with Doti, the texting AI assistant. Use when: GitHub may be connected, depending on availability.
+description: "GitHub Issue Summary with Doti, the texting AI assistant. Use when: GitHub may be connected, depending on availability."
 ---
 
 # GitHub Issue Summary (Doti)

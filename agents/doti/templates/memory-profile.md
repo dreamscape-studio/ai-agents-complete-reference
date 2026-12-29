@@ -18,3 +18,16 @@ Review date: [date]
 
 ## Note
 Minimum third-party data that still helps.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | memory profile |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |

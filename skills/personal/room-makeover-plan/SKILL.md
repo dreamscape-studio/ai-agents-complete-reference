@@ -1,6 +1,7 @@
 ---
 name: room-makeover-plan
 description: "Use when redesigning a room's layout, colour, and furniture within a budget."
+license: MIT
 ---
 
 # Room Makeover Plan

@@ -1,6 +1,7 @@
 ---
 name: local-transport-planning
 description: "Use when planning buses, trains, and passes for getting around a destination."
+license: MIT
 ---
 
 # Local Transport Planning

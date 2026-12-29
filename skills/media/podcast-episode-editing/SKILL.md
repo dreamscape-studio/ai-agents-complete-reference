@@ -1,6 +1,7 @@
 ---
 name: podcast-episode-editing
 description: "Use when editing a podcast episode for clarity, pacing, and consistent loudness."
+license: MIT
 ---
 
 # Podcast Episode Editing

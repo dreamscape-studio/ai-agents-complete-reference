@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 def run(a):
     drinks=a.guests*a.hours*a.drinks_per_hour
-    return f"drinks needed: {math.ceil(drinks)}\nice kg: {a.guests*a.ice_kg_per_guest:.1f}\ncups (with 20% spare): {math.ceil(a.guests*1.2)}" 
+    return f"drinks needed: {math.ceil(drinks)}\nice kg: {a.guests*a.ice_kg_per_guest:.1f}\ncups (with 20% spare): {math.ceil(a.guests*1.2)}"
 
 
 def main():

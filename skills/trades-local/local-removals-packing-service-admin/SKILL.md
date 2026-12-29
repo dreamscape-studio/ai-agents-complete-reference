@@ -1,6 +1,6 @@
 ---
 name: local-removals-packing-service-admin
-description: Administer house moves: surveys, packing, insurance, and move-day plan.
+description: "Administer house moves: surveys, packing, insurance, and move-day plan."
 license: MIT
 ---
 

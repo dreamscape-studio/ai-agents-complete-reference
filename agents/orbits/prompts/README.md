@@ -6,68 +6,68 @@
 
 40 ready-to-copy prompts for Bit. Count: 40.
 
-- [Monday Household Briefing](monday-household-briefing.md)
-- [Conflict Only Scan](conflict-only-scan.md)
-- [School Form Deadline Hunt](school-form-deadline-hunt.md)
-- [Bill Due This Fortnight](bill-due-this-fortnight.md)
-- [Delivery Window Plan](delivery-window-plan.md)
-- [Group Chat Decisions Extract](group-chat-decisions-extract.md)
-- [Text Me Tomorrow](text-me-tomorrow.md)
-- [Grocery From Fridge List](grocery-from-fridge-list.md)
-- [Taco Night For Six](taco-night-for-six.md)
-- [Instacart Substitution Rules](instacart-substitution-rules.md)
-- [Dinner Week Busy Nights](dinner-week-busy-nights.md)
-- [Recipe Scale Up](recipe-scale-up.md)
-- [Chore Fairness Audit](chore-fairness-audit.md)
-- [Overdue Reset Plan](overdue-reset-plan.md)
-- [Appliance Warranty Check](appliance-warranty-check.md)
-- [Vehicle Service Booking Brief](vehicle-service-booking-brief.md)
-- [Pet Vet Visit Prep](pet-vet-visit-prep.md)
-- [Provider Renewal Scan](provider-renewal-scan.md)
-- [Three Quotes One Scope](three-quotes-one-scope.md)
-- [Roof Quote Questions](roof-quote-questions.md)
-- [HVAC Repair Or Replace](hvac-repair-or-replace.md)
-- [Restaurant Fallback Booking](restaurant-fallback-booking.md)
-- [Appointment Move Windows](appointment-move-windows.md)
-- [Purchase Exact Total Gate](purchase-exact-total-gate.md)
-- [Web Research With Sources](web-research-with-sources.md)
-- [Babysitter Availability Check](babysitter-availability-check.md)
-- [Cleaner Scope Confirmation](cleaner-scope-confirmation.md)
-- [Gift Budget Private List](gift-budget-private-list.md)
-- [Packing List Per Person](packing-list-per-person.md)
-- [Party Timeline And Owners](party-timeline-and-owners.md)
-- [School Supplies From List](school-supplies-from-list.md)
-- [Email Reply No Overcommit](email-reply-no-overcommit.md)
-- [Recommendation Why Now](recommendation-why-now.md)
-- [Memory What Do You Know](memory-what-do-you-know.md)
-- [Ollie Import Review](ollie-import-review.md)
-- [Connected Accounts Summary](connected-accounts-summary.md)
-- [Widget Glance Setup](widget-glance-setup.md)
-- [Weather Change My Day](weather-change-my-day.md)
-- [Pickup Driver Check](pickup-driver-check.md)
-- [Membership Value Check](membership-value-check.md)
+- [Orbits prompt](monday-household-briefing.md)
+- [Orbits prompt](conflict-only-scan.md)
+- [Orbits prompt](school-form-deadline-hunt.md)
+- [Orbits prompt](bill-due-this-fortnight.md)
+- [Orbits prompt](delivery-window-plan.md)
+- [Orbits prompt](group-chat-decisions-extract.md)
+- [Orbits prompt](text-me-tomorrow.md)
+- [Orbits prompt](grocery-from-fridge-list.md)
+- [Orbits prompt](taco-night-for-six.md)
+- [Orbits prompt](instacart-substitution-rules.md)
+- [Orbits prompt](dinner-week-busy-nights.md)
+- [Orbits prompt](recipe-scale-up.md)
+- [Orbits prompt](chore-fairness-audit.md)
+- [Orbits prompt](overdue-reset-plan.md)
+- [Orbits prompt](appliance-warranty-check.md)
+- [Orbits prompt](vehicle-service-booking-brief.md)
+- [Orbits prompt](pet-vet-visit-prep.md)
+- [Orbits prompt](provider-renewal-scan.md)
+- [Orbits prompt](three-quotes-one-scope.md)
+- [Orbits prompt](roof-quote-questions.md)
+- [Orbits prompt](hvac-repair-or-replace.md)
+- [Orbits prompt](restaurant-fallback-booking.md)
+- [Orbits prompt](appointment-move-windows.md)
+- [Orbits prompt](purchase-exact-total-gate.md)
+- [Orbits prompt](web-research-with-sources.md)
+- [Orbits prompt](babysitter-availability-check.md)
+- [Orbits prompt](cleaner-scope-confirmation.md)
+- [Orbits prompt](gift-budget-private-list.md)
+- [Orbits prompt](packing-list-per-person.md)
+- [Orbits prompt](party-timeline-and-owners.md)
+- [Orbits prompt](school-supplies-from-list.md)
+- [Orbits prompt](email-reply-no-overcommit.md)
+- [Orbits prompt](recommendation-why-now.md)
+- [Orbits prompt](memory-what-do-you-know.md)
+- [Orbits prompt](ollie-import-review.md)
+- [Orbits prompt](connected-accounts-summary.md)
+- [Orbits prompt](widget-glance-setup.md)
+- [Orbits prompt](weather-change-my-day.md)
+- [Orbits prompt](pickup-driver-check.md)
+- [Orbits prompt](membership-value-check.md)
 
 ## Expansion — 20 more (total 60)
 
 Added 2026-12-25: 20 further original entries, each with when-to-use, inputs, steps, an approval gate, evidence of done, and limits marked NOT VERIFIED where unconfirmed.
 
-- [Prompt: notes linked to household records](prompts-notes-linking-records.md) — Notes attached to the appliance, pet, or provider they explain.
-- [Prompt: private list boundary setting](prompts-private-list-boundaries.md) — Which lists stay in you and which move to home.
-- [Prompt: custom checklist sections design](prompts-custom-checklist-sections.md) — Sections that match how your household actually shops or packs.
-- [Prompt: pickup and dropoff coordination](prompts-pickup-dropoff-rota.md) — Who drives, backup driver, and change alerts.
-- [Prompt: caregiver household coordination](prompts-caregiver-coordination.md) — Sharing the right slice with a caregiver, nothing more.
-- [Prompt: couple shared Home setup](prompts-couple-shared-home.md) — Two adults, one home, private you spaces intact.
-- [Prompt: roommate Home boundaries](prompts-roommate-boundaries.md) — Shared chores and supplies without shared private life.
-- [Prompt: seasonal home maintenance review](prompts-seasonal-maintenance-review.md) — Twice-yearly sweep of systems, warranties, and providers.
-- [Prompt: subscription and membership value review](prompts-subscription-membership-review.md) — Membership price, period, and renewal checked against value.
-- [Prompt: account deletion and export readiness](prompts-account-deletion-export.md) — Keeping your own copies before requesting deletion.
-- [Prompt: Home versus You visibility decisions](prompts-home-you-visibility.md) — Deciding shared home or private you before an item is created.
-- [Prompt: Today screen morning review](prompts-today-screen-review.md) — Reading today with conflicts, chores, meals, and loose ends together.
-- [Prompt: daily briefing timing and content tuning](prompts-daily-briefing-tuning.md) — Setting the briefing before the first school or work departure.
-- [Prompt: shared calendar conflict resolution](prompts-shared-calendar-conflicts.md) — Apple, google, and outlook calendars synced into home with conflict detection.
-- [Prompt: school email to calendar proposals](prompts-school-email-calendar.md) — School changes and forms proposed as events or tasks for approval.
-- [Prompt: bill email to reminder proposals](prompts-bill-email-reminders.md) — Bills found in household email becoming dated reminders.
-- [Prompt: delivery email tracking and receiver plan](prompts-delivery-email-tracking.md) — Delivery notices becoming a who-is-home plan.
-- [Prompt: appointment email extraction review](prompts-appointment-email-extraction.md) — Appointments proposed from email with names and times checked.
-- [Prompt: family group chat to task capture](prompts-group-chat-capture.md) — Actions in group chat becoming owned, dated items.
-- [Prompt: direct text commands to Bit](prompts-direct-text-commands.md) — Texting bit from a registered number with complete instructions.
+- [Orbits](prompts-notes-linking-records.md)
+- [Orbits](prompts-private-list-boundaries.md)
+- [Orbits](prompts-custom-checklist-sections.md)
+- [Orbits](prompts-pickup-dropoff-rota.md)
+- [Orbits](prompts-caregiver-coordination.md)
+- [Orbits](prompts-couple-shared-home.md)
+- [Orbits](prompts-roommate-boundaries.md)
+- [Orbits](prompts-seasonal-maintenance-review.md)
+- [Orbits](prompts-subscription-membership-review.md)
+- [Orbits](prompts-account-deletion-export.md)
+- [Orbits](prompts-home-you-visibility.md)
+- [Orbits](prompts-today-screen-review.md)
+- [Orbits](prompts-daily-briefing-tuning.md)
+- [Orbits](prompts-shared-calendar-conflicts.md)
+- [Orbits](prompts-school-email-calendar.md)
+- [Orbits](prompts-bill-email-reminders.md)
+- [Orbits](prompts-delivery-email-tracking.md)
+- [Orbits](prompts-appointment-email-extraction.md)
+- [Orbits](prompts-group-chat-capture.md)
+- [Orbits](prompts-direct-text-commands.md)

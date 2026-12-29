@@ -1,6 +1,7 @@
 ---
 name: meeting-notes-structurer
 description: "Use to turn raw meeting notes into decisions, actions, and open questions."
+license: MIT
 ---
 
 # Meeting Notes Structurer

@@ -1,6 +1,6 @@
 ---
 name: coaching-tennis-lesson-plan
-description: Plan tennis lessons: rally skills, serve, tactics, and match play.
+description: "Plan tennis lessons: rally skills, serve, tactics, and match play."
 license: MIT
 ---
 

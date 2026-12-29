@@ -1,6 +1,7 @@
 ---
 name: rfp-drafter
 description: "Use to draft a request for proposals that vendors can answer comparably."
+license: MIT
 ---
 
 # RFP Drafter

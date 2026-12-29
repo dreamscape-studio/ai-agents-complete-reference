@@ -1,6 +1,6 @@
 ---
 name: cleaning-holiday-let-turnaround
-description: Manage holiday-let changeovers: cleaning, linen, restocking, damage reports.
+description: "Manage holiday-let changeovers: cleaning, linen, restocking, damage reports."
 license: MIT
 ---
 

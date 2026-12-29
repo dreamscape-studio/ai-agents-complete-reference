@@ -20,7 +20,7 @@ def run(a):
     cx=Counter(re.findall(r"[a-z0-9]+",a.first.lower())); cy=Counter(re.findall(r"[a-z0-9]+",a.second.lower()))
     dot=sum(cx[w]*cy[w] for w in cx.keys()&cy.keys())
     nx=math.sqrt(sum(v*v for v in cx.values())); ny=math.sqrt(sum(v*v for v in cy.values()))
-    return f"cosine similarity: {dot/(nx*ny):.6f}\nshared terms: {sorted(cx.keys()&cy.keys())}" 
+    return f"cosine similarity: {dot/(nx*ny):.6f}\nshared terms: {sorted(cx.keys()&cy.keys())}"
 
 
 def main():

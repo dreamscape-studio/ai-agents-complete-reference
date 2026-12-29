@@ -21,7 +21,7 @@ def run(a):
     side_a=math.sqrt(a.side_b**2+a.side_c**2-2*a.side_b*a.side_c*math.cos(A))
     area=0.5*a.side_b*a.side_c*math.sin(A)
     B=math.degrees(math.acos((side_a**2+a.side_c**2-a.side_b**2)/(2*side_a*a.side_c)))
-    return f"side a: {side_a:.6f}\narea: {area:.6f}\nangle B deg: {B:.4f}\nangle C deg: {180-a.angle_a_deg-B:.4f}" 
+    return f"side a: {side_a:.6f}\narea: {area:.6f}\nangle B deg: {B:.4f}\nangle C deg: {180-a.angle_a_deg-B:.4f}"
 
 
 def main():

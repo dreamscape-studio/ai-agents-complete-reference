@@ -1,6 +1,7 @@
 ---
 name: ebook-structure-planner
 description: "Use to outline an ebook that delivers a complete transformation or reference."
+license: MIT
 ---
 
 # Ebook Structure Planner

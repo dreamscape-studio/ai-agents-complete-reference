@@ -1,6 +1,7 @@
 ---
 name: design-critique-session
 description: "Use when running a structured critique that produces decisions instead of opinions."
+license: MIT
 ---
 
 # Design Critique Session

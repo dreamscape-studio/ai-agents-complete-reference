@@ -1,6 +1,7 @@
 ---
 name: hiring-scorecard-builder
 description: "Use to define what great looks like before interviewing for a role."
+license: MIT
 ---
 
 # Hiring Scorecard Builder

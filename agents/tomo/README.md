@@ -4,7 +4,7 @@
 
 [Overview](README.md) | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Tomo or Mapo Labs, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-29. Not affiliated with Tomo or Mapo Labs, Inc. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
 ## What it is
 Tomo is a personal AI assistant by Mapo Labs, Inc. that lives in text messages. You text a phone number, tell it your goals, and it remembers context, proactively checks in, sends reminders, and helps you follow through. It can join group chats, connect to calendar and email, search the web, watch videos, and edit photos, per official descriptions. A companion iOS app builds personalised goal trackers such as workout trackers, budgets, habit streaks, meal logs, and savings goals.
@@ -16,7 +16,7 @@ Tomo is a personal AI assistant by Mapo Labs, Inc. that lives in text messages. 
 | Co-founders | Justin Quan (CEO), Raymond Chen (CTO), per 2026-06-25 announcement |
 | Type | Closed cloud personal AI in iMessage/texts plus companion iOS app |
 | GitHub repository | No official public product repository found as of 2026-12-25; no star count claimed |
-| Checked | 2026-12-25 |
+| Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
 - Goal memory across conversations; proactive check-ins that text you first
@@ -94,3 +94,5 @@ Tomo is a personal AI assistant by Mapo Labs, Inc. that lives in text messages. 
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Tomo's documented shape and tied to its existing skills.
+
+All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.

@@ -1,6 +1,7 @@
 ---
+license: MIT
 name: domain-modeling
-description: Fixed domain language: one glossary, clear context boundaries, invariants code must not break.
+description: "Fixed domain language: one glossary, clear context boundaries, invariants code must not break."
 ---
 
 # Domain Modeling

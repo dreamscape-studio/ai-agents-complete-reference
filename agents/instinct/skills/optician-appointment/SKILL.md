@@ -1,6 +1,6 @@
 ---
 name: instinct-optician-appointment
-description: Optician appointment with Instinct: booking eye tests with prescription and lens options prepared.
+description: "Optician appointment with Instinct: booking eye tests with prescription and lens options prepared."
 ---
 
 # Optician appointment — Instinct skill
