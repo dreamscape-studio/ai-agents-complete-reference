@@ -26,6 +26,8 @@ jobs:
         run: python3 scripts/dev/verify_repo.py
       - name: Design gate (site, banner, graphics counts)
         run: python3 tools/design_gate.py
+      - name: Facts gate (generated BUILD-FACTS vs every quoting surface)
+        run: python3 tools/facts_gate.py check --root . --facts facts.json
       - name: Compile all Python scripts
         run: python3 -m compileall -q scripts tools examples-runnable community agents videos
       - name: Syntax-check Bash scripts
