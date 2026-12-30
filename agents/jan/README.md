@@ -13,7 +13,7 @@ Jan is a local-first desktop assistant for Windows, macOS and Linux: download an
 | Official name | Jan |
 | Maker | Menlo Research |
 | Type | Open-source local-first desktop AI assistant and model runner (Apache-2.0) |
-| GitHub repository | Official repository janhq/jan: 46,942 stars, 3,388 forks, measured 2026-12-29 via GitHub API |
+| GitHub repository | Official repository janhq/jan: 46,953 stars, 3,397 forks, measured 2026-12-30 via GitHub API |
 | Checked | 2026-12-27 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Jan-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Jan-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -116,6 +116,14 @@ Original, Jan-specific material: 757 files in total — 10 overview pages, 50 ca
 | [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
 | [personalization-design](personalization-design/README.md) | 10 |
 | [notification-design](notification-design/README.md) | 10 |
+
+| [scheduling-and-reminders](scheduling-and-reminders/README.md) | 10 |
+
+| [file-and-document-handling](file-and-document-handling/README.md) | 10 |
+
+| [media-and-multimodal](media-and-multimodal/README.md) | 10 |
+
+| [device-and-platform-use](device-and-platform-use/README.md) | 10 |
 
 Measured counts: recount with `find agents/jan -type f | wc -l` from the repository root.
 

@@ -13,7 +13,7 @@ LM Studio is a desktop application for developing and experimenting with large l
 | Official name | LM Studio |
 | Maker | Element Labs, Inc. (founded by Yagil Burowski) |
 | Type | Free proprietary desktop app for macOS, Windows and Linux to download, chat with and serve open-weight LLMs locally, plus headless daemon, CLI and SDKs |
-| GitHub repository | Desktop app is proprietary; official org lmstudio-ai open-source components measured 2026-12-29: lms CLI 5,530 stars, lmstudio-js 1,832, mlx-engine 1,218, lmstudio-python 899, all MIT |
+| GitHub repository | Desktop app is proprietary; official org lmstudio-ai open-source components measured 2026-12-30: lms CLI 5,538 stars, lmstudio-js 1,832, mlx-engine 1,218, lmstudio-python 899, all MIT |
 | Checked | 2026-12-27 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, LM Studio-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, LM Studio-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -116,6 +116,14 @@ Original, LM Studio-specific material: 757 files in total — 10 overview pages,
 | [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
 | [personalization-design](personalization-design/README.md) | 10 |
 | [notification-design](notification-design/README.md) | 10 |
+
+| [scheduling-and-reminders](scheduling-and-reminders/README.md) | 10 |
+
+| [file-and-document-handling](file-and-document-handling/README.md) | 10 |
+
+| [media-and-multimodal](media-and-multimodal/README.md) | 10 |
+
+| [device-and-platform-use](device-and-platform-use/README.md) | 10 |
 
 Measured counts: recount with `find agents/lm-studio -type f | wc -l` from the repository root.
 

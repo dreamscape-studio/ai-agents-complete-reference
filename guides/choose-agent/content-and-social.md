@@ -2,8 +2,8 @@
 
 [All use-case guides](README.md) · [Repository home](../../README.md)
 
-Checked 2026-12-29 against the dated snapshots in [data/agents.json](../../data/agents.json),
-covering 45 active agent references (shut-down agents excluded from ranking). Ranking method, stated plainly: keyword match between this use case and each
+Checked 2026-12-30 against the dated snapshots in [data/agents.json](../../data/agents.json),
+covering 48 active agent references (shut-down agents excluded from ranking). Ranking method, stated plainly: keyword match between this use case and each
 agent's documented type, skill names and pricing snapshot in this reference.
 It is a shortlist generator, not a benchmark. Confirm pricing and limits on
 the official site before paying; anything unconfirmed is marked NOT VERIFIED.
@@ -15,9 +15,9 @@ the official site before paying; anything unconfirmed is marked NOT VERIFIED.
 | 3 | [OpenAI dots](../../agents/openai-dots/README.md) | Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser | Dots are not sold standalone; one dot is included with ChatGPT Plus at $20/month billed monthly, 18+ in supported regions, rollout may not have reached every eligible account (checked 2026-12-29) | NOT VERIFIED |
 | 4 | [goose](../../agents/goose/README.md) | Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic | goose software: $0 under Apache-2.0 | It can run real shell commands: wrong approvals can damage files or leak data; review before allowing |
 | 5 | [Pi](../../agents/pi/README.md) | Hosted conversational personal AI companion for web, iPhone and Android, centred on voice conversation, memory and everyday talk | Free: $0 on web, iPhone and Android; no paid consumer tier and no in-app purchases found 2026-12-26 | No documented connectors to email, calendar, files or office apps; it talks, it does not execute delegated work |
-| 6 | [Gemini Spark](../../agents/gemini-spark/README.md) | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) | Tasks in Gemini (successor to Gemini Spark) is free of charge; Google stated on 2026-12-14 that everyday tasks were already free in 190+ countries (checked 2026-12-29) | Up to 15 tasks running at a given time; a schedule will not run while 15 are already running. |
-| 7 | [Grok Bot](../../agents/grok-bot/README.md) | Closed cloud agent product: named Bots on a persistent shared cloud computer | No standalone price; bundled into The X Subscription | No free or Plus access to Grok Bot |
-| 8 | [Lindy](../../agents/lindy/README.md) | Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools | Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase | Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat |
+| 6 | [SillyTavern](../../agents/sillytavern/README.md) | Locally installed LLM frontend for power users: character and persona chat, lorebooks, group chats and deep prompt control over any local or cloud model | Software: $0 — always free and open source under AGPL-3.0; no hosted service and no paid tier (checked 2026-12-30) | Frontend only: it ships no model, so you must connect a backend or API key before anything answers |
+| 7 | [Gemini Spark](../../agents/gemini-spark/README.md) | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) | Tasks in Gemini (successor to Gemini Spark) is free of charge; Google stated on 2026-12-14 that everyday tasks were already free in 190+ countries (checked 2026-12-29) | Up to 15 tasks running at a given time; a schedule will not run while 15 are already running. |
+| 8 | [Grok Bot](../../agents/grok-bot/README.md) | Closed cloud agent product: named Bots on a persistent shared cloud computer | No standalone price; bundled into The X Subscription | No free or Plus access to Grok Bot |
 
 ## One-week trial plan
 

@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Comma
 
 - Maker: AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED)
 - Type: Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks
-- Reference: [Comma reference](../../agents/comma/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models
-- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan
-- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 866 stars, 77 forks, AGPL-3.0, measured 2026-12-29 via GitHub API
+- Reference: [Comma reference](../../agents/comma/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models; Comma Personal: $9.90/month excluding tax; unlimited chat, one hosted model and monthly credits; Team Workspace: $80/seat/month; 80,000 credits/seat/month shared pool
+- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan; No credit rollover; no mid-month tier change for new Personal subscriptions
+- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 866 stars, 77 forks, AGPL-3.0, measured 2026-12-30 via GitHub API
 
 ## Instinct
 
 - Maker: Spear Street Technology, Inc. (doing business as Instinct)
 - Type: Closed cloud personal assistant, text and phone first
-- Reference: [Instinct reference](../../agents/instinct/README.md) (758 files, 80 skills)
-- Pricing snapshot: Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present
-- Documented limits: Access has been invite/waitlist controlled; general availability is NOT VERIFIED
+- Reference: [Instinct reference](../../agents/instinct/README.md) (802 files, 80 skills)
+- Pricing snapshot: Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present; No published paid plan or future price was found; Instinct reserves the right to introduce fees with notice; Carrier messaging/data charges and the cost of purchases made through Instinct may still apply
+- Documented limits: Access has been invite/waitlist controlled; general availability is NOT VERIFIED; WhatsApp access is restricted in many countries
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note

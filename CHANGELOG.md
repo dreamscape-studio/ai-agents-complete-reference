@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [19.0.0] - 2026-12-30
+
+- Three new complete personal-agent references: Letta (Apache-2.0 stateful self-improving agent harness with persistent memory, 4,102 GitHub stars on letta-ai/letta-code), LocalAI (MIT self-hosted assistant engine with saved agents and multimodal backends, 51,232 stars) and SillyTavern (AGPL-3.0 local character/persona frontend, 37,242 stars; original reference text only, no copied code or docs), each with the full category set, checked 2026-12-30 with NOT VERIFIED marked.
+- Equal expansion of every one of the 49 references: four new categories (scheduling-and-reminders, file-and-document-handling, media-and-multimodal, device-and-platform-use), 10 items each plus indexes, 44 new files per agent tied to its documented shape and skills. Every agent now has 801-802 files; 39,251 agent files in total.
+- Pairwise comparisons grow to 1176 pages (every pair of 49 agents); installable packs to 49 (3,921 skills); site agent pages, pricing page, sitemap, data API and catalog regenerated.
+- Review fixes: the post-v18 facts-gate commit (generated BUILD-FACTS, CI check, graphics regenerated from measured counts; file count 45,221 to 45,224) is now recorded here instead of sitting unrecorded after the release; data/agents.json and data/api/agents.json are now identical mirrors as data/README.md claims; short, truncated and boilerplate-duplicated catalog descriptions regenerated (217 duplicate descriptions made distinct; verify gate now fails short, ellipsis-truncated or >10x-duplicated descriptions, proven on a planted defect); ROADMAP queued item renumbered into the direction list; stale counts swept across README, site, data API, banner and charts; GitHub stars re-measured 2026-12-30 for every agent with an official public repository.
+- Catalog grows to 49,302 items; 49,803 files.
+
 ## [18.0.0] - 2026-12-29
 
 - Three new complete personal-agent references: Ollama (MIT local-first model runtime and assistant backend, 191,772 GitHub stars), Open WebUI (self-hosted assistant platform, 162,387 stars, Open WebUI License: BSD-3 plus branding clause, source-available not OSI open source) and LibreChat (MIT self-hosted assistant platform, 48,713 stars), each with the full category set, checked 2026-12-29 with NOT VERIFIED marked.

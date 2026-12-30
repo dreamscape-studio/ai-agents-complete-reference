@@ -3,9 +3,9 @@
 Partnership and listing programme for **AI Agents - Complete - Reference**
 (https://github.com/dreamscape-studio/ai-agents-complete-reference), an
 unofficial, MIT-licensed community reference for personal AI agents:
-Muse plus 46 agent references, 4,216 SKILL.md skills, 1,022 prompts,
+Muse plus 49 agent references, 4,216 SKILL.md skills, 1,022 prompts,
 1,132 templates, 1,003 scripts, 143 bundles, and a searchable catalog of
-44,731 items (v18.0.0, checked 2026-12-29). It is not affiliated with Meta
+49,302 items (v19.0.0, checked 2026-12-30). It is not affiliated with Meta
 or any agent maker covered.
 
 ## Disclosure rule (non-negotiable)

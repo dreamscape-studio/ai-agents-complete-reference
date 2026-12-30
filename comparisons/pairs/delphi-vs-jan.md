@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Delphi
 
 - Maker: Delphi, founded by Dara Ladjevardian
 - Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
-- Reference: [Delphi reference](../../agents/delphi/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
-- Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
+- Reference: [Delphi reference](../../agents/delphi/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages; Scaler: $5,000/year; 12M training words, 10 integrations, Pro Voice, Slack/Telegram, Actions, up to 20 product recommendations, 3 collaborators; Scaler + API: $10,000/year; 20M training words, unlimited integrations, SSO, one live API key at 500 requests/day
+- Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant; Own-channel deployment is expensive: the first Premium tier is $5,000/year with no monthly option
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed
 
 ## Jan
 
 - Maker: Menlo Research
 - Type: Open-source local-first desktop AI assistant and model runner (Apache-2.0)
-- Reference: [Jan reference](../../agents/jan/README.md) (757 files, 80 skills)
-- Pricing snapshot: Jan desktop app: $0, open source; no paid desktop tier verified
-- Documented limits: Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS
-- GitHub: Official repository janhq/jan: 46,942 stars, 3,388 forks, measured 2026-12-29 via GitHub API
+- Reference: [Jan reference](../../agents/jan/README.md) (801 files, 80 skills)
+- Pricing snapshot: Jan desktop app: $0, open source; no paid desktop tier verified; Local models: no Jan subscription fee; owner pays for hardware, storage and electricity; Cloud models, search and MCP services: paid by the user to the chosen provider; exact prices NOT VERIFIED here
+- Documented limits: Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS; Offline applies to local-model use; cloud providers, web search/fetch, downloads and external MCP services send data outside the machine
+- GitHub: Official repository janhq/jan: 46,953 stars, 3,397 forks, measured 2026-12-30 via GitHub API
 
 ## Cost note
 

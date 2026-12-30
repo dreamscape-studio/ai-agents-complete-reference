@@ -16,7 +16,7 @@ Khoj is a self-hosted personal AI app: point it at your Markdown, org-mode, PDFs
 | Official name | Khoj |
 | Maker | Khoj Inc. and open-source contributors |
 | Type | Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations |
-| GitHub repository | khoj-ai/khoj (AGPL-3.0): 38,560 stars, 2,611 forks, measured 2026-12-29 via GitHub API |
+| GitHub repository | khoj-ai/khoj (AGPL-3.0): 38,569 stars, 2,612 forks, measured 2026-12-30 via GitHub API |
 | Checked | 2026-12-26 |
 
 ## Documented capabilities at a glance
@@ -64,8 +64,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Khoj-specific material: 757 files in total — 10 overview pages,
-50 category indexes and 697 library items. Illustrative examples and case
+Original, Khoj-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case
 studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
@@ -120,6 +119,14 @@ studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 | [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
 | [personalization-design](personalization-design/README.md) | 10 |
 | [notification-design](notification-design/README.md) | 10 |
+
+| [scheduling-and-reminders](scheduling-and-reminders/README.md) | 10 |
+
+| [file-and-document-handling](file-and-document-handling/README.md) | 10 |
+
+| [media-and-multimodal](media-and-multimodal/README.md) | 10 |
+
+| [device-and-platform-use](device-and-platform-use/README.md) | 10 |
 
 Measured counts: recount with `find agents/khoj -type f | wc -l` from the
 repository root.

@@ -6,14 +6,14 @@
 
 ## What it is
 
-Self-hosted AI platform and chat interface for local and cloud models, with knowledge bases, tools, voice and multi-user access control. Licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-29). Code up to v0.6.5 remains BSD-3-Clause. Platforms: Self-hosted web app (browser), Docker, pip/Python package, Linux server, Offline/air-gapped deployment. Channels: Web chat UI, Notes, Channels, Voice/video calls, API connections to Ollama/OpenAI/Anthropic/OpenAI-compatible providers, MCP and OpenAPI tool servers. Safety notes: Self-hosting keeps data on chosen infrastructure; cloud providers receive prompts sent to them RBAC/SSO/LDAP/SCIM control who can use models, knowledge and features Extensions/functions execute code: vet before installing Operator owns patching, backups, TLS and network exposure
+Self-hosted AI platform and chat interface for local and cloud models, with knowledge bases, tools, voice and multi-user access control. Licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-30). Code up to v0.6.5 remains BSD-3-Clause. Platforms: Self-hosted web app (browser), Docker, pip/Python package, Linux server, Offline/air-gapped deployment. Channels: Web chat UI, Notes, Channels, Voice/video calls, API connections to Ollama/OpenAI/Anthropic/OpenAI-compatible providers, MCP and OpenAPI tool servers. Safety notes: Self-hosting keeps data on chosen infrastructure; cloud providers receive prompts sent to them RBAC/SSO/LDAP/SCIM control who can use models, knowledge and features Extensions/functions execute code: vet before installing Operator owns patching, backups, TLS and network exposure
 
 | Field | Detail |
 |---|---|
 | Official name | Open WebUI |
 | Maker | Open WebUI Inc. (project created by Timothy Jaeryang Baek) |
 | Type | Self-hosted AI assistant platform and chat interface for local and cloud models, with knowledge bases, tools and multi-user controls |
-| GitHub repository | https://github.com/open-webui/open-webui — 162,387 stars and 23,520 forks, measured 2026-12-29; licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-29). Code up to v0.6.5 remains BSD-3-Clause |
+| GitHub repository | https://github.com/open-webui/open-webui — 162,490 stars and 23,524 forks, measured 2026-12-30; licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-30). Code up to v0.6.5 remains BSD-3-Clause |
 | Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
@@ -35,7 +35,7 @@ Full list with workflow patterns: [capabilities.md](capabilities.md).
 
 - Defensible personal-agent reference: a complete self-hosted assistant surface (chat, knowledge, tools, voice, automations) for one person or a household/team, comparable to AnythingLLM and LibreChat-class entries
 - Free at any user count with branding intact, including SSO, RBAC, LDAP and SCIM that many rivals gate behind paid tiers
-- Very large adoption measured 2026-12-29: 162,387 GitHub stars and 23,520 forks for open-webui/open-webui, pushed the same day
+- Very large adoption measured 2026-12-30: 162,490 GitHub stars and 23,524 forks for open-webui/open-webui, pushed the same day
 - Data residency control: self-hosting keeps conversations and documents on infrastructure you choose, including fully offline local-model setups
 
 ## Honest limits
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Open WebUI-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Open WebUI-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -116,6 +116,14 @@ Original, Open WebUI-specific material: 757 files in total — 10 overview pages
 | [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
 | [personalization-design](personalization-design/README.md) | 10 |
 | [notification-design](notification-design/README.md) | 10 |
+
+| [scheduling-and-reminders](scheduling-and-reminders/README.md) | 10 |
+
+| [file-and-document-handling](file-and-document-handling/README.md) | 10 |
+
+| [media-and-multimodal](media-and-multimodal/README.md) | 10 |
+
+| [device-and-platform-use](device-and-platform-use/README.md) | 10 |
 
 Measured counts: recount with `find agents/open-webui -type f | wc -l` from the repository root.
 

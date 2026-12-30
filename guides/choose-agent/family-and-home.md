@@ -2,8 +2,8 @@
 
 [All use-case guides](README.md) · [Repository home](../../README.md)
 
-Checked 2026-12-29 against the dated snapshots in [data/agents.json](../../data/agents.json),
-covering 45 active agent references (shut-down agents excluded from ranking). Ranking method, stated plainly: keyword match between this use case and each
+Checked 2026-12-30 against the dated snapshots in [data/agents.json](../../data/agents.json),
+covering 48 active agent references (shut-down agents excluded from ranking). Ranking method, stated plainly: keyword match between this use case and each
 agent's documented type, skill names and pricing snapshot in this reference.
 It is a shortlist generator, not a benchmark. Confirm pricing and limits on
 the official site before paying; anything unconfirmed is marked NOT VERIFIED.
@@ -16,8 +16,8 @@ the official site before paying; anything unconfirmed is marked NOT VERIFIED.
 | 4 | [Personal.ai](../../agents/personal-ai/README.md) | Identity-bound AI memory and personal-intelligence platform: a personal model trained on your own messages and documents, now positioned mainly as MODEL-4 infrastructure for telecom operators | Official pricing page returned 404 on the 2026-12-28 check (it published no consumer plans when checked 2026-12-27); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED | No transparent self-serve pricing: the official pricing page publishes no consumer plans; buying is sales-led |
 | 5 | [Comma](../../agents/comma/README.md) | Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks | Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models | Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan |
 | 6 | [Leon](../../agents/leon/README.md) | Open-source, self-hosted personal AI assistant with its own agent loop (MIT) | Leon software: $0, open source under MIT | Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change |
-| 7 | [Gemini Spark](../../agents/gemini-spark/README.md) | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) | Tasks in Gemini (successor to Gemini Spark) is free of charge; Google stated on 2026-12-14 that everyday tasks were already free in 190+ countries (checked 2026-12-29) | Up to 15 tasks running at a given time; a schedule will not run while 15 are already running. |
-| 8 | [Rene](../../agents/rene/README.md) | Hosted messaging personal agent, currently positioned as a personal health/life-planning agent | Free to start, no credit card required (homepage) | Paid pricing, free limits, credits and entitlements are not clearly published on the official website |
+| 7 | [LocalAI](../../agents/localai/README.md) | Self-hosted open-source AI engine and personal/team assistant with saved agents, chats, files and multimodal models on your own hardware behind OpenAI/Anthropic-compatible APIs | Software: $0 — free and open source under MIT; no paid or hosted plan found on the official site or repository (checked 2026-12-30; hosted pricing NOT VERIFIED) | More an engine and platform than a turnkey consumer assistant: setup and model choice are on you |
+| 8 | [Gemini Spark](../../agents/gemini-spark/README.md) | Managed cloud personal agent inside the Gemini app (mobile, Mac, web) | Tasks in Gemini (successor to Gemini Spark) is free of charge; Google stated on 2026-12-14 that everyday tasks were already free in 190+ countries (checked 2026-12-29) | Up to 15 tasks running at a given time; a schedule will not run while 15 are already running. |
 
 ## One-week trial plan
 

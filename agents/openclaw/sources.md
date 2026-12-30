@@ -21,5 +21,5 @@
 - Vendor capability claims are reported as documented claims, not independently tested performance.
 - Anything that could not be confirmed from official/public sources is marked NOT VERIFIED rather than guessed.
 - Prices are a dated snapshot (2026-12-25); confirm on the official pricing page or at checkout.
-- GitHub stars for openclaw/openclaw: 396,940 as of 2026-12-28.
+- GitHub stars for openclaw/openclaw: 397,066 as of 2026-12-30.
 - This section is original writing for AI Agents - Complete - Reference under the repository MIT licence. Product names belong to their owners; no affiliation or endorsement is implied.

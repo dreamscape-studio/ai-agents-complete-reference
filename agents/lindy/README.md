@@ -102,6 +102,14 @@ Original, Lindy-specific material expanding the ten overview pages above: Slack/
 | [personalization-design](personalization-design/README.md) | 10 |
 | [notification-design](notification-design/README.md) | 10 |
 
+| [scheduling-and-reminders](scheduling-and-reminders/README.md) | 10 |
+
+| [file-and-document-handling](file-and-document-handling/README.md) | 10 |
+
+| [media-and-multimodal](media-and-multimodal/README.md) | 10 |
+
+| [device-and-platform-use](device-and-platform-use/README.md) | 10 |
+
 Measured counts: each category index lists its items; recount with `find agents/lindy/<category> -type f | wc -l` from the repository root (skills and bundles contain one directory per item; scripts are `.py` files plus their index).
 
 

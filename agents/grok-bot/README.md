@@ -4,7 +4,7 @@
 
 **Overview** | [Capabilities](capabilities.md) | [Channels and integrations](channels-and-integrations.md) | [Pricing and limits](pricing-and-limits.md) | [Getting started](getting-started.md) | [Prompts](prompts.md) | [Templates](templates.md) | [Checklists](checklists.md) | [Safety and privacy](safety-and-privacy.md) | [Sources](sources.md)
 
-> Unofficial community reference, checked 2026-12-25. Not affiliated with Grok Bot or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
+> Unofficial community reference, checked 2026-12-30. Not affiliated with Grok Bot or its maker. Where this page and official sources conflict, the official source wins. Items marked NOT VERIFIED could not be confirmed from official/public sources on the check date.
 
 ## What it is
 
@@ -16,7 +16,7 @@ Grok Bot lets you create named AI teammates for continuing jobs instead of only 
 | Maker | SpaceXSI per current official Grok documentation (formerly xAI per secondary sources) |
 | Type | Closed cloud agent product: named Bots on a persistent shared cloud computer |
 | GitHub repository | No official public product repository found as of 2026-12-25 |
-| Checked | 2026-12-25 |
+| Checked | 2026-12-30 |
 
 ## Documented capabilities at a glance
 
@@ -51,7 +51,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 - [Capabilities](capabilities.md) — documented capabilities and how to delegate well
 - [Channels and integrations](channels-and-integrations.md) — where it lives and what it connects to
-- [Pricing and limits](pricing-and-limits.md) — published prices on 2026-12-25 and documented limits
+- [Pricing and limits](pricing-and-limits.md) — published prices on 2026-12-30 and documented limits
 - [Getting started](getting-started.md) — a safe first-week plan
 - [Prompts](prompts.md) — original ready-to-copy prompts for Grok Bot
 - [Templates](templates.md) — original delegation and review templates
@@ -127,4 +127,4 @@ Original, unofficial, MIT-licensed expansion for Grok Bot: 215 new content items
 [support](support/README.md) — 10 items each plus indexes, written for
 Grok Bot's documented shape and tied to its existing skills.
 
-All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.
+All 54 categories in this reference, including the v19.0.0 additions [scheduling-and-reminders](scheduling-and-reminders/README.md), [file-and-document-handling](file-and-document-handling/README.md), [media-and-multimodal](media-and-multimodal/README.md) and [device-and-platform-use](device-and-platform-use/README.md), are indexed in their own folders.

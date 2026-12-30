@@ -13,6 +13,6 @@ Checked 2026-12-26. Official sources win over this reference.
 - [Khoj docs](https://docs.khoj.dev)
 - [Khoj](https://khoj.dev)
 
-- GitHub: khoj-ai/khoj (AGPL-3.0): 38,560 stars, 2,611 forks, measured 2026-12-29 via GitHub API
+- GitHub: khoj-ai/khoj (AGPL-3.0): 38,569 stars, 2,612 forks, measured 2026-12-30 via GitHub API
 - Pricing and capability claims in this reference are dated snapshots from
   official/public sources; anything unconfirmed is marked NOT VERIFIED.

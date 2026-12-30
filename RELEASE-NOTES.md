@@ -1,5 +1,10 @@
 # Release notes
 
+## v19.0.0 — 2026-12-30
+
+Three new complete references (Letta, LocalAI, SillyTavern), four new categories in every one of the 49 agent references (scheduling-and-reminders, file-and-document-handling, media-and-multimodal, device-and-platform-use), 1176 pairwise comparisons, 49 installable packs, audit fixes (data mirror made identical, catalog descriptions regenerated, post-v18 facts-gate commit recorded), and counts regenerated across README, site, data API and catalog. Catalog 49,302 items, 49,803 files, verify PASS.
+
+
 ## v18.0.0 — 2026-12-29
 
 Three new complete references (Ollama, Open WebUI, LibreChat), four new categories in every one of the 46 agent references (context-engineering, multi-agent-coordination, personalization-design, notification-design), 1035 pairwise comparisons, 46 installable packs, 480 duplicate "-2" files rewritten as distinct advanced variants, and counts regenerated across README, site, data API and catalog. Catalog 44,731 items, 45,221 files, verify PASS.

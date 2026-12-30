@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Leon
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (757 files, 80 skills)
-- Pricing snapshot: Leon software: $0, open source under MIT
-- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
-- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,508 forks, measured 2026-12-29 via GitHub API
+- Reference: [Leon reference](../../agents/leon/README.md) (801 files, 80 skills)
+- Pricing snapshot: Leon software: $0, open source under MIT; Hosted Leon subscription: none verified; NOT VERIFIED as a current commercial offering; Owner costs: optional remote-model API fees, electricity/hosting and hardware
+- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change; New 2.0 documentation is still being written; older guides mostly describe the previous version
+- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,510 forks, measured 2026-12-30 via GitHub API
 
 ## AnythingLLM
 
 - Maker: Mintplex Labs
 - Type: A local-first, open-source AI workspace for document chat, retrieval-augmented generation, and agents across desktop, self-hosted, and managed-cloud deployments
-- Reference: [AnythingLLM reference](../../agents/anythingllm/README.md) (757 files, 80 skills)
-- Pricing snapshot: Snapshot checked 2026-12-28: AnythingLLM Desktop for macOS, Windows, and Linux is free, and the MIT-licensed Docker edition is free to self-host, excluding infrastructure and any external model costs
-- Documented limits: Hosted Cloud has no built-in LLM and requires a connected local runtime or a cloud-provider API key
-- GitHub: Mintplex-Labs/anything-llm measured on 2026-12-29: 69,748 stars, 7,957 forks, MIT License
+- Reference: [AnythingLLM reference](../../agents/anythingllm/README.md) (801 files, 80 skills)
+- Pricing snapshot: Snapshot checked 2026-12-28: AnythingLLM Desktop for macOS, Windows, and Linux is free, and the MIT-licensed Docker edition is free to self-host, excluding infrastructure and any external model costs; AnythingLLM Cloud Basic is listed at $50 per month for a private hosted instance with a custom subdomain; users bring their own LLM API key; AnythingLLM Cloud Pro is listed at $99 per month with priority resources and a 72-hour support SLA; model-provider charges remain separate
+- Documented limits: Hosted Cloud has no built-in LLM and requires a connected local runtime or a cloud-provider API key; Hosted Cloud does not support custom coded agents or MCP servers, according to the official limitations page
+- GitHub: Mintplex-Labs/anything-llm measured on 2026-12-30: 69,788 stars, 7,970 forks, MIT License
 
 ## Cost note
 

@@ -13,7 +13,7 @@ Leon is an open-source personal assistant you run yourself: a continuous agent l
 | Official name | Leon |
 | Maker | Louis Grenard (@grenlouis), started 2017, first open-source release 2019 |
 | Type | Open-source, self-hosted personal AI assistant with its own agent loop (MIT) |
-| GitHub repository | Official repository leon-ai/leon: 17,803 stars, 1,508 forks, measured 2026-12-29 via GitHub API |
+| GitHub repository | Official repository leon-ai/leon: 17,803 stars, 1,510 forks, measured 2026-12-30 via GitHub API |
 | Checked | 2026-12-27 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Leon-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Leon-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -116,6 +116,14 @@ Original, Leon-specific material: 757 files in total — 10 overview pages, 50 c
 | [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
 | [personalization-design](personalization-design/README.md) | 10 |
 | [notification-design](notification-design/README.md) | 10 |
+
+| [scheduling-and-reminders](scheduling-and-reminders/README.md) | 10 |
+
+| [file-and-document-handling](file-and-document-handling/README.md) | 10 |
+
+| [media-and-multimodal](media-and-multimodal/README.md) | 10 |
+
+| [device-and-platform-use](device-and-platform-use/README.md) | 10 |
 
 Measured counts: recount with `find agents/leon -type f | wc -l` from the repository root.
 

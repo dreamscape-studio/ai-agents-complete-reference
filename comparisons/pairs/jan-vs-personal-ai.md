@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Jan
 
 - Maker: Menlo Research
 - Type: Open-source local-first desktop AI assistant and model runner (Apache-2.0)
-- Reference: [Jan reference](../../agents/jan/README.md) (757 files, 80 skills)
-- Pricing snapshot: Jan desktop app: $0, open source; no paid desktop tier verified
-- Documented limits: Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS
-- GitHub: Official repository janhq/jan: 46,942 stars, 3,388 forks, measured 2026-12-29 via GitHub API
+- Reference: [Jan reference](../../agents/jan/README.md) (801 files, 80 skills)
+- Pricing snapshot: Jan desktop app: $0, open source; no paid desktop tier verified; Local models: no Jan subscription fee; owner pays for hardware, storage and electricity; Cloud models, search and MCP services: paid by the user to the chosen provider; exact prices NOT VERIFIED here
+- Documented limits: Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS; Offline applies to local-model use; cloud providers, web search/fetch, downloads and external MCP services send data outside the machine
+- GitHub: Official repository janhq/jan: 46,953 stars, 3,397 forks, measured 2026-12-30 via GitHub API
 
 ## Personal.ai
 
 - Maker: Human AI Labs, Inc. (founded 2020 by Suman Kanuganti, Sharon Zhang and Kristie Kaiser)
 - Type: Identity-bound AI memory and personal-intelligence platform: a personal model trained on your own messages and documents, now positioned mainly as MODEL-4 infrastructure for telecom operators
-- Reference: [Personal.ai reference](../../agents/personal-ai/README.md) (757 files, 80 skills)
-- Pricing snapshot: Official pricing page returned 404 on the 2026-12-28 check (it published no consumer plans when checked 2026-12-27); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED
-- Documented limits: No transparent self-serve pricing: the official pricing page publishes no consumer plans; buying is sales-led
+- Reference: [Personal.ai reference](../../agents/personal-ai/README.md) (801 files, 80 skills)
+- Pricing snapshot: Official pricing page returned 404 on the 2026-12-28 check (it published no consumer plans when checked 2026-12-27); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED; Call to action is sales-led (carrier briefing / talk to sales); enterprise quote required; Legacy third-party listings (Starter ~$15/month, Pro ~$40/month) appear discontinued: NOT VERIFIED as currently purchasable
+- Documented limits: No transparent self-serve pricing: the official pricing page publishes no consumer plans; buying is sales-led; Consumer product deprioritised in 2026 positioning, which leads with telecom operators
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed
 
 ## Cost note

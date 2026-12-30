@@ -12,7 +12,7 @@
 - [Simular](https://www.simular.ai/) · [What is Sai (Academy)](https://academy.simular.ai/guides) · [Get started (Academy)](https://academy.simular.ai/guides/get-started)
 - [Sai API platform](https://platform.simular.ai/) · [API quickstart](https://platform.simular.ai/documentation/quickstart) · [Python SDK docs](https://platform.simular.ai/documentation/sdks/python)
 - [OSWorld results article](https://www.simular.ai/articles/sai-tops-osworld-2-0) · [Robosecretary launch](https://www.simular.ai/articles/sai-your-first-robosecretary) · [What is a robosecretary](https://www.simular.ai/articles/what-is-a-robosecretary)
-- [Agent S on GitHub](https://github.com/simular-ai/Agent-S) (open-source framework, Apache-2.0, 13,338 stars checked 2026-12-25; not the Sai product)
+- [Agent S on GitHub](https://github.com/simular-ai/Agent-S) (open-source framework, Apache-2.0, 13,338 stars checked 2026-12-29; not the Sai product)
 
 ## Sources checked on 2026-12-25
 

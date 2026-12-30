@@ -55,4 +55,4 @@ All material in this collection is original and published under the repository's
 
 ## Pairwise comparisons
 
-[1,035 pairwise comparison pages](pairs/README.md) — one documented page per pair of the 46 agents.
+[1,176 pairwise comparison pages](pairs/README.md) — one documented page per pair of the 49 agents.

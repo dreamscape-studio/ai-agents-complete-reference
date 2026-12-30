@@ -40,7 +40,7 @@ opened. Index badges, once listed, go in BADGE.md next to our own.
 
 | Date | Channel | Status |
 |---|---|---|
-| 2026-12-26 | Product Hunt | PLANNED launch date. Draft copy (name, tagline, description, maker first comment with disclosure, topics) is prepared in ../LAUNCH-POSTS.md and was NOT published by this lane. Owner publishes from their own account, then pastes the live Product Hunt URL here. No upvote solicitation, no launch-day blast to lists. |
+| 2026-12-26 | Product Hunt | Planned launch date passed; outcome NOT VERIFIED from this repository (no live URL recorded here). Draft copy (name, tagline, description, maker first comment with disclosure, topics) is prepared in ../LAUNCH-POSTS.md and was NOT published by this lane. Owner publishes from their own account, then pastes the live Product Hunt URL here. No upvote solicitation, no launch-day blast to lists. |
 
 ## Evaluated and excluded / deferred (2026-12-25)
 

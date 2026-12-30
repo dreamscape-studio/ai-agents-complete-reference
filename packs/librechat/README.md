@@ -2,7 +2,7 @@
 
 [All packs](../README.md) | [Repository home](../../README.md)
 
-80 original MIT skills for LibreChat, checked 2026-12-29. Install with:
+80 original MIT skills for LibreChat, checked 2026-12-30. Install with:
 
 `python3 tools/agentref.py install librechat --target ./agent-skills`
 

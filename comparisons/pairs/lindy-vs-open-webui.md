@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Lindy
 
 - Maker: Crivello Corp, doing business as Lindy (founder/CEO Flo Crivello per Lindy material)
 - Type: Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools
-- Reference: [Lindy reference](../../agents/lindy/README.md) (757 files, 80 skills)
-- Pricing snapshot: Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase
-- Documented limits: Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat
+- Reference: [Lindy reference](../../agents/lindy/README.md) (801 files, 80 skills)
+- Pricing snapshot: Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase; Homepage version: free to start with $50 credits for 7 days; Team from $49.99/month per active user, 5,000 credits each pooled; top-ups $10 per 1,000 credits; Enterprise custom; Pricing-page version: Plus $29.99/month per user (3,000 credits), Pro $99.99 (15,000), Max $199.99 (35,000), Enterprise custom
+- Documented limits: Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat; No permanent free plan; free credits/trial last 7 days
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Open WebUI
 
 - Maker: Open WebUI Inc. (project created by Timothy Jaeryang Baek)
 - Type: Self-hosted AI assistant platform and chat interface for local and cloud models, with knowledge bases, tools and multi-user controls
-- Reference: [Open WebUI reference](../../agents/open-webui/README.md) (757 files, 80 skills)
-- Pricing snapshot: Self-hosted standard use: $0 — free for unlimited end users with original Open WebUI branding intact; you pay only for your server and any model APIs you connect
-- Documented limits: Not OSI open source since v0.6.6: the branding clause restricts rebranding above 50 users without an enterprise licence; do not describe it as plain BSD-3 or MIT
-- GitHub: https://github.com/open-webui/open-webui — 162,387 stars and 23,520 forks, measured 2026-12-29; licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-29). Code up to v0.6.5 remains BSD-3-Clause
+- Reference: [Open WebUI reference](../../agents/open-webui/README.md) (801 files, 80 skills)
+- Pricing snapshot: Self-hosted standard use: $0 — free for unlimited end users with original Open WebUI branding intact; you pay only for your server and any model APIs you connect; Rebranding/white-labelling: free only at 50 or fewer end users in a rolling 30-day period, with written permission, or under an enterprise licence; Enterprise licence: custom quoted price, no public price list found in December 2026 checks — NOT VERIFIED exact price; required for white-labelling above 50 users and enterprise-exclusive offerings such as Terminals
+- Documented limits: Not OSI open source since v0.6.6: the branding clause restricts rebranding above 50 users without an enterprise licence; do not describe it as plain BSD-3 or MIT; Enterprise pricing is not published (custom quote) — NOT VERIFIED; budget holders must contact the vendor
+- GitHub: https://github.com/open-webui/open-webui — 162,490 stars and 23,524 forks, measured 2026-12-30; licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-30). Code up to v0.6.5 remains BSD-3-Clause
 
 ## Cost note
 

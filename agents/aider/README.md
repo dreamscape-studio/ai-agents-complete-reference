@@ -13,7 +13,7 @@ Aider is a command-line coding assistant that works inside a project directory a
 | Official name | Aider |
 | Maker | Aider-AI (created by Paul Gauthier) |
 | Type | Open-source terminal AI pair-programming tool that edits code in a local Git repository using a chosen LLM |
-| GitHub repository | Aider-AI/aider on GitHub: 50,645 stars and 5,221 forks, Apache License 2.0, measured 2026-12-29 |
+| GitHub repository | Aider-AI/aider on GitHub: 50,651 stars and 5,227 forks, Apache License 2.0, measured 2026-12-30 |
 | Checked | 2026-12-28 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Aider-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Aider-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -116,6 +116,14 @@ Original, Aider-specific material: 757 files in total — 10 overview pages, 50 
 | [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
 | [personalization-design](personalization-design/README.md) | 10 |
 | [notification-design](notification-design/README.md) | 10 |
+
+| [scheduling-and-reminders](scheduling-and-reminders/README.md) | 10 |
+
+| [file-and-document-handling](file-and-document-handling/README.md) | 10 |
+
+| [media-and-multimodal](media-and-multimodal/README.md) | 10 |
+
+| [device-and-platform-use](device-and-platform-use/README.md) | 10 |
 
 Measured counts: recount with `find agents/aider -type f | wc -l` from the repository root.
 

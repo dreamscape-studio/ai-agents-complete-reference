@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Leon
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (757 files, 80 skills)
-- Pricing snapshot: Leon software: $0, open source under MIT
-- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
-- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,508 forks, measured 2026-12-29 via GitHub API
+- Reference: [Leon reference](../../agents/leon/README.md) (801 files, 80 skills)
+- Pricing snapshot: Leon software: $0, open source under MIT; Hosted Leon subscription: none verified; NOT VERIFIED as a current commercial offering; Owner costs: optional remote-model API fees, electricity/hosting and hardware
+- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change; New 2.0 documentation is still being written; older guides mostly describe the previous version
+- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,510 forks, measured 2026-12-30 via GitHub API
 
 ## Open Interpreter
 
 - Maker: Open Interpreter project, created by Killian Lucas
 - Type: Open-source terminal coding/computer agent (Apache-2.0 Rust version), provider-agnostic and optimised for low-cost and open-weight models, plus a related desktop workstation app
-- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (757 files, 80 skills)
-- Pricing snapshot: Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees
-- Documented limits: Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals
-- GitHub: Official repository openinterpreter/openinterpreter: 69,142 stars, 5,959 forks, measured 2026-12-29 via GitHub
+- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (801 files, 80 skills)
+- Pricing snapshot: Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees; Desktop Free: $0/month reported by third-party summaries: NOT VERIFIED on an official pricing page; Desktop Pro: $20/month reported by third-party summaries: NOT VERIFIED on an official pricing page
+- Documented limits: Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals; Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary
+- GitHub: Official repository openinterpreter/openinterpreter: 69,159 stars, 5,958 forks, measured 2026-12-30 via GitHub
 
 ## Cost note
 

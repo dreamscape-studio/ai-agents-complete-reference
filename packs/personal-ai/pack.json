@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "personal-ai",
  "name": "Personal.ai",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "licence": "MIT",
  "skills": [
   "24-7-assistant-routines",

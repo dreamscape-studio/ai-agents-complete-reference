@@ -11,5 +11,5 @@ Checked 2026-12-27. Official sources win over this reference.
 - [Manage models](https://docs.jan.ai/desktop/manage-models)
 - [Jan on GitHub](https://github.com/janhq/jan)
 
-- GitHub: Official repository janhq/jan: 46,942 stars, 3,388 forks, measured 2026-12-29 via GitHub API
+- GitHub: Official repository janhq/jan: 46,953 stars, 3,397 forks, measured 2026-12-30 via GitHub API
 - Pricing and capability claims in this reference are dated snapshots from official/public sources; anything unconfirmed is marked NOT VERIFIED.

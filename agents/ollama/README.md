@@ -6,14 +6,14 @@
 
 ## What it is
 
-Run open models locally on macOS, Windows and Linux, or use larger cloud models through the same CLI and API — a local-first personal AI runtime and assistant backend. Licence: MIT License for the Ollama software (GitHub API licence: MIT, measured 2026-12-29); each downloaded model keeps its own upstream licence. Platforms: macOS, Windows, Linux, Docker, REST API, Python SDK, JavaScript SDK, Ollama Cloud (hosted API). Channels: Desktop app, CLI, Local HTTP API, Hosted cloud API, Coding-agent integrations (Claude Code, Codex, OpenCode). Safety notes: Local runs keep prompts on the user's machine by default. Cloud docs state prompts/responses are not used to train models Local API should stay on localhost unless authenticated and proxied Each model has its own licence and safety behaviour; Ollama does not guarantee model outputs
+Run open models locally on macOS, Windows and Linux, or use larger cloud models through the same CLI and API — a local-first personal AI runtime and assistant backend. Licence: MIT License for the Ollama software (GitHub API licence: MIT, measured 2026-12-30); each downloaded model keeps its own upstream licence. Platforms: macOS, Windows, Linux, Docker, REST API, Python SDK, JavaScript SDK, Ollama Cloud (hosted API). Channels: Desktop app, CLI, Local HTTP API, Hosted cloud API, Coding-agent integrations (Claude Code, Codex, OpenCode). Safety notes: Local runs keep prompts on the user's machine by default. Cloud docs state prompts/responses are not used to train models Local API should stay on localhost unless authenticated and proxied Each model has its own licence and safety behaviour; Ollama does not guarantee model outputs
 
 | Field | Detail |
 |---|---|
 | Official name | Ollama |
 | Maker | Ollama |
 | Type | Local-first model runtime and assistant backend for running open models on your own machine, with CLI, local API and optional cloud models |
-| GitHub repository | https://github.com/ollama/ollama — 191,772 stars and 19,974 forks, measured 2026-12-29; licence: MIT License for the Ollama software (GitHub API licence: MIT, measured 2026-12-29); each downloaded model keeps its own upstream licence |
+| GitHub repository | https://github.com/ollama/ollama — 191,890 stars and 20,011 forks, measured 2026-12-30; licence: MIT License for the Ollama software (GitHub API licence: MIT, measured 2026-12-30); each downloaded model keeps its own upstream licence |
 | Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
@@ -35,7 +35,7 @@ Full list with workflow patterns: [capabilities.md](capabilities.md).
 
 - Defensible personal-agent reference in the same class as GPT4All, LM Studio and Jan already in this repository: it is the local engine many personal assistants run on, with its own app, CLI, API and optional cloud
 - MIT-licensed and free for unlimited local use, so prompts and data can stay on the user's machine with no per-token charge
-- Very large adoption measured 2026-12-29: 191,772 GitHub stars and 19,974 forks for ollama/ollama, pushed the same day
+- Very large adoption measured 2026-12-30: 191,890 GitHub stars and 20,011 forks for ollama/ollama, pushed the same day
 - One interface spans local and cloud models, OpenAI- and Anthropic-compatible clients, and coding-agent launches, reducing glue code for a personal stack
 
 ## Honest limits
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Ollama-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Ollama-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -116,6 +116,14 @@ Original, Ollama-specific material: 757 files in total — 10 overview pages, 50
 | [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
 | [personalization-design](personalization-design/README.md) | 10 |
 | [notification-design](notification-design/README.md) | 10 |
+
+| [scheduling-and-reminders](scheduling-and-reminders/README.md) | 10 |
+
+| [file-and-document-handling](file-and-document-handling/README.md) | 10 |
+
+| [media-and-multimodal](media-and-multimodal/README.md) | 10 |
+
+| [device-and-platform-use](device-and-platform-use/README.md) | 10 |
 
 Measured counts: recount with `find agents/ollama -type f | wc -l` from the repository root.
 

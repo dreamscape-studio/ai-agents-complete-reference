@@ -2,14 +2,14 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Boardy
 
 - Maker: NOT VERIFIED
 - Type: Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement — no official API/SDK page was found on 2026-12-25)
-- Reference: [Boardy reference](../../agents/boardy/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29)
+- Reference: [Boardy reference](../../agents/boardy/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29); Paid extras exist (example: partner model for events); no public prices published on the official FAQ or terms; Terms: currently free apart from carrier charges; future service fees would be announced in advance
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
 
@@ -17,9 +17,9 @@ Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json
 
 - Maker: Rene Labs LLC per current official Terms/Privacy (earlier store material names other entities; relationship NOT VERIFIED)
 - Type: Hosted messaging personal agent, currently positioned as a personal health/life-planning agent
-- Reference: [Rene reference](../../agents/rene/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free to start, no credit card required (homepage)
-- Documented limits: Paid pricing, free limits, credits and entitlements are not clearly published on the official website
+- Reference: [Rene reference](../../agents/rene/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free to start, no credit card required (homepage); No public pricing page with exact paid-plan prices was found on rene.co; Terms allow paid plans/subscriptions/credits with prices subject to change; app-store subscriptions are managed by Apple/Google
+- Documented limits: Paid pricing, free limits, credits and entitlements are not clearly published on the official website; Terms describe Rene as new/experimental; features may change or be removed
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note

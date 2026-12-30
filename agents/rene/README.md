@@ -118,4 +118,4 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 [support](support/README.md) — 10 items each plus indexes, written for
 Rene's documented shape and tied to its existing skills.
 
-All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.
+All 54 categories in this reference, including the v19.0.0 additions [scheduling-and-reminders](scheduling-and-reminders/README.md), [file-and-document-handling](file-and-document-handling/README.md), [media-and-multimodal](media-and-multimodal/README.md) and [device-and-platform-use](device-and-platform-use/README.md), are indexed in their own folders.

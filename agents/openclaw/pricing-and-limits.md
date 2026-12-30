@@ -15,7 +15,7 @@ Prices change. Treat this as a dated snapshot and confirm on the official pricin
 - You may separately pay for model APIs/subscriptions, hosting/VPS, hardware, electricity and third-party services
 - Local-model use can avoid model-API charges, subject to hardware and electricity costs
 
-GitHub repository  [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,003 stars, 83,298 forks, MIT, measured 2026-12-29 via GitHub API
+GitHub repository  [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,066 stars, 83,308 forks, MIT, measured 2026-12-30 via GitHub API
 
 ## Documented limits and risks
 

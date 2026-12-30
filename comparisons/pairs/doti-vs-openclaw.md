@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Doti
 
 - Maker: Wordbricks, Inc.
 - Type: Hosted, messaging-first personal AI agent; individual consumers, 18+
-- Reference: [Doti reference](../../agents/doti/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free 7-day trial; a trial, not a free tier (checked 2026-12-29)
-- Documented limits: 18 or older; individual consumers only.
+- Reference: [Doti reference](../../agents/doti/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free 7-day trial; a trial, not a free tier (checked 2026-12-29); Paid plans start at $200/month plus tax; iOS app is a free download but requires an existing Doti account
+- Documented limits: 18 or older; individual consumers only.; Website capability depends on the site; logins, captchas, and site rules can
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## OpenClaw
 
 - Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
 - Type: Open-source, self-hosted personal-agent platform (MIT)
-- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (757 files, 80 skills)
-- Pricing snapshot: OpenClaw software: $0 under the MIT licence
-- Documented limits: You own installation, updates, configuration, backups and security hardening
-- GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,003 stars, 83,298 forks, MIT, measured 2026-12-29 via GitHub API
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (801 files, 80 skills)
+- Pricing snapshot: OpenClaw software: $0 under the MIT licence; No official paid tier or hosted-service price identified; You may separately pay for model APIs/subscriptions, hosting/VPS, hardware, electricity and third-party services
+- Documented limits: You own installation, updates, configuration, backups and security hardening; Broad host/account access means mistakes or compromise can affect files, credentials, messages and connected services
+- GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,066 stars, 83,308 forks, MIT, measured 2026-12-30 via GitHub API
 
 ## Cost note
 

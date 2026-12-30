@@ -1,0 +1,16 @@
+# LocalAI — lifecycle index
+
+[LocalAI overview](../README.md) | [All agents](../../README.md)
+
+10 items, added in v19.0.0 (2026-12-30).
+
+- [Adoption plan](adoption-plan.md)
+- [Renewal review](renewal-review.md)
+- [Upgrade decision](upgrade-decision.md)
+- [Downgrade plan](downgrade-plan.md)
+- [Migration out](migration-out.md)
+- [Data archive](data-archive.md)
+- [Account closure](account-closure.md)
+- [Legacy planning](legacy-planning.md)
+- [Annual review](annual-review.md)
+- [Sunset checklist](sunset-checklist.md)

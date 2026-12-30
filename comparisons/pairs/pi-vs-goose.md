@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Pi
 
 - Maker: Inflection AI
 - Type: Hosted conversational personal AI companion for web, iPhone and Android, centred on voice conversation, memory and everyday talk
-- Reference: [Pi reference](../../agents/pi/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free: $0 on web, iPhone and Android; no paid consumer tier and no in-app purchases found 2026-12-26
-- Documented limits: No documented connectors to email, calendar, files or office apps; it talks, it does not execute delegated work
+- Reference: [Pi reference](../../agents/pi/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free: $0 on web, iPhone and Android; no paid consumer tier and no in-app purchases found 2026-12-26; Usage caps/cooldowns ration heavy free use; numeric cap NOT VERIFIED; Inflection for Enterprise is a separate custom-quoted product, not a Pi upgrade
+- Documented limits: No documented connectors to email, calendar, files or office apps; it talks, it does not execute delegated work; No image generation, upload or editing documented in sources checked
 - GitHub: No official public product repository found as of 2026-12-26; no star count claimed
 
 ## goose
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (757 files, 80 skills)
-- Pricing snapshot: goose software: $0 under Apache-2.0
-- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
-- GitHub: aaif-goose/goose (Apache-2.0): 58,336 stars, 6,857 forks, measured 2026-12-29 via GitHub API
+- Reference: [goose reference](../../agents/goose/README.md) (801 files, 80 skills)
+- Pricing snapshot: goose software: $0 under Apache-2.0; Cloud models: pay your provider's token prices; local models: $0 API cost; No goose subscription documented as of 2026-12-26
+- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing; Quality and cost depend entirely on the model you connect; local models may be weaker
+- GitHub: aaif-goose/goose (Apache-2.0): 58,372 stars, 6,867 forks, measured 2026-12-30 via GitHub API
 
 ## Cost note
 

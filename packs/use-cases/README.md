@@ -2,7 +2,7 @@
 
 [Repository home](../../README.md)
 
-Complete packs by job, not by agent, checked 2026-12-29 across all 46 agent references. Install: `python3 tools/agentref.py install-usecase <slug> --target ./agent-skills`
+Complete packs by job, not by agent, checked 2026-12-30 across all 49 agent references. Install: `python3 tools/agentref.py install-usecase <slug> --target ./agent-skills`
 
 - [Inbox zero](inbox-zero/README.md) — 40 skills
 - [Calendar command](calendar-command/README.md) — 50 skills

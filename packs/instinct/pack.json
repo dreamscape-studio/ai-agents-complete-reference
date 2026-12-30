@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "instinct",
  "name": "Instinct",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "licence": "MIT",
  "skills": [
   "access-revocation-drill",

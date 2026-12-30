@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Genspark
 
 - Maker: MainFunc Inc. / Genspark (co-founders reported as Eric Jing and Kay Zhu, 2023); core agent: Super Agent
 - Type: General-purpose AI workspace / multi-agent productivity platform
-- Reference: [Genspark reference](../../agents/genspark/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week
-- Documented limits: Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply
+- Reference: [Genspark reference](../../agents/genspark/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week; Plus: $24.99/month or $19.99/month billed annually ($239.99/year) — from 10,000 credits/month, 50 GB AI Drive, weekly Free Quota, commercial use; Pro: $249.99/month or $199.99/month billed annually ($2,399.99/year) — from 125,000 credits/month, 1 TB AI Drive, 10x Plus Free Quota, commercial use
+- Documented limits: Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply; Free plan is effectively a capped trial: daily credits end permanently once the lifetime allowance is used
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## LM Studio
 
 - Maker: Element Labs, Inc. (founded by Yagil Burowski)
 - Type: Free proprietary desktop app for macOS, Windows and Linux to download, chat with and serve open-weight LLMs locally, plus headless daemon, CLI and SDKs
-- Reference: [LM Studio reference](../../agents/lm-studio/README.md) (757 files, 80 skills)
-- Pricing snapshot: LM Studio app + llmster (local): $0, free for personal and work use since 2025-07-08; you supply the hardware
-- Documented limits: Proprietary app: GUI and llmster runtime are closed-source; only CLI, SDKs and MLX engine are MIT
-- GitHub: Desktop app is proprietary; official org lmstudio-ai open-source components measured 2026-12-29: lms CLI 5,530 stars, lmstudio-js 1,832, mlx-engine 1,218, lmstudio-python 899, all MIT
+- Reference: [LM Studio reference](../../agents/lm-studio/README.md) (801 files, 80 skills)
+- Pricing snapshot: LM Studio app + llmster (local): $0, free for personal and work use since 2025-07-08; you supply the hardware; Bionic Free: $0/month, local models, offline voice transcription, LM Link up to 5 devices, limited web search; Bionic+: $20/month, US-hosted open-weight cloud models, web search and page extraction, LM Link up to 20 devices
+- Documented limits: Proprietary app: GUI and llmster runtime are closed-source; only CLI, SDKs and MLX engine are MIT; Hardware-bound quality and speed: small local models are far weaker than frontier cloud models at tool calling and long-context reasoning
+- GitHub: Desktop app is proprietary; official org lmstudio-ai open-source components measured 2026-12-30: lms CLI 5,538 stars, lmstudio-js 1,832, mlx-engine 1,218, lmstudio-python 899, all MIT
 
 ## Cost note
 

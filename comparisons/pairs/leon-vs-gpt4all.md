@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Leon
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (757 files, 80 skills)
-- Pricing snapshot: Leon software: $0, open source under MIT
-- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
-- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,508 forks, measured 2026-12-29 via GitHub API
+- Reference: [Leon reference](../../agents/leon/README.md) (801 files, 80 skills)
+- Pricing snapshot: Leon software: $0, open source under MIT; Hosted Leon subscription: none verified; NOT VERIFIED as a current commercial offering; Owner costs: optional remote-model API fees, electricity/hosting and hardware
+- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change; New 2.0 documentation is still being written; older guides mostly describe the previous version
+- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,510 forks, measured 2026-12-30 via GitHub API
 
 ## GPT4All
 
 - Maker: Nomic AI
 - Type: Free MIT-licensed desktop app, Python SDK and local inference ecosystem for running open-weight LLMs on consumer hardware
-- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (757 files, 80 skills)
-- Pricing snapshot: Snapshot checked 2026-12-28: GPT4All desktop app is free and open source, with no subscription fees or API charges stated on Nomic's official GPT4All page
-- Documented limits: Maintenance appears frozen: latest release v3.10.0 was in February 2025 and the main branch last pushed 2025-05-27; a reported non-maintained maintenance mode statement is NOT VERIFIED from a primary Nomic notice on the official download page
-- GitHub: nomic-ai/gpt4all measured 2026-12-29 on GitHub: 77,336 stars, 8,239 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27
+- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (801 files, 80 skills)
+- Pricing snapshot: Snapshot checked 2026-12-28: GPT4All desktop app is free and open source, with no subscription fees or API charges stated on Nomic's official GPT4All page; Python SDK and local server are included at no licence cost under the MIT-licensed project; commercial use of the software is permitted; Real costs are local hardware, electricity, disk space for multi-gigabyte model files and any optional third-party remote provider or Nomic API use the user separately enables
+- Documented limits: Maintenance appears frozen: latest release v3.10.0 was in February 2025 and the main branch last pushed 2025-05-27; a reported non-maintained maintenance mode statement is NOT VERIFIED from a primary Nomic notice on the official download page; Newer GGUF architectures released after its bundled backend may fail to load, and the curated model catalog can lag current releases
+- GitHub: nomic-ai/gpt4all measured 2026-12-30 on GitHub: 77,334 stars, 8,238 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27
 
 ## Cost note
 

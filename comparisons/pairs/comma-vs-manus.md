@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Comma
 
 - Maker: AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED)
 - Type: Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks
-- Reference: [Comma reference](../../agents/comma/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models
-- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan
-- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 866 stars, 77 forks, AGPL-3.0, measured 2026-12-29 via GitHub API
+- Reference: [Comma reference](../../agents/comma/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models; Comma Personal: $9.90/month excluding tax; unlimited chat, one hosted model and monthly credits; Team Workspace: $80/seat/month; 80,000 credits/seat/month shared pool
+- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan; No credit rollover; no mid-month tier change for new Personal subscriptions
+- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 866 stars, 77 forks, AGPL-3.0, measured 2026-12-30 via GitHub API
 
 ## Manus
 
 - Maker: Butterfly Effect (Singapore-headquartered; founded by Xiao Hong, Ji Yichao and Zhang Tao). Meta agreed to acquire it in Dec 2025; China's regulator blocked the deal in Apr 2026 and Manus reported resuming independent operation on 2026-09-01
 - Type: Hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API
-- Reference: [Manus reference](../../agents/manus/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free: $0/month; 300 credits/day, Manus 2.0 Lite, 3 tasks at once, 2 automations
-- Documented limits: Credit system with no fixed published per-task price; cost predictability is weak
+- Reference: [Manus reference](../../agents/manus/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free: $0/month; 300 credits/day, Manus 2.0 Lite, 3 tasks at once, 2 automations; Pro: from $20/month or $17/month billed annually; 4,000 credits/month, larger sizes reported; Manus 2.0 and 2.0 Max, Wide Research, 20 tasks/automations; Max: from $200/month or $167/month billed annually; 40,000 credits/month, larger sizes reported; pay-as-you-go overflow, priority support
+- Documented limits: Credit system with no fixed published per-task price; cost predictability is weak; Free tier uses a lighter model with low concurrency/automation caps
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note

@@ -260,6 +260,14 @@ def check_descriptions(root):
                 failures.append(f"catalog description is a form line: {it.get('path')}")
             if len(desc) == 110 and desc[-1] not in ".!?\u2026":
                 failures.append(f"catalog description truncated at 110 chars: {it.get('path')}")
+            if 0 < len(desc.strip()) < 20:
+                failures.append(f"catalog description too short (<20 chars): {it.get('path')}")
+            if desc.rstrip().endswith(("...", "\u2026")):
+                failures.append(f"catalog description ellipsis-truncated: {it.get('path')}")
+        from collections import Counter
+        for desc, n in Counter(it.get("description", "") for it in items).items():
+            if n > 10:
+                failures.append(f"catalog description duplicated {n} times: {desc[:60]!r}")
     cap = root / "docs/capabilities/README.md"
     if cap.exists():
         for line in cap.read_text(errors="ignore").splitlines():

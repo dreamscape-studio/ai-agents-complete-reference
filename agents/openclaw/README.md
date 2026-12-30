@@ -15,7 +15,7 @@ OpenClaw is software you install and run yourself, centred on a long-running Gat
 | Official name | OpenClaw |
 | Maker | OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources) |
 | Type | Open-source, self-hosted personal-agent platform (MIT) |
-| GitHub repository | [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,003 stars, 83,298 forks, MIT, measured 2026-12-29 via GitHub API |
+| GitHub repository | [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,066 stars, 83,308 forks, MIT, measured 2026-12-30 via GitHub API |
 | Checked | 2026-12-25 |
 
 ## Documented capabilities at a glance
@@ -116,4 +116,4 @@ Total expanded items: 282 before the 2026-12-25 expansion; see below, plus one i
 [support](support/README.md) — 10 items each plus indexes, written for
 OpenClaw's documented shape and tied to its existing skills.
 
-All 50 categories in this reference, including the v18.0.0 additions [context-engineering](context-engineering/README.md), [multi-agent-coordination](multi-agent-coordination/README.md), [personalization-design](personalization-design/README.md) and [notification-design](notification-design/README.md), are indexed in their own folders.
+All 54 categories in this reference, including the v19.0.0 additions [scheduling-and-reminders](scheduling-and-reminders/README.md), [file-and-document-handling](file-and-document-handling/README.md), [media-and-multimodal](media-and-multimodal/README.md) and [device-and-platform-use](device-and-platform-use/README.md), are indexed in their own folders.

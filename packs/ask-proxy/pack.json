@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "ask-proxy",
  "name": "Ask Proxy",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "licence": "MIT",
  "skills": [
   "accessibility-and-texting-comfort",

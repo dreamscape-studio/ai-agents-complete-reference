@@ -11,5 +11,5 @@ Checked 2026-12-28. Official sources win over this reference.
 - [GitHub repository](https://github.com/Mintplex-Labs/anything-llm)
 - [AnythingLLM Cloud documentation](https://docs.anythingllm.com/cloud/overview)
 
-- GitHub: Mintplex-Labs/anything-llm measured on 2026-12-29: 69,748 stars, 7,957 forks, MIT License
+- GitHub: Mintplex-Labs/anything-llm measured on 2026-12-30: 69,788 stars, 7,970 forks, MIT License
 - Pricing and capability claims in this reference are dated snapshots from official/public sources; anything unconfirmed is marked NOT VERIFIED.

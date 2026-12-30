@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fambot
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (757 files, 80 skills)
-- Pricing snapshot: Current: free while in beta, $0, no credit card required
-- Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
+- Reference: [Fambot reference](../../agents/fambot/README.md) (801 files, 80 skills)
+- Pricing snapshot: Current: free while in beta, $0, no credit card required; Future: a free tier and a paid tier will be offered later; the free tier will remain usable; Paid price is not published; do not quote launch-comment estimates as a price
+- Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability; Integration scope narrow or unclear: FAQ says Gmail/Google Calendar today, other material names more — NOT VERIFIED which is live for a new user
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## GPT4All
 
 - Maker: Nomic AI
 - Type: Free MIT-licensed desktop app, Python SDK and local inference ecosystem for running open-weight LLMs on consumer hardware
-- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (757 files, 80 skills)
-- Pricing snapshot: Snapshot checked 2026-12-28: GPT4All desktop app is free and open source, with no subscription fees or API charges stated on Nomic's official GPT4All page
-- Documented limits: Maintenance appears frozen: latest release v3.10.0 was in February 2025 and the main branch last pushed 2025-05-27; a reported non-maintained maintenance mode statement is NOT VERIFIED from a primary Nomic notice on the official download page
-- GitHub: nomic-ai/gpt4all measured 2026-12-29 on GitHub: 77,336 stars, 8,239 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27
+- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (801 files, 80 skills)
+- Pricing snapshot: Snapshot checked 2026-12-28: GPT4All desktop app is free and open source, with no subscription fees or API charges stated on Nomic's official GPT4All page; Python SDK and local server are included at no licence cost under the MIT-licensed project; commercial use of the software is permitted; Real costs are local hardware, electricity, disk space for multi-gigabyte model files and any optional third-party remote provider or Nomic API use the user separately enables
+- Documented limits: Maintenance appears frozen: latest release v3.10.0 was in February 2025 and the main branch last pushed 2025-05-27; a reported non-maintained maintenance mode statement is NOT VERIFIED from a primary Nomic notice on the official download page; Newer GGUF architectures released after its bundled backend may fail to load, and the curated model catalog can lag current releases
+- GitHub: nomic-ai/gpt4all measured 2026-12-30 on GitHub: 77,334 stars, 8,238 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27
 
 ## Cost note
 

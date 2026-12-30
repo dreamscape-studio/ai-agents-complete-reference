@@ -2,23 +2,23 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ohai
 
 - Maker: Ohai.ai (founded by Sheila Lirio Marcelo, previously founder of Care.com); assistant named 'O'
 - Type: Household/family AI assistant; shared-calendar and task-coordination app
-- Reference: [Ohai reference](../../agents/ohai/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished
-- Documented limits: Shared household calendars and family task coordination are Premium features
+- Reference: [Ohai reference](../../agents/ohai/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished; Individual Premium: $9.99/month; Premium Plus (Duo): $19.99/month
+- Documented limits: Shared household calendars and family task coordination are Premium features; Pricing scales by number of people; no published annual discount found
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Tomo
 
 - Maker: Mapo Labs, Inc. (San Francisco)
 - Type: Closed cloud personal AI in iMessage/texts plus companion iOS app
-- Reference: [Tomo reference](../../agents/tomo/README.md) (757 files, 80 skills)
-- Pricing snapshot: iOS app is a free download with in-app purchases; free download is not a documented free tier (checked 2026-12-29)
+- Reference: [Tomo reference](../../agents/tomo/README.md) (801 files, 80 skills)
+- Pricing snapshot: iOS app is a free download with in-app purchases; free download is not a documented free tier (checked 2026-12-29); US App Store lists Tomo Pro in-app purchases at $19.99 and $119.99; billing periods are not stated in the listing text, so monthly/annual labels are NOT VERIFIED from official text; The official about page contains no pricing statement; terms say some features require payment and subscriptions auto-renew
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
 

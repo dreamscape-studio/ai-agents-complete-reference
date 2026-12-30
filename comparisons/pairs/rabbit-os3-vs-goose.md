@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## rabbit OS3
 
 - Maker: rabbit inc. (founded by Jesse Lyu)
 - Type: Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware
-- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (757 files, 80 skills)
-- Pricing snapshot: New accounts: one-time free rabbit-hosted usage plus 30 free phone minutes, no card/key required
-- Documented limits: High-privilege local agent: terminal/file/app control is powerful and risky, especially in full-access modes
+- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (801 files, 80 skills)
+- Pricing snapshot: New accounts: one-time free rabbit-hosted usage plus 30 free phone minutes, no card/key required; Rabbit-hosted plans: $20/month (30 phone minutes/week), $99/month (60/week), $199/month (120/week); Weekly usage allowance refreshes Friday 12:00 UTC, no carry-over; five-hour short-term limits also apply; exact task allowance unpublished
+- Documented limits: High-privilege local agent: terminal/file/app control is powerful and risky, especially in full-access modes; Hybrid cloud design: chats, memory and task content pass through rabbit/model provider even when execution is local
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## goose
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (757 files, 80 skills)
-- Pricing snapshot: goose software: $0 under Apache-2.0
-- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
-- GitHub: aaif-goose/goose (Apache-2.0): 58,336 stars, 6,857 forks, measured 2026-12-29 via GitHub API
+- Reference: [goose reference](../../agents/goose/README.md) (801 files, 80 skills)
+- Pricing snapshot: goose software: $0 under Apache-2.0; Cloud models: pay your provider's token prices; local models: $0 API cost; No goose subscription documented as of 2026-12-26
+- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing; Quality and cost depend entirely on the model you connect; local models may be weaker
+- GitHub: aaif-goose/goose (Apache-2.0): 58,372 stars, 6,867 forks, measured 2026-12-30 via GitHub API
 
 ## Cost note
 

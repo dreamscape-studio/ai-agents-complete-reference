@@ -9,7 +9,7 @@ billing, or product bugs.
 | Need | Where |
 |---|---|
 | Learn what Muse can do | [docs/02-capabilities-map.md](docs/02-capabilities-map.md) |
-| Compare all 46 agents | [agents/README.md](agents/README.md) |
+| Compare all 49 agents | [agents/README.md](agents/README.md) |
 | A skill, script, or template does not work | Open an issue with the bug template |
 | Something is wrong or outdated | Open an issue with the correction template |
 | Suggest a new skill, template, or guide | Open an issue with the suggestion template |

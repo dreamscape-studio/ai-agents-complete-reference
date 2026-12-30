@@ -14,4 +14,4 @@ All data is MIT licensed, English only, and regenerated with each release. Most 
 - [price-history.json](price-history.json) and [price-changes.xml](price-changes.xml) — documented price-change history and RSS alerts.
 - [skill-quality.json](skill-quality.json) — latest automatic skill-quality report.
 
-Catalog `counts` semantics: most keys are exact catalogued-item counts; `agents` counts agents (46) while agent-tree files are catalogued individually, `comparisons` counts top-level comparisons (41) while 1,035 pair pages are catalogued individually, `guides` excludes the guides index, and `capabilities` counts capability pages that are not yet catalogued. Summing `counts` therefore does not equal the catalogued-item total.
+Catalog `counts` semantics: most keys are exact catalogued-item counts; `agents` counts agents (49) while agent-tree files are catalogued individually, `comparisons` counts top-level comparisons (41) while 1,176 pair pages are catalogued individually, `guides` excludes the guides index, and `capabilities` counts capability pages that are not yet catalogued. Summing `counts` therefore does not equal the catalogued-item total.

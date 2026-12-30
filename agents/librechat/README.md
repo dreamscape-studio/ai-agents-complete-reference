@@ -6,14 +6,14 @@
 
 ## What it is
 
-Open-source, self-hosted AI platform unifying cloud and local models with agents, MCP tools, memory, artifacts and multi-user access. Licence: MIT License (GitHub API licence: MIT, measured 2026-12-29). Platforms: Self-hosted web app (browser, incl. mobile web), Docker Compose, Kubernetes/Helm (NOT VERIFIED in this check), Linux server. Channels: Web chat UI, Agent channels incl. Slack (beta — NOT VERIFIED as stable), Agents API (NOT VERIFIED in this check), MCP servers, Custom Actions/APIs, Provider APIs: OpenAI, Anthropic, Google, Bedrock, Azure, local runtimes. Safety notes: Self-hosted data control; cloud providers receive prompts sent to them SSO/LDAP/2FA, roles and rate limiting for shared deployments Tool approval can gate MCP/Action calls; scope credentials least-privilege Operator owns patching, backups and sandbox isolation for code execution
+Open-source, self-hosted AI platform unifying cloud and local models with agents, MCP tools, memory, artifacts and multi-user access. Licence: MIT License (GitHub API licence: MIT, measured 2026-12-30). Platforms: Self-hosted web app (browser, incl. mobile web), Docker Compose, Kubernetes/Helm (NOT VERIFIED in this check), Linux server. Channels: Web chat UI, Agent channels incl. Slack (beta — NOT VERIFIED as stable), Agents API (NOT VERIFIED in this check), MCP servers, Custom Actions/APIs, Provider APIs: OpenAI, Anthropic, Google, Bedrock, Azure, local runtimes. Safety notes: Self-hosted data control; cloud providers receive prompts sent to them SSO/LDAP/2FA, roles and rate limiting for shared deployments Tool approval can gate MCP/Action calls; scope credentials least-privilege Operator owns patching, backups and sandbox isolation for code execution
 
 | Field | Detail |
 |---|---|
 | Official name | LibreChat |
 | Maker | LibreChat-AI project; acquired by ClickHouse in November 2025 and stated to remain MIT open source (checked 2026-12-29) |
 | Type | Self-hosted AI assistant platform unifying cloud and local models with agents, MCP tools, memory and multi-user controls |
-| GitHub repository | https://github.com/LibreChat-AI/LibreChat — 48,713 stars and 10,039 forks, measured 2026-12-29; licence: MIT License (GitHub API licence: MIT, measured 2026-12-29) |
+| GitHub repository | https://github.com/LibreChat-AI/LibreChat — 48,749 stars and 10,049 forks, measured 2026-12-30; licence: MIT License (GitHub API licence: MIT, measured 2026-12-30) |
 | Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
@@ -35,7 +35,7 @@ Full list with workflow patterns: [capabilities.md](capabilities.md).
 
 - Defensible personal-agent reference: a complete self-hosted assistant platform with first-class agents, skills, subagents and MCP, usable by one person or shared with a team
 - Clean MIT licence: fork, rebrand and deploy internally or commercially without a branding clause, unlike Open WebUI
-- Large adoption measured 2026-12-29: 48,713 GitHub stars and 10,039 forks for LibreChat-AI/LibreChat, pushed the same day; official site reports 48.7k stars
+- Large adoption measured 2026-12-30: 48,749 GitHub stars and 10,049 forks for LibreChat-AI/LibreChat, pushed the same day; official site reports 48.7k stars
 - Provider freedom in one interface: frontier cloud models and private local models side by side, switchable per conversation
 
 ## Honest limits
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, LibreChat-specific material: 757 files in total — 10 overview pages, 50 category indexes and 697 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, LibreChat-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -116,6 +116,14 @@ Original, LibreChat-specific material: 757 files in total — 10 overview pages,
 | [multi-agent-coordination](multi-agent-coordination/README.md) | 10 |
 | [personalization-design](personalization-design/README.md) | 10 |
 | [notification-design](notification-design/README.md) | 10 |
+
+| [scheduling-and-reminders](scheduling-and-reminders/README.md) | 10 |
+
+| [file-and-document-handling](file-and-document-handling/README.md) | 10 |
+
+| [media-and-multimodal](media-and-multimodal/README.md) | 10 |
+
+| [device-and-platform-use](device-and-platform-use/README.md) | 10 |
 
 Measured counts: recount with `find agents/librechat -type f | wc -l` from the repository root.
 

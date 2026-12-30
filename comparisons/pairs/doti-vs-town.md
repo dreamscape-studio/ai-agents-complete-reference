@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-29 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Doti
 
 - Maker: Wordbricks, Inc.
 - Type: Hosted, messaging-first personal AI agent; individual consumers, 18+
-- Reference: [Doti reference](../../agents/doti/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free 7-day trial; a trial, not a free tier (checked 2026-12-29)
-- Documented limits: 18 or older; individual consumers only.
+- Reference: [Doti reference](../../agents/doti/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free 7-day trial; a trial, not a free tier (checked 2026-12-29); Paid plans start at $200/month plus tax; iOS app is a free download but requires an existing Doti account
+- Documented limits: 18 or older; individual consumers only.; Website capability depends on the site; logins, captchas, and site rules can
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Town
 
 - Maker: Town.com, Inc. (co-founded by Jean-Denis Greze and Tony Vincent); the assistant is called a Townie
 - Type: Hosted work-focused personal assistant/agent, one per user, with team plans
-- Reference: [Town reference](../../agents/town/README.md) (757 files, 80 skills)
-- Pricing snapshot: Free: $0 forever, no card; 30 chat messages/month, weekly morning briefing, 7-day Pro trial on signup
-- Documented limits: Credit metering makes real monthly cost hard to predict; per-task credit cost is not published in sources checked
+- Reference: [Town reference](../../agents/town/README.md) (801 files, 80 skills)
+- Pricing snapshot: Free: $0 forever, no card; 30 chat messages/month, weekly morning briefing, 7-day Pro trial on signup; Starter: $15/month billed monthly; 1,250 credits/month, 2 custom daily routines; Pro: $49/month per user billed annually; 5,000 credits/month, unlimited custom routines, overage $0.044/credit
+- Documented limits: Credit metering makes real monthly cost hard to predict; per-task credit cost is not published in sources checked; Free tier is tightly capped; custom routines/triggers and assistant collaboration are paywalled
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note
