@@ -13,7 +13,7 @@ AnythingLLM organizes private AI work into workspaces, each with its own documen
 | Official name | AnythingLLM |
 | Maker | Mintplex Labs |
 | Type | A local-first, open-source AI workspace for document chat, retrieval-augmented generation, and agents across desktop, self-hosted, and managed-cloud deployments |
-| GitHub repository | Mintplex-Labs/anything-llm measured on 2026-12-30: 69,788 stars, 7,970 forks, MIT License |
+| GitHub repository | Mintplex-Labs/anything-llm measured on 2026-12-31: 69,816 stars, 7,981 forks, MIT License |
 | Checked | 2026-12-28 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, AnythingLLM-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, AnythingLLM-specific material: 845 files in total — 10 overview pages, 58 category indexes and 777 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -124,6 +124,14 @@ Original, AnythingLLM-specific material: 801 files in total — 10 overview page
 | [media-and-multimodal](media-and-multimodal/README.md) | 10 |
 
 | [device-and-platform-use](device-and-platform-use/README.md) | 10 |
+
+| [search-and-retrieval](search-and-retrieval/README.md) | 10 |
+
+| [task-and-goal-management](task-and-goal-management/README.md) | 10 |
+
+| [email-and-inbox-workflows](email-and-inbox-workflows/README.md) | 10 |
+
+| [writing-and-creativity](writing-and-creativity/README.md) | 10 |
 
 Measured counts: recount with `find agents/anythingllm -type f | wc -l` from the repository root.
 

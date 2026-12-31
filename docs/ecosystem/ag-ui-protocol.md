@@ -1,6 +1,6 @@
 # AG-UI (Agent-User Interaction) protocol — ecosystem reference
 
-Checked 2026-12-29. Licence/source verification: GitHub API licence detection (MIT), 24,074 stars at check time.
+Checked 2026-12-31. Licence/source verification: GitHub API licence detection (MIT), 24,129 stars at check time.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "team-coordinator",
  "title": "Team coordinator",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "skills": [
   {
    "agent": "ask-proxy",
@@ -203,6 +203,26 @@
    "agent": "grok-bot",
    "skill": "teams-meeting-bot",
    "path": "agents/grok-bot/skills/teams-meeting-bot/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "action-item-extraction",
+   "path": "agents/granola/skills/action-item-extraction/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "action-item-extraction-review",
+   "path": "agents/granola/skills/action-item-extraction-review/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "meeting-note-capture",
+   "path": "agents/granola/skills/meeting-note-capture/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "meeting-note-capture-review",
+   "path": "agents/granola/skills/meeting-note-capture-review/SKILL.md"
   }
  ]
 }

@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-11 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+13 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase student-success --target ./agent-skills
@@ -21,3 +21,5 @@ Skills:
 - [negative-example-teaching](../../../agents/rabbit-os3/skills/negative-example-teaching/SKILL.md) (rabbit-os3)
 - [group-study-sessions](../../../agents/tomo/skills/group-study-sessions/SKILL.md) (tomo)
 - [study-goal-sprints](../../../agents/tomo/skills/study-goal-sprints/SKILL.md) (tomo)
+- [meeting-note-capture](../../../agents/granola/skills/meeting-note-capture/SKILL.md) (granola)
+- [meeting-note-capture-review](../../../agents/granola/skills/meeting-note-capture-review/SKILL.md) (granola)

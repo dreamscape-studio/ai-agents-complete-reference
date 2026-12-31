@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "calendar-command",
  "title": "Calendar command",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "skills": [
   {
    "agent": "aider",
@@ -253,6 +253,46 @@
    "agent": "lm-studio",
    "skill": "lms-cli-get-load-ls-and-server-commands-review",
    "path": "agents/lm-studio/skills/lms-cli-get-load-ls-and-server-commands-review/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "focus-time-defence",
+   "path": "agents/reclaim/skills/focus-time-defence/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "focus-time-defence-review",
+   "path": "agents/reclaim/skills/focus-time-defence-review/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "habit-scheduling",
+   "path": "agents/reclaim/skills/habit-scheduling/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "habit-scheduling-review",
+   "path": "agents/reclaim/skills/habit-scheduling-review/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "smart-meetings",
+   "path": "agents/reclaim/skills/smart-meetings/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "smart-meetings-review",
+   "path": "agents/reclaim/skills/smart-meetings-review/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "scheduling-links",
+   "path": "agents/reclaim/skills/scheduling-links/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "scheduling-links-review",
+   "path": "agents/reclaim/skills/scheduling-links-review/SKILL.md"
   }
  ]
 }

@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## goose
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (801 files, 80 skills)
-- Pricing snapshot: goose software: $0 under Apache-2.0; Cloud models: pay your provider's token prices; local models: $0 API cost; No goose subscription documented as of 2026-12-26
-- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing; Quality and cost depend entirely on the model you connect; local models may be weaker
-- GitHub: aaif-goose/goose (Apache-2.0): 58,372 stars, 6,867 forks, measured 2026-12-30 via GitHub API
+- Reference: [goose reference](../../agents/goose/README.md) (845 files, 80 skills)
+- Pricing snapshot: goose software: $0 under Apache-2.0
+- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
+- GitHub: aaif-goose/goose (Apache-2.0): 58,411 stars, 6,874 forks, measured 2026-12-31 via GitHub API
 
 ## Open Interpreter
 
 - Maker: Open Interpreter project, created by Killian Lucas
 - Type: Open-source terminal coding/computer agent (Apache-2.0 Rust version), provider-agnostic and optimised for low-cost and open-weight models, plus a related desktop workstation app
-- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (801 files, 80 skills)
-- Pricing snapshot: Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees; Desktop Free: $0/month reported by third-party summaries: NOT VERIFIED on an official pricing page; Desktop Pro: $20/month reported by third-party summaries: NOT VERIFIED on an official pricing page
-- Documented limits: Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals; Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary
-- GitHub: Official repository openinterpreter/openinterpreter: 69,159 stars, 5,958 forks, measured 2026-12-30 via GitHub
+- Reference: [Open Interpreter reference](../../agents/open-interpreter/README.md) (845 files, 80 skills)
+- Pricing snapshot: Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees
+- Documented limits: Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals
+- GitHub: Official repository openinterpreter/openinterpreter: 69,166 stars, 5,960 forks, measured 2026-12-31 via GitHub
 
 ## Cost note
 

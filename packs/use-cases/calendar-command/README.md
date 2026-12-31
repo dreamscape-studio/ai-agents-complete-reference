@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-50 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+58 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase calendar-command --target ./agent-skills
@@ -60,3 +60,11 @@ Skills:
 - [shell-commands-review](../../../agents/goose/skills/shell-commands-review/SKILL.md) (goose)
 - [lms-cli-get-load-ls-and-server-commands](../../../agents/lm-studio/skills/lms-cli-get-load-ls-and-server-commands/SKILL.md) (lm-studio)
 - [lms-cli-get-load-ls-and-server-commands-review](../../../agents/lm-studio/skills/lms-cli-get-load-ls-and-server-commands-review/SKILL.md) (lm-studio)
+- [focus-time-defence](../../../agents/reclaim/skills/focus-time-defence/SKILL.md) (reclaim)
+- [focus-time-defence-review](../../../agents/reclaim/skills/focus-time-defence-review/SKILL.md) (reclaim)
+- [habit-scheduling](../../../agents/reclaim/skills/habit-scheduling/SKILL.md) (reclaim)
+- [habit-scheduling-review](../../../agents/reclaim/skills/habit-scheduling-review/SKILL.md) (reclaim)
+- [smart-meetings](../../../agents/reclaim/skills/smart-meetings/SKILL.md) (reclaim)
+- [smart-meetings-review](../../../agents/reclaim/skills/smart-meetings-review/SKILL.md) (reclaim)
+- [scheduling-links](../../../agents/reclaim/skills/scheduling-links/SKILL.md) (reclaim)
+- [scheduling-links-review](../../../agents/reclaim/skills/scheduling-links-review/SKILL.md) (reclaim)

@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ask Proxy
 
 - Maker: Peacock Parent, Inc.; founder and CEO Christine Landis
 - Type: Hosted SMS/text personal agent; personal and work versions
-- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (801 files, 80 skills)
-- Pricing snapshot: Personal: $29/month billed annually ($348/year), unlimited texting and proactive support (checked 2026-12-29); Personal month-to-month: $39/month, cancel anytime; First 30 messages free; a trial allowance, not a free tier
-- Documented limits: Texting-first surface: rich documents, code and long-form work need another channel; Usage and proactive behaviour depend on the connected phone number and plan
+- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (845 files, 80 skills)
+- Pricing snapshot: Personal: $29/month billed annually ($348/year), unlimited texting and proactive support (checked 2026-12-29)
+- Documented limits: Texting-first surface: rich documents, code and long-form work need another channel
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
 
 ## Lindy
 
 - Maker: Crivello Corp, doing business as Lindy (founder/CEO Flo Crivello per Lindy material)
 - Type: Hosted AI teammate / AI employee for individuals and teams, centred on Slack and connected work tools
-- Reference: [Lindy reference](../../agents/lindy/README.md) (801 files, 80 skills)
-- Pricing snapshot: Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase; Homepage version: free to start with $50 credits for 7 days; Team from $49.99/month per active user, 5,000 credits each pooled; top-ups $10 per 1,000 credits; Enterprise custom; Pricing-page version: Plus $29.99/month per user (3,000 credits), Pro $99.99 (15,000), Max $199.99 (35,000), Enterprise custom
-- Documented limits: Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat; No permanent free plan; free credits/trial last 7 days
+- Reference: [Lindy reference](../../agents/lindy/README.md) (845 files, 80 skills)
+- Pricing snapshot: Official pages conflicted on 2026-12-25 — verify in workspace Billing before purchase
+- Documented limits: Per-active-user billing grows quickly because anyone using Lindy in Slack takes a seat
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note

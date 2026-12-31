@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-37 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+41 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase small-business-ops --target ./agent-skills
@@ -47,3 +47,7 @@ Skills:
 - [business-hours-calling](../../../agents/szn/skills/business-hours-calling/SKILL.md) (szn)
 - [verifying-business-identity](../../../agents/szn/skills/verifying-business-identity/SKILL.md) (szn)
 - [customer-escalation-brief](../../../agents/town/skills/customer-escalation-brief/SKILL.md) (town)
+- [sales-call-notes](../../../agents/granola/skills/sales-call-notes/SKILL.md) (granola)
+- [sales-call-notes-review](../../../agents/granola/skills/sales-call-notes-review/SKILL.md) (granola)
+- [crm-sync](../../../agents/granola/skills/crm-sync/SKILL.md) (granola)
+- [crm-sync-review](../../../agents/granola/skills/crm-sync-review/SKILL.md) (granola)

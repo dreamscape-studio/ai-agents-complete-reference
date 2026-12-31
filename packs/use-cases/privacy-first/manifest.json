@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "privacy-first",
  "title": "Privacy first",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "skills": [
   {
    "agent": "aider",
@@ -318,6 +318,36 @@
    "agent": "town",
    "skill": "exit-export-before-renewal-town",
    "path": "agents/town/skills/exit-export-before-renewal-town/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "privacy-controls",
+   "path": "agents/bee/skills/privacy-controls/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "privacy-controls-review",
+   "path": "agents/bee/skills/privacy-controls-review/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "consent-etiquette",
+   "path": "agents/bee/skills/consent-etiquette/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "consent-etiquette-review",
+   "path": "agents/bee/skills/consent-etiquette-review/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "consent-and-notification",
+   "path": "agents/granola/skills/consent-and-notification/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "consent-and-notification-review",
+   "path": "agents/granola/skills/consent-and-notification-review/SKILL.md"
   }
  ]
 }

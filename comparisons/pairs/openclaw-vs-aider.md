@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## OpenClaw
 
 - Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
 - Type: Open-source, self-hosted personal-agent platform (MIT)
-- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (801 files, 80 skills)
-- Pricing snapshot: OpenClaw software: $0 under the MIT licence; No official paid tier or hosted-service price identified; You may separately pay for model APIs/subscriptions, hosting/VPS, hardware, electricity and third-party services
-- Documented limits: You own installation, updates, configuration, backups and security hardening; Broad host/account access means mistakes or compromise can affect files, credentials, messages and connected services
-- GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,066 stars, 83,308 forks, MIT, measured 2026-12-30 via GitHub API
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (845 files, 80 skills)
+- Pricing snapshot: OpenClaw software: $0 under the MIT licence
+- Documented limits: You own installation, updates, configuration, backups and security hardening
+- GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,161 stars, 83,330 forks, MIT, measured 2026-12-31 via GitHub API
 
 ## Aider
 
 - Maker: Aider-AI (created by Paul Gauthier)
 - Type: Open-source terminal AI pair-programming tool that edits code in a local Git repository using a chosen LLM
-- Reference: [Aider reference](../../agents/aider/README.md) (801 files, 80 skills)
-- Pricing snapshot: Snapshot checked 2026-12-28: Aider itself is free open-source software under Apache-2.0, with no Aider subscription or seat price found on its official site; Lowest self-serve monthly Aider price: $0 USD; Hosted LLM use is paid separately to the chosen provider, normally by token usage on the user's own API key
-- Documented limits: A capable model is still required: hosted APIs need an account and key, while local models need suitable hardware and context settings; Hosted-model token costs vary with repository context, added files, chat history, and model choice, so monthly spend is not fixed
-- GitHub: Aider-AI/aider on GitHub: 50,651 stars and 5,227 forks, Apache License 2.0, measured 2026-12-30
+- Reference: [Aider reference](../../agents/aider/README.md) (845 files, 80 skills)
+- Pricing snapshot: Snapshot checked 2026-12-28: Aider itself is free open-source software under Apache-2.0, with no Aider subscription or seat price found on its official site
+- Documented limits: A capable model is still required: hosted APIs need an account and key, while local models need suitable hardware and context settings
+- GitHub: Aider-AI/aider on GitHub: 50,656 stars and 5,228 forks, Apache License 2.0, measured 2026-12-31
 
 ## Cost note
 

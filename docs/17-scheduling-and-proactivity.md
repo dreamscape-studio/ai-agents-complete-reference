@@ -6,4 +6,4 @@
 **Limits:** A change that happens and reverts between two checks may be missed; there are no built-in quiet hours — put your rule in the task instructions; a background task cannot ask you questions mid-run, it reports the result.
 **General activation status:** Built in; create tasks in natural language and edit or stop them whenever you like.
 
-Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 49 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).
+Guide checked 2026-12-31. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 52 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

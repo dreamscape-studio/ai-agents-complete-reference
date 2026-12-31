@@ -13,7 +13,7 @@ LocalAI runs text, vision, speech, image and more on your own machines and wraps
 | Official name | LocalAI |
 | Maker | LocalAI community (mudler) |
 | Type | Self-hosted open-source AI engine and personal/team assistant with saved agents, chats, files and multimodal models on your own hardware behind OpenAI/Anthropic-compatible APIs |
-| GitHub repository | https://github.com/mudler/LocalAI — 51,232 stars and 4,764 forks, measured 2026-12-30; licence: MIT for the LocalAI code, model weights and backends under their own licences |
+| GitHub repository | https://github.com/mudler/LocalAI — 51,246 stars and 4,761 forks, measured 2026-12-31; licence: MIT for the LocalAI code, model weights and backends under their own licences |
 | Checked | 2026-12-30 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, LocalAI-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, LocalAI-specific material: 845 files in total — 10 overview pages, 58 category indexes and 777 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -120,6 +120,14 @@ Original, LocalAI-specific material: 801 files in total — 10 overview pages, 5
 | [file-and-document-handling](file-and-document-handling/README.md) | 10 |
 | [media-and-multimodal](media-and-multimodal/README.md) | 10 |
 | [device-and-platform-use](device-and-platform-use/README.md) | 10 |
+
+| [search-and-retrieval](search-and-retrieval/README.md) | 10 |
+
+| [task-and-goal-management](task-and-goal-management/README.md) | 10 |
+
+| [email-and-inbox-workflows](email-and-inbox-workflows/README.md) | 10 |
+
+| [writing-and-creativity](writing-and-creativity/README.md) | 10 |
 
 Measured counts: recount with `find agents/localai -type f | wc -l` from the repository root.
 

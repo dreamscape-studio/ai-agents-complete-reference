@@ -77,7 +77,7 @@
 | [Goodreads — connector guide](goodreads.md) | Books and reading | Lets an agent review shelves, ratings and reading progress and build recommendation or challenge plans from a connected account |
 | [Google Analytics — connector guide](google-analytics.md) | Analytics | Lets an agent work with traffic, acquisition and conversion summaries in plain language |
 | [Google Calendar — connector guide](google-calendar.md) | Calendar | Lets an agent read events, check free/busy time, and create or change events with guests and reminders |
-| [Google Classroom — connector guide](google-classroom.md) | Education | Lets an agent review classes, assignments and announcements and draft materials in a connected school or personal account, within the role the… |
+| [Google Classroom — connector guide](google-classroom.md) | Education | Lets an agent review classes, assignments and announcements and draft materials in a connected school or personal account, within the role the account holds |
 | [Google Cloud — connector guide](google-cloud.md) | Cloud platform | Lets an agent inspect projects, billing, resources and logs and draft configuration changes in a connected Google Cloud organisation or project |
 | [Google Docs — connector guide](google-docs.md) | Documents | Lets an agent read, create and edit documents, headings, lists and tables |
 | [Google Drive — connector guide](google-drive.md) | Cloud storage | Lets an agent find, read, organise, upload and share files and folders you own or can access |
@@ -116,7 +116,7 @@
 | [Maps and places — connector guide](maps-places.md) | Location | Lets an agent find places, hours, ratings, directions and travel times |
 | [Medical records access — connector guide](medical-records.md) | Health | Lets an agent organise records you provide, prepare visit summaries and questions |
 | [Meetup — connector guide](meetup.md) | Community groups | Lets an agent review group events, RSVPs and member trends and draft event announcements for a connected group |
-| [Microsoft Azure — connector guide](microsoft-azure.md) | Cloud platform | Lets an agent inspect resources, costs and service health and draft configuration changes in a connected subscription, with changes kept behind… |
+| [Microsoft Azure — connector guide](microsoft-azure.md) | Cloud platform | Lets an agent inspect resources, costs and service health and draft configuration changes in a connected subscription, with changes kept behind approval |
 | [Microsoft Excel (online) — connector guide](microsoft-excel.md) | Spreadsheets | Lets an agent read and edit workbooks, formulas, tables and charts |
 | [Microsoft OneDrive — connector guide](microsoft-onedrive.md) | Cloud storage | Lets an agent find, read, upload and share files in OneDrive |
 | [Microsoft OneNote — connector guide](microsoft-onenote.md) | Notes | Lets an agent search notebooks and sections, summarise pages and create structured notes in a connected account |

@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "family-manager",
  "title": "Family manager",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "skills": [
   {
    "agent": "ask-proxy",
@@ -233,6 +233,26 @@
    "agent": "pi",
    "skill": "family-conversation-prep-review",
    "path": "agents/pi/skills/family-conversation-prep-review/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "family-memory",
+   "path": "agents/bee/skills/family-memory/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "family-memory-review",
+   "path": "agents/bee/skills/family-memory-review/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "daily-summaries",
+   "path": "agents/bee/skills/daily-summaries/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "daily-summaries-review",
+   "path": "agents/bee/skills/daily-summaries-review/SKILL.md"
   }
  ]
 }

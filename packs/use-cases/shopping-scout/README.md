@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-39 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+39 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase shopping-scout --target ./agent-skills

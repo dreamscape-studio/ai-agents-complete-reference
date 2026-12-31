@@ -24,7 +24,7 @@
 | [Business Continuity Checklist](business/business-continuity.md) | Quarterly, and after any change of premises, key staff or critical supplier. |
 | [Closing a Business Day Checklist](business/closing-a-business-day.md) | Every trading day, by the named closing person. |
 | [Customer Complaint Handling Checklist](business/customer-complaint-handling.md) | When a complaint arrives by phone, email, social media or in person. |
-| [Hiring Your First Employee Checklist](business/hiring-first-employee.md) | When a sole trader or small team is about to employ someone for the first time. Employment law varies by place; confirm current rules with… |
+| [Hiring Your First Employee Checklist](business/hiring-first-employee.md) | When a sole trader or small team is about to employ someone for the first time. Employment law varies by place; confirm current rules with a qualified local adviser. |
 | [Launching an Online Store Checklist](business/launching-an-online-store.md) | In the two weeks before taking the first public orders. |
 | [Monthly Business Review Checklist](business/monthly-business-review.md) | Within five working days of month end, before decisions for the next month are locked. |
 | [Opening a Small Shop Checklist](business/opening-a-small-shop.md) | In the four weeks before signing a lease or opening the doors to customers. |

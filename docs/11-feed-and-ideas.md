@@ -11,4 +11,4 @@
 **Limits:** You cannot directly request a card on a specific topic (discuss it in chat instead); cards expire and retire automatically after a while or once executed; dismissing happens in the app interface.
 **General activation status:** Inside the app on web and mobile.
 
-Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 49 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).
+Guide checked 2026-12-31. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 52 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

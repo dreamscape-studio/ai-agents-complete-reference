@@ -13,7 +13,7 @@ GPT4All lets a user download quantized open-weight language models and chat with
 | Official name | GPT4All |
 | Maker | Nomic AI |
 | Type | Free MIT-licensed desktop app, Python SDK and local inference ecosystem for running open-weight LLMs on consumer hardware |
-| GitHub repository | nomic-ai/gpt4all measured 2026-12-30 on GitHub: 77,334 stars, 8,238 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27 |
+| GitHub repository | nomic-ai/gpt4all measured 2026-12-31 on GitHub: 77,332 stars, 8,236 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27 |
 | Checked | 2026-12-28 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, GPT4All-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, GPT4All-specific material: 845 files in total — 10 overview pages, 58 category indexes and 777 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -124,6 +124,14 @@ Original, GPT4All-specific material: 801 files in total — 10 overview pages, 5
 | [media-and-multimodal](media-and-multimodal/README.md) | 10 |
 
 | [device-and-platform-use](device-and-platform-use/README.md) | 10 |
+
+| [search-and-retrieval](search-and-retrieval/README.md) | 10 |
+
+| [task-and-goal-management](task-and-goal-management/README.md) | 10 |
+
+| [email-and-inbox-workflows](email-and-inbox-workflows/README.md) | 10 |
+
+| [writing-and-creativity](writing-and-creativity/README.md) | 10 |
 
 Measured counts: recount with `find agents/gpt4all -type f | wc -l` from the repository root.
 

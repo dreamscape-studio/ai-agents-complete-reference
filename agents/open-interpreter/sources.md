@@ -11,5 +11,5 @@ Checked 2026-12-27. Official sources win over this reference.
 - [Open Interpreter on GitHub](https://github.com/openinterpreter/openinterpreter)
 - [Terminal models documentation](https://www.openinterpreter.com/docs/terminal/models)
 
-- GitHub: Official repository openinterpreter/openinterpreter: 69,159 stars, 5,958 forks, measured 2026-12-30 via GitHub
+- GitHub: Official repository openinterpreter/openinterpreter: 69,166 stars, 5,960 forks, measured 2026-12-31 via GitHub
 - Pricing and capability claims in this reference are dated snapshots from official/public sources; anything unconfirmed is marked NOT VERIFIED.

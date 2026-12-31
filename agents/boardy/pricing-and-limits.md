@@ -41,6 +41,6 @@ Do not budget around third-party prices. The only official $100/month figure fou
 Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm on the official pricing page before paying.
 
 - Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29)
-- Paid extras exist (example: partner model for events); no public prices published on the official FAQ or terms
+- Paid extras exist (example: partner model for events, no public price); terms publish one conditional price: after taking the $100 Kill the Cal payout, CC Scheduling costs $100/month plus taxes (checked 2026-12-31)
 - Terms: currently free apart from carrier charges; future service fees would be announced in advance
 - Boardy Pro at $100/month was stated on Boardy's official LinkedIn on 2026-08-11; no current Pro offer on the official website, so current availability is NOT VERIFIED

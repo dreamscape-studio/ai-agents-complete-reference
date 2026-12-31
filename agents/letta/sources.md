@@ -11,5 +11,5 @@ Checked 2026-12-30. Official sources win over this reference.
 - [Documentation](https://docs.letta.com/llms.txt)
 - [Pricing](https://docs.letta.com/pricing/index.md)
 
-- GitHub: https://github.com/letta-ai/letta-code — 4,102 stars, measured 2026-12-30; licence: Apache License 2.0 for the Letta Code harness. The legacy letta-ai/letta V1 server is retired; its star count is not used here (NOT VERIFIED today)
+- GitHub: https://github.com/letta-ai/letta-code — 4,111 stars, measured 2026-12-31; licence: Apache License 2.0 for the Letta Code harness. The legacy letta-ai/letta V1 server is retired; its star count is not used here (NOT VERIFIED today)
 - Pricing and capability claims in this reference are dated snapshots from official/public sources; anything unconfirmed is marked NOT VERIFIED.

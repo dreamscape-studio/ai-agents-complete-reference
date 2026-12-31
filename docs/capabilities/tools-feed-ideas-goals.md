@@ -8,8 +8,8 @@ Three surfaces turn Muse from reactive to useful over time. The Feed is a person
 
 ## What you can ask
 
-- "Set up my Feed to cover local events, my industry, and one hobby, twice a week."
-- "Give me three ideas for using the free Saturday I have next month."
+- "Set up my Feed to cover local events, my industry, and one hobby." (The generation schedule itself is system-controlled.)
+- "In chat: give me three ideas for using the free Saturday I have next month." (Ideas cards themselves cannot be requested on a specific topic.)
 - "Create a goal: run a 10k in four months. Build a plan and check in weekly."
 - "Track this delivery and my hotel booking, and remind me before each deadline."
 - "Show me progress on my savings goal and what would get me back on track."

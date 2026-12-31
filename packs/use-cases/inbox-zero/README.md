@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-40 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+42 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase inbox-zero --target ./agent-skills
@@ -50,3 +50,5 @@ Skills:
 - [multi-inbox-merge-skill](../../../agents/martin/skills/multi-inbox-merge-skill/SKILL.md) (martin)
 - [multi-inbox-priority-merge](../../../agents/martin/skills/multi-inbox-priority-merge/SKILL.md) (martin)
 - [scheduling-email-negotiation](../../../agents/martin/skills/scheduling-email-negotiation/SKILL.md) (martin)
+- [follow-up-emails](../../../agents/granola/skills/follow-up-emails/SKILL.md) (granola)
+- [follow-up-emails-review](../../../agents/granola/skills/follow-up-emails-review/SKILL.md) (granola)

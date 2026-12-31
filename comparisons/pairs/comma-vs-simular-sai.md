@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Comma
 
 - Maker: AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED)
 - Type: Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks
-- Reference: [Comma reference](../../agents/comma/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models; Comma Personal: $9.90/month excluding tax; unlimited chat, one hosted model and monthly credits; Team Workspace: $80/seat/month; 80,000 credits/seat/month shared pool
-- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan; No credit rollover; no mid-month tier change for new Personal subscriptions
-- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 866 stars, 77 forks, AGPL-3.0, measured 2026-12-30 via GitHub API
+- Reference: [Comma reference](../../agents/comma/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models
+- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan
+- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 867 stars, 78 forks, AGPL-3.0, measured 2026-12-31 via GitHub API
 
 ## Simular Sai
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (801 files, 80 skills)
-- Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29); Pay as you go: $50/month, 50,000 credits/month for AI models and computer time; top up anytime, cancel anytime; Sai Unlimited: $500/month, unlimited AI usage within fair-use guidelines, always-on cloud computer or BYOD, one workspace, Concierge included
-- Documented limits: Vendor benchmark and efficiency figures are vendor-reported, not independently verified here; Computer-use agents can act in real accounts: approval gates are essential
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (845 files, 80 skills)
+- Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29)
+- Documented limits: Vendor benchmark and efficiency figures are vendor-reported, not independently verified here
 - GitHub: NOT VERIFIED
 
 ## Cost note

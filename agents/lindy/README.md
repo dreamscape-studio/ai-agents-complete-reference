@@ -110,6 +110,14 @@ Original, Lindy-specific material expanding the ten overview pages above: Slack/
 
 | [device-and-platform-use](device-and-platform-use/README.md) | 10 |
 
+| [search-and-retrieval](search-and-retrieval/README.md) | 10 |
+
+| [task-and-goal-management](task-and-goal-management/README.md) | 10 |
+
+| [email-and-inbox-workflows](email-and-inbox-workflows/README.md) | 10 |
+
+| [writing-and-creativity](writing-and-creativity/README.md) | 10 |
+
 Measured counts: each category index lists its items; recount with `find agents/lindy/<category> -type f | wc -l` from the repository root (skills and bundles contain one directory per item; scripts are `.py` files plus their index).
 
 
@@ -150,3 +158,5 @@ Measured counts: each category index lists its items; recount with `find agents/
 [governance](governance/README.md), [onboarding](onboarding/README.md) and
 [support](support/README.md) — 10 items each plus indexes, written for
 Lindy's documented shape and tied to its existing skills.
+
+All 58 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.

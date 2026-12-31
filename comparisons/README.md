@@ -3,7 +3,7 @@
 [← Repository home](../README.md)
 
 
-Forty-one side-by-side comparison tables for housing, money, transport, technology, business, education, home and creative decisions. Each comparison sets generic options against the same criteria, explains how to weight those criteria, and ends with a conditional recommendation tied to your circumstances rather than a universal winner. No current prices are claimed, because prices change; every table tells you what to verify locally and what traps to watch for.
+Forty side-by-side comparison tables for housing, money, transport, technology, business, education, home and creative decisions, plus one dated pricing-and-limits guide covering all 52 personal-agent references. Each generic comparison sets options against the same criteria, explains how to weight those criteria, and ends with a conditional recommendation tied to your circumstances rather than a universal winner. No current prices are claimed in the generic tables, because prices change; every table tells you what to verify locally and what traps to watch for. The agent pricing guide is the exception: dated snapshots with NOT VERIFIED marked, confirm on official sites before paying.
 
 **Total: 41**
 
@@ -55,4 +55,4 @@ All material in this collection is original and published under the repository's
 
 ## Pairwise comparisons
 
-[1,176 pairwise comparison pages](pairs/README.md) — one documented page per pair of the 49 agents.
+[1,326 pairwise comparison pages](pairs/README.md) — one documented page per pair of the 52 agents.

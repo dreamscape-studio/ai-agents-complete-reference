@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-63 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+65 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase automation-builder --target ./agent-skills
@@ -73,3 +73,5 @@ Skills:
 - [timers-and-automations-review](../../../agents/open-webui/skills/timers-and-automations-review/SKILL.md) (open-webui)
 - [zapier-memory-automation](../../../agents/personal-ai/skills/zapier-memory-automation/SKILL.md) (personal-ai)
 - [zapier-memory-automation-review](../../../agents/personal-ai/skills/zapier-memory-automation-review/SKILL.md) (personal-ai)
+- [task-auto-scheduling](../../../agents/reclaim/skills/task-auto-scheduling/SKILL.md) (reclaim)
+- [task-auto-scheduling-review](../../../agents/reclaim/skills/task-auto-scheduling-review/SKILL.md) (reclaim)

@@ -1,6 +1,6 @@
 # Archify agent skill — ecosystem reference
 
-Checked 2026-12-26. Licence/source verification: root LICENSE file read directly (Apache License 2.0); star count NOT VERIFIED (GitHub API rate limit).
+Checked 2026-12-31. Licence/source verification: root LICENSE file read directly (Apache License 2.0; historical MIT grants preserved in LICENSE-MIT, current source Apache-2.0), 115,997 stars at check time via GitHub API.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

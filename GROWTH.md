@@ -1,6 +1,6 @@
 # Growth plan
 
-Checked 2026-12-30.
+Checked 2026-12-31.
 
 ## Adding material
 - New skills/scripts/templates only under permissive licences (MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, CC0, or CC-BY-4.0 with attribution) with source, author and licence recorded in ATTRIBUTION.md and in the item header; or original work marked as such.
@@ -19,4 +19,4 @@ Checked 2026-12-30.
 
 ## Graphics history
 - Current graphics regenerate every release from measured counts with `tools/generate_graphics.py` (banner, social preview SVG+PNG 1280x640, skills-by-category, structure-v<major>, repo-structure, growth-v<major>, growth-by-release).
-- `assets/structure-v13.svg` to `structure-v18.svg` and `assets/growth-v13.svg` to `growth-v18.svg` are kept as release history; only the current major is linked from the README.
+- `assets/structure-v13.svg` to `structure-v19.svg` and `assets/growth-v13.svg` to `growth-v19.svg` are kept as release history; only the current major (v20) is linked from the README.

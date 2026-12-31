@@ -31,5 +31,5 @@
 - [Price-change alerts](price-alerts.md)
 - [Connectors](connectors/README.md)
 - [Ecosystem references](ecosystem/README.md)
-- [Capabilities](capabilities/README.md)
-- [Frameworks](frameworks/README.md)
+- [Capability pages](capabilities/README.md)
+- [Framework references](frameworks/README.md)

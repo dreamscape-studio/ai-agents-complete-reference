@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Leon
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (801 files, 80 skills)
-- Pricing snapshot: Leon software: $0, open source under MIT; Hosted Leon subscription: none verified; NOT VERIFIED as a current commercial offering; Owner costs: optional remote-model API fees, electricity/hosting and hardware
-- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change; New 2.0 documentation is still being written; older guides mostly describe the previous version
-- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,510 forks, measured 2026-12-30 via GitHub API
+- Reference: [Leon reference](../../agents/leon/README.md) (845 files, 80 skills)
+- Pricing snapshot: Leon software: $0, open source under MIT
+- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
+- GitHub: Official repository leon-ai/leon: 17,802 stars, 1,510 forks, measured 2026-12-31 via GitHub API
 
 ## LibreChat
 
 - Maker: LibreChat-AI project; acquired by ClickHouse in November 2025 and stated to remain MIT open source (acquisition reported in December 2026 sources)
 - Type: Self-hosted AI assistant platform unifying cloud and local models with agents, MCP tools, memory and multi-user controls
-- Reference: [LibreChat reference](../../agents/librechat/README.md) (801 files, 80 skills)
-- Pricing snapshot: Self-hosted software: $0 — free and MIT-licensed, no subscription for the application itself; No standard hosted plan: you run it yourself and pay for hosting/infrastructure plus each model provider through your own API keys, or use local models at hardware cost only; Enterprise/support: no paid enterprise edition, support plan or per-seat tariff published as of 2026-12-29 — NOT VERIFIED that any exists; do not budget for one
-- Documented limits: No official hosted plan: installation, updates, backups, TLS and security are the operator's job, and the full stack needs MongoDB plus search/RAG services (Meilisearch, PostgreSQL/pgvector — NOT VERIFIED in this check); Model usage is billed separately by each provider; a free interface does not mean free inference unless local models are used
-- GitHub: https://github.com/LibreChat-AI/LibreChat — 48,749 stars and 10,049 forks, measured 2026-12-30; licence: MIT License (GitHub API licence: MIT, measured 2026-12-30)
+- Reference: [LibreChat reference](../../agents/librechat/README.md) (845 files, 80 skills)
+- Pricing snapshot: Self-hosted software: $0 — free and MIT-licensed, no subscription for the application itself
+- Documented limits: No official hosted plan: installation, updates, backups, TLS and security are the operator's job, and the full stack needs MongoDB plus search/RAG services (Meilisearch, PostgreSQL/pgvector — NOT VERIFIED in this check)
+- GitHub: https://github.com/LibreChat-AI/LibreChat — 48,777 stars and 10,053 forks, measured 2026-12-31; licence: MIT License (GitHub API licence: MIT, measured 2026-12-31)
 
 ## Cost note
 

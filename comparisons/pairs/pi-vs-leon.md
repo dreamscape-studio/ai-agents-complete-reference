@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Pi
 
 - Maker: Inflection AI
 - Type: Hosted conversational personal AI companion for web, iPhone and Android, centred on voice conversation, memory and everyday talk
-- Reference: [Pi reference](../../agents/pi/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free: $0 on web, iPhone and Android; no paid consumer tier and no in-app purchases found 2026-12-26; Usage caps/cooldowns ration heavy free use; numeric cap NOT VERIFIED; Inflection for Enterprise is a separate custom-quoted product, not a Pi upgrade
-- Documented limits: No documented connectors to email, calendar, files or office apps; it talks, it does not execute delegated work; No image generation, upload or editing documented in sources checked
+- Reference: [Pi reference](../../agents/pi/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free: $0 on web, iPhone and Android; no paid consumer tier and no in-app purchases found 2026-12-26
+- Documented limits: No documented connectors to email, calendar, files or office apps; it talks, it does not execute delegated work
 - GitHub: No official public product repository found as of 2026-12-26; no star count claimed
 
 ## Leon
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (801 files, 80 skills)
-- Pricing snapshot: Leon software: $0, open source under MIT; Hosted Leon subscription: none verified; NOT VERIFIED as a current commercial offering; Owner costs: optional remote-model API fees, electricity/hosting and hardware
-- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change; New 2.0 documentation is still being written; older guides mostly describe the previous version
-- GitHub: Official repository leon-ai/leon: 17,803 stars, 1,510 forks, measured 2026-12-30 via GitHub API
+- Reference: [Leon reference](../../agents/leon/README.md) (845 files, 80 skills)
+- Pricing snapshot: Leon software: $0, open source under MIT
+- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
+- GitHub: Official repository leon-ai/leon: 17,802 stars, 1,510 forks, measured 2026-12-31 via GitHub API
 
 ## Cost note
 

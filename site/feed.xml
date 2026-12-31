@@ -4,6 +4,14 @@
 <link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html</link>
 <description>Weekly verified changes: new agents, price and limit movement, releases. NOT VERIFIED where unconfirmed.</description>
 <language>en</language>
+<item><title>v20.0.0: 52 agents (Granola, Reclaim, Bee added), 1,326 comparisons, catalog of 54,146 items</title>
+<link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#v20.0.0</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/releases/tag/v20.0.0</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 GMT</pubDate>
+<description>52 agent references beside Muse, 1326 pairwise comparisons, catalog of 54,146 items, file count 54,655.</description></item>
+<item><title>Weekly digest 2026-W53: 49 agents, catalog of 49,302 items</title>
+<link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#2026-W53</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/blob/main/updates/2026-W53.md</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 GMT</pubDate>
+<description>Weekly digest: reference grew from 31 to 49 agents, catalog 49,302 items, 1,176 pairwise comparisons, skill-quality 8,137 checked 0 failed.</description></item>
 <item><title>v19.0.0: 49 agents (Letta, LocalAI, SillyTavern added), 1,176 comparisons, catalog of 49,302 items</title>
 <link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#v19.0.0</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/releases/tag/v19.0.0</guid>
 <pubDate>Wed, 30 Dec 2026 08:11:00 GMT</pubDate>
@@ -28,6 +36,10 @@
 <link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#v17.0.2</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/releases/tag/v17.0.2</guid>
 <pubDate>Mon, 28 Dec 2026 08:45:00 GMT</pubDate>
 <description>Star-chart banner and social preview, constellation skills chart, orbit structure map, milestone growth path. 43 agents, catalog of 40,432 items, file count 40,914.</description></item>
+<item><title>v17.0.1: patch fix — site navigation touch targets</title>
+<link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#v17.0.1</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/releases/tag/v17.0.1</guid>
+<pubDate>Mon, 28 Dec 2026 08:39:00 GMT</pubDate>
+<description>Patch fix published immediately: site navigation and footer links meet the 44px touch-target minimum, enforced by the design gate. No catalog or agent content changes.</description></item>
 <item><title>v17.0.0: 43 agents (Aider, AnythingLLM, GPT4All added), 903 comparisons, catalog of 40,432 items</title>
 <link>https://dreamscape-studio.github.io/ai-agents-complete-reference/site/updates.html#v17.0.0</link><guid>https://github.com/dreamscape-studio/ai-agents-complete-reference/releases/tag/v17.0.0</guid>
 <pubDate>Mon, 28 Dec 2026 08:11:00 GMT</pubDate>

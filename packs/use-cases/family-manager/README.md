@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-46 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+50 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase family-manager --target ./agent-skills
@@ -56,3 +56,7 @@ Skills:
 - [family-communication-coordination-review](../../../agents/personal-ai/skills/family-communication-coordination-review/SKILL.md) (personal-ai)
 - [family-conversation-prep](../../../agents/pi/skills/family-conversation-prep/SKILL.md) (pi)
 - [family-conversation-prep-review](../../../agents/pi/skills/family-conversation-prep-review/SKILL.md) (pi)
+- [family-memory](../../../agents/bee/skills/family-memory/SKILL.md) (bee)
+- [family-memory-review](../../../agents/bee/skills/family-memory-review/SKILL.md) (bee)
+- [daily-summaries](../../../agents/bee/skills/daily-summaries/SKILL.md) (bee)
+- [daily-summaries-review](../../../agents/bee/skills/daily-summaries-review/SKILL.md) (bee)

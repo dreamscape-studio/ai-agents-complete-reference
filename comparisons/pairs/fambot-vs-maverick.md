@@ -2,23 +2,23 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fambot
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (801 files, 80 skills)
-- Pricing snapshot: Current: free while in beta, $0, no credit card required; Future: a free tier and a paid tier will be offered later; the free tier will remain usable; Paid price is not published; do not quote launch-comment estimates as a price
-- Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability; Integration scope narrow or unclear: FAQ says Gmail/Google Calendar today, other material names more — NOT VERIFIED which is live for a new user
+- Reference: [Fambot reference](../../agents/fambot/README.md) (845 files, 80 skills)
+- Pricing snapshot: Current: free while in beta, $0, no credit card required
+- Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Maverick
 
 - Maker: NOT VERIFIED
 - Type: Hosted messaging-native personal assistant; beta reported
-- Reference: [Maverick reference](../../agents/maverick/README.md) (801 files, 80 skills)
-- Pricing snapshot: No specific public price is published on the official homepage or terms (checked 2026-12-29); terms say fees and billing terms are shown at checkout and vary by region, bundle, and duration; Terms say some limited features may be free, but full access requires a paid subscription; that is not a documented free tier; Earlier reports of a free iMessage beta and Pro at EUR 27/month with 500 tasks are NOT VERIFIED on the current official site
+- Reference: [Maverick reference](../../agents/maverick/README.md) (845 files, 80 skills)
+- Pricing snapshot: No specific public price is published on the official homepage or terms (checked 2026-12-29); terms say fees and billing terms are shown at checkout and vary by region, bundle, and duration
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
 

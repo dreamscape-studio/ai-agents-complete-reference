@@ -2,6 +2,7 @@
 # m3u_playlist_preview.py
 # Source: ramonvanraaij/Scripts (linux/batocera/create_m3u.py)
 # Author: Ramon van Raaij
+# Copyright (c) Ramon van Raaij. BSD-3-Clause conditions in NOTICE.
 # Licence: BSD-3-Clause
 # Source URL: https://github.com/ramonvanraaij/Scripts/blob/HEAD/linux/batocera/create_m3u.py
 # Usage: python3 m3u_playlist_preview.py DIRECTORY

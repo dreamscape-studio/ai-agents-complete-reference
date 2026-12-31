@@ -1,7 +1,7 @@
 # 04 — Connectors
 
 ## What is a connector?
-An official link between your agent and a service or account: email, calendar, cloud files, documents, stores, music, social networks, work tools. With a connector, the agent reads your real data and takes actions with your approval instead of guessing.
+Where offered on your account, an official link between your agent and a service or account: email, calendar, cloud files, documents, stores, music, social networks, work tools. With a connector, the agent reads your real data and takes actions with your approval instead of guessing.
 
 ## Common types
 - Communication: email, calendar, messages.
@@ -20,4 +20,4 @@ An official link between your agent and a service or account: email, calendar, c
 ## Custom connectors
 If your service is not available, a connector can be built through its official API, with the key kept in the secure vault and the allowed operations documented. Starting template: [templates/connector-template.md](../templates/connector-template.md). Do not use unofficial interfaces that violate a service's terms, and never share your keys with anyone.
 
-Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 49 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).
+Guide checked 2026-12-31. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 52 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

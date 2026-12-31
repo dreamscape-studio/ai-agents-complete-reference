@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "agents": [
   {
    "slug": "ask-proxy",
@@ -23,11 +23,17 @@
    "lowest_documented_monthly_usd": 0,
    "pricing_snapshot": [
     "Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29)",
-    "Paid extras exist (example: partner model for events); no public prices published on the official FAQ or terms",
+    "Paid extras exist (example: partner model for events, no public price); terms publish one conditional price: after taking the $100 Kill the Cal payout, CC Scheduling costs $100/month plus taxes (checked 2026-12-31)",
     "Terms: currently free apart from carrier charges; future service fees would be announced in advance",
     "Boardy Pro at $100/month was stated on Boardy's official LinkedIn on 2026-08-11; no current Pro offer on the official website, so current availability is NOT VERIFIED"
    ],
-   "documented_limits": []
+   "documented_limits": [
+    "You do not browse profiles or pick matches; Boardy decides fit, and the right person may not be in its network yet",
+    "Daily caps on new introductions; introductions to potential customers are capped per person and that cap does not reset (official FAQ). Exact cap numbers: NOT VERIFIED (not published on pages checked)",
+    "Paid extras exist (for example a partner model for events); third-party reports of a paid Pro tier around $100/month were NOT VERIFIED on official pages checked — see [pricing-and-limits.md](pricing-and-limits.md)",
+    "Your public LinkedIn profile and what you tell Boardy are used to describe you to potential matches, so profile accuracy and disclosure choices matter",
+    "Marketing messages, advertising audiences, and third-party AI processing are part of the documented privacy picture — read [safety-and-privacy.md](safety-and-privacy.md)"
+   ]
   },
   {
    "slug": "boski",
@@ -35,8 +41,8 @@
    "lowest_documented_monthly_usd": 0,
    "pricing_snapshot": [
     "Free: free usage allowance that refills each week; exact allowance unpublished in sources checked",
-    "Regular: $5/week for double the weekly usage allowance",
-    "Optional credit packs for Regular users; pack prices NOT VERIFIED from official pages checked",
+    "Paid plan: $5/week for double the weekly usage allowance",
+    "Optional credit packs for paid-plan users; pack prices NOT VERIFIED from official pages checked",
     "Cancel anytime per official context file"
    ],
    "documented_limits": [
@@ -55,7 +61,13 @@
     "Free to use in public beta (checked 2026-12-29)",
     "No numeric paid-plan price is published on the official homepage, llms.txt, or terms; terms say certain features may require payment, with pricing provided inside the service"
    ],
-   "documented_limits": []
+   "documented_limits": [
+    "Public-beta reliability: verify calendar changes, drafts and bookings before trusting them",
+    "Exact usage limits, paid tiers and regional/carrier availability are NOT VERIFIED from official pages checked",
+    "Connecting Gmail, calendar, Slack, Linear, Notion and Drive concentrates sensitive context in one service",
+    "It sees conversations that include Caddy; unrelated iMessage threads are stated to be out of scope — keep sensitive talk out of Caddy threads",
+    "Terms say the service is not intended for sensitive personal information and liability is capped"
+   ]
   },
   {
    "slug": "comma",
@@ -144,7 +156,13 @@
     "Enterprise: annual contract, custom pricing; credits agreed in contract",
     "New sign-ups get a 7-day Team trial with unlimited pooled credits, then move to Free unless a paid plan is chosen"
    ],
-   "documented_limits": []
+   "documented_limits": [
+    "Shared/group mailboxes (info@, sales@, Microsoft 365 shared mailboxes, Google Groups) are not supported; it connects to one person's inbox and calendar",
+    "Free plan has no reply drafting and no inbox sorting; usage is metered in credits on every plan",
+    "Paid prices are material: Pro $49/person/month ($37 billed annually), Team $99 ($64 annually) on 2026-12-25",
+    "Some official pages describe email-content storage differently from the help centre; read [safety-and-privacy.md](safety-and-privacy.md) before connecting a sensitive inbox",
+    "Exact OAuth scopes, model list, and several limits are NOT VERIFIED from public official pages"
+   ]
   },
   {
    "slug": "gemini-spark",
@@ -171,10 +189,9 @@
     "Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week",
     "Plus: $24.99/month or $19.99/month billed annually ($239.99/year) — from 10,000 credits/month, 50 GB AI Drive, weekly Free Quota, commercial use",
     "Pro: $249.99/month or $199.99/month billed annually ($2,399.99/year) — from 125,000 credits/month, 1 TB AI Drive, 10x Plus Free Quota, commercial use",
-    "Team: official membership page lists $35/seat/month; other pages conflict — NOT VERIFIED, check in-product",
     "Enterprise: custom / contact sales",
     "Benefits stated valid through 2027-06-30; credits do not roll over on downgrade; free daily refill stops after the lifetime allowance",
-    "Team: $40/seat/month billed monthly, or $35/seat/month billed annually ($420/seat/year); 10,000 credits/seat/month, 2-150 seats (checked 2026-12-29)"
+    "Team: $40/seat/month billed monthly, or $35/seat/month billed annually ($420/seat/year); 10,000 credits/seat/month (checked 2026-12-31)"
    ],
    "documented_limits": [
     "Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply",
@@ -313,7 +330,13 @@
     "Terms say some limited features may be free, but full access requires a paid subscription; that is not a documented free tier",
     "Earlier reports of a free iMessage beta and Pro at EUR 27/month with 500 tasks are NOT VERIFIED on the current official site"
    ],
-   "documented_limits": []
+   "documented_limits": [
+    "Beta status, exact integration catalogue, country availability and free-tier allowances are NOT VERIFIED from a current official pricing page",
+    "iMessage-first means Android users depend on the Telegram route; WhatsApp is NOT VERIFIED",
+    "Approval prompts reduce, but do not remove, the risk of approving a wrong action quickly",
+    "The operator identity differs between older secondary listings and current official terms; check the official terms before paying",
+    "Personal, non-commercial use is reported in secondary listings; confirm in the official terms"
+   ]
   },
   {
    "slug": "ohai",
@@ -366,7 +389,13 @@
     "Enterprise custom-priced; no dot fee through 2027-01-13, billing for enabled dots begins 2027-01-14; those rates are NOT VERIFIED (unpublished)",
     "Free and Go plans do not include dots"
    ],
-   "documented_limits": []
+   "documented_limits": [
+    "Dots can still make mistakes; OpenAI itself says to review consequential work",
+    "Usage allowances for deeper work are not published as exact numbers; Plus has a temporarily raised daily limit that may go down",
+    "Availability is rolling out gradually and varies by plan, age (18+ on Plus/Pro), region, workspace, and residency settings",
+    "Disconnecting an app stops new sharing but does not erase what the dot already learned; deleting the dot is the documented reset for its own memories",
+    "Proactive research cannot be switched off separately by Enterprise admins, per the Help Center"
+   ]
   },
   {
    "slug": "openclaw",
@@ -532,7 +561,13 @@
     "The official about page contains no pricing statement; terms say some features require payment and subscriptions auto-renew",
     "A documented free tier and free-tier message caps are NOT VERIFIED; secondary sources conflict"
    ],
-   "documented_limits": []
+   "documented_limits": [
+    "Base plan starts at $19.99/month and pricing may vary by user; exact messaging limits NOT VERIFIED",
+    "Free tier details conflict across secondary sources; NOT VERIFIED from official pages read",
+    "iMessage/iOS-centred; Android app and WhatsApp NOT VERIFIED",
+    "Group chats are not private: Tomo receives every message and may carry context between group and private chats",
+    "Not medical, psychiatric, psychological, or therapeutic care; not for under-13s"
+   ]
   },
   {
    "slug": "town",
@@ -665,7 +700,7 @@
    "name": "Personal.ai",
    "lowest_documented_monthly_usd": null,
    "pricing_snapshot": [
-    "Official pricing page returned 404 on the 2026-12-28 check (it published no consumer plans when checked 2026-12-27); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED",
+    "Official pricing page published no consumer plans or prices in the latest available copy (crawled 2026-12-17; live status NOT VERIFIED on 2026-12-31); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED",
     "Call to action is sales-led (carrier briefing / talk to sales); enterprise quote required",
     "Legacy third-party listings (Starter ~$15/month, Pro ~$40/month) appear discontinued: NOT VERIFIED as currently purchasable",
     "Free tier or trial for new individual users: NOT VERIFIED"
@@ -684,16 +719,16 @@
    "lowest_documented_monthly_usd": 0.0,
    "pricing_snapshot": [
     "Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees",
-    "Desktop Free: $0/month reported by third-party summaries: NOT VERIFIED on an official pricing page",
-    "Desktop Pro: $20/month reported by third-party summaries: NOT VERIFIED on an official pricing page",
-    "Desktop Business/custom: $60/month and custom pricing reported by third parties; per-user terms NOT VERIFIED"
+    "Interpreter app (desktop) and terminal agent: $0, free to download and use with a local model or your own provider; provider usage charged separately by that provider",
+    "Hosted-model subscription tiers (formerly reported Desktop Pro $20/month, Business $60/month): described as past/former in the official privacy policy updated 2026-12-29; not offered on the official homepage checked 2026-12-31",
+    "Current paid tier, if any: NOT VERIFIED on official pages checked 2026-12-31"
    ],
    "documented_limits": [
     "Code-execution safety is the central risk: sandboxing reduces but does not remove it, especially under full access or rubber-stamped approvals",
     "Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary",
     "Quality depends heavily on the chosen model and harness; low-cost models are less reliable on ambiguous long-horizon work",
     "Product-line confusion: Rust terminal agent, desktop app, legacy Python project and dormant 01 device work are distinct",
-    "Hosted-model requests are routed through Open Interpreter servers and logged up to 30 days per official docs; desktop control availability NOT VERIFIED"
+    "Former hosted-model service routed requests through Open Interpreter servers with logs kept up to 30 days (official privacy policy, past tense, updated 2026-12-29); desktop control availability NOT VERIFIED"
    ]
   },
   {
@@ -875,6 +910,60 @@
     "No built-in multi-user account system like Open WebUI; a personal power tool",
     "AGPL-3.0 copyleft applies to redistribution or hosted modifications of SillyTavern itself",
     "Imported presets, character cards and extensions can carry scripts: install only from trusted sources"
+   ]
+  },
+  {
+   "slug": "granola",
+   "name": "Granola",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Basic: $0/user/month — 30 days of meeting history, AI notes and chat, shared folders, templates, voice typing, Slack, MCP for personal notes from the last 30 days",
+    "Business: $14/user/month billed monthly, no annual option — unlimited history, advanced integrations, MCP across all notes, API access",
+    "Enterprise: from $35/user/month — SSO for 50+ seats, SCIM, HIPAA workspaces, admin controls, annual contracts via sales",
+    "Startups and students get 12 months of Business free; nonprofits 50% off Business (official pricing page, checked 2026-12-31)"
+   ],
+   "documented_limits": [
+    "Consent for transcription is your responsibility and varies by jurisdiction; notify participants",
+    "Free Basic history is capped at 30 days; older notes need a paid plan",
+    "Business is billed monthly only, per workspace seat; every active member is a seat",
+    "SSO only on Enterprise with 50 or more seats; HIPAA workspaces are Enterprise-only",
+    "No self-hosting; Granola trains on anonymized data unless you opt out (off by default on Enterprise)"
+   ]
+  },
+  {
+   "slug": "reclaim",
+   "name": "Reclaim",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Lite: free forever, 1 user — 1-week scheduling range, up to 2 connected calendars, 1 Scheduling Link, 1 Habit, Google Tasks",
+    "Starter: $10/seat/month billed yearly, up to 10 seats, 8-week scheduling range",
+    "Business: $15/seat/month billed yearly, up to 100 seats, 12-week scheduling range",
+    "Enterprise: $22/seat/month billed yearly, 100+ seats, SSO/SCIM; monthly-billed figures NOT VERIFIED from official text checked 2026-12-31"
+   ],
+   "documented_limits": [
+    "Auto-rescheduling can move flexible events unexpectedly without locking settings; review moves weekly",
+    "Only Google and Outlook calendars; no standalone calendar replacement",
+    "Free Lite: 1-week scheduling horizon, 1 Scheduling Link, 1 Habit, limited integrations",
+    "Seat caps per tier (Starter 10, Business 100, Enterprise 100+) force upgrades for teams",
+    "No self-hosting; calendar read/write access is required, and the data-training policy is NOT VERIFIED from pages checked"
+   ]
+  },
+  {
+   "slug": "bee",
+   "name": "Bee",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Bee Basic: free with device — conversation summaries, 14 days of history",
+    "Hardware: Bee Frontier $74.99, Bee Eclipse $99.99 (official product pages, checked 2026-12-31)",
+    "Bee Pro: $11.99/month or $99.99/year, 30 days free with every new device — unlimited history, daily summaries, suggested to-dos, templates, desktop app, integrations",
+    "Pioneer devices bought before 2026-10-15 keep their prior feature set free"
+   ],
+   "documented_limits": [
+    "Recording-consent law is your responsibility; bystanders may not notice the LED in two-party-consent jurisdictions",
+    "Requires Bee hardware purchase; no phone-only free tier verified",
+    "Free Basic history is only 14 days; unlimited memory and integrations need Pro",
+    "No raw audio is retained, so transcripts cannot be checked against a recording",
+    "Amazon account and ecosystem lock-in; export and portability are NOT VERIFIED"
    ]
   }
  ]

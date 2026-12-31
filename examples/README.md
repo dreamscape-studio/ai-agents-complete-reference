@@ -162,13 +162,13 @@
 | [Composite workflow: Migrate a website without losing search traffic or content](composite-website-migration-seo.md) | A site redesign or domain move risks broken URLs, lost rankings and missing pages unless redirects and checks are planned first. |
 | [Composite workflow: Wedding planning: budget, guests, vendors, timeline](composite-wedding-planning-system.md) | A wedding needs budget control, vendor coordination and a calm timeline. |
 | [Run a multi-agent project in lanes](workflow-agent-team-lanes.md) | An operator splits a software project across several agents with exclusive paths, non-executor review, evidence-based deliveries, and one integration authority. |
-| [Turn a weekly chore into a trusted recipe](workflow-automation-recipes.md) | > Category: Automation. |
+| [Turn a weekly chore into a trusted recipe](workflow-automation-recipes.md) | A team lead automates the Monday status digest: collecting updates, summarising changes, and posting a report, with a human check before it reaches stakeholders. |
 | [Monthly operating rhythm for a small business](workflow-business-operations.md) | A five-person services business replaces end-of-month chaos with a repeatable rhythm: pipeline, invoicing, expenses, and a plain-language summary for the owner. |
 | [One idea to a published article and its derivatives](workflow-content-publishing.md) | A writer turns a reader question into a researched article, then repurposes it into a newsletter section and social posts without repeating wording. |
 | [Ticket to help article pipeline](workflow-customer-support.md) | A support team converts a recurring ticket into a help article and macro, then measures whether ticket volume on that issue drops. |
-| [From messy CSV to a decision-ready summary](workflow-data-analysis.md) | > Category: Data. |
+| [From messy CSV to a decision-ready summary](workflow-data-analysis.md) | An operations manager receives a monthly orders export with inconsistent dates, duplicate rows, and mixed category spellings, and needs to know whether a price change hurt conversion. |
 | [Screenshot-based UI review and fix list](workflow-design-review.md) | A designer and developer review a mobile checkout flow from screenshots, fix hierarchy and accessibility issues, and document states before handoff. |
-| [Ship a small web feature with tests](workflow-development-feature.md) | > Category: Development. |
+| [Ship a small web feature with tests](workflow-development-feature.md) | A solo developer adds password-reset email to an existing web app without breaking login. The workflow forces a testable definition of done, a small slice, and evidence before merge. |
 | [Launch one product listing properly](workflow-ecommerce-launch.md) | A seller launches a new product with honest listing copy, supplier comparison, margin modelling, and message templates ready before the first order. |
 | [Plan, teach, and improve one lesson](workflow-education-lesson.md) | A teacher prepares a 45-minute lesson, generates materials at two levels, then uses exit-ticket results to plan the next day's starter. |
 | [Small conference from fact sheet to run-of-show](workflow-events-conference.md) | An organizer runs a 60-person community conference with one fact sheet feeding invitations, vendor briefs, budget tracking, and the day's run-of-show. |
@@ -181,7 +181,7 @@
 | [Four-week campaign from one product truth](workflow-marketing-campaign.md) | A small company builds a month of marketing from a single verifiable product strength, across search, social, and email, with measurement from day one. |
 | [Short video from idea to published post](workflow-media-video.md) | A creator scripts, shoots, and publishes a 45-second tutorial, then repurposes it into a post and a newsletter tip. |
 | [Weekly personal organisation system](workflow-personal-organization.md) | An individual builds a sustainable weekly rhythm: capture, calendar, bills, meals, and a short review, so admin stops leaking into every day. |
-| [Property search with total-cost comparison](workflow-real-estate-search.md) | > Category: Real estate. |
+| [Property search with total-cost comparison](workflow-real-estate-search.md) | A buyer compares properties against named criteria including fees and running costs, plans viewing days, and summarises the lease or purchase terms before signing. |
 | [Sourced research brief for a decision](workflow-research-brief.md) | A manager must decide whether to adopt a new tool and needs a brief that separates evidence, vendor claims, and unknowns, with dates and sources. |
 | [Research-led outreach that respects the prospect](workflow-sales-outreach.md) | A salesperson prepares outreach to ten accounts using public facts, writes sequences that add value, and tracks replies honestly. |
 | [Four-day trip that fits budget and energy](workflow-travel-itinerary.md) | Two travellers plan a city trip balancing food, museums, rest, and a firm budget, with bookings and documents organised in one itinerary. |

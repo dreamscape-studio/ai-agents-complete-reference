@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Boski
 
 - Maker: Boski, Inc. (founder Wojciech Kulikowski; team in Warsaw, Poland)
 - Type: Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping
-- Reference: [Boski reference](../../agents/boski/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked; Regular: $5/week for double the weekly usage allowance; Optional credit packs for Regular users; pack prices NOT VERIFIED from official pages checked
-- Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin; Full value requires trusting it with saved logins, email/calendar and payment methods
+- Reference: [Boski reference](../../agents/boski/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked
+- Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## szn
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (801 files, 80 skills)
-- Pricing snapshot: Unpublished / NOT VERIFIED; Secondary sources reported free during early preview in Sep-Nov 2026; another audit found invitation gating and no readable price; Terms reportedly allow recurring paid plans billed in advance, but no paid price was found
-- Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented; Invitation/access-code gating; unclear country eligibility, usage caps and spending/approval rules
+- Reference: [szn reference](../../agents/szn/README.md) (845 files, 80 skills)
+- Pricing snapshot: Unpublished / NOT VERIFIED
+- Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note

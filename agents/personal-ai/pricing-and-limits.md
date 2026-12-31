@@ -6,7 +6,7 @@
 
 ## Pricing snapshot, 2026-12-27
 
-- Official pricing page returned 404 on the 2026-12-28 check (it published no consumer plans when checked 2026-12-27); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED
+- Official pricing page published no consumer plans or prices in the latest available copy (crawled 2026-12-17; live status NOT VERIFIED on 2026-12-31); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED
 - Call to action is sales-led (carrier briefing / talk to sales); enterprise quote required
 - Legacy third-party listings (Starter ~$15/month, Pro ~$40/month) appear discontinued: NOT VERIFIED as currently purchasable
 - Free tier or trial for new individual users: NOT VERIFIED

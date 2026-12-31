@@ -13,7 +13,7 @@ Leon is an open-source personal assistant you run yourself: a continuous agent l
 | Official name | Leon |
 | Maker | Louis Grenard (@grenlouis), started 2017, first open-source release 2019 |
 | Type | Open-source, self-hosted personal AI assistant with its own agent loop (MIT) |
-| GitHub repository | Official repository leon-ai/leon: 17,803 stars, 1,510 forks, measured 2026-12-30 via GitHub API |
+| GitHub repository | Official repository leon-ai/leon: 17,802 stars, 1,510 forks, measured 2026-12-31 via GitHub API |
 | Checked | 2026-12-27 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Leon-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Leon-specific material: 845 files in total — 10 overview pages, 58 category indexes and 777 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -124,6 +124,14 @@ Original, Leon-specific material: 801 files in total — 10 overview pages, 54 c
 | [media-and-multimodal](media-and-multimodal/README.md) | 10 |
 
 | [device-and-platform-use](device-and-platform-use/README.md) | 10 |
+
+| [search-and-retrieval](search-and-retrieval/README.md) | 10 |
+
+| [task-and-goal-management](task-and-goal-management/README.md) | 10 |
+
+| [email-and-inbox-workflows](email-and-inbox-workflows/README.md) | 10 |
+
+| [writing-and-creativity](writing-and-creativity/README.md) | 10 |
 
 Measured counts: recount with `find agents/leon -type f | wc -l` from the repository root.
 

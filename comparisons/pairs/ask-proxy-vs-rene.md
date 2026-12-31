@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ask Proxy
 
 - Maker: Peacock Parent, Inc.; founder and CEO Christine Landis
 - Type: Hosted SMS/text personal agent; personal and work versions
-- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (801 files, 80 skills)
-- Pricing snapshot: Personal: $29/month billed annually ($348/year), unlimited texting and proactive support (checked 2026-12-29); Personal month-to-month: $39/month, cancel anytime; First 30 messages free; a trial allowance, not a free tier
-- Documented limits: Texting-first surface: rich documents, code and long-form work need another channel; Usage and proactive behaviour depend on the connected phone number and plan
+- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (845 files, 80 skills)
+- Pricing snapshot: Personal: $29/month billed annually ($348/year), unlimited texting and proactive support (checked 2026-12-29)
+- Documented limits: Texting-first surface: rich documents, code and long-form work need another channel
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
 
 ## Rene
 
 - Maker: Rene Labs LLC per current official Terms/Privacy (earlier store material names other entities; relationship NOT VERIFIED)
 - Type: Hosted messaging personal agent, currently positioned as a personal health/life-planning agent
-- Reference: [Rene reference](../../agents/rene/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free to start, no credit card required (homepage); No public pricing page with exact paid-plan prices was found on rene.co; Terms allow paid plans/subscriptions/credits with prices subject to change; app-store subscriptions are managed by Apple/Google
-- Documented limits: Paid pricing, free limits, credits and entitlements are not clearly published on the official website; Terms describe Rene as new/experimental; features may change or be removed
+- Reference: [Rene reference](../../agents/rene/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free to start, no credit card required (homepage)
+- Documented limits: Paid pricing, free limits, credits and entitlements are not clearly published on the official website
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note

@@ -1,6 +1,6 @@
 # SkillSpector skill security scanner (NVIDIA) — ecosystem reference
 
-Checked 2026-12-29. Licence/source verification: root LICENSE file read directly (Apache License 2.0); 31,049 stars measured 2026-12-29 via GitHub API.
+Checked 2026-12-31. Licence/source verification: root LICENSE file read directly (Apache License 2.0); 31,275 stars measured 2026-12-31 via GitHub API.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

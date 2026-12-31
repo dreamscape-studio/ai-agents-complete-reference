@@ -1,6 +1,6 @@
 # Ling-3.3-flash open-weight model (Ant Group inclusionAI) — ecosystem reference
 
-Checked 2026-12-26. Licence/source verification: Hugging Face API model card metadata (license: mit, not gated) at check time.
+Checked 2026-12-31. Licence/source verification: Hugging Face API model card metadata (license: mit, not gated) at check time.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

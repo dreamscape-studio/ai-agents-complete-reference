@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "research-desk",
  "title": "Research desk",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "skills": [
   {
    "agent": "anythingllm",
@@ -328,6 +328,16 @@
    "agent": "open-interpreter",
    "skill": "desktop-office-document-work-review",
    "path": "agents/open-interpreter/skills/desktop-office-document-work-review/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "cross-meeting-search",
+   "path": "agents/granola/skills/cross-meeting-search/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "cross-meeting-search-review",
+   "path": "agents/granola/skills/cross-meeting-search-review/SKILL.md"
   }
  ]
 }

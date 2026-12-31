@@ -6,14 +6,14 @@
 
 ## What it is
 
-Self-hosted AI platform and chat interface for local and cloud models, with knowledge bases, tools, voice and multi-user access control. Licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-30). Code up to v0.6.5 remains BSD-3-Clause. Platforms: Self-hosted web app (browser), Docker, pip/Python package, Linux server, Offline/air-gapped deployment. Channels: Web chat UI, Notes, Channels, Voice/video calls, API connections to Ollama/OpenAI/Anthropic/OpenAI-compatible providers, MCP and OpenAPI tool servers. Safety notes: Self-hosting keeps data on chosen infrastructure; cloud providers receive prompts sent to them RBAC/SSO/LDAP/SCIM control who can use models, knowledge and features Extensions/functions execute code: vet before installing Operator owns patching, backups, TLS and network exposure
+Self-hosted AI platform and chat interface for local and cloud models, with knowledge bases, tools, voice and multi-user access control. Licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-30). Code up to v0.6.5 remains BSD-3-Clause. Platforms: Self-hosted web app (browser), Docker, pip/Python package, Linux server, Offline/air-gapped deployment. This reference is original text only; no upstream code or documentation is copied. Channels: Web chat UI, Notes, Channels, Voice/video calls, API connections to Ollama/OpenAI/Anthropic/OpenAI-compatible providers, MCP and OpenAPI tool servers. Safety notes: Self-hosting keeps data on chosen infrastructure; cloud providers receive prompts sent to them RBAC/SSO/LDAP/SCIM control who can use models, knowledge and features Extensions/functions execute code: vet before installing Operator owns patching, backups, TLS and network exposure
 
 | Field | Detail |
 |---|---|
 | Official name | Open WebUI |
 | Maker | Open WebUI Inc. (project created by Timothy Jaeryang Baek) |
 | Type | Self-hosted AI assistant platform and chat interface for local and cloud models, with knowledge bases, tools and multi-user controls |
-| GitHub repository | https://github.com/open-webui/open-webui — 162,490 stars and 23,524 forks, measured 2026-12-30; licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-30). Code up to v0.6.5 remains BSD-3-Clause |
+| GitHub repository | https://github.com/open-webui/open-webui — 162,555 stars and 23,537 forks, measured 2026-12-31; licence: Open WebUI License: BSD-3-Clause plus a branding clause (source-available, not OSI-approved open source; GitHub API licence NOASSERTION, measured 2026-12-31). Code up to v0.6.5 remains BSD-3-Clause |
 | Checked | 2026-12-29 |
 
 ## Documented capabilities at a glance
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Open WebUI-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Open WebUI-specific material: 845 files in total — 10 overview pages, 58 category indexes and 777 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -124,6 +124,14 @@ Original, Open WebUI-specific material: 801 files in total — 10 overview pages
 | [media-and-multimodal](media-and-multimodal/README.md) | 10 |
 
 | [device-and-platform-use](device-and-platform-use/README.md) | 10 |
+
+| [search-and-retrieval](search-and-retrieval/README.md) | 10 |
+
+| [task-and-goal-management](task-and-goal-management/README.md) | 10 |
+
+| [email-and-inbox-workflows](email-and-inbox-workflows/README.md) | 10 |
+
+| [writing-and-creativity](writing-and-creativity/README.md) | 10 |
 
 Measured counts: recount with `find agents/open-webui -type f | wc -l` from the repository root.
 

@@ -1,0 +1,31 @@
+# Leon vs Reclaim
+
+[All pairwise comparisons](README.md) · [Repository home](../../README.md)
+
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+
+## Leon
+
+- Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
+- Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
+- Reference: [Leon reference](../../agents/leon/README.md) (845 files, 80 skills)
+- Pricing snapshot: Leon software: $0, open source under MIT
+- Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
+- GitHub: Official repository leon-ai/leon: 17,802 stars, 1,510 forks, measured 2026-12-31 via GitHub API
+
+## Reclaim
+
+- Maker: Dropbox (Reclaim.ai)
+- Type: AI calendar and scheduling assistant layered on Google Calendar or Outlook that auto-schedules focus time, habits, tasks, buffers and smart meetings by priority
+- Reference: [Reclaim reference](../../agents/reclaim/README.md) (845 files, 80 skills)
+- Pricing snapshot: Lite: free forever, 1 user — 1-week scheduling range, up to 2 connected calendars, 1 Scheduling Link, 1 Habit, Google Tasks
+- Documented limits: Auto-rescheduling can move flexible events unexpectedly without locking settings; review moves weekly
+- GitHub: No official public product repository found as of 2026-12-31; proprietary SaaS (Dropbox), no open-source licence, no star count claimed
+
+## Cost note
+
+Compare the dated pricing snapshots above and confirm on official pages before paying; free tiers and usage caps change quietly.
+
+## Decide in one week
+
+Run the same five real tasks on both, score completion and corrections, test data export/deletion, and keep the one whose documented limits fit your volume. See [use-case guides](../../guides/choose-agent/README.md).

@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Instinct
 
 - Maker: Spear Street Technology, Inc. (doing business as Instinct)
 - Type: Closed cloud personal assistant, text and phone first
-- Reference: [Instinct reference](../../agents/instinct/README.md) (802 files, 80 skills)
-- Pricing snapshot: Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present; No published paid plan or future price was found; Instinct reserves the right to introduce fees with notice; Carrier messaging/data charges and the cost of purchases made through Instinct may still apply
-- Documented limits: Access has been invite/waitlist controlled; general availability is NOT VERIFIED; WhatsApp access is restricted in many countries
+- Reference: [Instinct reference](../../agents/instinct/README.md) (846 files, 80 skills)
+- Pricing snapshot: Currently $0: Instinct's terms (revised 2026-11-17) state it is available without charge at present
+- Documented limits: Access has been invite/waitlist controlled; general availability is NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## szn
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (801 files, 80 skills)
-- Pricing snapshot: Unpublished / NOT VERIFIED; Secondary sources reported free during early preview in Sep-Nov 2026; another audit found invitation gating and no readable price; Terms reportedly allow recurring paid plans billed in advance, but no paid price was found
-- Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented; Invitation/access-code gating; unclear country eligibility, usage caps and spending/approval rules
+- Reference: [szn reference](../../agents/szn/README.md) (845 files, 80 skills)
+- Pricing snapshot: Unpublished / NOT VERIFIED
+- Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note

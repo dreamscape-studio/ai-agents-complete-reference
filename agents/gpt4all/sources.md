@@ -11,5 +11,5 @@ Checked 2026-12-28. Official sources win over this reference.
 - [GitHub Repository](https://github.com/nomic-ai/gpt4all)
 - [Desktop Settings Documentation](https://docs.gpt4all.io/gpt4all_desktop/settings.html)
 
-- GitHub: nomic-ai/gpt4all measured 2026-12-30 on GitHub: 77,334 stars, 8,238 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27
+- GitHub: nomic-ai/gpt4all measured 2026-12-31 on GitHub: 77,332 stars, 8,236 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27
 - Pricing and capability claims in this reference are dated snapshots from official/public sources; anything unconfirmed is marked NOT VERIFIED.

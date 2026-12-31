@@ -13,7 +13,6 @@ Prices change. Treat this as a dated snapshot and confirm on the official pricin
 - Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week
 - Plus: $24.99/month or $19.99/month billed annually ($239.99/year) — from 10,000 credits/month, 50 GB AI Drive, weekly Free Quota, commercial use
 - Pro: $249.99/month or $199.99/month billed annually ($2,399.99/year) — from 125,000 credits/month, 1 TB AI Drive, 10x Plus Free Quota, commercial use
-- Team: official membership page lists $35/seat/month; other pages conflict — NOT VERIFIED, check in-product
 - Enterprise: custom / contact sales
 - Benefits stated valid through 2027-06-30; credits do not roll over on downgrade; free daily refill stops after the lifetime allowance
 
@@ -43,7 +42,6 @@ Dated snapshot lines recorded in `data/agents.json`, checked 2026-12-29; confirm
 - Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week
 - Plus: $24.99/month or $19.99/month billed annually ($239.99/year) — from 10,000 credits/month, 50 GB AI Drive, weekly Free Quota, commercial use
 - Pro: $249.99/month or $199.99/month billed annually ($2,399.99/year) — from 125,000 credits/month, 1 TB AI Drive, 10x Plus Free Quota, commercial use
-- Team: official membership page lists $35/seat/month; other pages conflict — NOT VERIFIED, check in-product
 - Enterprise: custom / contact sales
 - Benefits stated valid through 2027-06-30; credits do not roll over on downgrade; free daily refill stops after the lifetime allowance
-- Team: $40/seat/month billed monthly, or $35/seat/month billed annually ($420/seat/year); 10,000 credits/seat/month, 2-150 seats (checked 2026-12-29)
+- Team: $40/seat/month billed monthly, or $35/seat/month billed annually ($420/seat/year); 10,000 credits/seat/month (checked 2026-12-31)

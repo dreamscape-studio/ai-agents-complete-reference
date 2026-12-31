@@ -10,5 +10,5 @@ Checked 2026-12-30. Official sources win over this reference.
 - [GitHub repository](https://github.com/mudler/LocalAI)
 - [Documentation and model gallery](https://localai.io/)
 
-- GitHub: https://github.com/mudler/LocalAI — 51,232 stars and 4,764 forks, measured 2026-12-30; licence: MIT for the LocalAI code, model weights and backends under their own licences
+- GitHub: https://github.com/mudler/LocalAI — 51,246 stars and 4,761 forks, measured 2026-12-31; licence: MIT for the LocalAI code, model weights and backends under their own licences
 - Pricing and capability claims in this reference are dated snapshots from official/public sources; anything unconfirmed is marked NOT VERIFIED.

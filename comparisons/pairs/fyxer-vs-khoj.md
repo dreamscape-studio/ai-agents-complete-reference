@@ -2,14 +2,14 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fyxer
 
 - Maker: Fyxer AI Limited (official information page lists founders Richard Hollingsworth, Archie Hollingsworth, and Matthew Ffrench; launch 2024)
 - Type: Hosted AI assistant across email, chat, calendar, and meetings; works inside Gmail/Outlook rather than replacing them
-- Reference: [Fyxer reference](../../agents/fyxer/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free: $0, 400 credits/month, 3 personal Spaces; metered actions pause when credits run out (checked 2026-12-29); Pro: $49/person/month monthly billing, or $37/person/month billed annually; 3,000 credits per paid member/month after launch offer; Team: $99/person/month monthly billing, or $64/person/month billed annually; 6,000 pooled credits per paid member/month
+- Reference: [Fyxer reference](../../agents/fyxer/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free: $0, 400 credits/month, 3 personal Spaces; metered actions pause when credits run out (checked 2026-12-29)
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25, so no star count is given
 
@@ -17,10 +17,10 @@ Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json
 
 - Maker: Khoj Inc. and open-source contributors
 - Type: Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations
-- Reference: [Khoj reference](../../agents/khoj/README.md) (801 files, 80 skills)
-- Pricing snapshot: Self-hosted software: $0 licence fee under AGPL-3.0; You pay your own server and any cloud LLM API usage; local models can cost $0 in API fees; No hosted Khoj Cloud plan: the cloud service has shut down (checked 2026-12-26)
-- Documented limits: Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali; Khoj Cloud is shut down; self-hosting means you run, secure, back up and upgrade the server
-- GitHub: khoj-ai/khoj (AGPL-3.0): 38,569 stars, 2,612 forks, measured 2026-12-30 via GitHub API
+- Reference: [Khoj reference](../../agents/khoj/README.md) (845 files, 80 skills)
+- Pricing snapshot: Self-hosted software: $0 licence fee under AGPL-3.0
+- Documented limits: Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
+- GitHub: khoj-ai/khoj (AGPL-3.0): 38,574 stars, 2,613 forks, measured 2026-12-31 via GitHub API
 
 ## Cost note
 

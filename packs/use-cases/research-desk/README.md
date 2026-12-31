@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-65 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+67 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase research-desk --target ./agent-skills
@@ -75,3 +75,5 @@ Skills:
 - [desktop-browser-form-filling-review](../../../agents/open-interpreter/skills/desktop-browser-form-filling-review/SKILL.md) (open-interpreter)
 - [desktop-office-document-work](../../../agents/open-interpreter/skills/desktop-office-document-work/SKILL.md) (open-interpreter)
 - [desktop-office-document-work-review](../../../agents/open-interpreter/skills/desktop-office-document-work-review/SKILL.md) (open-interpreter)
+- [cross-meeting-search](../../../agents/granola/skills/cross-meeting-search/SKILL.md) (granola)
+- [cross-meeting-search-review](../../../agents/granola/skills/cross-meeting-search-review/SKILL.md) (granola)

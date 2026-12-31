@@ -2,7 +2,7 @@
 
 [All packs](../README.md) | [Repository home](../../README.md)
 
-81 original MIT skills for Pally, checked 2026-12-30. Install with:
+81 original MIT skills for Pally, checked 2026-12-31. Install with:
 
 `python3 tools/agentref.py install pally --target ./agent-skills`
 

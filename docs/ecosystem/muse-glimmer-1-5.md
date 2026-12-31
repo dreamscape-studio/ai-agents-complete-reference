@@ -1,6 +1,6 @@
 # Muse Glimmer 1.5 open-weight model (Meta) — ecosystem reference
 
-Checked 2026-12-26. Licence/source verification: Hugging Face API model card metadata (license: apache-2.0, not gated) at check time.
+Checked 2026-12-31. Licence/source verification: Hugging Face API model card metadata (license: apache-2.0, not gated) at check time.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

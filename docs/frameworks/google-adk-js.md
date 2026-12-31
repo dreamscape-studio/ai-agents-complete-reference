@@ -12,8 +12,8 @@ Node.js and the browser. It is a framework you build with, not a hosted
 personal agent: you supply the model access, hosting, accounts and safety
 policy.
 
-- Repository: https://github.com/google/adk-js (1,577 stars, 312 forks,
-  checked 2026-12-25)
+- Repository: https://github.com/google/adk-js (1,595 stars, 330 forks,
+  measured 2026-12-31 via GitHub API; licence Apache-2.0 confirmed)
 - Licence: Apache-2.0
 - Package: `@google/adk` on npm, version 2.7.0 at check time;
   dev tools in `@google/adk-devtools`

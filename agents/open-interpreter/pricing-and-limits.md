@@ -7,9 +7,9 @@
 ## Pricing snapshot, 2026-12-27
 
 - Terminal agent: $0, Apache-2.0 software; hosted provider usage charged separately, local models avoid per-request fees
-- Desktop Free: $0/month reported by third-party summaries: NOT VERIFIED on an official pricing page
-- Desktop Pro: $20/month reported by third-party summaries: NOT VERIFIED on an official pricing page
-- Desktop Business/custom: $60/month and custom pricing reported by third parties; per-user terms NOT VERIFIED
+- Interpreter app (desktop) and terminal agent: $0, free to download and use with a local model or your own provider; provider usage charged separately by that provider
+- Hosted-model subscription tiers (formerly reported Desktop Pro $20/month, Business $60/month): described as past/former in the official privacy policy updated 2026-12-29; not offered on the official homepage checked 2026-12-31
+- Current paid tier, if any: NOT VERIFIED on official pages checked 2026-12-31
 
 Prices are a dated snapshot from official/public sources; confirm at checkout or on the official site before paying. NOT VERIFIED where marked.
 
@@ -19,7 +19,7 @@ Prices are a dated snapshot from official/public sources; confirm at checkout or
 - Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary
 - Quality depends heavily on the chosen model and harness; low-cost models are less reliable on ambiguous long-horizon work
 - Product-line confusion: Rust terminal agent, desktop app, legacy Python project and dormant 01 device work are distinct
-- Hosted-model requests are routed through Open Interpreter servers and logged up to 30 days per official docs; desktop control availability NOT VERIFIED
+- Former hosted-model service routed requests through Open Interpreter servers with logs kept up to 30 days (official privacy policy, past tense, updated 2026-12-29); desktop control availability NOT VERIFIED
 
 ## Cost discipline
 

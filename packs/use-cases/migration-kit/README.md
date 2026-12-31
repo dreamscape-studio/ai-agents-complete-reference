@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-47 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+53 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase migration-kit --target ./agent-skills
@@ -57,3 +57,9 @@ Skills:
 - [exit-export-before-cancel](../../../agents/tomo/skills/exit-export-before-cancel/SKILL.md) (tomo)
 - [exit-and-export](../../../agents/town/skills/exit-and-export/SKILL.md) (town)
 - [exit-export-before-renewal-town](../../../agents/town/skills/exit-export-before-renewal-town/SKILL.md) (town)
+- [leaving-granola-export](../../../agents/granola/skills/leaving-granola-export/SKILL.md) (granola)
+- [leaving-granola-export-review](../../../agents/granola/skills/leaving-granola-export-review/SKILL.md) (granola)
+- [leaving-reclaim-cleanup](../../../agents/reclaim/skills/leaving-reclaim-cleanup/SKILL.md) (reclaim)
+- [leaving-reclaim-cleanup-review](../../../agents/reclaim/skills/leaving-reclaim-cleanup-review/SKILL.md) (reclaim)
+- [leaving-bee-export](../../../agents/bee/skills/leaving-bee-export/SKILL.md) (bee)
+- [leaving-bee-export-review](../../../agents/bee/skills/leaving-bee-export-review/SKILL.md) (bee)

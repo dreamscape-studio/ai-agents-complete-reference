@@ -1,6 +1,6 @@
 # 20 — Connectors, category by category
 
-A connector is an official link to a service. Common categories:
+A connector, where offered on your account, is an official link to a service; per-service availability varies and is NOT VERIFIED in the connector guides index. Common categories:
 
 - **Communication and work:** email, calendar, documents, spreadsheets and decks, file storage, tasks.
 - **Development:** code repositories, issues, and pull requests.
@@ -13,4 +13,4 @@ Fixed rules for every category: read real data instead of guessing; writing, sen
 
 Measured index: [connectors/README.md](connectors/README.md) — 204 connector guides.
 
-Guide checked 2026-12-29. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 49 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).
+Guide checked 2026-12-31. Unofficial community reference: features, limits and availability vary by plan and region, anything unconfirmed is NOT VERIFIED, and official documentation wins where it conflicts with this page. This repository also covers 52 personal agents besides Muse — see [agents/](../agents/README.md) and the [choose-agent guides](../guides/choose-agent/README.md).

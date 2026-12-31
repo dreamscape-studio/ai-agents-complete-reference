@@ -1,5 +1,10 @@
 # Release notes
 
+## v20.0.0 — 2026-12-31
+
+Three new complete references (Granola, Reclaim, Bee), four new categories in every one of the 52 agent references (search-and-retrieval, task-and-goal-management, email-and-inbox-workflows, writing-and-creativity), 1326 pairwise comparisons, 52 installable packs, audit fixes (stale agent README totals and breakdowns corrected to measured counts with a new verify gate, 2026-W53 digest on site and feed, catalog counts documented, pack/data/pair descriptions made distinct, pricing re-verified 2026-12-31 for 51 of 52 agents with Open Interpreter hosted tiers now former, GitHub stars re-measured for all 16 official repos, ecosystem licences re-verified, non-agent surfaces swept of stale v19 counts), and counts regenerated across README, site, data API and catalog. Catalog 54,146 items, 54,655 files, verify PASS.
+
+
 ## v19.0.0 — 2026-12-30
 
 Three new complete references (Letta, LocalAI, SillyTavern), four new categories in every one of the 49 agent references (scheduling-and-reminders, file-and-document-handling, media-and-multimodal, device-and-platform-use), 1176 pairwise comparisons, 49 installable packs, audit fixes (data mirror made identical, catalog descriptions regenerated, post-v18 facts-gate commit recorded), and counts regenerated across README, site, data API and catalog. Catalog 49,302 items, 49,803 files, verify PASS.

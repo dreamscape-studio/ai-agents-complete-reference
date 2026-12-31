@@ -121,4 +121,4 @@ Original, Instinct-specific material grounded in the documented capabilities, ch
 [support](support/README.md) — 10 items each plus indexes, written for
 Instinct's documented shape and tied to its existing skills.
 
-All 54 categories in this reference, including the v19.0.0 additions [scheduling-and-reminders](scheduling-and-reminders/README.md), [file-and-document-handling](file-and-document-handling/README.md), [media-and-multimodal](media-and-multimodal/README.md) and [device-and-platform-use](device-and-platform-use/README.md), are indexed in their own folders.
+All 58 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.

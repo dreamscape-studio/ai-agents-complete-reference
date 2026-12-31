@@ -1,6 +1,6 @@
 {
  "schema": "ai-agents-complete-reference/packs@1",
- "count": 49,
+ "count": 52,
  "packs": [
   {
    "agent": "ask-proxy",
@@ -295,6 +295,24 @@
    "name": "SillyTavern",
    "skills": 80,
    "path": "packs/sillytavern/pack.json"
+  },
+  {
+   "agent": "granola",
+   "name": "Granola",
+   "skills": 80,
+   "path": "packs/granola/pack.json"
+  },
+  {
+   "agent": "reclaim",
+   "name": "Reclaim",
+   "skills": 80,
+   "path": "packs/reclaim/pack.json"
+  },
+  {
+   "agent": "bee",
+   "name": "Bee",
+   "skills": 80,
+   "path": "packs/bee/pack.json"
   }
  ]
 }

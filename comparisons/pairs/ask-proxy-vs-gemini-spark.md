@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ask Proxy
 
 - Maker: Peacock Parent, Inc.; founder and CEO Christine Landis
 - Type: Hosted SMS/text personal agent; personal and work versions
-- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (801 files, 80 skills)
-- Pricing snapshot: Personal: $29/month billed annually ($348/year), unlimited texting and proactive support (checked 2026-12-29); Personal month-to-month: $39/month, cancel anytime; First 30 messages free; a trial allowance, not a free tier
-- Documented limits: Texting-first surface: rich documents, code and long-form work need another channel; Usage and proactive behaviour depend on the connected phone number and plan
+- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (845 files, 80 skills)
+- Pricing snapshot: Personal: $29/month billed annually ($348/year), unlimited texting and proactive support (checked 2026-12-29)
+- Documented limits: Texting-first surface: rich documents, code and long-form work need another channel
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
 
 ## Gemini Spark
 
 - Maker: Google
 - Type: Managed cloud personal agent inside the Gemini app (mobile, Mac, web)
-- Reference: [Gemini Spark reference](../../agents/gemini-spark/README.md) (801 files, 80 skills)
-- Pricing snapshot: Tasks in Gemini (successor to Gemini Spark) is free of charge; Google stated on 2026-12-14 that everyday tasks were already free in 190+ countries (checked 2026-12-29); Available everywhere Gemini Apps are supported except the EEA, Nigeria, Switzerland, and the UK; 18+, personal Google Account, History on; work/school accounts not supported; Optional US Google AI subscriptions raise Tasks access: AI Plus $4.99/month, AI Pro $19.99/month, AI Ultra 5x $99.99/month, AI Ultra 20x $199.99/month
-- Documented limits: Up to 15 tasks running at a given time; a schedule will not run while 15 are already running.; Compute-based usage limits factor in prompt complexity, features used, and chat length; limits refresh every five hours until a weekly cap (May 2026 subscription post) and increase with higher subscriptions.
+- Reference: [Gemini Spark reference](../../agents/gemini-spark/README.md) (845 files, 80 skills)
+- Pricing snapshot: Tasks in Gemini (successor to Gemini Spark) is free of charge; Google stated on 2026-12-14 that everyday tasks were already free in 190+ countries (checked 2026-12-29)
+- Documented limits: Up to 15 tasks running at a given time; a schedule will not run while 15 are already running.
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
 
 ## Cost note

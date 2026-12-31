@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Boski
 
 - Maker: Boski, Inc. (founder Wojciech Kulikowski; team in Warsaw, Poland)
 - Type: Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping
-- Reference: [Boski reference](../../agents/boski/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked; Regular: $5/week for double the weekly usage allowance; Optional credit packs for Regular users; pack prices NOT VERIFIED from official pages checked
-- Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin; Full value requires trusting it with saved logins, email/calendar and payment methods
+- Reference: [Boski reference](../../agents/boski/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked
+- Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## goose
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (801 files, 80 skills)
-- Pricing snapshot: goose software: $0 under Apache-2.0; Cloud models: pay your provider's token prices; local models: $0 API cost; No goose subscription documented as of 2026-12-26
-- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing; Quality and cost depend entirely on the model you connect; local models may be weaker
-- GitHub: aaif-goose/goose (Apache-2.0): 58,372 stars, 6,867 forks, measured 2026-12-30 via GitHub API
+- Reference: [goose reference](../../agents/goose/README.md) (845 files, 80 skills)
+- Pricing snapshot: goose software: $0 under Apache-2.0
+- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
+- GitHub: aaif-goose/goose (Apache-2.0): 58,411 stars, 6,874 forks, measured 2026-12-31 via GitHub API
 
 ## Cost note
 

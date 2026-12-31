@@ -107,7 +107,7 @@
 |---|---|
 | [backup_manifest_plan.py](automation/backup_manifest_plan.py) | Plan a backup: map each listed path to a destination. Plan only, copies nothing. |
 | [checklist_completion_report.py](automation/checklist_completion_report.py) | Completion report for a Markdown checklist file. |
-| [checklist_counter.sh](automation/checklist_counter.sh) | checklist_counter.sh |
+| [checklist_counter.sh](automation/checklist_counter.sh) | Count open and done items in a Markdown checklist file (or stdin). |
 | [dependency_graph_dot.py](automation/dependency_graph_dot.py) | Emit a Graphviz DOT graph from a step,depends_on CSV. |
 | [document_merge_preview.py](automation/document_merge_preview.py) | Fill a {{placeholder}} template from CSV rows; preview text only, sends nothing. |
 | [file_organization_plan.py](automation/file_organization_plan.py) | Propose category folders for files by extension. Plan only, moves nothing. |
@@ -117,7 +117,7 @@
 | [kanban_board_from_csv.py](automation/kanban_board_from_csv.py) | Render a Markdown kanban board from a title,status CSV. |
 | [label_sheet_generator.py](automation/label_sheet_generator.py) | Lay out text labels in a fixed-column grid for printing. |
 | [log_error_extract.py](automation/log_error_extract.py) | Extract log lines at or above a chosen severity level. |
-| [log_level_counter.sh](automation/log_level_counter.sh) | log_level_counter.sh |
+| [log_level_counter.sh](automation/log_level_counter.sh) | Count ERROR/WARN/INFO lines in a log file (or stdin). |
 | [log_level_summary.py](automation/log_level_summary.py) | Count log lines by level (DEBUG/INFO/WARN/ERROR/...) in a log file. |
 | [reminder_schedule_generator.py](automation/reminder_schedule_generator.py) | Generate a list of reminder dates every N days. |
 | [rename_batch_plan.py](automation/rename_batch_plan.py) | Preview batch renames from a template like {n:03}-{name}{ext}. Preview only. |
@@ -192,19 +192,19 @@
 
 | Item | Description |
 |---|---|
-| [bytes_to_human.py](collected/bytes_to_human.py) | bytes_to_human.py |
-| [csv_basic_statistics.py](collected/csv_basic_statistics.py) | csv_basic_statistics.py |
-| [csv_dollar_format.py](collected/csv_dollar_format.py) | csv_dollar_format.py |
-| [csv_reorder_columns.py](collected/csv_reorder_columns.py) | csv_reorder_columns.py |
-| [csv_split_column_values.py](collected/csv_split_column_values.py) | csv_split_column_values.py |
-| [csv_unique_sorted.py](collected/csv_unique_sorted.py) | csv_unique_sorted.py |
-| [csv_value_counts.py](collected/csv_value_counts.py) | csv_value_counts.py |
-| [decimal_to_roman.py](collected/decimal_to_roman.py) | decimal_to_roman.py |
-| [hexdump_preview.py](collected/hexdump_preview.py) | hexdump_preview.py |
-| [m3u_playlist_preview.py](collected/m3u_playlist_preview.py) | m3u_playlist_preview.py |
-| [nato_phonetic.py](collected/nato_phonetic.py) | nato_phonetic.py |
-| [remove_diacritics.py](collected/remove_diacritics.py) | remove_diacritics.py |
-| [seconds_to_human.py](collected/seconds_to_human.py) | seconds_to_human.py |
+| [bytes_to_human.py](collected/bytes_to_human.py) | Convert byte counts to human-readable form. |
+| [csv_basic_statistics.py](collected/csv_basic_statistics.py) | Basic statistics for a numeric CSV column. |
+| [csv_dollar_format.py](collected/csv_dollar_format.py) | Print a numeric CSV column formatted as dollars with thousands separators. |
+| [csv_reorder_columns.py](collected/csv_reorder_columns.py) | Print a CSV with columns reordered to the given order. |
+| [csv_split_column_values.py](collected/csv_split_column_values.py) | Split a delimited CSV column into one value per line. |
+| [csv_unique_sorted.py](collected/csv_unique_sorted.py) | Print the unique non-empty values of a CSV column, sorted. |
+| [csv_value_counts.py](collected/csv_value_counts.py) | Count occurrences of each value in a CSV column. |
+| [decimal_to_roman.py](collected/decimal_to_roman.py) | Convert a decimal number (1-3999) to Roman numerals. |
+| [hexdump_preview.py](collected/hexdump_preview.py) | Print a bounded hexdump preview of a local file. |
+| [m3u_playlist_preview.py](collected/m3u_playlist_preview.py) | Preview .m3u playlists for multi-disc files in a directory (writes nothing). |
+| [nato_phonetic.py](collected/nato_phonetic.py) | Spell text in the NATO phonetic alphabet. |
+| [remove_diacritics.py](collected/remove_diacritics.py) | Strip diacritic marks from text. |
+| [seconds_to_human.py](collected/seconds_to_human.py) | Convert seconds to a human-readable duration. |
 
 ## data (55)
 
@@ -217,7 +217,7 @@
 | [csv_fill_missing_value.py](data/csv_fill_missing_value.py) | Fill empty cells in one CSV column with a fixed value. |
 | [csv_filter_equals.py](data/csv_filter_equals.py) | Keep CSV rows where a column equals a value exactly. |
 | [csv_filter_numeric_range.py](data/csv_filter_numeric_range.py) | Keep CSV rows where a numeric column is within a range. |
-| [csv_header_field_counter.sh](data/csv_header_field_counter.sh) | csv_header_field_counter.sh |
+| [csv_header_field_counter.sh](data/csv_header_field_counter.sh) | Count and list fields in a simple CSV header (no quoted commas). |
 | [csv_headers_report.py](data/csv_headers_report.py) | List CSV column names with their 1-based positions. |
 | [csv_infer_column_types.py](data/csv_infer_column_types.py) | Infer a simple type per CSV column (integer, float, boolean, date, string). |
 | [csv_join_two_files.py](data/csv_join_two_files.py) | Inner-join two CSV files on a shared key column. |
@@ -231,9 +231,9 @@
 | [csv_shape_report.py](data/csv_shape_report.py) | Report CSV row/column counts and any ragged rows. |
 | [csv_slice_rows.py](data/csv_slice_rows.py) | Print a 1-based inclusive range of CSV data rows. |
 | [csv_sort_by_column.py](data/csv_sort_by_column.py) | Sort CSV rows by one column, optionally numerically or reversed. |
-| [csv_summary.py](data/csv_summary.py) | csv_summary.py |
+| [csv_summary.py](data/csv_summary.py) | Rows, columns, and empty-cell counts for a CSV. |
 | [csv_to_html_table.py](data/csv_to_html_table.py) | Convert a CSV to an HTML table with escaped cell text. |
-| [csv_to_json.py](data/csv_to_json.py) | csv_to_json.py |
+| [csv_to_json.py](data/csv_to_json.py) | Convert a CSV file (header row) to a JSON array on stdout. |
 | [csv_to_markdown_table.py](data/csv_to_markdown_table.py) | Convert a CSV to a Markdown table. |
 | [csv_to_tsv.py](data/csv_to_tsv.py) | Convert comma-separated CSV to tab-separated values. |
 | [csv_transpose.py](data/csv_transpose.py) | Transpose a CSV (rows become columns). |
@@ -245,10 +245,10 @@
 | [json_array_to_jsonl.py](data/json_array_to_jsonl.py) | Convert a JSON array to JSON Lines (one value per line). |
 | [json_extract_path.py](data/json_extract_path.py) | Extract a value from JSON by dotted path, e.g. users.0.name. |
 | [json_flatten_paths.py](data/json_flatten_paths.py) | Flatten nested JSON into dotted path = value lines. |
-| [json_keys_report.py](data/json_keys_report.py) | json_keys_report.py |
+| [json_keys_report.py](data/json_keys_report.py) | Count every key path in a JSON document. |
 | [json_merge_objects.py](data/json_merge_objects.py) | Shallow-merge two JSON objects; second file wins, conflicts are reported. |
 | [json_minify.py](data/json_minify.py) | Minify JSON to a single compact line. |
-| [json_pretty.py](data/json_pretty.py) | json_pretty.py |
+| [json_pretty.py](data/json_pretty.py) | Pretty-print JSON and validate it. |
 | [json_sort_keys_pretty.py](data/json_sort_keys_pretty.py) | Pretty-print JSON with sorted keys and 2-space indent. |
 | [json_to_csv.py](data/json_to_csv.py) | Convert a JSON array of objects to CSV (union of keys as columns). |
 | [json_type_counts.py](data/json_type_counts.py) | Count JSON values by type and report maximum nesting depth. |
@@ -262,8 +262,8 @@
 | [numbers_statistics.py](data/numbers_statistics.py) | Statistics for whitespace/comma separated numbers in a text file. |
 | [percentile_calculator.py](data/percentile_calculator.py) | Compute percentiles of numbers in a text file (linear interpolation). |
 | [toml_to_json.py](data/toml_to_json.py) | Convert a TOML file to JSON using the standard-library parser. |
-| [tsv_shape_counter.sh](data/tsv_shape_counter.sh) | tsv_shape_counter.sh |
-| [tsv_to_csv.py](data/tsv_to_csv.py) | tsv_to_csv.py |
+| [tsv_shape_counter.sh](data/tsv_shape_counter.sh) | Count rows and first-row columns of a TSV file (or stdin). |
+| [tsv_to_csv.py](data/tsv_to_csv.py) | Convert tab-separated values to CSV on stdout. |
 | [xml_to_json_simple.py](data/xml_to_json_simple.py) | Convert simple XML to JSON (elements, text and attributes). |
 
 ## data-deep (13)
@@ -291,23 +291,23 @@
 | [ascii_table_generator.py](dev/ascii_table_generator.py) | Print the printable ASCII table with decimal and hex codes. |
 | [ast_grep_structural_search.py](dev/ast_grep_structural_search.py) | Structural code search via ast-grep (MIT), if it is installed. |
 | [binary_files_report.py](dev/binary_files_report.py) | List files that look binary (contain NUL bytes). |
-| [checksum_files.py](dev/checksum_files.py) | checksum_files.py |
+| [checksum_files.py](dev/checksum_files.py) | SHA-256 checksum for each file (sha256sum-compatible output). |
 | [chmod_octal_explain.py](dev/chmod_octal_explain.py) | Explain an octal permission mode such as 755 as rwxr-xr-x. |
 | [comment_ratio_report.py](dev/comment_ratio_report.py) | Estimate comment vs code lines for Python files in a tree. |
 | [crlf_files_report.py](dev/crlf_files_report.py) | List files using CRLF (Windows) line endings. |
 | [cron_expression_explain.py](dev/cron_expression_explain.py) | Explain the five fields of a cron expression in plain words. |
 | [dockerfile_report.py](dev/dockerfile_report.py) | Summarise a Dockerfile: base images, exposed ports, entry command. |
 | [final_newline_check.py](dev/final_newline_check.py) | Check text files end with a final newline. |
-| [git_recent_summary.sh](dev/git_recent_summary.sh) | git_recent_summary.sh |
+| [git_recent_summary.sh](dev/git_recent_summary.sh) | Utility: git recent summary (local files only, prints to stdout). |
 | [hash_compare_two_files.py](dev/hash_compare_two_files.py) | Compare two files by SHA-256 and say whether they are identical. |
 | [hash_text_file.py](dev/hash_text_file.py) | Hash a file with a chosen algorithm (md5/sha1/sha256/sha512). |
 | [hex_dump_file.py](dev/hex_dump_file.py) | Print a classic hex dump of the first bytes of a file. |
 | [javascript_function_list.py](dev/javascript_function_list.py) | List function declarations in a JavaScript file (regex based). |
 | [license_header_check.py](dev/license_header_check.py) | Check which source files contain a given header text. |
-| [line_count_by_ext.py](dev/line_count_by_ext.py) | line_count_by_ext.py |
+| [line_count_by_ext.py](dev/line_count_by_ext.py) | Count text lines grouped by file extension (read-only). |
 | [long_lines_report.py](dev/long_lines_report.py) | Find lines over a length limit across text files in a tree. |
 | [makefile_targets_list.py](dev/makefile_targets_list.py) | List targets defined in a Makefile. |
-| [markdown_heading_counter.sh](dev/markdown_heading_counter.sh) | markdown_heading_counter.sh |
+| [markdown_heading_counter.sh](dev/markdown_heading_counter.sh) | Count Markdown headings by level in a file (or stdin). |
 | [package_json_report.py](dev/package_json_report.py) | Summarise a package.json: name, version, scripts and dependency counts. |
 | [permission_string_to_octal.py](dev/permission_string_to_octal.py) | Convert a permission string such as rwxr-xr-x to octal. |
 | [printable_strings_extract.py](dev/printable_strings_extract.py) | Extract printable ASCII strings from binary data. |
@@ -315,13 +315,13 @@
 | [python_class_list.py](dev/python_class_list.py) | List classes and their methods in a Python file (AST, no execution). |
 | [python_docstring_coverage.py](dev/python_docstring_coverage.py) | Report docstring coverage for modules, classes and functions (AST). |
 | [python_function_list.py](dev/python_function_list.py) | List functions defined in a Python file with line numbers (AST, no execution). |
-| [python_imports_list.py](dev/python_imports_list.py) | python_imports_list.py |
+| [python_imports_list.py](dev/python_imports_list.py) | List top-level modules imported by Python files (AST, no execution). |
 | [python_line_length_report.py](dev/python_line_length_report.py) | Report lines longer than a limit in a source file. |
 | [python_syntax_check.py](dev/python_syntax_check.py) | Check Python syntax by compiling in memory; the code is never executed. |
 | [python_unused_imports_guess.py](dev/python_unused_imports_guess.py) | Guess unused imports in a Python file by name usage (heuristic, AST). |
 | [regex_line_matcher.py](dev/regex_line_matcher.py) | Print lines matching a regular expression, with line numbers. |
 | [requirements_file_report.py](dev/requirements_file_report.py) | Summarise a pip requirements file: pinned vs unpinned packages. |
-| [script_shebang_checker.sh](dev/script_shebang_checker.sh) | script_shebang_checker.sh |
+| [script_shebang_checker.sh](dev/script_shebang_checker.sh) | Check that each given file starts with a shebang line. |
 | [semantic_version_bump.py](dev/semantic_version_bump.py) | Bump a semantic version (major, minor or patch). |
 | [semantic_version_compare.py](dev/semantic_version_compare.py) | Compare two semantic versions and say which is newer. |
 | [shannon_entropy_file.py](dev/shannon_entropy_file.py) | Estimate Shannon entropy (bits per byte) of a file. |
@@ -329,7 +329,7 @@
 | [shell_script_safety_scan.py](dev/shell_script_safety_scan.py) | Scan a shell script for risky patterns (report only, never runs it). |
 | [source_lines_by_language.py](dev/source_lines_by_language.py) | Count files and lines grouped by a small language/extension map. |
 | [test_function_inventory.py](dev/test_function_inventory.py) | Count test functions in test_*.py files under a directory. |
-| [todo_scanner.py](dev/todo_scanner.py) | todo_scanner.py |
+| [todo_scanner.py](dev/todo_scanner.py) | Find TODO/FIXME markers in text files (read-only). |
 | [trailing_whitespace_report.py](dev/trailing_whitespace_report.py) | Find lines with trailing whitespace across text files in a tree. |
 | [unicode_codepoints_report.py](dev/unicode_codepoints_report.py) | List each distinct character in text with its Unicode code point and name. |
 | [uuid_from_name.py](dev/uuid_from_name.py) | Generate a deterministic UUIDv5 from a namespace and a name. |
@@ -377,20 +377,20 @@
 | Item | Description |
 |---|---|
 | [backup_suffix_files_report.py](file/backup_suffix_files_report.py) | List likely backup files (.bak, .old, trailing ~, etc.). Report only. |
-| [check_empty_files.py](file/check_empty_files.py) | check_empty_files.py |
+| [check_empty_files.py](file/check_empty_files.py) | List zero-byte files (read-only). |
 | [compare_directories.py](file/compare_directories.py) | Compare two directories by relative file names (only-in-A, only-in-B, common). |
 | [directory_depth_report.py](file/directory_depth_report.py) | Report maximum depth and entry counts per depth level. |
-| [directory_entry_counter.sh](file/directory_entry_counter.sh) | directory_entry_counter.sh |
+| [directory_entry_counter.sh](file/directory_entry_counter.sh) | Count files, directories and symlinks directly inside a directory. |
 | [duplicate_content_hashes.py](file/duplicate_content_hashes.py) | Group files with identical content by SHA-256 hash (report only). |
 | [empty_directories_report.py](file/empty_directories_report.py) | List directories that contain nothing at all. |
-| [empty_file_finder.sh](file/empty_file_finder.sh) | empty_file_finder.sh |
+| [empty_file_finder.sh](file/empty_file_finder.sh) | List empty regular files under a directory, recursively. Report only. |
 | [executable_files_report.py](file/executable_files_report.py) | List files with any executable permission bit set. |
-| [file_extensions_report.py](file/file_extensions_report.py) | file_extensions_report.py |
+| [file_extensions_report.py](file/file_extensions_report.py) | Count files and bytes by extension (read-only). |
 | [file_sizes_report.py](file/file_sizes_report.py) | List files with human-readable sizes, largest first. |
 | [file_type_by_magic.py](file/file_type_by_magic.py) | Classify files by their leading magic bytes, ignoring extensions. |
 | [filename_sanitize_preview.py](file/filename_sanitize_preview.py) | Preview safer file names (lowercase, dashes). Preview only, renames nothing. |
 | [files_modified_since.py](file/files_modified_since.py) | List files modified on or after a given date (YYYY-MM-DD). |
-| [find_duplicate_names.py](file/find_duplicate_names.py) | find_duplicate_names.py |
+| [find_duplicate_names.py](file/find_duplicate_names.py) | Find duplicate file basenames (read-only). |
 | [find_files_by_extension.py](file/find_files_by_extension.py) | Find files with a given extension, e.g. --ext .md. |
 | [find_files_by_name_pattern.py](file/find_files_by_name_pattern.py) | Find files whose name matches a glob pattern such as 'test_*.py'. |
 | [find_hidden_files.py](file/find_hidden_files.py) | List hidden files and directories (names starting with a dot). |
@@ -398,7 +398,7 @@
 | [largest_directories.py](file/largest_directories.py) | Rank directories by the total size of files directly inside them. |
 | [list_directories_recursive.py](file/list_directories_recursive.py) | List every subdirectory under a directory, recursively. |
 | [list_files_recursive.py](file/list_files_recursive.py) | List every file under a directory, recursively, sorted. |
-| [list_large_files.py](file/list_large_files.py) | list_large_files.py |
+| [list_large_files.py](file/list_large_files.py) | List large files under a directory (read-only). |
 | [manifest_csv_generator.py](file/manifest_csv_generator.py) | Generate a CSV manifest of path, size and SHA-256 for every file. |
 | [manifest_verify.py](file/manifest_verify.py) | Verify a directory against a manifest CSV (path,size,sha256). Report only. |
 | [mime_guess_by_extension.py](file/mime_guess_by_extension.py) | Guess MIME types from file extensions using the standard library table. |
@@ -408,7 +408,7 @@
 | [path_length_report.py](file/path_length_report.py) | List paths longer than a threshold (long paths break some tools). |
 | [paths_with_spaces_report.py](file/paths_with_spaces_report.py) | List paths containing spaces (often awkward for tooling). |
 | [permission_bits_report.py](file/permission_bits_report.py) | Report octal permission bits and flag world-writable files. |
-| [rename_preview.py](file/rename_preview.py) | rename_preview.py |
+| [rename_preview.py](file/rename_preview.py) | Preview tidy lowercase filenames. Changes nothing. |
 | [size_histogram.py](file/size_histogram.py) | Histogram of file sizes in power-of-ten byte buckets. |
 | [temporary_files_report.py](file/temporary_files_report.py) | List likely temporary files (.tmp, .temp, .swp, .cache). Report only. |
 | [text_encoding_guess.py](file/text_encoding_guess.py) | Guess text encoding per file from BOM and UTF-8 validity. |
@@ -659,7 +659,7 @@
 | [fuel_consumption_calculator.py](math/fuel_consumption_calculator.py) | Fuel consumption and trip cost from distance and fuel used. |
 | [gcd_lcm_calculator.py](math/gcd_lcm_calculator.py) | Greatest common divisor and least common multiple of integers. |
 | [loan_payment_calculator.py](math/loan_payment_calculator.py) | Monthly payment and total interest for a fixed-rate loan. |
-| [multiplication_table.sh](math/multiplication_table.sh) | multiplication_table.sh |
+| [multiplication_table.sh](math/multiplication_table.sh) | Print a multiplication table up to N (default 10). |
 | [number_base_convert.py](math/number_base_convert.py) | Convert an integer between bases 2-36. |
 | [percentage_change_calculator.py](math/percentage_change_calculator.py) | Percentage change from an old value to a new value. |
 | [prime_factorization.py](math/prime_factorization.py) | Prime factorisation of an integer. |
@@ -667,7 +667,7 @@
 | [quadratic_solver.py](math/quadratic_solver.py) | Solve a quadratic equation ax^2 + bx + c = 0. |
 | [recipe_scale_calculator.py](math/recipe_scale_calculator.py) | Scale recipe ingredient quantities from an ingredient,quantity,unit CSV. |
 | [roman_numeral_convert.py](math/roman_numeral_convert.py) | Convert between decimal integers and Roman numerals (1-3999). |
-| [sum_and_average_numbers.sh](math/sum_and_average_numbers.sh) | sum_and_average_numbers.sh |
+| [sum_and_average_numbers.sh](math/sum_and_average_numbers.sh) | Sum and average of integer arguments. |
 | [triangle_area_heron.py](math/triangle_area_heron.py) | Area and perimeter of a triangle from its three sides (Heron). |
 | [unit_convert_data_size.py](math/unit_convert_data_size.py) | Convert data sizes between B, KB, MB, GB, TB and KiB/MiB/GiB/TiB. |
 | [unit_convert_length.py](math/unit_convert_length.py) | Convert a length between mm, cm, m, km, inches, feet, yards and miles. |
@@ -696,7 +696,7 @@
 
 | Item | Description |
 |---|---|
-| [aspect_ratio.py](media/aspect_ratio.py) | aspect_ratio.py |
+| [aspect_ratio.py](media/aspect_ratio.py) | Reduce a width/height pair to a simple aspect ratio. |
 | [bmp_info.py](media/bmp_info.py) | Report BMP dimensions, bit depth and compression. |
 | [color_contrast_ratio.py](media/color_contrast_ratio.py) | WCAG contrast ratio between two hex colours. |
 | [color_hex_to_rgb.py](media/color_hex_to_rgb.py) | Convert a hex colour such as #3a7bd5 to RGB/HSL values. |
@@ -707,9 +707,9 @@
 | [font_table_list.py](media/font_table_list.py) | List tables inside a TrueType/OpenType font file. |
 | [gif_info.py](media/gif_info.py) | Report GIF version, canvas size and colour table details. |
 | [gradient_css_generator.py](media/gradient_css_generator.py) | Generate CSS linear-gradient stops between two colours. |
-| [hex_color_validator.sh](media/hex_color_validator.sh) | hex_color_validator.sh |
+| [hex_color_validator.sh](media/hex_color_validator.sh) | Validate a hex colour such as #abc or #a1b2c3 (exit 1 when invalid). |
 | [ico_info.py](media/ico_info.py) | List icon entries (sizes and bit depths) in an ICO file. |
-| [image_dimensions.py](media/image_dimensions.py) | image_dimensions.py |
+| [image_dimensions.py](media/image_dimensions.py) | Print PNG/JPEG pixel size without third-party libraries. |
 | [jpeg_info.py](media/jpeg_info.py) | Report JPEG dimensions, components and marker segments. |
 | [midi_header_report.py](media/midi_header_report.py) | Report MIDI format, track count and time division. |
 | [mp3_id3_frame_report.py](media/mp3_id3_frame_report.py) | List ID3v2 frames in an MP3 file (frame IDs and sizes). |
@@ -720,8 +720,8 @@
 | [ppm_to_ascii_art.py](media/ppm_to_ascii_art.py) | Render a PPM image (P3/P6) as ASCII art. |
 | [print_size_calculator.py](media/print_size_calculator.py) | Print size in cm/inches for pixel dimensions at a DPI. |
 | [resolution_classify.py](media/resolution_classify.py) | Classify a resolution with common labels (720p, 1080p, 4K, ...). |
-| [srt_cue_counter.sh](media/srt_cue_counter.sh) | srt_cue_counter.sh |
-| [srt_shift.py](media/srt_shift.py) | srt_shift.py |
+| [srt_cue_counter.sh](media/srt_cue_counter.sh) | Count subtitle cues (timing lines) in an SRT file (or stdin). |
+| [srt_shift.py](media/srt_shift.py) | Shift SRT subtitle timestamps by SECONDS (may be negative). |
 | [srt_statistics.py](media/srt_statistics.py) | Statistics for an SRT file: cues, duration, words, reading speed. |
 | [srt_to_text.py](media/srt_to_text.py) | Convert SRT subtitles to plain text lines. |
 | [srt_to_vtt.py](media/srt_to_vtt.py) | Convert SRT subtitles to WebVTT format. |
@@ -729,13 +729,13 @@
 | [subtitle_overlap_check.py](media/subtitle_overlap_check.py) | Check SRT cues for overlaps and large gaps. |
 | [svg_colors_list.py](media/svg_colors_list.py) | List colours used in an SVG file with frequencies. |
 | [svg_element_counts.py](media/svg_element_counts.py) | Count SVG elements by tag name. |
-| [svg_info.py](media/svg_info.py) | svg_info.py |
+| [svg_info.py](media/svg_info.py) | Print an SVG root width, height, and viewBox. |
 | [svg_minify.py](media/svg_minify.py) | Minify SVG by stripping comments and inter-tag whitespace. |
 | [svg_text_extract.py](media/svg_text_extract.py) | Extract text nodes from an SVG file. |
 | [timecode_frame_convert.py](media/timecode_frame_convert.py) | Convert between frame count and timecode at a frame rate. |
 | [video_bitrate_calculator.py](media/video_bitrate_calculator.py) | Estimate file size from bitrate and duration, or bitrate from size. |
 | [vtt_to_srt.py](media/vtt_to_srt.py) | Convert WebVTT subtitles to SRT format. |
-| [wav_info.py](media/wav_info.py) | wav_info.py |
+| [wav_info.py](media/wav_info.py) | Channels, sample rate, and duration of a WAV file. |
 | [wav_waveform_peaks.py](media/wav_waveform_peaks.py) | Print per-bucket peak amplitudes of a WAV file as an ASCII waveform. |
 | [webp_chunk_report.py](media/webp_chunk_report.py) | List RIFF/WebP chunks and report the canvas size when present. |
 
@@ -849,7 +849,7 @@
 | [business_days_between.py](productivity/business_days_between.py) | Count business days (Mon-Fri) between two dates, inclusive. |
 | [calendar_month_text.py](productivity/calendar_month_text.py) | Print a text calendar for a month. |
 | [checklist_from_items.py](productivity/checklist_from_items.py) | Turn a plain list of items into a Markdown checklist. |
-| [countdown_sequence.sh](productivity/countdown_sequence.sh) | countdown_sequence.sh |
+| [countdown_sequence.sh](productivity/countdown_sequence.sh) | Print a countdown sequence from N to 1 (prints only, does not wait). |
 | [daily_journal_template.py](productivity/daily_journal_template.py) | Generate a Markdown daily-journal entry template for a date. |
 | [date_range_list.py](productivity/date_range_list.py) | List dates in a range with a step in days. |
 | [deadline_countdown.py](productivity/deadline_countdown.py) | Days remaining until a deadline date. |
@@ -865,7 +865,7 @@
 | [lap_times_statistics.py](productivity/lap_times_statistics.py) | Statistics for lap times written as MM:SS or seconds. |
 | [meeting_agenda_generator.py](productivity/meeting_agenda_generator.py) | Build a timed meeting agenda from a list of topics, one per line. |
 | [meeting_minutes_template.py](productivity/meeting_minutes_template.py) | Generate a Markdown meeting-minutes template. |
-| [minutes_to_hhmm.sh](productivity/minutes_to_hhmm.sh) | minutes_to_hhmm.sh |
+| [minutes_to_hhmm.sh](productivity/minutes_to_hhmm.sh) | Convert a minute count to H:MM format. |
 | [pomodoro_plan_generator.py](productivity/pomodoro_plan_generator.py) | Generate a Pomodoro focus/break schedule starting at a given time. |
 | [reading_list_report.py](productivity/reading_list_report.py) | Summarise a reading-list CSV with title,pages,status columns. |
 | [task_list_statistics.py](productivity/task_list_statistics.py) | Statistics for a Markdown task list (- [ ] open, - [x] done). |
@@ -1040,7 +1040,7 @@
 |---|---|
 | [base64_decode_text.py](text/base64_decode_text.py) | Decode Base64 text back to UTF-8 text. |
 | [base64_encode_text.py](text/base64_encode_text.py) | Encode text as Base64 (UTF-8), wrapped at 76 columns. |
-| [blank_line_counter.sh](text/blank_line_counter.sh) | blank_line_counter.sh |
+| [blank_line_counter.sh](text/blank_line_counter.sh) | Count blank and non-blank lines in a file (or stdin). |
 | [caesar_cipher.py](text/caesar_cipher.py) | Apply a Caesar shift cipher to letters (educational, not secure). |
 | [camel_case_lines.py](text/camel_case_lines.py) | Convert each line to camelCase. |
 | [character_frequency.py](text/character_frequency.py) | Count character frequencies, most common first. |
@@ -1051,19 +1051,19 @@
 | [extract_email_addresses.py](text/extract_email_addresses.py) | Extract email addresses from text, one per line. |
 | [extract_hashtags.py](text/extract_hashtags.py) | Extract #hashtags from text with their counts. |
 | [extract_iso_dates.py](text/extract_iso_dates.py) | Extract valid ISO dates (YYYY-MM-DD) from text. |
-| [extract_urls.py](text/extract_urls.py) | extract_urls.py |
+| [extract_urls.py](text/extract_urls.py) | Extract URLs from a local text file. Fetches nothing. |
 | [find_replace_literal.py](text/find_replace_literal.py) | Replace every literal occurrence of a string (not a regex). |
-| [first_word_each_line.sh](text/first_word_each_line.sh) | first_word_each_line.sh |
+| [first_word_each_line.sh](text/first_word_each_line.sh) | Print the first word of each line of a file (or stdin). |
 | [indent_lines.py](text/indent_lines.py) | Indent every non-blank line by a number of spaces. |
-| [last_word_each_line.sh](text/last_word_each_line.sh) | last_word_each_line.sh |
-| [line_ending_check.py](text/line_ending_check.py) | line_ending_check.py |
-| [line_length_buckets.sh](text/line_length_buckets.sh) | line_length_buckets.sh |
+| [last_word_each_line.sh](text/last_word_each_line.sh) | Print the last word of each line of a file (or stdin). |
+| [line_ending_check.py](text/line_ending_check.py) | Report CRLF / LF / CR line endings per file. |
+| [line_length_buckets.sh](text/line_length_buckets.sh) | Histogram of line lengths in a file (or stdin). |
 | [lines_containing.py](text/lines_containing.py) | Print only lines containing a literal needle. |
 | [longest_lines.py](text/longest_lines.py) | List the longest lines with their lengths. |
 | [lorem_ipsum_generator.py](text/lorem_ipsum_generator.py) | Generate placeholder lorem-ipsum paragraphs from a fixed word list. |
 | [lowercase_text.py](text/lowercase_text.py) | Convert all text to lowercase. |
 | [markdown_headings_outline.py](text/markdown_headings_outline.py) | Print an indented outline of Markdown headings. |
-| [markdown_local_links.py](text/markdown_local_links.py) | markdown_local_links.py |
+| [markdown_local_links.py](text/markdown_local_links.py) | Check relative Markdown links exist on disk. |
 | [markdown_strip_formatting.py](text/markdown_strip_formatting.py) | Strip common Markdown formatting, keeping the plain text. |
 | [markdown_table_of_contents.py](text/markdown_table_of_contents.py) | Build a Markdown table of contents with anchor links. |
 | [morse_decode_text.py](text/morse_decode_text.py) | Decode Morse code (words separated by /) back to text. |
@@ -1077,12 +1077,12 @@
 | [reading_time_estimate.py](text/reading_time_estimate.py) | Estimate reading time from the word count. |
 | [reverse_each_line.py](text/reverse_each_line.py) | Reverse the characters of each line. |
 | [reverse_lines_order.py](text/reverse_lines_order.py) | Print lines in reverse order (last line first). |
-| [reverse_string.sh](text/reverse_string.sh) | reverse_string.sh |
+| [reverse_string.sh](text/reverse_string.sh) | Reverse the characters of a string argument. |
 | [sentence_split_lines.py](text/sentence_split_lines.py) | Split text into one sentence per line. |
 | [sentencecase_text.py](text/sentencecase_text.py) | Capitalise the first letter of each sentence. |
 | [shuffle_lines_seeded.py](text/shuffle_lines_seeded.py) | Shuffle lines deterministically with a seed. |
 | [slice_lines.py](text/slice_lines.py) | Print a 1-based inclusive range of lines. |
-| [slugify_text.py](text/slugify_text.py) | slugify_text.py |
+| [slugify_text.py](text/slugify_text.py) | Turn text into a URL slug. |
 | [snake_case_lines.py](text/snake_case_lines.py) | Convert each line to snake_case. |
 | [sort_lines.py](text/sort_lines.py) | Sort lines alphabetically, with optional case-insensitive and reverse modes. |
 | [sort_lines_by_length.py](text/sort_lines_by_length.py) | Sort lines by length, shortest first (ties alphabetical). |
@@ -1096,7 +1096,7 @@
 | [trim_line_whitespace.py](text/trim_line_whitespace.py) | Strip leading and trailing whitespace from every line. |
 | [unwrap_paragraphs.py](text/unwrap_paragraphs.py) | Join hard-wrapped lines back into single-line paragraphs. |
 | [uppercase_text.py](text/uppercase_text.py) | Convert all text to uppercase. |
-| [word_frequency.py](text/word_frequency.py) | word_frequency.py |
+| [word_frequency.py](text/word_frequency.py) | Most frequent words in a UTF-8 text file. |
 | [wrap_text_paragraphs.py](text/wrap_text_paragraphs.py) | Wrap paragraphs to a maximum width. |
 
 ## text-deep (68)
@@ -1209,7 +1209,7 @@
 | [html_local_link_check.py](web-offline/html_local_link_check.py) | Check local links in a saved HTML file exist under a base directory (offline). |
 | [html_meta_tags_report.py](web-offline/html_meta_tags_report.py) | List meta tags (name/property and content) in a saved HTML file. |
 | [html_tables_to_csv.py](web-offline/html_tables_to_csv.py) | Convert tables in a saved HTML file to CSV blocks. |
-| [html_tag_counter.sh](web-offline/html_tag_counter.sh) | html_tag_counter.sh |
+| [html_tag_counter.sh](web-offline/html_tag_counter.sh) | Count opening tags of one kind in a saved HTML file (or stdin). |
 | [html_title_extract.py](web-offline/html_title_extract.py) | Extract the <title> of a saved HTML file. |
 | [html_visible_text_extract.py](web-offline/html_visible_text_extract.py) | Extract visible text from a saved HTML file (skips script/style). |
 | [http_headers_report.py](web-offline/http_headers_report.py) | Report saved HTTP response headers; sensitive values are redacted. |
@@ -1223,5 +1223,5 @@
 | [url_list_canonicalize.py](web-offline/url_list_canonicalize.py) | Canonicalise a list of URLs: lowercase host, drop tracking params, sort query. |
 | [url_parse_report.py](web-offline/url_parse_report.py) | Parse a URL string into scheme, host, port, path, query and fragment (offline). |
 | [url_query_params_table.py](web-offline/url_query_params_table.py) | List query parameters of a URL string as a table (offline). |
-| [url_scheme_counter.sh](web-offline/url_scheme_counter.sh) | url_scheme_counter.sh |
+| [url_scheme_counter.sh](web-offline/url_scheme_counter.sh) | Count URL schemes in a list file (or stdin). Offline, list only. |
 | [user_agent_parse_basic.py](web-offline/user_agent_parse_basic.py) | Guess browser/OS family from a User-Agent string (offline heuristics). |

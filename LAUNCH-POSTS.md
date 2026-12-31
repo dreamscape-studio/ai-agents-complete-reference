@@ -1,18 +1,18 @@
 # Launch posts — copy-ready drafts
 
-Prepared 2026-12-25. These drafts are **not published**. Post them only from
+Prepared 2026-12-25, updated 2026-12-31. These drafts are **not published**. Post them only from
 accounts the owner chooses, following each community's self-promotion rules.
 Disclosure in every post: the poster maintains this repository.
 
 Repository: https://github.com/dreamscape-studio/ai-agents-complete-reference
 Catalog: https://dreamscape-studio.github.io/ai-agents-complete-reference/site/
 
-Facts used below describe the **v19.0.0 release published 2026-12-30**
+Facts used below describe the **v20.0.0 release published 2026-12-31**
 and marked Latest (per GITHUB-SETUP.md): unofficial MIT
-reference; Muse plus 49 personal AI agent references, each agent
-reference 801+ files; 4,216 skills, 1,022 prompts, 1,132 templates, 1,003
-safe scripts, 143 bundles; file count 49,803; searchable catalog of
-49,302 items; dated snapshots,
+reference; Muse plus 52 personal AI agent references, each agent
+reference 845+ files; 4,216 skills, 1,022 prompts, 1,132 templates, 1,003
+safe scripts, 143 bundles; file count 54,655; searchable catalog of
+54,146 items; dated snapshots,
 NOT VERIFIED where unconfirmed; collected items keep licences with
 attribution; no affiliation implied.
 
@@ -22,21 +22,21 @@ attribution; no affiliation implied.
 
 Title:
 
-Show HN: AI Agents – Complete – Reference (49 personal-agent references, 4,216 skills, MIT)
+Show HN: AI Agents – Complete – Reference (52 personal-agent references, 4,216 skills, MIT)
 
 Body:
 
 I maintain this repository. It is an unofficial, MIT-licensed reference for
-personal AI agents: complete references for Muse plus 49 agents (Instinct,
-Manus, OpenClaw, Genspark, Lindy and others), each expanded to 801+ files
+personal AI agents: complete references for Muse plus 52 agents (Instinct,
+Manus, OpenClaw, Genspark, Lindy and others), each expanded to 845+ files
 with the same categories — skills, prompts, templates, scripts, bundles,
 examples, checklists, glossaries, decision trees, rubrics, playbooks, case
 studies, comparisons, troubleshooting, message packs, study plans, interview
 kits and worksheets.
 
 Totals: 4,216 skills (SKILL.md format), 1,022 prompts, 1,132 templates,
-1,003 safe scripts, file count 49,803, and a searchable catalog of
-49,302 items.
+1,003 safe scripts, file count 54,655, and a searchable catalog of
+54,146 items.
 
 Honesty rules are built in: prices and capabilities are dated snapshots from
 official/public sources, anything unconfirmed is marked NOT VERIFIED,
@@ -59,28 +59,28 @@ r/LocalLLaMA (only the open-source/self-hosted angle), r/opensource.
 
 Title:
 
-I built an unofficial MIT reference covering 49 personal AI agents — 4,216 skills, 49,302-item searchable catalog
+I built an unofficial MIT reference covering 52 personal AI agents — 4,216 skills, 54,146-item searchable catalog
 
 Body:
 
 Disclosure: I maintain this repo.
 
-AI Agents – Complete – Reference covers Muse plus 49 personal AI agents
+AI Agents – Complete – Reference covers Muse plus 52 personal AI agents
 (Instinct, Hark Pro, Pally, Grok Bot, OpenClaw, Comma, Manus, Genspark,
 Lindy, Town, rabbit OS3 and more). Every agent reference has the same
-categories and 801+ files: skills, prompts, templates, scripts, bundles,
+categories and 845+ files: skills, prompts, templates, scripts, bundles,
 examples, checklists, glossaries, decision trees, rubrics, playbooks, case
 studies, comparisons, troubleshooting, message packs, study plans,
 interview kits and worksheets.
 
-Why: comparing personal agents usually means 49 marketing pages. Here the
+Why: comparing personal agents usually means 52 marketing pages. Here the
 pricing, limits, channels and safety notes sit in one structure, dated and
 sourced, with NOT VERIFIED marked where a vendor claim could not be
 confirmed. GitHub stars are listed only where an official public product
 repo exists.
 
 Numbers: 4,216 skills, 1,022 prompts, 1,132 templates, 1,003 scripts,
-file count 49,803, catalog of 49,302 items. MIT, English, grows daily.
+file count 54,655, catalog of 54,146 items. MIT, English, grows daily.
 
 Repo: https://github.com/dreamscape-studio/ai-agents-complete-reference
 Catalog search: https://dreamscape-studio.github.io/ai-agents-complete-reference/site/
@@ -97,18 +97,18 @@ Tagline: The unofficial complete reference for personal AI agents
 
 Description:
 
-Compare 49 personal AI agents in one MIT-licensed reference: Muse plus 49
-agents, each with 801+ files covering skills, prompts, templates, scripts,
+Compare 52 personal AI agents in one MIT-licensed reference: Muse plus 52
+agents, each with 845+ files covering skills, prompts, templates, scripts,
 bundles, examples, checklists, decision trees, rubrics, playbooks, case
 studies, comparisons, troubleshooting and safety. 4,216 skills and a
-searchable catalog of 49,302 items. Dated, sourced, NOT VERIFIED where
+searchable catalog of 54,146 items. Dated, sourced, NOT VERIFIED where
 unconfirmed. Free and open source, updated daily.
 
 First comment (maker):
 
 Hi Product Hunt — I maintain this repository. Personal agents are exploding
 (Muse, Instinct, Manus, OpenClaw, Genspark, Lindy…), but comparing them
-means reading 49 marketing pages with incompatible claims. This reference
+means reading 52 marketing pages with incompatible claims. This reference
 puts every agent in the same structure with dated pricing, honest limits and
 sources, plus a working library of skills, prompts, templates and scripts
 you can use today. It is unofficial and MIT-licensed; corrections with
@@ -120,14 +120,14 @@ Topics: Artificial Intelligence, Open Source, Productivity, Developer Tools
 
 ## dev.to
 
-Title: I documented 49 personal AI agents in one MIT reference — here is what I learned
+Title: I documented 52 personal AI agents in one MIT reference — here is what I learned
 
 Tags: ai, agents, opensource, productivity
 
 Body outline (expand before posting):
 
 1. The problem: personal-agent claims are incomparable across vendors.
-2. The structure: one category set for every agent, 801+ files each.
+2. The structure: one category set for every agent, 845+ files each.
 3. Honesty mechanics: dated snapshots, NOT VERIFIED, licence attribution,
    verification script gating every release.
 4. What the census showed: most agent skills worldwide have no licence;
@@ -139,7 +139,7 @@ Body outline (expand before posting):
 
 ## X / social (short)
 
-Unofficial MIT reference for personal AI agents: Muse + 49 agents, each
-801+ files. 4,216 skills, 1,022 prompts, 1,132 templates, 1,003 scripts,
-searchable catalog of 49,302 items. Dated, sourced, NOT VERIFIED where
+Unofficial MIT reference for personal AI agents: Muse + 52 agents, each
+845+ files. 4,216 skills, 1,022 prompts, 1,132 templates, 1,003 scripts,
+searchable catalog of 54,146 items. Dated, sourced, NOT VERIFIED where
 unconfirmed. https://github.com/dreamscape-studio/ai-agents-complete-reference

@@ -68,7 +68,9 @@ if "No results" not in index:
     problems.append("site/index.html: no designed empty state in search JS")
 
 i18n = (site / "i18n.js").read_text(errors="replace")
-if re.search(r"\b31\b", i18n) and n_agents != 31:
+# strip ISO dates first: 2026-12-31 is a check date, not a stale agent count
+i18n_counts = re.sub(r"\d{4}-\d{2}-\d{2}", "", i18n)
+if re.search(r"\b31\b", i18n_counts) and n_agents != 31:
     problems.append(f"site/i18n.js: stale agent count 31 (measured {n_agents})")
 
 banner = (root / "assets/banner.svg").read_text(errors="replace")

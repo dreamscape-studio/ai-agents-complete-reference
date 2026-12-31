@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-63 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+69 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase privacy-first --target ./agent-skills
@@ -73,3 +73,9 @@ Skills:
 - [exit-export-before-cancel](../../../agents/tomo/skills/exit-export-before-cancel/SKILL.md) (tomo)
 - [exit-and-export](../../../agents/town/skills/exit-and-export/SKILL.md) (town)
 - [exit-export-before-renewal-town](../../../agents/town/skills/exit-export-before-renewal-town/SKILL.md) (town)
+- [privacy-controls](../../../agents/bee/skills/privacy-controls/SKILL.md) (bee)
+- [privacy-controls-review](../../../agents/bee/skills/privacy-controls-review/SKILL.md) (bee)
+- [consent-etiquette](../../../agents/bee/skills/consent-etiquette/SKILL.md) (bee)
+- [consent-etiquette-review](../../../agents/bee/skills/consent-etiquette-review/SKILL.md) (bee)
+- [consent-and-notification](../../../agents/granola/skills/consent-and-notification/SKILL.md) (granola)
+- [consent-and-notification-review](../../../agents/granola/skills/consent-and-notification-review/SKILL.md) (granola)

@@ -9,7 +9,7 @@
 
 ## What it is
 
-Khoj is a self-hosted personal AI app: point it at your Markdown, org-mode, PDFs, Word documents, Notion or a GitHub repository and it indexes them for semantic search, then answers in chat with references, mixing in web results when your notes run out. It can use online or local LLMs, build custom agents, schedule automations and do deep research. The hosted Khoj Cloud has shut down, so Khoj is self-hosted only, and the project states it is in maintenance mode, with Pipali as the team's actively developed local AI coworker.
+Khoj is a self-hosted personal AI app: point it at your Markdown, org-mode, PDFs, Word documents, Notion or a GitHub repository and it indexes them for semantic search, then answers in chat with references, mixing in web results when your notes run out. It can use online or local LLMs, build custom agents, schedule automations and do deep research. The hosted Khoj Cloud has shut down, so Khoj is self-hosted only, and the project states it is in maintenance mode, with Pipali as the team's actively developed local AI coworker. This reference is original text only; no upstream code or documentation is copied.
 
 | Field | Detail |
 |---|---|
@@ -64,7 +64,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Khoj-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case
+Original, Khoj-specific material: 845 files in total — 10 overview pages, 58 category indexes and 777 library items. Illustrative examples and case
 studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
@@ -127,6 +127,14 @@ studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 | [media-and-multimodal](media-and-multimodal/README.md) | 10 |
 
 | [device-and-platform-use](device-and-platform-use/README.md) | 10 |
+
+| [search-and-retrieval](search-and-retrieval/README.md) | 10 |
+
+| [task-and-goal-management](task-and-goal-management/README.md) | 10 |
+
+| [email-and-inbox-workflows](email-and-inbox-workflows/README.md) | 10 |
+
+| [writing-and-creativity](writing-and-creativity/README.md) | 10 |
 
 Measured counts: recount with `find agents/khoj -type f | wc -l` from the
 repository root.

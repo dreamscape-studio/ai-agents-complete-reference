@@ -2,14 +2,14 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Boardy
 
 - Maker: NOT VERIFIED
 - Type: Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement — no official API/SDK page was found on 2026-12-25)
-- Reference: [Boardy reference](../../agents/boardy/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29); Paid extras exist (example: partner model for events); no public prices published on the official FAQ or terms; Terms: currently free apart from carrier charges; future service fees would be announced in advance
+- Reference: [Boardy reference](../../agents/boardy/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29)
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
 
@@ -17,8 +17,8 @@ Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json
 
 - Maker: OpenAI
 - Type: Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser
-- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (801 files, 80 skills)
-- Pricing snapshot: Dots are not sold standalone; one dot is included with ChatGPT Plus at $20/month billed monthly, 18+ in supported regions, rollout may not have reached every eligible account (checked 2026-12-29); Included with ChatGPT Pro: $100/month (Pro 100), $200/month (Pro 200), $500/month (Pro 500), billed monthly; ChatGPT Business Standard: $20/seat/month billed annually or $25/seat/month monthly; Business Premium: $100/seat/month billed annually or $125/seat/month monthly
+- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (845 files, 80 skills)
+- Pricing snapshot: Dots are not sold standalone; one dot is included with ChatGPT Plus at $20/month billed monthly, 18+ in supported regions, rollout may not have reached every eligible account (checked 2026-12-29)
 - Documented limits: NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed. An unrelated third-party repository also named "dots" exists and is not OpenAI's product
 

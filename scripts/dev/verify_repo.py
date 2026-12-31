@@ -140,9 +140,45 @@ def check_indexes(root):
         if f"**Total agent references: {len(agent_dirs)}**" not in aindex:
             failures.append("agents index stated total does not match real count")
         for d in agent_dirs:
-            pages = len([f for f in d.rglob("*") if f.is_file()])
+            pages = len([f for f in d.rglob("*") if f.is_file()
+                         and "__pycache__" not in f.parts])
             if pages < 500:
                 failures.append(f"agent {d.name} has {pages} files, expected at least 500")
+            # README breakdown arithmetic must match the measured tree:
+            # total = overview pages + category indexes + library items.
+            import re as _re
+            readme = (d / "README.md").read_text(errors="ignore")
+            cats = len([p for p in d.iterdir() if p.is_dir()])
+            m = _re.search(r"(\d+) files in total — (\d+) overview pages,\s*"
+                           r"(\d+) category indexes and ([\d,]+) library items", readme)
+            if m:
+                total, over, idx, items = (int(m.group(1)), int(m.group(2)),
+                                           int(m.group(3)), int(m.group(4).replace(",", "")))
+                if total != pages or idx != cats or over + idx + items != total:
+                    failures.append(
+                        f"agent {d.name} README breakdown {total}={over}+{idx}+{items} "
+                        f"does not match measured {pages} files / {cats} categories")
+            m = _re.search(r"All (\d+) categories in this reference", readme)
+            if m and int(m.group(1)) != cats:
+                failures.append(
+                    f"agent {d.name} README says All {m.group(1)} categories, measured {cats}")
+    # Site calculator PRICING must mirror data/api/pricing.json exactly.
+    index_html = root / "site/index.html"
+    pricing_json = root / "data/api/pricing.json"
+    if index_html.exists() and pricing_json.exists():
+        import re as _re2
+        m = _re2.search(r"PRICING=(\[.*?\]);", index_html.read_text(errors="ignore"), _re2.S)
+        if not m:
+            failures.append("site calculator PRICING block missing")
+        else:
+            calc = {e["name"]: e["monthly"] for e in json.loads(m.group(1))}
+            real = {a["name"]: a["lowest_documented_monthly_usd"]
+                    for a in json.loads(pricing_json.read_text())["agents"]}
+            if calc != real:
+                failures.append(
+                    f"site calculator PRICING differs from pricing.json: "
+                    f"missing={sorted(set(real)-set(calc))} extra={sorted(set(calc)-set(real))} "
+                    f"wrong={sorted(k for k in real if k in calc and calc[k] != real[k])}")
     return failures
 
 
@@ -262,12 +298,20 @@ def check_descriptions(root):
                 failures.append(f"catalog description truncated at 110 chars: {it.get('path')}")
             if 0 < len(desc.strip()) < 20:
                 failures.append(f"catalog description too short (<20 chars): {it.get('path')}")
+            if desc == it.get("path", "").split("/")[-1] or desc.startswith("> Category:") \
+                    or "reference item in this repository" in desc:
+                failures.append(f"catalog placeholder description: {it.get('path')}")
             if desc.rstrip().endswith(("...", "\u2026")):
                 failures.append(f"catalog description ellipsis-truncated: {it.get('path')}")
         from collections import Counter
         for desc, n in Counter(it.get("description", "") for it in items).items():
             if n > 10:
                 failures.append(f"catalog description duplicated {n} times: {desc[:60]!r}")
+    conn = root / "docs/connectors/README.md"
+    if conn.exists():
+        for line in conn.read_text(errors="ignore").splitlines():
+            if line.startswith("| [") and line.rstrip().endswith(("...", "\u2026", "\u2026 |")):
+                failures.append(f"connectors index description truncated: {line[:80]!r}")
     cap = root / "docs/capabilities/README.md"
     if cap.exists():
         for line in cap.read_text(errors="ignore").splitlines():

@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-27 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+31 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase health-routine --target ./agent-skills
@@ -37,3 +37,7 @@ Skills:
 - [apple-health-workout-review](../../../agents/tomo/skills/apple-health-workout-review/SKILL.md) (tomo)
 - [health-consent-conversation](../../../agents/tomo/skills/health-consent-conversation/SKILL.md) (tomo)
 - [workout-tracker-spec](../../../agents/tomo/skills/workout-tracker-spec/SKILL.md) (tomo)
+- [health-conversations](../../../agents/bee/skills/health-conversations/SKILL.md) (bee)
+- [health-conversations-review](../../../agents/bee/skills/health-conversations-review/SKILL.md) (bee)
+- [habit-patterns](../../../agents/bee/skills/habit-patterns/SKILL.md) (bee)
+- [habit-patterns-review](../../../agents/bee/skills/habit-patterns-review/SKILL.md) (bee)

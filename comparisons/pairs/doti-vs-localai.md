@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Doti
 
 - Maker: Wordbricks, Inc.
 - Type: Hosted, messaging-first personal AI agent; individual consumers, 18+
-- Reference: [Doti reference](../../agents/doti/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free 7-day trial; a trial, not a free tier (checked 2026-12-29); Paid plans start at $200/month plus tax; iOS app is a free download but requires an existing Doti account
-- Documented limits: 18 or older; individual consumers only.; Website capability depends on the site; logins, captchas, and site rules can
+- Reference: [Doti reference](../../agents/doti/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free 7-day trial; a trial, not a free tier (checked 2026-12-29)
+- Documented limits: 18 or older; individual consumers only.
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## LocalAI
 
 - Maker: LocalAI community (mudler)
 - Type: Self-hosted open-source AI engine and personal/team assistant with saved agents, chats, files and multimodal models on your own hardware behind OpenAI/Anthropic-compatible APIs
-- Reference: [LocalAI reference](../../agents/localai/README.md) (801 files, 80 skills)
-- Pricing snapshot: Software: $0 — free and open source under MIT; no paid or hosted plan found on the official site or repository (checked 2026-12-30; hosted pricing NOT VERIFIED); Running costs: your hardware, electricity and model downloads; GPU optional; Model costs: none for local weights, but each model's licence governs commercial use
-- Documented limits: More an engine and platform than a turnkey consumer assistant: setup and model choice are on you; Model licences vary and some bar commercial use; the MIT code licence does not cover weights
-- GitHub: https://github.com/mudler/LocalAI — 51,232 stars and 4,764 forks, measured 2026-12-30; licence: MIT for the LocalAI code, model weights and backends under their own licences
+- Reference: [LocalAI reference](../../agents/localai/README.md) (845 files, 80 skills)
+- Pricing snapshot: Software: $0 — free and open source under MIT; no paid or hosted plan found on the official site or repository (checked 2026-12-30; hosted pricing NOT VERIFIED)
+- Documented limits: More an engine and platform than a turnkey consumer assistant: setup and model choice are on you
+- GitHub: https://github.com/mudler/LocalAI — 51,246 stars and 4,761 forks, measured 2026-12-31; licence: MIT for the LocalAI code, model weights and backends under their own licences
 
 ## Cost note
 

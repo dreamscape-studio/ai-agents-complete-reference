@@ -31,7 +31,7 @@ MIT, English, actively maintained (v12.0.0).
 
 ### skillmatic-ai/awesome-agent-skills — SUBMITTED (PR #326, open)
 - Scope fit: Popular Collections section accepts skill collections;
-  ours is 4,216 SKILL.md skills.
+  ours is a SKILL.md skill collection (count at submission not recorded in this log; current count in README).
 - Entry: one line, +1/-0, 1 file. Disclosure in PR description.
 
 ### heilcheng/awesome-agent-skills — SUBMITTED (PR #905, open)
@@ -95,7 +95,7 @@ MIT, English, actively maintained (v12.0.0).
 - Rules source: README links a CONTRIBUTING.md that does not exist in
   the repo (README.md only); entries are individual software-
   engineering skills in category tables, no collections section.
-- Ours: a 4,216-skill collection; listing the whole repo as one skill
+- Ours: a large skill collection (count at evaluation not recorded here); listing the whole repo as one skill
   would misrepresent it. Revisit if a collections section appears.
 
 ### ai-boost/awesome-prompts — EXCLUDED (no honest placement)

@@ -2,25 +2,25 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Doti
 
 - Maker: Wordbricks, Inc.
 - Type: Hosted, messaging-first personal AI agent; individual consumers, 18+
-- Reference: [Doti reference](../../agents/doti/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free 7-day trial; a trial, not a free tier (checked 2026-12-29); Paid plans start at $200/month plus tax; iOS app is a free download but requires an existing Doti account
-- Documented limits: 18 or older; individual consumers only.; Website capability depends on the site; logins, captchas, and site rules can
+- Reference: [Doti reference](../../agents/doti/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free 7-day trial; a trial, not a free tier (checked 2026-12-29)
+- Documented limits: 18 or older; individual consumers only.
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## goose
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (801 files, 80 skills)
-- Pricing snapshot: goose software: $0 under Apache-2.0; Cloud models: pay your provider's token prices; local models: $0 API cost; No goose subscription documented as of 2026-12-26
-- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing; Quality and cost depend entirely on the model you connect; local models may be weaker
-- GitHub: aaif-goose/goose (Apache-2.0): 58,372 stars, 6,867 forks, measured 2026-12-30 via GitHub API
+- Reference: [goose reference](../../agents/goose/README.md) (845 files, 80 skills)
+- Pricing snapshot: goose software: $0 under Apache-2.0
+- Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
+- GitHub: aaif-goose/goose (Apache-2.0): 58,411 stars, 6,874 forks, measured 2026-12-31 via GitHub API
 
 ## Cost note
 

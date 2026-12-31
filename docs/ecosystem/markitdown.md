@@ -1,6 +1,6 @@
 # MarkItDown document converter (Microsoft) — ecosystem reference
 
-Checked 2026-12-29. Licence/source verification: root LICENSE file read directly (MIT License, Microsoft copyright); 205,171 stars measured 2026-12-29 via GitHub API.
+Checked 2026-12-31. Licence/source verification: root LICENSE file read directly (MIT License, Microsoft copyright); 205,663 stars measured 2026-12-31 via GitHub API.
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 

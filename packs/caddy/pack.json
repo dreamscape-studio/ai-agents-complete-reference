@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "caddy",
  "name": "Caddy",
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "licence": "MIT",
  "skills": [
   "appointment-prep-reminder",

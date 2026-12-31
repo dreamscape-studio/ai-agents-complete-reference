@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-40 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+44 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase team-coordinator --target ./agent-skills
@@ -50,3 +50,7 @@ Skills:
 - [slack-team-bot-etiquette](../../../agents/grok-bot/skills/slack-team-bot-etiquette/SKILL.md) (grok-bot)
 - [team-bot-governance](../../../agents/grok-bot/skills/team-bot-governance/SKILL.md) (grok-bot)
 - [teams-meeting-bot](../../../agents/grok-bot/skills/teams-meeting-bot/SKILL.md) (grok-bot)
+- [action-item-extraction](../../../agents/granola/skills/action-item-extraction/SKILL.md) (granola)
+- [action-item-extraction-review](../../../agents/granola/skills/action-item-extraction-review/SKILL.md) (granola)
+- [meeting-note-capture](../../../agents/granola/skills/meeting-note-capture/SKILL.md) (granola)
+- [meeting-note-capture-review](../../../agents/granola/skills/meeting-note-capture-review/SKILL.md) (granola)

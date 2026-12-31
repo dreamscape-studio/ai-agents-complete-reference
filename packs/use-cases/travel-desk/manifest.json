@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "travel-desk",
  "title": "Travel desk",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "skills": [
   {
    "agent": "anythingllm",
@@ -283,6 +283,26 @@
    "agent": "poke",
    "skill": "travel-document-readiness",
    "path": "agents/poke/skills/travel-document-readiness/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "travel-memory",
+   "path": "agents/bee/skills/travel-memory/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "travel-memory-review",
+   "path": "agents/bee/skills/travel-memory-review/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "travel-buffers",
+   "path": "agents/reclaim/skills/travel-buffers/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "travel-buffers-review",
+   "path": "agents/reclaim/skills/travel-buffers-review/SKILL.md"
   }
  ]
 }

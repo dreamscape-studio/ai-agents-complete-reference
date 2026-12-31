@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "migration-kit",
  "title": "Migration kit",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "skills": [
   {
    "agent": "anythingllm",
@@ -238,6 +238,36 @@
    "agent": "town",
    "skill": "exit-export-before-renewal-town",
    "path": "agents/town/skills/exit-export-before-renewal-town/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "leaving-granola-export",
+   "path": "agents/granola/skills/leaving-granola-export/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "leaving-granola-export-review",
+   "path": "agents/granola/skills/leaving-granola-export-review/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "leaving-reclaim-cleanup",
+   "path": "agents/reclaim/skills/leaving-reclaim-cleanup/SKILL.md"
+  },
+  {
+   "agent": "reclaim",
+   "skill": "leaving-reclaim-cleanup-review",
+   "path": "agents/reclaim/skills/leaving-reclaim-cleanup-review/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "leaving-bee-export",
+   "path": "agents/bee/skills/leaving-bee-export/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "leaving-bee-export-review",
+   "path": "agents/bee/skills/leaving-bee-export-review/SKILL.md"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "health-routine",
  "title": "Health routine",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "skills": [
   {
    "agent": "ask-proxy",
@@ -138,6 +138,26 @@
    "agent": "tomo",
    "skill": "workout-tracker-spec",
    "path": "agents/tomo/skills/workout-tracker-spec/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "health-conversations",
+   "path": "agents/bee/skills/health-conversations/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "health-conversations-review",
+   "path": "agents/bee/skills/health-conversations-review/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "habit-patterns",
+   "path": "agents/bee/skills/habit-patterns/SKILL.md"
+  },
+  {
+   "agent": "bee",
+   "skill": "habit-patterns-review",
+   "path": "agents/bee/skills/habit-patterns-review/SKILL.md"
   }
  ]
 }

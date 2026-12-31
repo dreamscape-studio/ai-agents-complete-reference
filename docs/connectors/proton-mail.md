@@ -26,7 +26,7 @@ move money should stay behind explicit approval until you trust the setup.
 
 ## Setup and approval notes (general)
 
-- Connect through the official sign-in or authorisation flow for Proton Mail;
+- If the service offers an official connector, connect through its official sign-in or authorisation flow for Proton Mail; if it does not, do not use unofficial credential-sharing workarounds;
   never paste passwords, secret keys or one-time codes into chat.
 - Use official Proton sign-in or bridge options where available; never share the account password or mailbox password in chat.
 - Grant the narrowest access that covers your use case (read-only first
@@ -67,4 +67,4 @@ See also: [Connectors overview](../04-connectors.md) ·
 [Limits and safety](../06-limits-and-safety.md) ·
 [All connector guides](README.md)
 
-Guide checked 2026-12-29 against the general documented shape of this service category. Availability of an official agent connector for this specific service is NOT VERIFIED unless the page says otherwise; product names belong to their makers, no affiliation is implied, and this guide is MIT-licensed original text.
+Guide checked 2026-12-29 against the general documented shape of this service category; it was not individually verified against this service's current official documentation. Some services do offer official agent connectors and some do not: availability for this specific service is NOT VERIFIED here, so confirm on the service's official docs before relying on it. Product names belong to their makers, no affiliation is implied, and this guide is MIT-licensed original text.

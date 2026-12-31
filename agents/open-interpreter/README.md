@@ -13,7 +13,7 @@ Open Interpreter began in 2023 as a local natural-language code-execution agent;
 | Official name | Open Interpreter |
 | Maker | Open Interpreter project, created by Killian Lucas |
 | Type | Open-source terminal coding/computer agent (Apache-2.0 Rust version), provider-agnostic and optimised for low-cost and open-weight models, plus a related desktop workstation app |
-| GitHub repository | Official repository openinterpreter/openinterpreter: 69,159 stars, 5,958 forks, measured 2026-12-30 via GitHub |
+| GitHub repository | Official repository openinterpreter/openinterpreter: 69,166 stars, 5,960 forks, measured 2026-12-31 via GitHub |
 | Checked | 2026-12-27 |
 
 ## Documented capabilities at a glance
@@ -44,7 +44,7 @@ Full list with workflow patterns: [capabilities.md](capabilities.md).
 - Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary
 - Quality depends heavily on the chosen model and harness; low-cost models are less reliable on ambiguous long-horizon work
 - Product-line confusion: Rust terminal agent, desktop app, legacy Python project and dormant 01 device work are distinct
-- Hosted-model requests are routed through Open Interpreter servers and logged up to 30 days per official docs; desktop control availability NOT VERIFIED
+- Former hosted-model service routed requests through Open Interpreter servers with logs kept up to 30 days (official privacy policy, past tense, updated 2026-12-29); desktop control availability NOT VERIFIED
 
 Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Open Interpreter-specific material: 801 files in total — 10 overview pages, 54 category indexes and 737 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Open Interpreter-specific material: 845 files in total — 10 overview pages, 58 category indexes and 777 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -124,6 +124,14 @@ Original, Open Interpreter-specific material: 801 files in total — 10 overview
 | [media-and-multimodal](media-and-multimodal/README.md) | 10 |
 
 | [device-and-platform-use](device-and-platform-use/README.md) | 10 |
+
+| [search-and-retrieval](search-and-retrieval/README.md) | 10 |
+
+| [task-and-goal-management](task-and-goal-management/README.md) | 10 |
+
+| [email-and-inbox-workflows](email-and-inbox-workflows/README.md) | 10 |
+
+| [writing-and-creativity](writing-and-creativity/README.md) | 10 |
 
 Measured counts: recount with `find agents/open-interpreter -type f | wc -l` from the repository root.
 

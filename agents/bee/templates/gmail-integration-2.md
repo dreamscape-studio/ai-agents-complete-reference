@@ -1,0 +1,57 @@
+# Bee — Gmail integration (advanced variant) (template)
+
+[Bee overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+## Why this matters for Bee
+
+Bee is wearable personal AI (Frontier wristband/clip and Eclipse phone attachment) that transcribes conversations in real time and builds searchable memory, summaries, insights and to-dos. This template guide is written for that shape and ties directly to your gmail integration — advanced variant work: use the documented surface, not a demo. Checked 2026-12-31; unconfirmed product claims are marked NOT VERIFIED.
+
+## Inputs
+
+- Your current gmail integration — advanced variant setup and one recent real example
+- The outcome you want, with a date and a cost or time ceiling
+- What must never happen without your explicit approval
+
+## Steps
+
+1. Revisit gmail integration after the basic pass works: name what still fails or costs too much.
+2. Add the hard cases: missing inputs, conflicting sources, tight deadlines.
+3. Tighten the approval gate for the advanced variant and log every override.
+4. Compare against the basic version on the same real example and keep the better one.
+
+## Approval gate
+
+Spending, sending in your name, deleting data or changing accounts waits for your explicit yes. Specific caution: recording-consent law is your responsibility; bystanders may not notice the LED in two-party-consent jurisdictions.
+
+## Evidence of done
+
+- The output itself, saved or linked, dated, with numbers you measured
+- Open questions listed instead of guessed
+- A named owner for the next review date
+
+## Limits
+
+- Recording-consent law is your responsibility; bystanders may not notice the LED in two-party-consent jurisdictions
+- Requires Bee hardware purchase; no phone-only free tier verified
+- Free Basic history is only 14 days; unlimited memory and integrations need Pro
+- Vendor claims are documented claims, not independent tests.
+
+## Fill-in template
+
+| Field | Your entry |
+|---|---|
+| Task | Gmail integration |
+| Goal in one sentence |  |
+| Deadline |  |
+| Budget / time ceiling |  |
+| Inputs provided |  |
+| Must never happen without my yes |  |
+| Evidence of done |  |
+| Review date and owner |  |
+
+## Hard cases for this variant
+
+- **Missing input:** the key fact for gmail integration is absent — ask once, name exactly what is missing, do not guess it.
+- **Conflicting sources:** two sources disagree — show both, rank by source priority, escalate the tie.
+- **Tight deadline:** state what can be done safely in the time left and what must wait.
+- **Approval pressure:** a committing step is requested without a clear yes — stop at the gate and log the override request.

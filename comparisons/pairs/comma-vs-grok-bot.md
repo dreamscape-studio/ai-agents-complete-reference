@@ -2,24 +2,24 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-30 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Comma
 
 - Maker: AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED)
 - Type: Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks
-- Reference: [Comma reference](../../agents/comma/README.md) (801 files, 80 skills)
-- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models; Comma Personal: $9.90/month excluding tax; unlimited chat, one hosted model and monthly credits; Team Workspace: $80/seat/month; 80,000 credits/seat/month shared pool
-- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan; No credit rollover; no mid-month tier change for new Personal subscriptions
-- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 866 stars, 77 forks, AGPL-3.0, measured 2026-12-30 via GitHub API
+- Reference: [Comma reference](../../agents/comma/README.md) (845 files, 80 skills)
+- Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models
+- Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan
+- GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 867 stars, 78 forks, AGPL-3.0, measured 2026-12-31 via GitHub API
 
 ## Grok Bot
 
 - Maker: SpaceXSI per current official Grok documentation (formerly xAI per secondary sources)
 - Type: Closed cloud agent product: named Bots on a persistent shared cloud computer
-- Reference: [Grok Bot reference](../../agents/grok-bot/README.md) (801 files, 80 skills)
-- Pricing snapshot: No standalone price; bundled into The X Subscription; Free $0 and Plus $8/month ($80/year): Grok Bot not included; Premium: $30/month or $300/year, Grok Bot included
-- Documented limits: No free or Plus access to Grok Bot; All personal Bots share one computer, files and sign-ins — separate Bots are not a security boundary
+- Reference: [Grok Bot reference](../../agents/grok-bot/README.md) (845 files, 80 skills)
+- Pricing snapshot: No standalone price; bundled into The X Subscription
+- Documented limits: No free or Plus access to Grok Bot
 - GitHub: No official public product repository found as of 2026-12-25
 
 ## Cost note

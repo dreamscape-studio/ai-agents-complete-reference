@@ -16,8 +16,8 @@ screen-recorded versions and a 9:16 re-render are not produced yet.
 Format: MP4, H.264 video 1280x720 at 24fps, AAC silent audio, burned-in
 English text, sidecar English `.srt` in [`subtitles/`](subtitles/),
 thumbnail in [`thumbnails/`](thumbnails/), metadata in
-[`metadata.json`](metadata.json) and embedded in each MP4 (title,
-description, language).
+[`metadata.json`](metadata.json); title and description are embedded in
+each MP4 (stream language is not set).
 
 Rebuild: `python3 videos/tools/build_videos.py` (needs ffmpeg, ffprobe, Pillow).
 Rebuilding overwrites `mp4/`, `subtitles/`, `thumbnails/`, and

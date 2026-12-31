@@ -56,4 +56,4 @@ Check export limits, watermark rules and project portability on free tiers befor
 
 Score each option 1-5 per criterion, multiply by your weights, and treat the total as a discussion aid, not an oracle: if the winner feels wrong, your weights are telling you something.
 
-Guide checked 2026-12-29. General information from dated snapshots in this reference; verify prices and limits on official sites before deciding, NOT VERIFIED where unconfirmed.
+Guide checked 2026-12-29. General information only; no current prices are claimed — verify local prices, rules and availability before deciding.

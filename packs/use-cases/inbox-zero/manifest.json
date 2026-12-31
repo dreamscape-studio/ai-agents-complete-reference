@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/use-case-pack@1",
  "slug": "inbox-zero",
  "title": "Inbox zero",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "skills": [
   {
    "agent": "caddy",
@@ -203,6 +203,16 @@
    "agent": "martin",
    "skill": "scheduling-email-negotiation",
    "path": "agents/martin/skills/scheduling-email-negotiation/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "follow-up-emails",
+   "path": "agents/granola/skills/follow-up-emails/SKILL.md"
+  },
+  {
+   "agent": "granola",
+   "skill": "follow-up-emails-review",
+   "path": "agents/granola/skills/follow-up-emails-review/SKILL.md"
   }
  ]
 }

@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-65 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+67 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase document-office --target ./agent-skills
@@ -75,3 +75,5 @@ Skills:
 - [document-upload-and-extraction-review](../../../agents/open-webui/skills/document-upload-and-extraction-review/SKILL.md) (open-webui)
 - [document-upload-training](../../../agents/personal-ai/skills/document-upload-training/SKILL.md) (personal-ai)
 - [document-upload-training-review](../../../agents/personal-ai/skills/document-upload-training-review/SKILL.md) (personal-ai)
+- [custom-templates](../../../agents/granola/skills/custom-templates/SKILL.md) (granola)
+- [custom-templates-review](../../../agents/granola/skills/custom-templates-review/SKILL.md) (granola)

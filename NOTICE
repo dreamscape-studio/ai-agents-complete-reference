@@ -3,7 +3,13 @@ Copyright (c) 2026 DreamScape and contributors
 
 Original material in this repository is licensed under the MIT licence
 (see LICENSE). Collected items keep their own licences, recorded per file
-and in ATTRIBUTION.md. In particular, some collected skills are licensed
-under Apache-2.0 (full text in LICENSES/Apache-2.0.txt), CC-BY-4.0
-(https://creativecommons.org/licenses/by/4.0/) or CC0. Agent and product
-names belong to their makers; this is an unofficial community reference.
+and in ATTRIBUTION.md. Collected licences in use: MIT, Apache-2.0 (full
+text in LICENSES/Apache-2.0.txt), BSD-3-Clause, CC-BY-4.0
+(https://creativecommons.org/licenses/by/4.0/) and CC0
+(https://creativecommons.org/publicdomain/zero/1.0/). The one BSD-3-Clause
+item is scripts/collected/m3u_playlist_preview.py, copyright Ramon van
+Raaij: redistribution must retain the copyright notice, this list of
+conditions and the disclaimer; the author's name may not be used to
+endorse derived products without prior written permission; the software
+is provided "as is" without warranties. Agent and product names belong
+to their makers; this is an unofficial community reference.

@@ -2,7 +2,7 @@
 
 [Repository home](../README.md)
 
-One-command installable skill pack per agent: 49 packs, 3,921 original MIT skills in total, checked 2026-12-30. Install with `python3 tools/agentref.py install <agent> --target ./agent-skills`; the installer never overwrites existing files unless `--force` is given.
+One-command installable skill pack per agent: 52 packs, 4,161 original MIT skills in total, checked 2026-12-31. Install with `python3 tools/agentref.py install <agent> --target ./agent-skills`; the installer never overwrites existing files unless `--force` is given.
 
 | Pack | Skills | Install |
 |---|---:|---|
@@ -55,5 +55,8 @@ One-command installable skill pack per agent: 49 packs, 3,921 original MIT skill
 | [Letta](letta/README.md) | 80 | `python3 tools/agentref.py install letta --target ./agent-skills` |
 | [LocalAI](localai/README.md) | 80 | `python3 tools/agentref.py install localai --target ./agent-skills` |
 | [SillyTavern](sillytavern/README.md) | 80 | `python3 tools/agentref.py install sillytavern --target ./agent-skills` |
+| [Granola](granola/README.md) | 80 | `python3 tools/agentref.py install granola --target ./agent-skills` |
+| [Reclaim](reclaim/README.md) | 80 | `python3 tools/agentref.py install reclaim --target ./agent-skills` |
+| [Bee](bee/README.md) | 80 | `python3 tools/agentref.py install bee --target ./agent-skills` |
 
 Machine-readable index: [data/packs.json](../data/packs.json). Use-case packs: [use-cases](use-cases/README.md).

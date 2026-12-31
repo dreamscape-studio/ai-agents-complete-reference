@@ -20,4 +20,4 @@
 - Prompt injection via repository instructions, web content, MCP tools or skills can steer the agent; least privilege and review remain necessary
 - Quality depends heavily on the chosen model and harness; low-cost models are less reliable on ambiguous long-horizon work
 - Product-line confusion: Rust terminal agent, desktop app, legacy Python project and dormant 01 device work are distinct
-- Hosted-model requests are routed through Open Interpreter servers and logged up to 30 days per official docs; desktop control availability NOT VERIFIED
+- Former hosted-model service routed requests through Open Interpreter servers with logs kept up to 30 days (official privacy policy, past tense, updated 2026-12-29); desktop control availability NOT VERIFIED

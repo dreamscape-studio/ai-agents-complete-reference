@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-56 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+60 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase travel-desk --target ./agent-skills
@@ -66,3 +66,7 @@ Skills:
 - [travel-talk-review](../../../agents/pi/skills/travel-talk-review/SKILL.md) (pi)
 - [travel-day-reminders](../../../agents/poke/skills/travel-day-reminders/SKILL.md) (poke)
 - [travel-document-readiness](../../../agents/poke/skills/travel-document-readiness/SKILL.md) (poke)
+- [travel-memory](../../../agents/bee/skills/travel-memory/SKILL.md) (bee)
+- [travel-memory-review](../../../agents/bee/skills/travel-memory-review/SKILL.md) (bee)
+- [travel-buffers](../../../agents/reclaim/skills/travel-buffers/SKILL.md) (reclaim)
+- [travel-buffers-review](../../../agents/reclaim/skills/travel-buffers-review/SKILL.md) (reclaim)

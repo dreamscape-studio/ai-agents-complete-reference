@@ -2,7 +2,7 @@
 
 [All use-case packs](../README.md) · [Repository home](../../../README.md)
 
-41 skills selected across agent references by documented skill names, checked 2026-12-29. Install with:
+43 skills selected across agent references by documented skill names, checked 2026-12-31. Install with:
 
 ```bash
 python3 tools/agentref.py install-usecase content-studio --target ./agent-skills
@@ -51,3 +51,5 @@ Skills:
 - [social-listening-digest](../../../agents/simular-sai/skills/social-listening-digest/SKILL.md) (simular-sai)
 - [video-summary-verification](../../../agents/tomo/skills/video-summary-verification/SKILL.md) (tomo)
 - [video-watch-summary](../../../agents/tomo/skills/video-watch-summary/SKILL.md) (tomo)
+- [voice-notes](../../../agents/bee/skills/voice-notes/SKILL.md) (bee)
+- [voice-notes-review](../../../agents/bee/skills/voice-notes-review/SKILL.md) (bee)

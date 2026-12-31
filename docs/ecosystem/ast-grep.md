@@ -1,6 +1,6 @@
 # ast-grep structural code search — ecosystem reference
 
-Checked 2026-12-29. Licence/source verification: GitHub API licence detection (MIT), 17,260 stars at check time; isolated trial run 2026-12-26 (see below).
+Checked 2026-12-31. Licence/source verification: GitHub API licence detection (MIT), 17,289 stars at check time; isolated trial run 2026-12-26 (see below).
 Original summary; no upstream code copied. Product names belong to their
 owners; no affiliation or endorsement is implied.
 
