@@ -1,0 +1,41 @@
+name: Workflow lint (actionlint)
+# Pinned actionlint 1.7.12 (MIT, Copyright (c) 2021 rhysd; same pin and
+# SHA-256 as DreamPlay tools/tools.json and Majlis workflow-lint.yml).
+# Catches workflow syntax, expression, runner-label and cron/glob typos
+# before a full Actions run burns minutes on them. -shellcheck=
+# -pyflakes= disables those integrations until they are pinned too, so
+# runner preinstalls cannot silently change what this gate checks.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/**"
+  pull_request:
+    paths:
+      - ".github/**"
+permissions:
+  contents: read
+concurrency:
+  group: workflow-lint-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  actionlint:
+    name: actionlint workflow lint
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Download pinned actionlint 1.7.12 and verify SHA-256
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL -o actionlint_1.7.12_linux_amd64.tar.gz \
+            https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz
+          echo "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  actionlint_1.7.12_linux_amd64.tar.gz" | sha256sum -c -
+          tar -xzf actionlint_1.7.12_linux_amd64.tar.gz actionlint
+          chmod +x actionlint
+      - name: Lint workflows
+        run: |
+          "$RUNNER_TEMP/actionlint" -shellcheck= -pyflakes= .github/workflows/*.yml
