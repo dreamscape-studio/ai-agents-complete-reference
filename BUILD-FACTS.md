@@ -9,7 +9,7 @@ with `facts_gate.py generate` and re-check every surface that quotes a number.
 | Version | 20.0.0 | VERSION |
 | Agents | 52 | data/agents.json |
 | Catalog items | 54,146 | catalog.json items |
-| Tracked files | 54,655 | git ls-files |
+| Tracked files | 54,656 | git ls-files |
 | Agent files (excl. agents/README.md) | 43,942 | git ls-files |
 | Pairwise comparisons | 1,326 | C(agents, 2) |
 | Skills | 4,216 | catalog.json counts |
