@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## rabbit OS3
 
 - Maker: rabbit inc. (founded by Jesse Lyu)
 - Type: Cloud-coordinated agentic operating system / personal agent platform across web, desktop, messaging, connected computers and optional r1 hardware
-- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (845 files, 80 skills)
+- Reference: [rabbit OS3 reference](../../agents/rabbit-os3/README.md) (889 files, 80 skills)
 - Pricing snapshot: New accounts: one-time free rabbit-hosted usage plus 30 free phone minutes, no card/key required
 - Documented limits: High-privilege local agent: terminal/file/app control is powerful and risky, especially in full-access modes
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Letta (formerly MemGPT)
 - Type: Stateful, self-improving personal-agent harness with persistent memory and identity, proactive schedules and messaging channels, hosted or fully local/self-hosted
-- Reference: [Letta reference](../../agents/letta/README.md) (845 files, 80 skills)
+- Reference: [Letta reference](../../agents/letta/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: $0/month, up to 3 stateful agents, 5 MiB per memory repository, bring your own API keys or coding plan, credits purchasable (official docs pricing, checked 2026-12-30)
 - Documented limits: Developer-first surface: no no-code builder, and the connector catalog is narrow (messaging plus GitHub mainly)
 - GitHub: https://github.com/letta-ai/letta-code — 4,111 stars, measured 2026-12-31; licence: Apache License 2.0 for the Letta Code harness. The legacy letta-ai/letta V1 server is retired; its star count is not used here (NOT VERIFIED today)

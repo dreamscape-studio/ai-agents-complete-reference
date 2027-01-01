@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Boski
 
 - Maker: Boski, Inc. (founder Wojciech Kulikowski; team in Warsaw, Poland)
 - Type: Hosted consumer personal agent, messaging-first, focused on money-saving errands and shopping
-- Reference: [Boski reference](../../agents/boski/README.md) (845 files, 80 skills)
+- Reference: [Boski reference](../../agents/boski/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: free usage allowance that refills each week; exact allowance unpublished in sources checked
 - Documented limits: Very new company/product with a major pivot/relaunch in October 2026; independent evidence is thin
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Ollama
 - Type: Local-first model runtime and assistant backend for running open models on your own machine, with CLI, local API and optional cloud models
-- Reference: [Ollama reference](../../agents/ollama/README.md) (845 files, 80 skills)
+- Reference: [Ollama reference](../../agents/ollama/README.md) (889 files, 80 skills)
 - Pricing snapshot: Local use: $0 — run models on your own hardware with no subscription (official pricing page, checked 2026-12-29)
 - Documented limits: Ollama is a model runtime and assistant backend, not a complete personal agent by itself: memory, channels, scheduling and task execution must come from an app or agent framework built on it
 - GitHub: https://github.com/ollama/ollama — 191,998 stars and 20,030 forks, measured 2026-12-31; licence: MIT License for the Ollama software (GitHub API licence: MIT, measured 2026-12-31); each downloaded model keeps its own upstream licence

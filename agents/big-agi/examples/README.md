@@ -1,0 +1,32 @@
+# Big-AGI — examples index
+
+[Big-AGI overview](../README.md) | [All agents](../../README.md)
+
+26 items, added in v21.0.0 (2027-01-01).
+
+- [Beam model comparison](beam-model-comparison.md)
+- [Beam merge review](beam-merge-review.md)
+- [Mid chat model switching](mid-chat-model-switching.md)
+- [Api key setup](api-key-setup.md)
+- [Provider cost tracking](provider-cost-tracking.md)
+- [Ollama local models](ollama-local-models.md)
+- [Localai integration](localai-integration.md)
+- [Lm studio setup](lm-studio-setup.md)
+- [Openai compatible endpoints](openai-compatible-endpoints.md)
+- [Persona design](persona-design.md)
+- [Persona creator use](persona-creator-use.md)
+- [Ai inspector debugging](ai-inspector-debugging.md)
+- [Parameter tuning](parameter-tuning.md)
+- [Image generation prompts](image-generation-prompts.md)
+- [Image editing workflow](image-editing-workflow.md)
+- [Web search citations](web-search-citations.md)
+- [Voice mode setup](voice-mode-setup.md)
+- [Attachment handling](attachment-handling.md)
+- [Diagram generation](diagram-generation.md)
+- [Chat search and folders](chat-search-and-folders.md)
+- [Export and import](export-and-import.md)
+- [Docker self hosting](docker-self-hosting.md)
+- [Vercel deployment](vercel-deployment.md)
+- [Updating self hosted installs](updating-self-hosted-installs.md)
+- [Server key rotation](server-key-rotation.md)
+- [Access control for teams](access-control-for-teams.md)

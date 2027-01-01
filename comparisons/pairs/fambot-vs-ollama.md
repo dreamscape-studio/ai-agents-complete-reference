@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fambot
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (845 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (889 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Ollama
 - Type: Local-first model runtime and assistant backend for running open models on your own machine, with CLI, local API and optional cloud models
-- Reference: [Ollama reference](../../agents/ollama/README.md) (845 files, 80 skills)
+- Reference: [Ollama reference](../../agents/ollama/README.md) (889 files, 80 skills)
 - Pricing snapshot: Local use: $0 — run models on your own hardware with no subscription (official pricing page, checked 2026-12-29)
 - Documented limits: Ollama is a model runtime and assistant backend, not a complete personal agent by itself: memory, channels, scheduling and task execution must come from an app or agent framework built on it
 - GitHub: https://github.com/ollama/ollama — 191,998 stars and 20,030 forks, measured 2026-12-31; licence: MIT License for the Ollama software (GitHub API licence: MIT, measured 2026-12-31); each downloaded model keeps its own upstream licence

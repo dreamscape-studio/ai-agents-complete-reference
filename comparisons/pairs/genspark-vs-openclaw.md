@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Genspark
 
 - Maker: MainFunc Inc. / Genspark (co-founders reported as Eric Jing and Kay Zhu, 2023); core agent: Super Agent
 - Type: General-purpose AI workspace / multi-agent productivity platform
-- Reference: [Genspark reference](../../agents/genspark/README.md) (845 files, 80 skills)
+- Reference: [Genspark reference](../../agents/genspark/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: $0 — 100 credits/day up to a lifetime free-credit allowance, 1 GB AI Drive, limited models/agents, Speakly 4,000 words/week
 - Documented limits: Credit system is complex: task costs vary, flagship models/media use credits, Free Quota is capped weekly, fair-use limits apply
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
 - Type: Open-source, self-hosted personal-agent platform (MIT)
-- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (845 files, 80 skills)
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (889 files, 80 skills)
 - Pricing snapshot: OpenClaw software: $0 under the MIT licence
 - Documented limits: You own installation, updates, configuration, backups and security hardening
 - GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,161 stars, 83,330 forks, MIT, measured 2026-12-31 via GitHub API

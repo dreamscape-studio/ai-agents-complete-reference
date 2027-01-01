@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Khoj
 
 - Maker: Khoj Inc. and open-source contributors
 - Type: Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations
-- Reference: [Khoj reference](../../agents/khoj/README.md) (845 files, 80 skills)
+- Reference: [Khoj reference](../../agents/khoj/README.md) (889 files, 80 skills)
 - Pricing snapshot: Self-hosted software: $0 licence fee under AGPL-3.0
 - Documented limits: Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
 - GitHub: khoj-ai/khoj (AGPL-3.0): 38,574 stars, 2,613 forks, measured 2026-12-31 via GitHub API
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (845 files, 80 skills)
+- Reference: [goose reference](../../agents/goose/README.md) (889 files, 80 skills)
 - Pricing snapshot: goose software: $0 under Apache-2.0
 - Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
 - GitHub: aaif-goose/goose (Apache-2.0): 58,411 stars, 6,874 forks, measured 2026-12-31 via GitHub API

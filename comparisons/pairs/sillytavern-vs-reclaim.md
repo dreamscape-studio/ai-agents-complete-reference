@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## SillyTavern
 
 - Maker: SillyTavern community
 - Type: Locally installed LLM frontend for power users: character and persona chat, lorebooks, group chats and deep prompt control over any local or cloud model
-- Reference: [SillyTavern reference](../../agents/sillytavern/README.md) (845 files, 80 skills)
+- Reference: [SillyTavern reference](../../agents/sillytavern/README.md) (889 files, 80 skills)
 - Pricing snapshot: Software: $0 — always free and open source under AGPL-3.0; no hosted service and no paid tier (checked 2026-12-30)
 - Documented limits: Frontend only: it ships no model, so you must connect a backend or API key before anything answers
 - GitHub: https://github.com/SillyTavern/SillyTavern — 37,277 stars and 6,957 forks, measured 2026-12-31; licence: AGPL-3.0 (TavernAI 1.2.8 portions MIT; bundled fonts, icons and libraries under their own licences)
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Dropbox (Reclaim.ai)
 - Type: AI calendar and scheduling assistant layered on Google Calendar or Outlook that auto-schedules focus time, habits, tasks, buffers and smart meetings by priority
-- Reference: [Reclaim reference](../../agents/reclaim/README.md) (845 files, 80 skills)
+- Reference: [Reclaim reference](../../agents/reclaim/README.md) (889 files, 80 skills)
 - Pricing snapshot: Lite: free forever, 1 user — 1-week scheduling range, up to 2 connected calendars, 1 Scheduling Link, 1 Habit, Google Tasks
 - Documented limits: Auto-rescheduling can move flexible events unexpectedly without locking settings; review moves weekly
 - GitHub: No official public product repository found as of 2026-12-31; proprietary SaaS (Dropbox), no open-source licence, no star count claimed

@@ -2,22 +2,22 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Boardy
 
 - Maker: NOT VERIFIED
 - Type: Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement — no official API/SDK page was found on 2026-12-25)
-- Reference: [Boardy reference](../../agents/boardy/README.md) (845 files, 80 skills)
+- Reference: [Boardy reference](../../agents/boardy/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29)
-- Documented limits: NOT VERIFIED
+- Documented limits: You do not browse profiles or pick matches; Boardy decides fit, and the right person may not be in its network yet
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
 
 ## OpenClaw
 
 - Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
 - Type: Open-source, self-hosted personal-agent platform (MIT)
-- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (845 files, 80 skills)
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (889 files, 80 skills)
 - Pricing snapshot: OpenClaw software: $0 under the MIT licence
 - Documented limits: You own installation, updates, configuration, backups and security hardening
 - GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,161 stars, 83,330 forks, MIT, measured 2026-12-31 via GitHub API

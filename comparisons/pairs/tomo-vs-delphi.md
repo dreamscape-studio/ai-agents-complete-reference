@@ -2,22 +2,22 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Tomo
 
 - Maker: Mapo Labs, Inc. (San Francisco)
 - Type: Closed cloud personal AI in iMessage/texts plus companion iOS app
-- Reference: [Tomo reference](../../agents/tomo/README.md) (845 files, 80 skills)
+- Reference: [Tomo reference](../../agents/tomo/README.md) (889 files, 80 skills)
 - Pricing snapshot: iOS app is a free download with in-app purchases; free download is not a documented free tier (checked 2026-12-29)
-- Documented limits: NOT VERIFIED
+- Documented limits: Base plan starts at $19.99/month and pricing may vary by user; exact messaging limits NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
 
 ## Delphi
 
 - Maker: Delphi, founded by Dara Ladjevardian
 - Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
-- Reference: [Delphi reference](../../agents/delphi/README.md) (845 files, 80 skills)
+- Reference: [Delphi reference](../../agents/delphi/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
 - Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed

@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ollie
 
 - Maker: Confabulation Corporation
 - Type: Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06
-- Reference: [Ollie reference](../../agents/ollie/README.md) (845 files, 80 skills)
+- Reference: [Ollie reference](../../agents/ollie/README.md) (889 files, 80 skills)
 - Pricing snapshot: No current price: Ollie shut down on 2026-11-06; billing was to be cancelled with refunds for partial/unused months
 - Documented limits: Service is closed; it cannot be adopted as a current product
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (845 files, 80 skills)
+- Reference: [szn reference](../../agents/szn/README.md) (889 files, 80 skills)
 - Pricing snapshot: Unpublished / NOT VERIFIED
 - Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25

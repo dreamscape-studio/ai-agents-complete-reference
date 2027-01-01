@@ -27,4 +27,4 @@
 - [Multi-agent orchestration](multi-agent.md)
 - [Migrating from a chatbot](migration-from-chatbot.md)
 
-Method and honesty rules are stated inside every guide. Checked 2026-12-31, covering 51 active agent references (shut-down agents excluded from ranking; coverage means searched, not guaranteed to appear).
+Method and honesty rules are stated inside every guide. Checked 2027-01-01, covering 51 active agent references (shut-down agents excluded from ranking; coverage means searched, not guaranteed to appear).

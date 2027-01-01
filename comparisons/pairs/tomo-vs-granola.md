@@ -2,22 +2,22 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Tomo
 
 - Maker: Mapo Labs, Inc. (San Francisco)
 - Type: Closed cloud personal AI in iMessage/texts plus companion iOS app
-- Reference: [Tomo reference](../../agents/tomo/README.md) (845 files, 80 skills)
+- Reference: [Tomo reference](../../agents/tomo/README.md) (889 files, 80 skills)
 - Pricing snapshot: iOS app is a free download with in-app purchases; free download is not a documented free tier (checked 2026-12-29)
-- Documented limits: NOT VERIFIED
+- Documented limits: Base plan starts at $19.99/month and pricing may vary by user; exact messaging limits NOT VERIFIED
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
 
 ## Granola
 
 - Maker: Granola
 - Type: Bot-free AI notepad for meetings that transcribes device audio in the background, enhances your own rough notes, and lets you chat and search across meetings
-- Reference: [Granola reference](../../agents/granola/README.md) (845 files, 80 skills)
+- Reference: [Granola reference](../../agents/granola/README.md) (889 files, 80 skills)
 - Pricing snapshot: Basic: $0/user/month — 30 days of meeting history, AI notes and chat, shared folders, templates, voice typing, Slack, MCP for personal notes from the last 30 days
 - Documented limits: Consent for transcription is your responsibility and varies by jurisdiction; notify participants
 - GitHub: No official public product repository found as of 2026-12-31; proprietary SaaS, no open-source licence, no star count claimed

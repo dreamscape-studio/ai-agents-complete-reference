@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fambot
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (845 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (889 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Delphi, founded by Dara Ladjevardian
 - Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
-- Reference: [Delphi reference](../../agents/delphi/README.md) (845 files, 80 skills)
+- Reference: [Delphi reference](../../agents/delphi/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
 - Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed

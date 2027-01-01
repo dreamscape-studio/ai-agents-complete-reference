@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Folk
 
 - Maker: Nozomio Labs; legal name Nozomio, Inc. in privacy policy and terms
 - Type: Hosted messaging-native personal agent with characters, memory, skills, and a private cloud computer / sandbox per account (some accounts, per privacy policy)
-- Reference: [Folk reference](../../agents/folk/README.md) (845 files, 80 skills)
+- Reference: [Folk reference](../../agents/folk/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: no card, subscription, or trial required to chat with characters, create characters, or play stories; daily usage limits apply and may differ by region (checked 2026-12-29)
 - Documented limits: Character/chat-first surface: task execution depth beyond chat is NOT VERIFIED
 - GitHub: NOT VERIFIED
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Khoj Inc. and open-source contributors
 - Type: Self-hosted open-source personal AI second brain over your documents and the web, with custom agents and scheduled automations
-- Reference: [Khoj reference](../../agents/khoj/README.md) (845 files, 80 skills)
+- Reference: [Khoj reference](../../agents/khoj/README.md) (889 files, 80 skills)
 - Pricing snapshot: Self-hosted software: $0 licence fee under AGPL-3.0
 - Documented limits: Maintenance mode: only bug fixes and targeted high-value features; successor project is Pipali
 - GitHub: khoj-ai/khoj (AGPL-3.0): 38,574 stars, 2,613 forks, measured 2026-12-31 via GitHub API

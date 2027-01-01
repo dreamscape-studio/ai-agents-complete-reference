@@ -90,7 +90,7 @@ There is no app to download for the core experience: public sources say to save 
 
 ## New reference categories (added 2026-12-25)
 
-After the 2026-12-25 expansion this section contained 625 files; it has since grown to 845 files (measured 2026-12-31). The categories below were added in that expansion; each has its own index README with links and counts. Expanded existing categories now hold: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
+After the 2026-12-25 expansion this section contained 625 files; it has since grown to 889 files (measured 2027-01-01). The categories below were added in that expansion; each has its own index README with links and counts. Expanded existing categories now hold: skills 80, prompts 60, templates 60, examples 26, checklists 26, playbooks 18, troubleshooting 18.
 
 - [workflows](workflows/README.md) - 15 items plus index
 - [integrations](integrations/README.md) - 12 items plus index
@@ -112,4 +112,4 @@ After the 2026-12-25 expansion this section contained 625 files; it has since gr
 [support](support/README.md) — 10 items each plus indexes, written for
 Ask Proxy's documented shape and tied to its existing skills.
 
-All 58 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.
+All 62 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.

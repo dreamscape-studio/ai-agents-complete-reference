@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Simular Sai
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (845 files, 80 skills)
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (889 files, 80 skills)
 - Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29)
 - Documented limits: Vendor benchmark and efficiency figures are vendor-reported, not independently verified here
 - GitHub: NOT VERIFIED
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Agentic AI Foundation (Linux Foundation); originally created by Block
 - Type: Open-source local general-purpose AI agent with desktop app, CLI and API, MCP-native and model-agnostic
-- Reference: [goose reference](../../agents/goose/README.md) (845 files, 80 skills)
+- Reference: [goose reference](../../agents/goose/README.md) (889 files, 80 skills)
 - Pricing snapshot: goose software: $0 under Apache-2.0
 - Documented limits: It can run real shell commands: wrong approvals can damage files or leak data; review before allowing
 - GitHub: aaif-goose/goose (Apache-2.0): 58,411 stars, 6,874 forks, measured 2026-12-31 via GitHub API

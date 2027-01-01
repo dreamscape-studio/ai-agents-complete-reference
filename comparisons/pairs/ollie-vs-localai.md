@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ollie
 
 - Maker: Confabulation Corporation
 - Type: Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06
-- Reference: [Ollie reference](../../agents/ollie/README.md) (845 files, 80 skills)
+- Reference: [Ollie reference](../../agents/ollie/README.md) (889 files, 80 skills)
 - Pricing snapshot: No current price: Ollie shut down on 2026-11-06; billing was to be cancelled with refunds for partial/unused months
 - Documented limits: Service is closed; it cannot be adopted as a current product
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: LocalAI community (mudler)
 - Type: Self-hosted open-source AI engine and personal/team assistant with saved agents, chats, files and multimodal models on your own hardware behind OpenAI/Anthropic-compatible APIs
-- Reference: [LocalAI reference](../../agents/localai/README.md) (845 files, 80 skills)
+- Reference: [LocalAI reference](../../agents/localai/README.md) (889 files, 80 skills)
 - Pricing snapshot: Software: $0 — free and open source under MIT; no paid or hosted plan found on the official site or repository (checked 2026-12-30; hosted pricing NOT VERIFIED)
 - Documented limits: More an engine and platform than a turnkey consumer assistant: setup and model choice are on you
 - GitHub: https://github.com/mudler/LocalAI — 51,246 stars and 4,761 forks, measured 2026-12-31; licence: MIT for the LocalAI code, model weights and backends under their own licences

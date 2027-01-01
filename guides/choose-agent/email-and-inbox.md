@@ -2,8 +2,8 @@
 
 [All use-case guides](README.md) · [Repository home](../../README.md)
 
-Checked 2026-12-31 against the dated snapshots in [data/agents.json](../../data/agents.json),
-covering 51 active agent references (shut-down agents excluded from ranking; Muse itself is the reference subject and is not ranked). Ranking method, stated plainly: keyword match, weighted to each agent's documented type, between this use case and each
+Checked 2027-01-01 against the dated snapshots in [data/agents.json](../../data/agents.json),
+covering 54 active agent references (shut-down agents excluded from ranking; Muse itself is the reference subject and is not ranked). Ranking method, stated plainly: keyword match, weighted to each agent's documented type, between this use case and each
 agent's documented type, skill names and pricing snapshot in this reference.
 It is a shortlist generator, not a benchmark. Confirm pricing and limits on
 the official site before paying; anything unconfirmed is marked NOT VERIFIED.
@@ -17,7 +17,7 @@ the official site before paying; anything unconfirmed is marked NOT VERIFIED.
 | 5 | [Caddy](../../agents/caddy/README.md) | Hosted messaging assistant; optional iOS/Android management apps | Free to use in public beta (checked 2026-12-29) | Public-beta reliability: verify calendar changes, drafts and bookings before trusting them |
 | 6 | [Martin](../../agents/martin/README.md) | Personal AI assistant / executive-assistant style agent for one individual, reachable across communication channels | Basic: $21/month billed yearly or $35/month billed monthly — basic models, limited proactive actions, 2 tasks at a time | No free plan; Basic limited to 2 tasks at a time, limited proactive actions, basic models |
 | 7 | [Poke](../../agents/poke/README.md) | Hosted messaging-native personal assistant; no separate app required for the core experience | Free: $0/month, no credit card; connect apps/email/calendar; small usage allowance, then a lighter mode until refill | Free/Pro allowances are not published as exact numeric quotas; after the allowance Poke continues in a lighter/slower mode |
-| 8 | [Tomo](../../agents/tomo/README.md) | Closed cloud personal AI in iMessage/texts plus companion iOS app | iOS app is a free download with in-app purchases; free download is not a documented free tier (checked 2026-12-29) | Base plan starts at $19.99/month and pricing may vary by user; exact messaging limits NOT VERIFIED |
+| 8 | [PrivateGPT](../../agents/privategpt/README.md) | Open-source private AI API layer for local models: document ingestion, retrieval with citations (RAG), tools, MCP connectors and database/CSV access behind a Claude-style messages API — a developer backend, not a general-purpose assistant | PrivateGPT open source: $0 software cost under Apache-2.0 — you pay for hardware/hosting and the local models you run | Approval caution: approve it only for its narrow scope — private document Q&A/RAG backends; it is not a general assistant, has no consumer app, and the workbench UI is a demonstrator, not the product |
 
 ## One-week trial plan
 

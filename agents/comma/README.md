@@ -84,7 +84,7 @@ Measured after the 2026-12-25 expansion: 497 content files plus 30 category inde
 
 ## Expansion categories (added 2026-12-25)
 
-After that expansion this section held 625 files; it has since grown to 845 files (measured 2026-12-31). Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
+After that expansion this section held 625 files; it has since grown to 889 files (measured 2027-01-01). Twelve new categories were added, and seven existing categories were expanded. All new material is original, English-only and MIT-licensed; unconfirmed items are marked NOT VERIFIED.
 
 - [Workflows](workflows/README.md) - 15 files plus index
 - [Integrations](integrations/README.md) - 12 files plus index
@@ -124,4 +124,4 @@ Expanded existing categories (new totals):
 [support](support/README.md) — 10 items each plus indexes, written for
 Comma's documented shape and tied to its existing skills.
 
-All 58 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.
+All 62 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.

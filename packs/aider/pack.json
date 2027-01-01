@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "aider",
  "name": "Aider",
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "licence": "MIT",
  "skills": [
   "adding-only-relevant-files",

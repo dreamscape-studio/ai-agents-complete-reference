@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Doti
 
 - Maker: Wordbricks, Inc.
 - Type: Hosted, messaging-first personal AI agent; individual consumers, 18+
-- Reference: [Doti reference](../../agents/doti/README.md) (845 files, 80 skills)
+- Reference: [Doti reference](../../agents/doti/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free 7-day trial; a trial, not a free tier (checked 2026-12-29)
 - Documented limits: 18 or older; individual consumers only.
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: SillyTavern community
 - Type: Locally installed LLM frontend for power users: character and persona chat, lorebooks, group chats and deep prompt control over any local or cloud model
-- Reference: [SillyTavern reference](../../agents/sillytavern/README.md) (845 files, 80 skills)
+- Reference: [SillyTavern reference](../../agents/sillytavern/README.md) (889 files, 80 skills)
 - Pricing snapshot: Software: $0 — always free and open source under AGPL-3.0; no hosted service and no paid tier (checked 2026-12-30)
 - Documented limits: Frontend only: it ships no model, so you must connect a backend or API key before anything answers
 - GitHub: https://github.com/SillyTavern/SillyTavern — 37,277 stars and 6,957 forks, measured 2026-12-31; licence: AGPL-3.0 (TavernAI 1.2.8 portions MIT; bundled fonts, icons and libraries under their own licences)

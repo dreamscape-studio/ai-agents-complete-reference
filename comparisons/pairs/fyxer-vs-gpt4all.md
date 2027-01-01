@@ -2,22 +2,22 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fyxer
 
 - Maker: Fyxer AI Limited (official information page lists founders Richard Hollingsworth, Archie Hollingsworth, and Matthew Ffrench; launch 2024)
 - Type: Hosted AI assistant across email, chat, calendar, and meetings; works inside Gmail/Outlook rather than replacing them
-- Reference: [Fyxer reference](../../agents/fyxer/README.md) (845 files, 80 skills)
+- Reference: [Fyxer reference](../../agents/fyxer/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: $0, 400 credits/month, 3 personal Spaces; metered actions pause when credits run out (checked 2026-12-29)
-- Documented limits: NOT VERIFIED
+- Documented limits: Shared/group mailboxes (info@, sales@, Microsoft 365 shared mailboxes, Google Groups) are not supported; it connects to one person's inbox and calendar
 - GitHub: No official public product repository found as of 2026-12-25, so no star count is given
 
 ## GPT4All
 
 - Maker: Nomic AI
 - Type: Free MIT-licensed desktop app, Python SDK and local inference ecosystem for running open-weight LLMs on consumer hardware
-- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (845 files, 80 skills)
+- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (889 files, 80 skills)
 - Pricing snapshot: Snapshot checked 2026-12-28: GPT4All desktop app is free and open source, with no subscription fees or API charges stated on Nomic's official GPT4All page
 - Documented limits: Maintenance appears frozen: latest release v3.10.0 was in February 2025 and the main branch last pushed 2025-05-27; a reported non-maintained maintenance mode statement is NOT VERIFIED from a primary Nomic notice on the official download page
 - GitHub: nomic-ai/gpt4all measured 2026-12-31 on GitHub: 77,332 stars, 8,236 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "agents": [
   {
    "slug": "ask-proxy",
@@ -964,6 +964,60 @@
     "Free Basic history is only 14 days; unlimited memory and integrations need Pro",
     "No raw audio is retained, so transcripts cannot be checked against a recording",
     "Amazon account and ecosystem lock-in; export and portability are NOT VERIFIED"
+   ]
+  },
+  {
+   "slug": "big-agi",
+   "name": "Big-AGI",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Big-AGI Open (self-host): $0 software cost under MIT — you pay only for your infrastructure and model API usage",
+    "big-agi.com Free: $0 hosted tier using your own API keys; Big-AGI does not charge for model usage (official README, checked 2027-01-01)",
+    "big-agi.com Pro: $10.99/month — sync across unlimited devices plus 1 GB storage, still using your own API keys for inference",
+    "Teams/institutions (shared prompts, SSO, managed deployment): contact the project; pricing NOT VERIFIED, no public price claimed here"
+   ],
+   "documented_limits": [
+    "Approval caution: before self-hosting for a team, update to v2.2.0 or later and rotate any server-side vendor keys used on versions before 2.1.2, per the project's own security advisory GHSA-ch4v-7g48-395f",
+    "Free software, paid inference: every hosted model call is billed to your own provider keys, and Beam multiplies that cost by the number of models compared",
+    "Self-hosting means you own updates, backups, access control and key storage; there is no managed safety net on the open tier",
+    "Hosted sync and storage are Pro features; the free hosted tier is local to one browser/device (exact free-tier limits NOT VERIFIED)",
+    "Feature depth varies sharply by provider and model; search, voice, image and reasoning support must be checked per model, not assumed"
+   ]
+  },
+  {
+   "slug": "nextchat",
+   "name": "NextChat",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Open-source self-deployment: $0 software cost under MIT — you pay for hosting (for example Vercel/Docker) and your own provider API usage",
+    "Vendor hosted service at nextchat.club: pay-as-you-go positioning per the repo description; exact prices NOT VERIFIED, not claimed here",
+    "Desktop, PWA and iOS clients: availability confirmed from the README; any paid tiers NOT VERIFIED",
+    "Enterprise edition (branding, admin panel, private deployment): contact the vendor; pricing NOT VERIFIED"
+   ],
+   "documented_limits": [
+    "DO NOT DEPLOY AS-IS: tagged release v2.16.1 (2025-07-29) does not contain the October 2026 fix for unauthenticated MCP server actions (issue #6757, PR #6889 merged 2026-10-20); deploy a current main build with CODE set, or keep MCP disabled, and get explicit approval before any public deployment",
+    "Release cadence is a risk in itself: no tagged release since 2025-07-29 while main keeps changing, so pinning to a release and tracking main are both maintenance burdens",
+    "Access control is a shared access code, not per-user accounts; anyone with the code can spend your API keys",
+    "Your API keys sit in deployment environment variables; a leaked deployment or fork can expose provider billing",
+    "Hosted SaaS and enterprise pricing are NOT VERIFIED from official text checked 2027-01-01; do not quote prices without checking"
+   ]
+  },
+  {
+   "slug": "privategpt",
+   "name": "PrivateGPT",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "PrivateGPT open source: $0 software cost under Apache-2.0 — you pay for hardware/hosting and the local models you run",
+    "Inference cost: no per-token vendor bill with local models, but GPU/CPU capacity, storage and operations are your cost; sizing figures NOT VERIFIED",
+    "Zylon enterprise platform (deployment, governance, user management, auditability, support): quote-based; pricing NOT VERIFIED, not claimed here",
+    "Hosted/cloud PrivateGPT offering: none verified as of 2027-01-01; treat any hosted claim as NOT VERIFIED"
+   ],
+   "documented_limits": [
+    "Approval caution: approve it only for its narrow scope — private document Q&A/RAG backends; it is not a general assistant, has no consumer app, and the workbench UI is a demonstrator, not the product",
+    "It runs no models itself: you must provision, size and maintain an inference server plus an embedding model, and answer quality is capped by the local models you can afford to run",
+    "No OAuth or organisation management in the open layer (per the project's compatibility table); multi-user governance means building it yourself or buying Zylon",
+    "Web search/fetch and code-execution tools can break the privacy boundary if enabled carelessly; each tool needs an explicit data-flow decision",
+    "Enterprise features (RBAC, LDAP/AD, audit logs, air-gapped operation, support) belong to the commercial Zylon platform; open-core limits must be checked before committing"
    ]
   }
  ]

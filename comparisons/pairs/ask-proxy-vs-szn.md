@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ask Proxy
 
 - Maker: Peacock Parent, Inc.; founder and CEO Christine Landis
 - Type: Hosted SMS/text personal agent; personal and work versions
-- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (845 files, 80 skills)
+- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (889 files, 80 skills)
 - Pricing snapshot: Personal: $29/month billed annually ($348/year), unlimited texting and proactive support (checked 2026-12-29)
 - Documented limits: Texting-first surface: rich documents, code and long-form work need another channel
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (845 files, 80 skills)
+- Reference: [szn reference](../../agents/szn/README.md) (889 files, 80 skills)
 - Pricing snapshot: Unpublished / NOT VERIFIED
 - Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25

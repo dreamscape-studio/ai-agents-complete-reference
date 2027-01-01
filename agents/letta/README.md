@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Letta-specific material: 845 files in total — 10 overview pages, 58 category indexes and 777 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Letta-specific material: 889 files in total — 10 overview pages, 62 category indexes and 817 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -129,6 +129,14 @@ Original, Letta-specific material: 845 files in total — 10 overview pages, 58 
 
 | [writing-and-creativity](writing-and-creativity/README.md) | 10 |
 
+| [coding-and-development](coding-and-development/README.md) | 10 |
+
+| [learning-and-education](learning-and-education/README.md) | 10 |
+
+| [finance-and-budgeting](finance-and-budgeting/README.md) | 10 |
+
+| [travel-and-local-discovery](travel-and-local-discovery/README.md) | 10 |
+
 Measured counts: recount with `find agents/letta -type f | wc -l` from the repository root.
 
 ## Official links
@@ -136,4 +144,4 @@ Measured counts: recount with `find agents/letta -type f | wc -l` from the repos
 - [Official site](https://www.letta.com/)
 - [GitHub repository](https://github.com/letta-ai/letta-code)
 - [Documentation](https://docs.letta.com/llms.txt)
-- [Pricing](https://docs.letta.com/pricing/index.md)
+- [Pricing](https://docs.letta.com/pricing/index.md) — checked 2027-01-01: this URL now resolves to the Letta Code Quickstart with no pricing; current official pricing NOT VERIFIED, snapshot kept

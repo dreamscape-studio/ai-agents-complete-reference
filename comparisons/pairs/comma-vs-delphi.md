@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Comma
 
 - Maker: AFK Inc. per the official GitHub README (App Store seller: AFK AI, Inc.; relationship NOT VERIFIED)
 - Type: Hosted or self-hosted open-source personal/work agent (AGPL-3.0) organised around persistent tasks
-- Reference: [Comma reference](../../agents/comma/README.md) (845 files, 80 skills)
+- Reference: [Comma reference](../../agents/comma/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: $0/month; unlimited chat on the included free model; bring your own key for advanced models
 - Documented limits: Hosted models, background tasks, cloud-computer runtime and storage consume credits; heavy use can exhaust a plan
 - GitHub: [AFK-surf/Comma](https://github.com/AFK-surf/Comma) — 867 stars, 78 forks, AGPL-3.0, measured 2026-12-31 via GitHub API
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Delphi, founded by Dara Ladjevardian
 - Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
-- Reference: [Delphi reference](../../agents/delphi/README.md) (845 files, 80 skills)
+- Reference: [Delphi reference](../../agents/delphi/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
 - Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed

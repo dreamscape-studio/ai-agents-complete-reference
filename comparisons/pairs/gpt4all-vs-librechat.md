@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## GPT4All
 
 - Maker: Nomic AI
 - Type: Free MIT-licensed desktop app, Python SDK and local inference ecosystem for running open-weight LLMs on consumer hardware
-- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (845 files, 80 skills)
+- Reference: [GPT4All reference](../../agents/gpt4all/README.md) (889 files, 80 skills)
 - Pricing snapshot: Snapshot checked 2026-12-28: GPT4All desktop app is free and open source, with no subscription fees or API charges stated on Nomic's official GPT4All page
 - Documented limits: Maintenance appears frozen: latest release v3.10.0 was in February 2025 and the main branch last pushed 2025-05-27; a reported non-maintained maintenance mode statement is NOT VERIFIED from a primary Nomic notice on the official download page
 - GitHub: nomic-ai/gpt4all measured 2026-12-31 on GitHub: 77,332 stars, 8,236 forks, MIT License, not archived, 38 releases; latest release reported as v3.10.0 in February 2025 and last main-branch push reported 2025-05-27
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: LibreChat-AI project; acquired by ClickHouse in November 2025 and stated to remain MIT open source (acquisition reported in December 2026 sources)
 - Type: Self-hosted AI assistant platform unifying cloud and local models with agents, MCP tools, memory and multi-user controls
-- Reference: [LibreChat reference](../../agents/librechat/README.md) (845 files, 80 skills)
+- Reference: [LibreChat reference](../../agents/librechat/README.md) (889 files, 80 skills)
 - Pricing snapshot: Self-hosted software: $0 — free and MIT-licensed, no subscription for the application itself
 - Documented limits: No official hosted plan: installation, updates, backups, TLS and security are the operator's job, and the full stack needs MongoDB plus search/RAG services (Meilisearch, PostgreSQL/pgvector — NOT VERIFIED in this check)
 - GitHub: https://github.com/LibreChat-AI/LibreChat — 48,777 stars and 10,053 forks, measured 2026-12-31; licence: MIT License (GitHub API licence: MIT, measured 2026-12-31)

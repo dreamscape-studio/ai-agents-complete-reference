@@ -2,22 +2,22 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Maverick
 
 - Maker: NOT VERIFIED
 - Type: Hosted messaging-native personal assistant; beta reported
-- Reference: [Maverick reference](../../agents/maverick/README.md) (845 files, 80 skills)
+- Reference: [Maverick reference](../../agents/maverick/README.md) (889 files, 80 skills)
 - Pricing snapshot: No specific public price is published on the official homepage or terms (checked 2026-12-29); terms say fees and billing terms are shown at checkout and vary by region, bundle, and duration
-- Documented limits: NOT VERIFIED
+- Documented limits: Beta status, exact integration catalogue, country availability and free-tier allowances are NOT VERIFIED from a current official pricing page
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
 
 ## Leon
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (845 files, 80 skills)
+- Reference: [Leon reference](../../agents/leon/README.md) (889 files, 80 skills)
 - Pricing snapshot: Leon software: $0, open source under MIT
 - Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
 - GitHub: Official repository leon-ai/leon: 17,802 stars, 1,510 forks, measured 2026-12-31 via GitHub API

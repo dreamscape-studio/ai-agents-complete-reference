@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fambot
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (845 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (889 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Aider-AI (created by Paul Gauthier)
 - Type: Open-source terminal AI pair-programming tool that edits code in a local Git repository using a chosen LLM
-- Reference: [Aider reference](../../agents/aider/README.md) (845 files, 80 skills)
+- Reference: [Aider reference](../../agents/aider/README.md) (889 files, 80 skills)
 - Pricing snapshot: Snapshot checked 2026-12-28: Aider itself is free open-source software under Apache-2.0, with no Aider subscription or seat price found on its official site
 - Documented limits: A capable model is still required: hosted APIs need an account and key, while local models need suitable hardware and context settings
 - GitHub: Aider-AI/aider on GitHub: 50,656 stars and 5,228 forks, Apache License 2.0, measured 2026-12-31

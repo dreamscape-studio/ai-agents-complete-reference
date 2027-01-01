@@ -2,22 +2,22 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Maverick
 
 - Maker: NOT VERIFIED
 - Type: Hosted messaging-native personal assistant; beta reported
-- Reference: [Maverick reference](../../agents/maverick/README.md) (845 files, 80 skills)
+- Reference: [Maverick reference](../../agents/maverick/README.md) (889 files, 80 skills)
 - Pricing snapshot: No specific public price is published on the official homepage or terms (checked 2026-12-29); terms say fees and billing terms are shown at checkout and vary by region, bundle, and duration
-- Documented limits: NOT VERIFIED
+- Documented limits: Beta status, exact integration catalogue, country availability and free-tier allowances are NOT VERIFIED from a current official pricing page
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
 
 ## Delphi
 
 - Maker: Delphi, founded by Dara Ladjevardian
 - Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
-- Reference: [Delphi reference](../../agents/delphi/README.md) (845 files, 80 skills)
+- Reference: [Delphi reference](../../agents/delphi/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
 - Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed

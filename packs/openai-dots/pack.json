@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "openai-dots",
  "name": "OpenAI dots",
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "licence": "MIT",
  "skills": [
   "activity-view-audit-skill",

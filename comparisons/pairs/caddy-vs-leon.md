@@ -2,22 +2,22 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Caddy
 
 - Maker: Caddy Technologies Inc (named in its privacy policy)
 - Type: Hosted messaging assistant; optional iOS/Android management apps
-- Reference: [Caddy reference](../../agents/caddy/README.md) (845 files, 80 skills)
+- Reference: [Caddy reference](../../agents/caddy/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free to use in public beta (checked 2026-12-29)
-- Documented limits: NOT VERIFIED
+- Documented limits: Public-beta reliability: verify calendar changes, drafts and bookings before trusting them
 - GitHub: No official public product repository found as of 2026-12-25. The well-known `caddyserver/caddy` repository is an unrelated web server and must not be cited for this product.
 
 ## Leon
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (845 files, 80 skills)
+- Reference: [Leon reference](../../agents/leon/README.md) (889 files, 80 skills)
 - Pricing snapshot: Leon software: $0, open source under MIT
 - Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
 - GitHub: Official repository leon-ai/leon: 17,802 stars, 1,510 forks, measured 2026-12-31 via GitHub API

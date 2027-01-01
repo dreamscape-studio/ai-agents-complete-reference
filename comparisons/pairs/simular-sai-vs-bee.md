@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Simular Sai
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (845 files, 80 skills)
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (889 files, 80 skills)
 - Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29)
 - Documented limits: Vendor benchmark and efficiency figures are vendor-reported, not independently verified here
 - GitHub: NOT VERIFIED
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Amazon
 - Type: Wearable personal AI (Frontier wristband/clip and Eclipse phone attachment) that transcribes conversations in real time and builds searchable memory, summaries, insights and to-dos
-- Reference: [Bee reference](../../agents/bee/README.md) (845 files, 80 skills)
+- Reference: [Bee reference](../../agents/bee/README.md) (889 files, 80 skills)
 - Pricing snapshot: Bee Basic: free with device — conversation summaries, 14 days of history
 - Documented limits: Recording-consent law is your responsibility; bystanders may not notice the LED in two-party-consent jurisdictions
 - GitHub: No official public product repository found as of 2026-12-31; proprietary hardware and SaaS (Amazon), no open-source licence, no star count claimed

@@ -2,22 +2,22 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Caddy
 
 - Maker: Caddy Technologies Inc (named in its privacy policy)
 - Type: Hosted messaging assistant; optional iOS/Android management apps
-- Reference: [Caddy reference](../../agents/caddy/README.md) (845 files, 80 skills)
+- Reference: [Caddy reference](../../agents/caddy/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free to use in public beta (checked 2026-12-29)
-- Documented limits: NOT VERIFIED
+- Documented limits: Public-beta reliability: verify calendar changes, drafts and bookings before trusting them
 - GitHub: No official public product repository found as of 2026-12-25. The well-known `caddyserver/caddy` repository is an unrelated web server and must not be cited for this product.
 
 ## Simular Sai
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (845 files, 80 skills)
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (889 files, 80 skills)
 - Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29)
 - Documented limits: Vendor benchmark and efficiency figures are vendor-reported, not independently verified here
 - GitHub: NOT VERIFIED

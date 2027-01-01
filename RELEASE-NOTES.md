@@ -1,5 +1,10 @@
 # Release notes
 
+## v21.0.0 — 2027-01-01
+
+Three new complete references (Big-AGI, NextChat with its stale-pin security warning, PrivateGPT), four new categories in every one of the 55 agent references (coding-and-development, learning-and-education, finance-and-budgeting, travel-and-local-discovery), 1485 pairwise comparisons, 55 installable packs, ecosystem references grown to 18, audit fixes (workflow-lint CI gate and count regeneration recorded, oldest pricing snapshots re-verified with no changes, stars re-measured with no drift over 5%), and counts regenerated across README, site, data API and catalog. Catalog 59,266 items, 59,784 files, verify PASS.
+
+
 ## v20.0.0 — 2026-12-31
 
 Three new complete references (Granola, Reclaim, Bee), four new categories in every one of the 52 agent references (search-and-retrieval, task-and-goal-management, email-and-inbox-workflows, writing-and-creativity), 1326 pairwise comparisons, 52 installable packs, audit fixes (stale agent README totals and breakdowns corrected to measured counts with a new verify gate, 2026-W53 digest on site and feed, catalog counts documented, pack/data/pair descriptions made distinct, pricing re-verified 2026-12-31 for 51 of 52 agents with Open Interpreter hosted tiers now former, GitHub stars re-measured for all 16 official repos, ecosystem licences re-verified, non-agent surfaces swept of stale v19 counts), and counts regenerated across README, site, data API and catalog. Catalog 54,146 items, 54,655 files, verify PASS.

@@ -1,9 +1,9 @@
 {
-  "version": "20.0.0",
-  "agents": 52,
-  "agent_dirs": 52,
-  "catalog_items": 54146,
-  "catalog_version": "20.0.0",
+  "version": "21.0.0",
+  "agents": 55,
+  "agent_dirs": 55,
+  "catalog_items": 59266,
+  "catalog_version": "21.0.0",
   "catalog_counts": {
     "skills": 4216,
     "scripts": 1003,
@@ -24,22 +24,22 @@
     "comparisons": 41,
     "worksheets": 60,
     "message-packs": 40,
-    "guides": 41,
+    "guides": 44,
     "capabilities": 78,
-    "agents": 52
+    "agents": 55
   },
-  "tracked_files": 54656,
-  "agent_files_excl_index": 43942,
-  "pairwise_comparisons": 1326,
-  "packs": 52,
-  "pack_skills": 4161,
+  "tracked_files": 59784,
+  "agent_files_excl_index": 48897,
+  "pairwise_comparisons": 1485,
+  "packs": 55,
+  "pack_skills": 4401,
   "skill_quality": {
-    "checked": "2026-12-31",
-    "skills_checked": 8377,
-    "passed": 8377,
+    "checked": "2027-01-01",
+    "skills_checked": 8617,
+    "passed": 8617,
     "failed": 0
   },
-  "site_pages": 57,
-  "sitemap_urls": 57,
-  "stamp_sha256": "94415c0593222831802a9cf792120e0da5733a97162014dcfef6399d7fbd28fe"
+  "site_pages": 60,
+  "sitemap_urls": 60,
+  "stamp_sha256": "d257bd997cde216c4e11564e70acc8e81360b0ef4e5927d5fd3d055302dcded1"
 }

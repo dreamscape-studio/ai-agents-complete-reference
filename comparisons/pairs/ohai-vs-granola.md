@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ohai
 
 - Maker: Ohai.ai (founded by Sheila Lirio Marcelo, previously founder of Care.com); assistant named 'O'
 - Type: Household/family AI assistant; shared-calendar and task-coordination app
-- Reference: [Ohai reference](../../agents/ohai/README.md) (845 files, 80 skills)
+- Reference: [Ohai reference](../../agents/ohai/README.md) (889 files, 80 skills)
 - Pricing snapshot: Free version: $0; reminders, meal planning and lists described as core free features; exact free limits unpublished
 - Documented limits: Shared household calendars and family task coordination are Premium features
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2026-12-31 from [data/agents.json](../../data/agents.json
 
 - Maker: Granola
 - Type: Bot-free AI notepad for meetings that transcribes device audio in the background, enhances your own rough notes, and lets you chat and search across meetings
-- Reference: [Granola reference](../../agents/granola/README.md) (845 files, 80 skills)
+- Reference: [Granola reference](../../agents/granola/README.md) (889 files, 80 skills)
 - Pricing snapshot: Basic: $0/user/month — 30 days of meeting history, AI notes and chat, shared folders, templates, voice typing, Slack, MCP for personal notes from the last 30 days
 - Documented limits: Consent for transcription is your responsibility and varies by jurisdiction; notify participants
 - GitHub: No official public product repository found as of 2026-12-31; proprietary SaaS, no open-source licence, no star count claimed

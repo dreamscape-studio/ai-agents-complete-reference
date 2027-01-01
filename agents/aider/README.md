@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Aider-specific material: 845 files in total — 10 overview pages, 58 category indexes and 777 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Aider-specific material: 889 files in total — 10 overview pages, 62 category indexes and 817 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -132,6 +132,14 @@ Original, Aider-specific material: 845 files in total — 10 overview pages, 58 
 | [email-and-inbox-workflows](email-and-inbox-workflows/README.md) | 10 |
 
 | [writing-and-creativity](writing-and-creativity/README.md) | 10 |
+
+| [coding-and-development](coding-and-development/README.md) | 10 |
+
+| [learning-and-education](learning-and-education/README.md) | 10 |
+
+| [finance-and-budgeting](finance-and-budgeting/README.md) | 10 |
+
+| [travel-and-local-discovery](travel-and-local-discovery/README.md) | 10 |
 
 Measured counts: recount with `find agents/aider -type f | wc -l` from the repository root.
 

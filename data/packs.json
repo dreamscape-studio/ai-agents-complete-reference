@@ -1,6 +1,6 @@
 {
  "schema": "ai-agents-complete-reference/packs@1",
- "count": 52,
+ "count": 55,
  "packs": [
   {
    "agent": "ask-proxy",
@@ -313,6 +313,24 @@
    "name": "Bee",
    "skills": 80,
    "path": "packs/bee/pack.json"
+  },
+  {
+   "agent": "big-agi",
+   "name": "Big-AGI",
+   "skills": 80,
+   "path": "packs/big-agi/pack.json"
+  },
+  {
+   "agent": "nextchat",
+   "name": "NextChat",
+   "skills": 80,
+   "path": "packs/nextchat/pack.json"
+  },
+  {
+   "agent": "privategpt",
+   "name": "PrivateGPT",
+   "skills": 80,
+   "path": "packs/privategpt/pack.json"
   }
  ]
 }

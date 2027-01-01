@@ -2,7 +2,7 @@
  "schema": "ai-agents-complete-reference/pack@1",
  "agent": "poke",
  "name": "Poke",
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "licence": "MIT",
  "skills": [
   "account-connection-sequencing",

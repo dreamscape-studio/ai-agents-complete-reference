@@ -2,11 +2,11 @@
 
 [Repository home](README.md)
 
-Updated 2026-12-31. This reference grows daily: the daily release is a large,
+Updated 2027-01-01. This reference grows daily: the daily release is a large,
 deep wave, and verified fixes to published surfaces publish immediately
 as patches. Direction, in order:
 
-1. More personal agents, each expanded to the same depth as the current 52.
+1. More personal agents, each expanded to the same depth as the current 55.
 2. Deeper skills: worked examples, failure modes, verification, safety.
 3. Fresher pricing/limits snapshots with dated sources and change alerts.
 4. Better tooling: agentref CLI, quality gates, data API, cost calculator.

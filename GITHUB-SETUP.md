@@ -7,17 +7,17 @@ word in the description and at the top of the README.
 - Display name: AI Agents - Complete - Reference
 - Licence: MIT (Copyright (c) 2026 DreamScape) for original material;
   collected items keep their licences in ATTRIBUTION.md
-- Description (v20.0.0 published numbers, applied 2026-12-31): AI Agents - Complete -
+- Description (v21.0.0 published numbers, applied 2027-01-01): AI Agents - Complete -
   Reference: the complete unofficial reference for personal AI agents —
-  Muse plus 52 agent references, 4216 skills, 1022 prompts, 1132
+  Muse plus 55 agent references, 4216 skills, 1022 prompts, 1132
   templates, 1003 safe scripts, 143 bundles, playbooks, checklists,
   glossaries, decision trees, rubrics, connector guides and workflows,
-  with a searchable catalog of 54,146 items. MIT.
+  with a searchable catalog of 59,266 items. MIT.
 - Topics: ai-agents, personal-agent, muse, ai-agent, agent-skills, skills, templates, scripts, prompts, playbooks, checklists, automation, productivity, ai-tools, reference, bundles, prompt-engineering, catalog
 - Social preview image: upload `assets/social-preview.png` (1280x640)
   under Settings -> General -> Social preview.
 - Banner: `assets/banner.svg` is linked at the top of the README.
-- Release: latest published tag `v20.0.0`, title `v20.0.0 — 52 agents: Granola, Reclaim, Bee added`, notes from RELEASE-NOTES.md. A pushed VERSION
+- Release: latest published tag `v21.0.0`, title `v21.0.0 — 55 agents: Big-AGI, NextChat, PrivateGPT added`, notes from RELEASE-NOTES.md. A pushed VERSION
   without its matching GitHub Release (marked Latest) is an incomplete
   release; `scripts/dev/verify_repo.py` gates on this.
 - GitHub Pages (catalog site): Settings -> Pages -> Build and deployment
