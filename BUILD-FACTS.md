@@ -1,6 +1,6 @@
 # BUILD-FACTS — generated, do not hand-edit
 
-Stamp (sha256 of VERSION+catalog.json+data/agents.json): `26d7364fed8a45e900bf585988e1fbdef9e519b466eeb9a1c8792b570674f722`
+Stamp (sha256 of VERSION+catalog.json+data/agents.json): `02bf8e6311d66e17daa245e32673a0febd534713eb08e79b6e3868378d79e5bf`
 If the stamp no longer matches the tree, this file is stale: regenerate
 with `facts_gate.py generate` and re-check every surface that quotes a number.
 
