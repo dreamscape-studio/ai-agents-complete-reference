@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Delphi
 
 - Maker: Delphi, founded by Dara Ladjevardian
 - Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
-- Reference: [Delphi reference](../../agents/delphi/README.md) (889 files, 80 skills)
+- Reference: [Delphi reference](../../agents/delphi/README.md) (933 files, 80 skills)
 - Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
 - Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: NextChat (ChatGPTNextWeb)
 - Type: Open-source multi-provider AI chat client for web, desktop and mobile: one-click or Docker deployment with your own API keys, prompt masks, plugins, artifacts and optional MCP — with a stale-release security warning (see limits)
-- Reference: [NextChat reference](../../agents/nextchat/README.md) (889 files, 80 skills)
+- Reference: [NextChat reference](../../agents/nextchat/README.md) (933 files, 80 skills)
 - Pricing snapshot: Open-source self-deployment: $0 software cost under MIT — you pay for hosting (for example Vercel/Docker) and your own provider API usage
 - Documented limits: DO NOT DEPLOY AS-IS: tagged release v2.16.1 (2025-07-29) does not contain the October 2026 fix for unauthenticated MCP server actions (issue #6757, PR #6889 merged 2026-10-20); deploy a current main build with CODE set, or keep MCP disabled, and get explicit approval before any public deployment
 - GitHub: https://github.com/ChatGPTNextWeb/NextChat — 88,968 stars and 58,026 forks, measured 2027-01-01; licence: MIT; latest tagged release v2.16.1 (2025-07-29), which is STALE relative to main: the unauthenticated-MCP fix merged to main on 2026-10-20 (PR #6889, hardened by PR #6921) is in no tagged release as of 2027-01-01

@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## OpenClaw
 
 - Maker: OpenClaw project / OpenClaw Foundation (originally created by Peter Steinberger per secondary sources)
 - Type: Open-source, self-hosted personal-agent platform (MIT)
-- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (889 files, 80 skills)
+- Reference: [OpenClaw reference](../../agents/openclaw/README.md) (933 files, 80 skills)
 - Pricing snapshot: OpenClaw software: $0 under the MIT licence
 - Documented limits: You own installation, updates, configuration, backups and security hardening
 - GitHub: [openclaw/openclaw](https://github.com/openclaw/openclaw) — 397,161 stars, 83,330 forks, MIT, measured 2026-12-31 via GitHub API
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (889 files, 80 skills)
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (933 files, 80 skills)
 - Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29)
 - Documented limits: Vendor benchmark and efficiency figures are vendor-reported, not independently verified here
 - GitHub: NOT VERIFIED

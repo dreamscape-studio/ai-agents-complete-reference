@@ -2,7 +2,7 @@
 
 [Repository home](../README.md)
 
-One-command installable skill pack per agent: 55 packs, 4,401 original MIT skills in total, checked 2027-01-01. Install with `python3 tools/agentref.py install <agent> --target ./agent-skills`; the installer never overwrites existing files unless `--force` is given.
+One-command installable skill pack per agent: 58 packs, 4,641 original MIT skills in total, checked 2027-01-02. Install with `python3 tools/agentref.py install <agent> --target ./agent-skills`; the installer never overwrites existing files unless `--force` is given.
 
 | Pack | Skills | Install |
 |---|---:|---|
@@ -63,3 +63,6 @@ One-command installable skill pack per agent: 55 packs, 4,401 original MIT skill
 | [PrivateGPT](privategpt/README.md) | 80 | `python3 tools/agentref.py install privategpt --target ./agent-skills` |
 
 Machine-readable index: [data/packs.json](../data/packs.json). Use-case packs: [use-cases](use-cases/README.md).
+| [OpenHands](openhands/README.md) | 80 | `python3 tools/agentref.py install openhands --target ./agent-skills` |
+| [AutoGPT](autogpt/README.md) | 80 | `python3 tools/agentref.py install autogpt --target ./agent-skills` |
+| [CrewAI](crewai/README.md) | 80 | `python3 tools/agentref.py install crewai --target ./agent-skills` |

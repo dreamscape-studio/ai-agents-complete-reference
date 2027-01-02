@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## OpenAI dots
 
 - Maker: OpenAI
 - Type: Hosted always-on personal agent inside ChatGPT, with its own cloud computer and browser
-- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (889 files, 80 skills)
+- Reference: [OpenAI dots reference](../../agents/openai-dots/README.md) (933 files, 80 skills)
 - Pricing snapshot: Dots are not sold standalone; one dot is included with ChatGPT Plus at $20/month billed monthly, 18+ in supported regions, rollout may not have reached every eligible account (checked 2026-12-29)
 - Documented limits: Dots can still make mistakes; OpenAI itself says to review consequential work
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed. An unrelated third-party repository also named "dots" exists and is not OpenAI's product
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: LocalAI community (mudler)
 - Type: Self-hosted open-source AI engine and personal/team assistant with saved agents, chats, files and multimodal models on your own hardware behind OpenAI/Anthropic-compatible APIs
-- Reference: [LocalAI reference](../../agents/localai/README.md) (889 files, 80 skills)
+- Reference: [LocalAI reference](../../agents/localai/README.md) (933 files, 80 skills)
 - Pricing snapshot: Software: $0 — free and open source under MIT; no paid or hosted plan found on the official site or repository (checked 2026-12-30; hosted pricing NOT VERIFIED)
 - Documented limits: More an engine and platform than a turnkey consumer assistant: setup and model choice are on you
 - GitHub: https://github.com/mudler/LocalAI — 51,246 stars and 4,761 forks, measured 2026-12-31; licence: MIT for the LocalAI code, model weights and backends under their own licences

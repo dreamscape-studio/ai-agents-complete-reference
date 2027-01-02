@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fambot
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (889 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (933 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: Rene Labs LLC per current official Terms/Privacy (earlier store material names other entities; relationship NOT VERIFIED)
 - Type: Hosted messaging personal agent, currently positioned as a personal health/life-planning agent
-- Reference: [Rene reference](../../agents/rene/README.md) (889 files, 80 skills)
+- Reference: [Rene reference](../../agents/rene/README.md) (933 files, 80 skills)
 - Pricing snapshot: Free to start, no credit card required (homepage)
 - Documented limits: Paid pricing, free limits, credits and entitlements are not clearly published on the official website
 - GitHub: No official public product repository found as of 2026-12-25

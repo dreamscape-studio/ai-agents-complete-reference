@@ -120,6 +120,11 @@ Scripts are local planning/measurement helpers only; they do not call Town, need
 | Playbooks | 8 | 18 | [playbooks/README.md](playbooks/README.md) |
 | Troubleshooting | 8 | 18 | [troubleshooting/README.md](troubleshooting/README.md) |
 
+| [health-and-wellbeing](health-and-wellbeing/README.md) | 10 |
+| [home-and-family](home-and-family/README.md) | 10 |
+| [shopping-and-errands](shopping-and-errands/README.md) | 10 |
+| [social-and-community](social-and-community/README.md) | 10 |
+
 ## Official links
 
 - [Product](https://www.town.com/lp/ai-assistant-for-work)
@@ -134,6 +139,6 @@ Scripts are local planning/measurement helpers only; they do not call Town, need
 [support](support/README.md) — 10 items each plus indexes, written for
 Town's documented shape and tied to its existing skills.
 
-All 62 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.
+All 66 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.
 
 After later daily expansions this section has since grown to 889 files (measured 2027-01-01); totals quoted above are the dated expansion snapshot.

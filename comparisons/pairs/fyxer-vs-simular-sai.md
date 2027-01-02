@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fyxer
 
 - Maker: Fyxer AI Limited (official information page lists founders Richard Hollingsworth, Archie Hollingsworth, and Matthew Ffrench; launch 2024)
 - Type: Hosted AI assistant across email, chat, calendar, and meetings; works inside Gmail/Outlook rather than replacing them
-- Reference: [Fyxer reference](../../agents/fyxer/README.md) (889 files, 80 skills)
+- Reference: [Fyxer reference](../../agents/fyxer/README.md) (933 files, 80 skills)
 - Pricing snapshot: Free: $0, 400 credits/month, 3 personal Spaces; metered actions pause when credits run out (checked 2026-12-29)
 - Documented limits: Shared/group mailboxes (info@, sales@, Microsoft 365 shared mailboxes, Google Groups) are not supported; it connects to one person's inbox and calendar
 - GitHub: No official public product repository found as of 2026-12-25, so no star count is given
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: NOT VERIFIED
 - Type: Hosted computer-use agent / autonomous computer, plus Sai API for developers
-- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (889 files, 80 skills)
+- Reference: [Simular Sai reference](../../agents/simular-sai/README.md) (933 files, 80 skills)
 - Pricing snapshot: Explore: $0, daily credit allowance, limited cloud Windows computer access, create/test workflows, community support (checked 2026-12-29)
 - Documented limits: Vendor benchmark and efficiency figures are vendor-reported, not independently verified here
 - GitHub: NOT VERIFIED

@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Fyxer
 
 - Maker: Fyxer AI Limited (official information page lists founders Richard Hollingsworth, Archie Hollingsworth, and Matthew Ffrench; launch 2024)
 - Type: Hosted AI assistant across email, chat, calendar, and meetings; works inside Gmail/Outlook rather than replacing them
-- Reference: [Fyxer reference](../../agents/fyxer/README.md) (889 files, 80 skills)
+- Reference: [Fyxer reference](../../agents/fyxer/README.md) (933 files, 80 skills)
 - Pricing snapshot: Free: $0, 400 credits/month, 3 personal Spaces; metered actions pause when credits run out (checked 2026-12-29)
 - Documented limits: Shared/group mailboxes (info@, sales@, Microsoft 365 shared mailboxes, Google Groups) are not supported; it connects to one person's inbox and calendar
 - GitHub: No official public product repository found as of 2026-12-25, so no star count is given
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: Louis Grenard (@grenlouis), started 2017, first open-source release 2019
 - Type: Open-source, self-hosted personal AI assistant with its own agent loop (MIT)
-- Reference: [Leon reference](../../agents/leon/README.md) (889 files, 80 skills)
+- Reference: [Leon reference](../../agents/leon/README.md) (933 files, 80 skills)
 - Pricing snapshot: Leon software: $0, open source under MIT
 - Documented limits: Leon Desktop 2.0 is explicitly pre-alpha; interfaces and behaviour may change
 - GitHub: Official repository leon-ai/leon: 17,802 stars, 1,510 forks, measured 2026-12-31 via GitHub API

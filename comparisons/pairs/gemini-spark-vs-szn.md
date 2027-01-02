@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Gemini Spark
 
 - Maker: Google
 - Type: Managed cloud personal agent inside the Gemini app (mobile, Mac, web)
-- Reference: [Gemini Spark reference](../../agents/gemini-spark/README.md) (889 files, 80 skills)
+- Reference: [Gemini Spark reference](../../agents/gemini-spark/README.md) (933 files, 80 skills)
 - Pricing snapshot: Tasks in Gemini (successor to Gemini Spark) is free of charge; Google stated on 2026-12-14 that everyday tasks were already free in 190+ countries (checked 2026-12-29)
 - Documented limits: Up to 15 tasks running at a given time; a schedule will not run while 15 are already running.
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: Nomadic Futures, Inc. (associated with Nikhil Gupta, formerly of Apple Siri / Apple Intelligence); pronounced 'season'
 - Type: Hosted messaging-first personal assistant/agent, early preview / invitation-gated in sources checked
-- Reference: [szn reference](../../agents/szn/README.md) (889 files, 80 skills)
+- Reference: [szn reference](../../agents/szn/README.md) (933 files, 80 skills)
 - Pricing snapshot: Unpublished / NOT VERIFIED
 - Documented limits: Platform risk: iMessage has no public agent API and Apple has restricted third-party iMessage services before; connection method is not publicly documented
 - GitHub: No official public product repository found as of 2026-12-25

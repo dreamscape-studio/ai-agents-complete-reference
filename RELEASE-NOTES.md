@@ -1,5 +1,9 @@
 # Release notes
 
+## v22.0.0 — 2027-01-02
+
+Three new complete references (OpenHands, AutoGPT with its Polyform Shield/MIT licence split, CrewAI), four new categories in every one of the 58 agent references (health-and-wellbeing, home-and-family, shopping-and-errands, social-and-community), 1653 pairwise comparisons, 58 installable packs, ecosystem references grown to 21, audit fix (stale site agent-count stat corrected), and counts regenerated across README, site, data API and catalog. Catalog 64,659 items, 65,185 files, verify PASS.
+
 ## v21.0.0 — 2027-01-01
 
 Three new complete references (Big-AGI, NextChat with its stale-pin security warning, PrivateGPT), four new categories in every one of the 55 agent references (coding-and-development, learning-and-education, finance-and-budgeting, travel-and-local-discovery), 1485 pairwise comparisons, 55 installable packs, ecosystem references grown to 18, audit fixes (workflow-lint CI gate and count regeneration recorded, oldest pricing snapshots re-verified with no changes, stars re-measured with no drift over 5%), and counts regenerated across README, site, data API and catalog. Catalog 59,266 items, 59,784 files, verify PASS.

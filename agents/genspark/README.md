@@ -86,6 +86,11 @@ Original Genspark-specific material on deliverable production, credit budgeting 
 
 Total expanded items before the 2026-12-25 expansion below: 282, plus 18 category index files, alongside the 10 overview pages above. Pricing is never invented in the library: plan figures cite the dated snapshot in [pricing-and-limits.md](pricing-and-limits.md), Team pricing remains NOT VERIFIED because official pages conflicted, and in-product pricing wins.
 
+| [health-and-wellbeing](health-and-wellbeing/README.md) | 10 |
+| [home-and-family](home-and-family/README.md) | 10 |
+| [shopping-and-errands](shopping-and-errands/README.md) | 10 |
+| [social-and-community](social-and-community/README.md) | 10 |
+
 ## Official links
 
 - [Homepage](https://www.genspark.ai/)
@@ -126,4 +131,4 @@ Original, unofficial, MIT-licensed expansion for Genspark: 215 new content items
 [support](support/README.md) — 10 items each plus indexes, written for
 Genspark's documented shape and tied to its existing skills.
 
-All 62 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.
+All 66 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.

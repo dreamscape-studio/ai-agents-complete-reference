@@ -1,6 +1,6 @@
 {
  "schema": "ai-agents-complete-reference/use-case-packs@1",
- "checked": "2026-12-31",
+ "checked": "2027-01-02",
  "packs": [
   {
    "slug": "inbox-zero",

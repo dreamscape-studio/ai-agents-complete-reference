@@ -62,7 +62,7 @@ Full pricing and limits: [pricing-and-limits.md](pricing-and-limits.md).
 
 ## Expanded reference library
 
-Original, Ollama-specific material: 889 files in total — 10 overview pages, 62 category indexes and 817 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
+Original, Ollama-specific material: 933 files in total — 10 overview pages, 66 category indexes and 857 library items. Illustrative examples and case studies are labelled as such; unconfirmed claims are marked NOT VERIFIED.
 
 | Category | Items |
 |---|---:|
@@ -140,6 +140,11 @@ Original, Ollama-specific material: 889 files in total — 10 overview pages, 62
 | [finance-and-budgeting](finance-and-budgeting/README.md) | 10 |
 
 | [travel-and-local-discovery](travel-and-local-discovery/README.md) | 10 |
+
+| [health-and-wellbeing](health-and-wellbeing/README.md) | 10 |
+| [home-and-family](home-and-family/README.md) | 10 |
+| [shopping-and-errands](shopping-and-errands/README.md) | 10 |
+| [social-and-community](social-and-community/README.md) | 10 |
 
 Measured counts: recount with `find agents/ollama -type f | wc -l` from the repository root.
 

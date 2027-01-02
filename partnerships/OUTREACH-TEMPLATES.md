@@ -33,7 +33,7 @@ self-submission, disclosed as such.
 One entry in **[Section]**, placed [alphabetically / per your format]:
 
 - AI Agents - Complete - Reference — unofficial, MIT-licensed reference
-  for personal AI agents: Muse plus 52 agent references, 4,216
+  for personal AI agents: Muse plus 58 agent references, 4,216
   SKILL.md skills, 1,022 prompts, 1,132 templates, 1,003 scripts, and a
   searchable catalog of 54,146 items. Claims are dated snapshots from
   public sources, with NOT VERIFIED marked where unconfirmed. It is not
@@ -59,7 +59,7 @@ self-submission.
 Project: AI Agents - Complete - Reference
 Repository: https://github.com/dreamscape-studio/ai-agents-complete-reference
 What it is: an unofficial, MIT-licensed reference for personal AI
-agents (Muse plus 52 agents), with 4,216 SKILL.md skills, 1,022
+agents (Muse plus 58 agents), with 4,216 SKILL.md skills, 1,022
 prompts, 1,132 templates, 1,003 scripts, and a searchable catalog of
 54,146 items. Dated, sourced, NOT VERIFIED where unconfirmed.
 Suggested category: [existing category name]

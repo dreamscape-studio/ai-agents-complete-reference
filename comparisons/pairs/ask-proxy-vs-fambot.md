@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ask Proxy
 
 - Maker: Peacock Parent, Inc.; founder and CEO Christine Landis
 - Type: Hosted SMS/text personal agent; personal and work versions
-- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (889 files, 80 skills)
+- Reference: [Ask Proxy reference](../../agents/ask-proxy/README.md) (933 files, 80 skills)
 - Pricing snapshot: Personal: $29/month billed annually ($348/year), unlimited texting and proactive support (checked 2026-12-29)
 - Documented limits: Texting-first surface: rich documents, code and long-form work need another channel
 - GitHub: No official public product repository found as of 2026-12-25; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: Fambot (founded by David Reich, Greg Karlin and Jason Morrow; publicly launched 2026-09-01)
 - Type: Family-logistics AI assistant for parents; email/calendar reader with daily text digest. Beta product
-- Reference: [Fambot reference](../../agents/fambot/README.md) (889 files, 80 skills)
+- Reference: [Fambot reference](../../agents/fambot/README.md) (933 files, 80 skills)
 - Pricing snapshot: Current: free while in beta, $0, no credit card required
 - Documented limits: Beta product launched September 2026; pricing, limits and features can change before general availability
 - GitHub: No official public product repository found as of 2026-12-25

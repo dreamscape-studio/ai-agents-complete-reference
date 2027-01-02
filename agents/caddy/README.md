@@ -63,6 +63,11 @@ Caddy is a personal AI assistant you text rather than a separate app you keep op
 
 Category folders in this section (skills, prompts, templates, scripts, bundles, examples, checklists, glossaries, decision-trees, rubrics, playbooks, case-studies, comparisons, troubleshooting, message-packs, study-plans, interview-kits, worksheets) each carry their own `README.md` index linking every item.
 
+| [health-and-wellbeing](health-and-wellbeing/README.md) | 10 |
+| [home-and-family](home-and-family/README.md) | 10 |
+| [shopping-and-errands](shopping-and-errands/README.md) | 10 |
+| [social-and-community](social-and-community/README.md) | 10 |
+
 ## Official links
 
 - [Homepage](https://caddy.app/)
@@ -94,4 +99,4 @@ After the 2026-12-25 expansion this section contained 625 files; it has since gr
 [support](support/README.md) — 10 items each plus indexes, written for
 Caddy's documented shape and tied to its existing skills.
 
-All 62 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.
+All 66 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.

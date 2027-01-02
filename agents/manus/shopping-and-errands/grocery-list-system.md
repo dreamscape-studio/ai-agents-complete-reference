@@ -1,0 +1,37 @@
+# Manus — Grocery list system (shopping-and-errands)
+
+[Manus overview](../README.md) | [All agents](../../README.md) | [Repository home](../../../README.md)
+
+## Why this matters for Manus
+
+Manus is hosted general-purpose autonomous task agent with cloud computer/sandbox, desktop app and API. This shopping-and-errands guide is written for that shape and ties directly to your cloud browser task scoping work: use the documented surface, not a demo. Checked 2027-01-02; unconfirmed product claims are marked NOT VERIFIED.
+
+## Inputs
+
+- Your current cloud browser task scoping setup and one recent real example
+- The outcome you want, with a date and a cost or time ceiling
+- What must never happen without your explicit approval
+
+## Steps
+
+1. Build the list from the meal plan.
+2. Group by store section to cut time.
+3. Mark substitutes you accept in advance.
+4. Review the receipt against the list once.
+
+## Approval gate
+
+Spending, sending in your name, deleting data or changing accounts waits for your explicit yes. Specific caution: credit system with no fixed published per-task price; cost predictability is weak.
+
+## Evidence of done
+
+- The grocery list system artefact itself (list, table, log or test result), saved and dated
+- Numbers measured on your own setup, not copied from a demo
+- Open questions and NOT VERIFIED items named, with a review owner and date
+
+## Limits
+
+- Credit system with no fixed published per-task price; cost predictability is weak
+- Free tier uses a lighter model with low concurrency/automation caps
+- 2026 ownership disruption, including a reported data backup/deletion window during the Meta unwind — continuity risk
+- Vendor claims are documented claims, not independent tests.

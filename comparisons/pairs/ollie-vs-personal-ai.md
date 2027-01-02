@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Ollie
 
 - Maker: Confabulation Corporation
 - Type: Hosted text-message family/personal assistant — SHUT DOWN effective 2026-11-06
-- Reference: [Ollie reference](../../agents/ollie/README.md) (889 files, 80 skills)
+- Reference: [Ollie reference](../../agents/ollie/README.md) (933 files, 80 skills)
 - Pricing snapshot: No current price: Ollie shut down on 2026-11-06; billing was to be cancelled with refunds for partial/unused months
 - Documented limits: Service is closed; it cannot be adopted as a current product
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: Human AI Labs, Inc. (founded 2020 by Suman Kanuganti, Sharon Zhang and Kristie Kaiser)
 - Type: Identity-bound AI memory and personal-intelligence platform: a personal model trained on your own messages and documents, now positioned mainly as MODEL-4 infrastructure for telecom operators
-- Reference: [Personal.ai reference](../../agents/personal-ai/README.md) (889 files, 80 skills)
+- Reference: [Personal.ai reference](../../agents/personal-ai/README.md) (933 files, 80 skills)
 - Pricing snapshot: Official pricing page published no consumer plans or prices in the latest available copy (crawled 2026-12-17; live status NOT VERIFIED on 2026-12-31); MODEL-4 pricing is sales-led and current terms are NOT VERIFIED
 - Documented limits: No transparent self-serve pricing: the official pricing page publishes no consumer plans; buying is sales-led
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed

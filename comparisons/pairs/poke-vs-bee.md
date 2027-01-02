@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Poke
 
 - Maker: The Interaction Company of California Inc.; acquired by Cognition in July 2026 per Cognition/press reporting
 - Type: Hosted messaging-native personal assistant; no separate app required for the core experience
-- Reference: [Poke reference](../../agents/poke/README.md) (889 files, 80 skills)
+- Reference: [Poke reference](../../agents/poke/README.md) (933 files, 80 skills)
 - Pricing snapshot: Free: $0/month, no credit card; connect apps/email/calendar; small usage allowance, then a lighter mode until refill
 - Documented limits: Free/Pro allowances are not published as exact numeric quotas; after the allowance Poke continues in a lighter/slower mode
 - GitHub: No official public product repository found as of 2026-12-25
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: Amazon
 - Type: Wearable personal AI (Frontier wristband/clip and Eclipse phone attachment) that transcribes conversations in real time and builds searchable memory, summaries, insights and to-dos
-- Reference: [Bee reference](../../agents/bee/README.md) (889 files, 80 skills)
+- Reference: [Bee reference](../../agents/bee/README.md) (933 files, 80 skills)
 - Pricing snapshot: Bee Basic: free with device — conversation summaries, 14 days of history
 - Documented limits: Recording-consent law is your responsibility; bystanders may not notice the LED in two-party-consent jurisdictions
 - GitHub: No official public product repository found as of 2026-12-31; proprietary hardware and SaaS (Amazon), no open-source licence, no star count claimed

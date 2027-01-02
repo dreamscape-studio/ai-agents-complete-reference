@@ -84,6 +84,11 @@ Original material written for Grok Bot's specific shape: named Bots, one persist
 | Interview kits | 5 | [interview-kits/README.md](interview-kits/README.md) |
 | Worksheets | 8 | [worksheets/README.md](worksheets/README.md) |
 
+| [health-and-wellbeing](health-and-wellbeing/README.md) | 10 |
+| [home-and-family](home-and-family/README.md) | 10 |
+| [shopping-and-errands](shopping-and-errands/README.md) | 10 |
+| [social-and-community](social-and-community/README.md) | 10 |
+
 ## Official links
 
 - [Product/subscription page](https://grok.com/subscription/grokbot)
@@ -127,4 +132,4 @@ Original, unofficial, MIT-licensed expansion for Grok Bot: 215 new content items
 [support](support/README.md) — 10 items each plus indexes, written for
 Grok Bot's documented shape and tied to its existing skills.
 
-All 62 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.
+All 66 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.

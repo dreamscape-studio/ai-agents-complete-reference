@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Delphi
 
 - Maker: Delphi, founded by Dara Ladjevardian
 - Type: Hosted Digital Mind: an expert digital twin and public knowledge network reached by chat and voice
-- Reference: [Delphi reference](../../agents/delphi/README.md) (889 files, 80 skills)
+- Reference: [Delphi reference](../../agents/delphi/README.md) (933 files, 80 skills)
 - Pricing snapshot: Free: $0; 1M training words, network chat/voice, Discover, Insights, 40+ languages
 - Documented limits: Primarily an audience-facing representation of a person, not a general task-performing personal assistant
 - GitHub: No official public product repository verified as of 2026-12-27; no star count claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: Big-AGI (enricoros)
 - Type: Open-source multi-model AI workspace for experts: switch models mid-chat with your own API keys or local servers, compare models side by side in Beam, and self-host or use the hosted free/Pro tiers
-- Reference: [Big-AGI reference](../../agents/big-agi/README.md) (889 files, 80 skills)
+- Reference: [Big-AGI reference](../../agents/big-agi/README.md) (933 files, 80 skills)
 - Pricing snapshot: Big-AGI Open (self-host): $0 software cost under MIT — you pay only for your infrastructure and model API usage
 - Documented limits: Approval caution: before self-hosting for a team, update to v2.2.0 or later and rotate any server-side vendor keys used on versions before 2.1.2, per the project's own security advisory GHSA-ch4v-7g48-395f
 - GitHub: https://github.com/enricoros/big-AGI — 7,193 stars and 1,614 forks, measured 2027-01-01; licence: MIT; latest release v2.2.0 (2026-12-23). Vendor model counts vary between the repo description and README, so the exact supported-model count is NOT VERIFIED here

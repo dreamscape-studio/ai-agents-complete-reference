@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Jan
 
 - Maker: Menlo Research
 - Type: Open-source local-first desktop AI assistant and model runner (Apache-2.0)
-- Reference: [Jan reference](../../agents/jan/README.md) (889 files, 80 skills)
+- Reference: [Jan reference](../../agents/jan/README.md) (933 files, 80 skills)
 - Pricing snapshot: Jan desktop app: $0, open source; no paid desktop tier verified
 - Documented limits: Local quality and speed are bounded by RAM, GPU, storage and quantisation; README guidance: 8GB RAM for 3B models, 16GB for 7B, 32GB for 13B on macOS
 - GitHub: Official repository janhq/jan: 46,975 stars, 3,404 forks, measured 2026-12-31 via GitHub API
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: LocalAI community (mudler)
 - Type: Self-hosted open-source AI engine and personal/team assistant with saved agents, chats, files and multimodal models on your own hardware behind OpenAI/Anthropic-compatible APIs
-- Reference: [LocalAI reference](../../agents/localai/README.md) (889 files, 80 skills)
+- Reference: [LocalAI reference](../../agents/localai/README.md) (933 files, 80 skills)
 - Pricing snapshot: Software: $0 — free and open source under MIT; no paid or hosted plan found on the official site or repository (checked 2026-12-30; hosted pricing NOT VERIFIED)
 - Documented limits: More an engine and platform than a turnkey consumer assistant: setup and model choice are on you
 - GitHub: https://github.com/mudler/LocalAI — 51,246 stars and 4,761 forks, measured 2026-12-31; licence: MIT for the LocalAI code, model weights and backends under their own licences

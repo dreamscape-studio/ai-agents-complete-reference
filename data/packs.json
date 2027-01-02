@@ -1,6 +1,6 @@
 {
  "schema": "ai-agents-complete-reference/packs@1",
- "count": 55,
+ "count": 58,
  "packs": [
   {
    "agent": "ask-proxy",
@@ -331,6 +331,24 @@
    "name": "PrivateGPT",
    "skills": 80,
    "path": "packs/privategpt/pack.json"
+  },
+  {
+   "agent": "openhands",
+   "name": "OpenHands",
+   "skills": 80,
+   "path": "packs/openhands/pack.json"
+  },
+  {
+   "agent": "autogpt",
+   "name": "AutoGPT",
+   "skills": 80,
+   "path": "packs/autogpt/pack.json"
+  },
+  {
+   "agent": "crewai",
+   "name": "CrewAI",
+   "skills": 80,
+   "path": "packs/crewai/pack.json"
   }
  ]
 }

@@ -46,6 +46,11 @@ Fyxer is a hosted AI assistant for work conversations: it connects to a person's
 - [Prompts](prompts.md), [Templates](templates.md), [Checklists](checklists.md), [Safety and privacy](safety-and-privacy.md), [Sources](sources.md)
 - Item libraries in this folder: `skills/`, `prompts/`, `templates/`, `scripts/`, `bundles/`, `examples/`, `checklists/`, `glossaries/`, `decision-trees/`, `rubrics/`, `playbooks/`, `case-studies/`, `comparisons/`, `troubleshooting/`, `message-packs/`, `study-plans/`, `interview-kits/`, `worksheets/` — each with its own README index.
 
+| [health-and-wellbeing](health-and-wellbeing/README.md) | 10 |
+| [home-and-family](home-and-family/README.md) | 10 |
+| [shopping-and-errands](shopping-and-errands/README.md) | 10 |
+| [social-and-community](social-and-community/README.md) | 10 |
+
 ## Official links
 - [Homepage](https://www.fyxer.com/) — NOT VERIFIED as a fetched page in this check; domain confirmed via official pages below
 - [Pricing](https://www.fyxer.com/pricing)
@@ -87,4 +92,4 @@ Original, unofficial, MIT-licensed expansion for Fyxer: 215 new content items pl
 [support](support/README.md) — 10 items each plus indexes, written for
 Fyxer's documented shape and tied to its existing skills.
 
-All 62 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.
+All 66 categories in this reference, including the v20.0.0 additions [search-and-retrieval](search-and-retrieval/README.md), [task-and-goal-management](task-and-goal-management/README.md), [email-and-inbox-workflows](email-and-inbox-workflows/README.md) and [writing-and-creativity](writing-and-creativity/README.md), are indexed in their own folders.

@@ -2,13 +2,13 @@
 
 [All pairwise comparisons](README.md) · [Repository home](../../README.md)
 
-Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
+Dated snapshot checked 2027-01-02 from [data/agents.json](../../data/agents.json). NOT VERIFIED where unconfirmed. This page compares documented facts only; it is not a hands-on benchmark.
 
 ## Boardy
 
 - Maker: NOT VERIFIED
 - Type: Closed AI introduction service reached by message, email, and optional call; no public product API found (NOT VERIFIED as a formal statement — no official API/SDK page was found on 2026-12-25)
-- Reference: [Boardy reference](../../agents/boardy/README.md) (889 files, 80 skills)
+- Reference: [Boardy reference](../../agents/boardy/README.md) (933 files, 80 skills)
 - Pricing snapshot: Free: talking to Boardy and receiving introductions cost nothing (checked 2026-12-29)
 - Documented limits: You do not browse profiles or pick matches; Boardy decides fit, and the right person may not be in its network yet
 - GitHub: No official public product repository found as of 2026-12-25; no star count is claimed
@@ -17,7 +17,7 @@ Dated snapshot checked 2027-01-01 from [data/agents.json](../../data/agents.json
 
 - Maker: Zylon
 - Type: Open-source private AI API layer for local models: document ingestion, retrieval with citations (RAG), tools, MCP connectors and database/CSV access behind a Claude-style messages API — a developer backend, not a general-purpose assistant
-- Reference: [PrivateGPT reference](../../agents/privategpt/README.md) (889 files, 80 skills)
+- Reference: [PrivateGPT reference](../../agents/privategpt/README.md) (933 files, 80 skills)
 - Pricing snapshot: PrivateGPT open source: $0 software cost under Apache-2.0 — you pay for hardware/hosting and the local models you run
 - Documented limits: Approval caution: approve it only for its narrow scope — private document Q&A/RAG backends; it is not a general assistant, has no consumer app, and the workbench UI is a demonstrator, not the product
 - GitHub: https://github.com/zylon-ai/private-gpt — 57,706 stars and 7,648 forks, measured 2027-01-01; licence: Apache-2.0; latest release v1.0.1 (2026-06-18)

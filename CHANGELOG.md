@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [22.0.0] - 2027-01-02
+
+- Three new complete personal-agent references: OpenHands (MIT open-source coding-agent platform by All Hands AI, 96,844 GitHub stars measured 2027-01-02, v1.57.0; Teams $500/month for 10 self-hosted users), AutoGPT (hosted/self-hostable agent platform by Significant Gravitas, 188,881 stars measured 2027-01-02; platform Polyform Shield, classic MIT and unsupported — not plain open source; Pro $50/month, Max $320/month, scheduled runs draw on a credit wallet) and CrewAI (MIT Python multi-agent framework, 62,472 stars measured 2026-12-17, 1.15.52; AMP Basic free at 50 executions/month, Enterprise custom), each with the full category set, checked 2027-01-02 with NOT VERIFIED marked.
+- Equal expansion of every one of the 58 references: four new categories (health-and-wellbeing, home-and-family, shopping-and-errands, social-and-community), 10 items each plus indexes, 44 new files per agent tied to its documented shape and skills, with professional limits explicit (health pages are organisation and record-keeping, not medical advice; shopping prices must be verified live). Every agent now has 933-934 files; 54,116 agent files in total.
+- Pairwise comparisons grow to 1653 pages (every pair of 58 agents); installable packs to 58 (4,641 skills); site agent pages, pricing page, sitemap, data API and catalog regenerated.
+- Review fixes: ecosystem references grow 18 to 21 (OpenHands, AutoGPT, CrewAI pages added with licence notes); stale site index agent-count stat (52, left from v20) corrected to the measured 58; stale counts swept across README, site, data API, banner and charts.
+- Catalog grows to 64,659 items; 65,185 files.
+
 ## [21.0.0] - 2027-01-01
 
 - Three new complete personal-agent references, all open-source and self-hostable: Big-AGI (MIT multi-model chat client with Beam side-by-side comparison, v2.2.0, 7,193 GitHub stars; the pinned release fixes earlier Vercel request-exposure and API-key exfiltration advisories — do not pin earlier tags), NextChat (MIT cross-platform chat client, 88,968 stars, latest tagged release v2.16.1 of 2025-07-29 — STALE PIN: the unauthenticated-MCP fix merged to main in October 2026 is in no tagged release, so do not deploy v2.16.1 as-is; deploy current main with the access code set or keep MCP disabled) and PrivateGPT (Apache-2.0 private document Q&A / RAG API layer by Zylon, v1.0.1, 57,706 stars; narrow scope — it runs no models itself and is not a general assistant), each with the full category set, checked 2027-01-01 with NOT VERIFIED marked. Hosted, Pro and enterprise tiers are separate commercial offerings outside these pins.

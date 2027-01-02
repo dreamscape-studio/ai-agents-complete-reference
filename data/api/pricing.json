@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "agents": [
   {
    "slug": "ask-proxy",
@@ -1018,6 +1018,60 @@
     "No OAuth or organisation management in the open layer (per the project's compatibility table); multi-user governance means building it yourself or buying Zylon",
     "Web search/fetch and code-execution tools can break the privacy boundary if enabled carelessly; each tool needs an explicit data-flow decision",
     "Enterprise features (RBAC, LDAP/AD, audit logs, air-gapped operation, support) belong to the commercial Zylon platform; open-core limits must be checked before committing"
+   ]
+  },
+  {
+   "slug": "openhands",
+   "name": "OpenHands",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Open Source (Agent Canvas, self-hosted): $0 software cost under MIT — bring your own model key; model usage is billed by your provider (checked 2027-01-02)",
+    "OpenHands Cloud: free hosted single-user tier with conversation limits (exact cap NOT VERIFIED); sign in with GitHub, GitLab or Bitbucket",
+    "Teams (self-hosted): $500/month for 10 users included, +$50/month per extra seat, 30-day trial, capped at 5,000 sessions/month (pricing page snapshot, checked 2027-01-02)",
+    "Enterprise (self-hosted): custom pricing, unlimited seats and sessions, support agreement; no public price claimed here"
+   ],
+   "documented_limits": [
+    "Approval caution: the agent runs code and shell commands in its sandbox — review diffs and test results before merging, and never give it production credentials",
+    "Free software, paid inference: model calls are billed to your own provider keys, and long autonomous runs can consume large token budgets",
+    "Self-hosting means you own updates, backups, sandbox isolation and key storage; the open tier has no managed safety net",
+    "Licence scope: MIT covers the main repository and SDK; enterprise components carry separate terms — check each repository before redistributing",
+    "Cloud conversation limits and exact session caps are NOT VERIFIED here; confirm on the official pricing page before relying on them"
+   ]
+  },
+  {
+   "slug": "autogpt",
+   "name": "AutoGPT",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Self-hosted: $0 software cost to run yourself — you supply infrastructure and model access and pay those costs (checked 2027-01-02)",
+    "Hosted Pro: $50/month billed monthly or $42.50/month billed yearly, with a 7-day free trial for eligible new accounts (official pricing page, checked 2027-01-02)",
+    "Hosted Max: $320/month billed monthly or $272/month billed yearly (official pricing page, checked 2027-01-02)",
+    "Scheduled workflow runs draw on a pay-as-you-go credit wallet on top of the subscription; the per-credit rate is NOT VERIFIED here, and Team pricing is listed as coming soon"
+   ],
+   "documented_limits": [
+    "Approval caution: Experts can act through connected apps — set per-Expert account access and spending caps before scheduling anything unattended",
+    "Subscription does not cover all execution: scheduled workflow runs consume credit-wallet balance beyond the Pro/Max subscription",
+    "Licence split: the platform is Polyform Shield and cannot be sold as a competing hosted service; only classic and the rest are MIT",
+    "AutoGPT Classic is unsupported from a security perspective; do not run it against real accounts or data",
+    "Team workspaces, admin controls and centralised billing are listed as coming soon, not purchasable as a published plan (checked 2027-01-02)"
+   ]
+  },
+  {
+   "slug": "crewai",
+   "name": "CrewAI",
+   "lowest_documented_monthly_usd": 0,
+   "pricing_snapshot": [
+    "Open-source framework: $0 software cost under MIT — you run it on your infrastructure and pay your model provider (checked 2027-01-02)",
+    "CrewAI AMP Basic: free hosted tier, 50 workflow executions/month and 2 automations, hard cap with no overage purchase (official pricing page snapshot, checked 2027-01-02)",
+    "CrewAI AMP Enterprise: custom pricing through sales, executions sized to the workflow, SSO/RBAC and dedicated VPC or self-hosted deployment",
+    "Model tokens are always billed by your model provider; no mid-tier self-serve plan price is published (checked 2027-01-02)"
+   ],
+   "documented_limits": [
+    "Approval caution: crews can call tools and APIs autonomously — gate anything that sends, pays or deletes behind human-in-the-loop approval",
+    "It is a developer framework: you write and maintain Python code; there is no consumer assistant app",
+    "AMP pricing cliff: Basic stops at 50 executions/month and the next step is a custom Enterprise contract, with no published mid-tier",
+    "Anonymous usage telemetry is collected by default in the framework; review and disable it if your policy requires",
+    "Python version window: 3.10 or newer and below 3.14, so very new Python releases may not work yet (checked 2027-01-02)"
    ]
   }
  ]

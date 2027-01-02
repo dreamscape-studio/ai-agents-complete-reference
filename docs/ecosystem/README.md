@@ -24,4 +24,10 @@ not be confirmed. See also [agent frameworks](../frameworks/README.md).
 - [iroh peer-to-peer networking (n0)](iroh.md) — Transport, MIT OR Apache-2.0 (dual); checked 2026-12-31.
 - [Centrifugo real-time messaging server](centrifugo.md) — Transport, Apache-2.0; checked 2026-12-31.
 
-**Total ecosystem references: 18**
+- [OpenHands coding-agent platform (All Hands AI)](openhands.md) — Agent harnesses, MIT; checked 2027-01-02.
+
+- [AutoGPT agent platform (Significant Gravitas)](autogpt.md) — Agent platforms, Polyform Shield platform / MIT classic; checked 2027-01-02.
+
+- [CrewAI multi-agent framework (CrewAI, Inc.)](crewai.md) — Agent frameworks, MIT; checked 2027-01-02.
+
+**Total ecosystem references: 21**
